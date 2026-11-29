@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-29T20:01:00Z",
-  "last_successful_collection_at": "2026-11-29T20:01:00Z",
+  "generated_at": "2026-11-29T20:31:04Z",
+  "last_successful_collection_at": "2026-11-29T20:31:04Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-11-29T20:01:00Z"
+      "at": "2026-11-29T20:31:04Z"
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "24",
-      "at": "2026-11-29T20:01:00Z"
+      "at": "2026-11-29T20:31:04Z"
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-11-29T20:01:00Z"
+      "at": "2026-11-29T20:31:04Z"
     },
     {
       "id": "euractiv",
@@ -29,67 +29,133 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-11-29T20:01:00Z"
+      "at": "2026-11-29T20:31:04Z"
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-11-29T20:01:00Z"
+      "at": "2026-11-29T20:31:04Z"
     },
     {
       "id": "el_pais_english",
       "status": "ok",
-      "count": "14",
-      "at": "2026-11-29T20:01:00Z"
+      "count": "58",
+      "at": "2026-11-29T20:31:04Z"
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-11-29T20:01:00Z"
+      "at": "2026-11-29T20:31:04Z"
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-11-29T20:01:00Z"
+      "at": "2026-11-29T20:31:04Z"
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-11-29T20:01:00Z"
+      "status": "ok",
+      "count": "10",
+      "at": "2026-11-29T20:31:04Z"
     }
   ],
   "europe_now": [
     {
-      "title": "High Turnout in Spanish Elections",
-      "summary": "Spain experienced a massive voter turnout during its snap general election, with figures reaching 68.2% by late afternoon. Exit polls following the vote projected a right-wing majority as the country decided its political direction.",
+      "title": "Spanish General Election Results",
+      "summary": "Early results and exit polls from Spain indicate that the right-wing Popular Party and the far-right Vox are likely to secure a parliamentary majority.",
       "article_ids": [
-        "e6f90659cdd94b2d816c31df",
-        "323bafbb4a850bb0cb5b7a21",
-        "489546cf060f4e0fb4f80750"
+        "1a4cede426dcd9c2c1f1dfee",
+        "5309d0298336a3b793445592",
+        "e6f90659cdd94b2d816c31df"
       ],
       "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest",
+          "headline": "Spain swings right in election, early results suggest",
+          "published_at": "2026-11-29T20:22:31Z"
+        },
         {
           "publisher": "EL PAÍS English",
           "url": "https://english.elpais.com/spain/2026-11-29/exit-poll-projects-right-wing-majority-in-spain-election.html",
           "headline": "Exit poll projects right-wing majority in Spain election",
           "published_at": "2026-11-29T19:15:33Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/spanish-vote-turnout-at-6pm-highest-in-40-years-says-officials",
-          "headline": "Spanish vote turnout at 6pm highest in 40 years says officials",
-          "published_at": "2026-11-29T17:36:19Z"
         }
       ],
       "source_count": 2
     },
     {
-      "title": "Migrant Influx in Crete",
-      "summary": "Greek officials reported that approximately 2,000 migrants arrived on the island of Crete by boat since Friday. Authorities and rescue services responded to the surge after hundreds more individuals were rescued off the coast.",
+      "title": "Swiss Arms Export Referendum",
+      "summary": "Exit polls and reports suggest that Switzerland has voted in favor of easing its traditionally strict rules regarding arms exports.",
+      "article_ids": [
+        "58342258f069a75489fb9fac",
+        "2116047730a2c129c26e85c4"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "headline": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+          "published_at": "2026-11-29T14:09:46Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "headline": "Switzerland votes to ease strict arms export rules",
+          "published_at": "2026-11-29T14:09:46Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Spanish Elections and Turnout",
+      "summary": "Voters across Spain participated in a pivotal general election with historically high voter turnout rates reported throughout the day. Vote counting is currently underway as officials process the record numbers.",
+      "article_ids": [
+        "08709a895d99e2ec889aee93",
+        "323bafbb4a850bb0cb5b7a21",
+        "489546cf060f4e0fb4f80750"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
+          "headline": "Spain vote count under way in election that could see right unseat Sanchez",
+          "published_at": "2026-11-29T20:23:22Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/spain/2026-11-29/record-numbers-head-to-the-polls-in-spain-with-turnout-reaching-682-by-6-pm.html",
+          "headline": "Record numbers head to the polls in Spain, with turnout reaching 68.2% by 6 pm",
+          "published_at": "2026-11-29T18:18:28Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Swiss Arms Export Policy",
+      "summary": "Swiss voters participated in a referendum concerning national export regulations. Initial indications from exit polls point toward a relaxation of the country's strict arms export framework.",
+      "article_ids": [
+        "58342258f069a75489fb9fac",
+        "2116047730a2c129c26e85c4"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "headline": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+          "published_at": "2026-11-29T14:09:46Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Migrant Arrivals in Greece",
+      "summary": "Greek authorities reported a significant influx of migrants arriving on the island of Crete by boat over the weekend. Rescue operations have accounted for roughly one thousand individuals off the coast.",
       "article_ids": [
         "0dfe0c29a2865f05ebe4af25",
         "84672e808d78d164a63daa33"
@@ -111,72 +177,34 @@
       "source_count": 2
     }
   ],
-  "top_stories": [
+  "developing": [
     {
-      "title": "Spain General Election",
-      "summary": "Voters across Spain participated in a pivotal snap general election with high turnout reported throughout the day. Exit polls subsequently projected a potential right-wing majority as counting got underway.",
-      "article_ids": [
-        "e6f90659cdd94b2d816c31df",
-        "323bafbb4a850bb0cb5b7a21"
-      ],
+      "label": "election · Spanish · dominated · housing",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 4,
+      "latest_at": "2026-11-29T15:18:33Z",
       "sources": [
         {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/spain/2026-11-29/exit-poll-projects-right-wing-majority-in-spain-election.html",
-          "headline": "Exit poll projects right-wing majority in Spain election",
-          "published_at": "2026-11-29T19:15:33Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls",
+          "headline": "Counting begins in Spanish election — live updates",
+          "published_at": "2026-11-29T15:18:33Z"
         },
         {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/spain/2026-11-29/record-numbers-head-to-the-polls-in-spain-with-turnout-reaching-682-by-6-pm.html",
-          "headline": "Record numbers head to the polls in Spain, with turnout reaching 68.2% by 6 pm",
-          "published_at": "2026-11-29T18:18:28Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Swiss Arms Export Referendum",
-      "summary": "Swiss citizens participated in a national vote regarding the nation's strict defense policy regulations. Exit polls indicated support for easing the current restrictions governing arms exports.",
-      "article_ids": [
-        "58342258f069a75489fb9fac",
-        "c1467a1a8ba2760149538dfa"
-      ],
-      "sources": [
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability",
+          "headline": "Spanish election dominated by concerns over housing affordability",
+          "published_at": "2026-11-29T14:20:45Z"
+        },
         {
           "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-          "headline": "Switzerland votes to ease strict arms export rules, exit polls suggest",
-          "published_at": "2026-11-29T14:09:46Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports",
-          "headline": "Neutral Swiss vote on whether to ease restrictions on arms exports",
-          "published_at": "2026-11-29T11:21:19Z"
+          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+          "headline": "Polls open in Spanish general election",
+          "published_at": "2026-11-29T08:04:28Z"
         }
-      ],
-      "source_count": 2
+      ]
     },
-    {
-      "title": "Protests and Unrest in Albania",
-      "summary": "Demonstrations took place in Albania as citizens gathered to demand the resignation of Prime Minister Edi Rama. Clashes during the anti-government events resulted in an opposition lawmaker being struck by a rubber bullet fired by police.",
-      "article_ids": [
-        "e06eb555534e6180e79a2c23",
-        "c5530e33a5cae6dd3015d2da"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/clashes-erupt-in-albania-as-protesters-call-for-pm-edi-rama-to-resign",
-          "headline": "Clashes erupt in Albania as protesters call for PM Edi Rama to resign",
-          "published_at": "2026-11-29T11:50:40Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "developing": [
     {
       "label": "Belgian · construction · data · Google",
       "origin": "convergence",
@@ -199,52 +227,121 @@
       ]
     },
     {
-      "label": "dominated · election · housing · Spanish",
+      "label": "breath · close · holds · polls",
       "origin": "radar",
       "source_count": 1,
-      "item_count": 2,
-      "latest_at": "2026-11-29T14:20:45Z",
+      "item_count": 1,
+      "latest_at": "2026-11-29T20:01:04Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability",
-          "headline": "Spanish election dominated by concerns over housing affordability",
-          "published_at": "2026-11-29T14:20:45Z"
+          "url": "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
+          "headline": "Spain holds breath as polls close in vote on Sanchez era",
+          "published_at": "2026-11-29T20:01:04Z"
         }
       ]
     },
     {
-      "label": "election · live · Mass · pivotal",
+      "label": "election · high · numbers · Spain",
       "origin": "radar",
       "source_count": 1,
       "item_count": 1,
-      "latest_at": "2026-11-29T16:40:41Z",
+      "latest_at": "2026-11-29T17:39:31Z",
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-          "headline": "Spain election live: Mass turnout in pivotal vote with far right in sight of power",
-          "published_at": "2026-11-29T16:40:41Z"
-        }
-      ]
-    },
-    {
-      "label": "EU · Houthis · march · oil",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-11-29T09:34:24Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil",
-          "headline": "The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
-          "published_at": "2026-11-29T09:34:24Z"
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/spain/2026-11-29/the-numbers-to-watch-in-spains-high-stakes-election.html",
+          "headline": "The numbers to watch in Spain’s high-stakes election",
+          "published_at": "2026-11-29T17:39:31Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "1a4cede426dcd9c2c1f1dfee",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "The PP and the far-right Vox appear likely to secure a parliamentary majority",
+      "url": "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority",
+      "published_at": "2026-11-29T20:27:56Z",
+      "collected_at": "2026-11-29T20:31:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "08709a895d99e2ec889aee93",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Spain vote count under way in election that could see right unseat Sanchez",
+      "url": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
+      "published_at": "2026-11-29T20:23:22Z",
+      "collected_at": "2026-11-29T20:31:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "5309d0298336a3b793445592",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Spain swings right in election, early results suggest",
+      "url": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest",
+      "published_at": "2026-11-29T20:22:31Z",
+      "collected_at": "2026-11-29T20:31:04Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "eedc2b03554f476b8b691106",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Estonia - Closing the Russian Border: Fair or Folly?",
+      "url": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly",
+      "published_at": "2026-11-29T20:20:21Z",
+      "collected_at": "2026-11-29T20:31:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "47b1ca533abe0fb3233695f7",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Spain holds breath as polls close in vote on Sanchez era",
+      "url": "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
+      "published_at": "2026-11-29T20:01:04Z",
+      "collected_at": "2026-11-29T20:31:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "d7a787706f3ee4d6c6f107e2",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Economy: S&P revises France's outlook from 'stable' to 'negative'",
+      "url": "https://www.france24.com/en/economy-s-p-revises-france-s-outlook-from-stable-to-negative",
+      "published_at": "2026-11-29T19:56:47Z",
+      "collected_at": "2026-11-29T20:31:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "cc52908d3454b5c15ca2a766",
       "source_id": "france24",
@@ -285,6 +382,34 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "5fc57b3c94ed0abbc11cd4da",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Early results point to right-wing majority in Spain election",
+      "url": "https://english.elpais.com/spain/2026-11-29/exit-poll-projects-right-wing-majority-in-spain-election.html",
+      "published_at": "2026-11-29T19:15:33Z",
+      "collected_at": "2026-11-29T20:31:04Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "cc089fbd8384cd85f865ace7",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
+      "url": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-11-29T19:14:00Z",
+      "collected_at": "2026-11-29T20:31:04Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
       ]
     },
     {
@@ -512,6 +637,20 @@
       ]
     },
     {
+      "id": "4d01dce54480d3adc5e66014",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Spain live: 'Nail-biting' vote count under way in election that could end Sanchez era",
+      "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+      "published_at": "2026-11-29T16:40:41Z",
+      "collected_at": "2026-11-29T20:31:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
       "id": "84672e808d78d164a63daa33",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -533,6 +672,20 @@
       "url": "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls",
       "published_at": "2026-11-29T15:18:33Z",
       "collected_at": "2026-11-29T15:31:02Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "179fd454dd212165ac5b0d6a",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Counting begins in Spanish election — live updates",
+      "url": "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls",
+      "published_at": "2026-11-29T15:18:33Z",
+      "collected_at": "2026-11-29T20:31:04Z",
       "topics": [
         "institutions",
         "politics",
@@ -1184,34 +1337,6 @@
       ]
     },
     {
-      "id": "b22a677d65858e9e6701112f",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "France and seven other countries call for Palestinian elections in early 2027",
-      "url": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
-      "published_at": "2026-11-28T20:04:16Z",
-      "collected_at": "2026-11-28T20:31:01Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "4d075cdd7d8206060b16bd08",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "‘Pacman’ of the French Presidential Race",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261128-pacman-of-the-french-presidential-race",
-      "published_at": "2026-11-28T19:11:44Z",
-      "collected_at": "2026-11-28T20:01:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "ca7727dc8c3b851433c91133",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1251,6 +1376,20 @@
         "institutions",
         "policy",
         "rights"
+      ]
+    },
+    {
+      "id": "336899d00899df3276c91147",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Poland signs $300m deal with Palantir for AI-powered battlefield software platform",
+      "url": "https://notesfrompoland.com/2026/11/27/poland-signs-300m-deal-with-palantir-for-ai-powered-battlefield-software-platform",
+      "published_at": "2026-11-27T19:52:24Z",
+      "collected_at": "2026-11-29T20:31:04Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
       ]
     },
     {
@@ -2301,156 +2440,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "c0d3911d5f6dc69a26c8c66d",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 5b: The path to Ukraine’s membership of the EU: conversation with Ambassador-designate Kachka",
-      "url": "https://www.bruegel.org/node/12486",
-      "published_at": "2026-08-19T09:43:45Z",
-      "collected_at": "2026-11-28T20:31:01Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "5a3e3db96cb218692abd7084",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 2a: Can the EU's better regulation agenda deliver competitiveness?",
-      "url": "https://www.bruegel.org/node/12451",
-      "published_at": "2026-07-23T09:23:23Z",
-      "collected_at": "2026-11-28T20:31:01Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "d1b8e11cb3441dfa0a9ba6df",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Lunch",
-      "url": "https://www.bruegel.org/node/12382",
-      "published_at": "2026-07-03T09:24:08Z",
-      "collected_at": "2026-11-28T20:31:01Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "b885317f8b1de2f3d05260d3",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 1b: Global monetary issues",
-      "url": "https://www.bruegel.org/node/12381",
-      "published_at": "2026-07-03T09:23:49Z",
-      "collected_at": "2026-11-28T20:31:01Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "76143c5a3c61bc287c36d006",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 2b: What would make the European Economy secure in 2030?",
-      "url": "https://www.bruegel.org/node/12380",
-      "published_at": "2026-07-03T09:22:32Z",
-      "collected_at": "2026-11-28T20:31:01Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "f36c6e1eec887d0c4440b1c9",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Coffee break",
-      "url": "https://www.bruegel.org/node/12379",
-      "published_at": "2026-07-03T09:21:33Z",
-      "collected_at": "2026-11-28T20:31:01Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "f146d1b8cdec80f00d59f44d",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 1a: Europe's digital sovereignty: lessons from China's AI quest",
-      "url": "https://www.bruegel.org/node/12377",
-      "published_at": "2026-07-03T09:19:55Z",
-      "collected_at": "2026-11-28T20:31:01Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "304866c5e5cd96591c8a1e23",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 6b: Can Europe become more “Schumpeterian” and how?",
-      "url": "https://www.bruegel.org/node/12376",
-      "published_at": "2026-07-03T09:15:28Z",
-      "collected_at": "2026-11-28T20:31:01Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "8bb700b596ea76b272ba29a5",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?",
-      "url": "https://www.bruegel.org/node/12375",
-      "published_at": "2026-07-03T09:14:28Z",
-      "collected_at": "2026-11-28T20:31:01Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "dce1e7db92428df69e8c043c",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Coffee break",
-      "url": "https://www.bruegel.org/node/12374",
-      "published_at": "2026-07-03T09:13:11Z",
-      "collected_at": "2026-11-28T20:31:01Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
       ]
     },
     {
