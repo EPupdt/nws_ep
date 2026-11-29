@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-28T20:31:01Z",
-  "last_successful_collection_at": "2026-11-28T20:31:01Z",
+  "generated_at": "2026-11-29T04:30:58Z",
+  "last_successful_collection_at": "2026-11-29T04:30:58Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-11-28T20:31:01Z"
+      "at": "2026-11-29T04:30:58Z"
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-11-28T20:31:01Z"
+      "at": "2026-11-29T04:30:58Z"
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-11-28T20:31:01Z"
+      "at": "2026-11-29T04:30:58Z"
     },
     {
       "id": "euractiv",
@@ -29,46 +29,81 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-11-28T20:31:01Z"
+      "at": "2026-11-29T04:30:58Z"
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-11-28T20:31:01Z"
+      "at": "2026-11-29T04:30:58Z"
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "57",
-      "at": "2026-11-28T20:31:01Z"
+      "at": "2026-11-29T04:30:58Z"
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-11-28T20:31:01Z"
+      "at": "2026-11-29T04:30:58Z"
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-11-28T20:31:01Z"
+      "at": "2026-11-29T04:30:58Z"
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-11-28T20:31:01Z"
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-11-29T04:30:58Z"
     }
   ],
   "europe_now": [
     {
-      "title": "Spain's National Elections and Security Safeguards",
-      "summary": "Spain prepares for its upcoming national elections while implementing security measures against potential foreign interference and cyber threats. Political stakeholders and analysts monitor the vote closely for its broader impacts across Europe.",
+      "title": "Google Halts Belgian Data Centre Project",
+      "summary": "Google has suspended the construction of an artificial intelligence data center in Belgium following determinations that the development was unauthorized. Local authorities and community stakeholders raised concerns regarding regulatory compliance prior to the halt.",
+      "article_ids": [
+        "eb30aea5c3dfda647e1ed852"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+          "headline": "Google halts 'illegal construction' of Belgian AI data centre",
+          "published_at": "2026-11-29T02:28:05Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Albanian Independence Day Protests Turn Violent",
+      "summary": "Demonstrations erupted across Albania during Independence Day celebrations, resulting in clashes over perceived corruption within the government. Protesters expressed deep dissatisfaction with public administration and demanded structural political reforms.",
+      "article_ids": [
+        "323421bb588d9abdb3148f81"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/albania-independence-day-rocked-by-violent-protests-over-corruption",
+          "headline": "Albania’s Independence Day rocked by violent protests over corruption",
+          "published_at": "2026-11-28T17:23:47Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Spain's Snap National Elections",
+      "summary": "Voters across Spain are heading to the polls for a critical snap national election following weeks of intense political campaigning. Parties have focused heavily on key issues such as immigration, economic security, and potential shifts in governance.",
       "article_ids": [
         "6012c8acd69a64d8cfda080c",
-        "25a1ea19c5a9fa316aecd56d"
+        "bf6f9a26553616c411856600",
+        "afdf46eccdcc240ae575b40c"
       ],
       "sources": [
         {
@@ -78,27 +113,28 @@
           "published_at": "2026-11-28T11:24:00Z"
         },
         {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/spain/2026-11-28/safeguards-against-russian-interference-and-cyberattack-threats-ahead-of-november-29-elections-in-spain.html",
-          "headline": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain",
-          "published_at": "2026-11-28T04:35:00Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/immigration-a-key-issue-in-sunday-s-spanish-snap-election",
+          "headline": "Immigration, a key issue in Sunday's Spanish snap election",
+          "published_at": "2026-11-28T10:30:47Z"
         }
       ],
       "source_count": 2
     },
     {
-      "title": "Nationwide Protests and Financial Pressures in France",
-      "summary": "France experiences widespread demonstrations addressing systemic issues regarding violence against women alongside economic pressures affecting the nation's credit outlook. Rating agencies evaluate the country's fiscal standing amid ongoing domestic developments.",
+      "title": "Nationwide Demonstrations Across France",
+      "summary": "Crowds gathered across France to participate in organized protests addressing systemic societal challenges and safety concerns. Demonstrators specifically called attention to alarming statistics regarding gender-based violence and institutional responses.",
       "article_ids": [
-        "5ae91ec2f610a686e2f3d701",
-        "0c801d43ad02efb6b23d58f4"
+        "84000d08a9455a5f1ed1929f",
+        "0c801d43ad02efb6b23d58f4",
+        "ca43db64738e86e0152264b8"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/credit-rating-agency-s-p-may-downgrade-france-s-credit-rating",
-          "headline": "Credit rating agency S&P may downgrade France's credit rating",
-          "published_at": "2026-11-28T12:35:48Z"
+          "url": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
+          "headline": "France holds nationwide protests against violence towards women",
+          "published_at": "2026-11-28T14:00:25Z"
         },
         {
           "publisher": "France 24 English",
@@ -110,76 +146,7 @@
       "source_count": 1
     }
   ],
-  "top_stories": [
-    {
-      "title": "Ukrainian Defense and Reporting Restrictions",
-      "summary": "Ukraine utilizes advanced domestic expertise and laser technology to counter aerial threats during ongoing hostilities. Authorities have also implemented reporting restrictions regarding the impact of strikes on critical infrastructure.",
-      "article_ids": [
-        "664426d5673e72e36589ddf4",
-        "c2d67bdd588b4d092ab25e27"
-      ],
-      "sources": [
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-eu-2092-rdf",
-          "headline": "Ukraine's expertise comes in handy for international drone alliances",
-          "published_at": "2026-11-28T12:52:00Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault",
-          "headline": "Ukraine Live: Zelensky limits reporting on Russian strike damage to critical infrastructure",
-          "published_at": "2026-11-28T07:12:00Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "Political Unrest and Governance Challenges in Albania and Greece",
-      "summary": "Albania's independence celebrations were disrupted by violent protests concerning government corruption. Meanwhile, a Greek junior minister resigned following public controversy regarding contracts.",
-      "article_ids": [
-        "323421bb588d9abdb3148f81",
-        "4b26283438527bb420240806"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/albania-independence-day-rocked-by-violent-protests-over-corruption",
-          "headline": "Albania’s Independence Day rocked by violent protests over corruption",
-          "published_at": "2026-11-28T17:23:47Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/greek-junior-minister-vangelis-liakos-forced-to-resign-over-corruption-allegations",
-          "headline": "Greek junior minister resigns amid public contracts controversy",
-          "published_at": "2026-11-28T13:08:02Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
   "developing": [
-    {
-      "label": "election · Spanish",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 4,
-      "latest_at": "2026-11-28T15:49:49Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day",
-          "headline": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
-          "published_at": "2026-11-28T15:49:49Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/immigration-a-key-issue-in-sunday-s-spanish-snap-election",
-          "headline": "Immigration, a key issue in Sunday's Spanish snap election",
-          "published_at": "2026-11-28T10:30:47Z"
-        }
-      ]
-    },
     {
       "label": "election · Spain",
       "origin": "convergence",
@@ -205,7 +172,7 @@
       "label": "Russian · Ukraine · Live · reporting",
       "origin": "radar",
       "source_count": 1,
-      "item_count": 4,
+      "item_count": 3,
       "latest_at": "2026-11-28T18:18:41Z",
       "sources": [
         {
@@ -221,18 +188,61 @@
       "origin": "radar",
       "source_count": 1,
       "item_count": 1,
-      "latest_at": "2026-11-28T14:00:25Z",
+      "latest_at": "2026-11-28T10:59:52Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
+          "url": "https://www.france24.com/en/france/20261128-france-holds-nationwide-protests-against-violence-towards-women",
           "headline": "France holds nationwide protests against violence towards women",
-          "published_at": "2026-11-28T14:00:25Z"
+          "published_at": "2026-11-28T10:59:52Z"
+        }
+      ]
+    },
+    {
+      "label": "alliances · drone · expertise · handy",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-11-28T12:52:00Z",
+      "sources": [
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Ukraine's expertise comes in handy for international drone alliances",
+          "published_at": "2026-11-28T12:52:00Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "cfd055d61e551aeb63c1e838",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Security Sunday: Europas Milliardenproblem bei der Verteidigung – mit Moritz Schularick",
+      "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-europas-milliardenproblem-bei-der-verteidigung-mit-moritz-schularick",
+      "published_at": "2026-11-29T04:01:00Z",
+      "collected_at": "2026-11-29T04:30:58Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "eb30aea5c3dfda647e1ed852",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-29T02:28:05Z",
+      "collected_at": "2026-11-29T04:30:58Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
     {
       "id": "b22a677d65858e9e6701112f",
       "source_id": "france24",
@@ -1004,104 +1014,6 @@
       ]
     },
     {
-      "id": "c0983fecd1a53d60d6a618b4",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "S&P revises France's outlook from 'stable' to 'negative'",
-      "url": "https://www.france24.com/en/france/20261127-s-p-revises-france-s-outlook-from-stable-to-negative",
-      "published_at": "2026-11-27T22:00:20Z",
-      "collected_at": "2026-11-27T22:01:10Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "872d1089be03e557cee9e66f",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Uganda to withdraw troops from DR Congo",
-      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261127-uganda-to-withdraw-troops-from-dr-congo",
-      "published_at": "2026-11-27T21:44:29Z",
-      "collected_at": "2026-11-27T22:01:10Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "439802ba049fdf6a63b40385",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Ukraine submits Black Sea ceasefire offer, awaits Russian response",
-      "url": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response",
-      "published_at": "2026-11-27T21:09:12Z",
-      "collected_at": "2026-11-27T21:31:09Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "e746ff5ecc5385a817c45fb0",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "President vetoes Polish government’s middle-class tax cuts",
-      "url": "https://notesfrompoland.com/2026/11/27/president-vetoes-polish-governments-middle-class-tax-cuts",
-      "published_at": "2026-11-27T21:02:06Z",
-      "collected_at": "2026-11-27T21:31:09Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "40fb0e5837de1bb52cbec04d",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Spanish elections: 'Right-wing voters extremely mobilised, left-wing voters not mobilised enough'",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261127-spanish-elections-right-wing-voters-extremely-mobilised-left-wing-voters-not-mobilised-enough",
-      "published_at": "2026-11-27T20:43:44Z",
-      "collected_at": "2026-11-27T21:01:09Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "d30c4c1762c85df96f2ddde8",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-      "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-27T20:34:45Z",
-      "collected_at": "2026-11-27T21:01:09Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "9de106dc34f20d69b3406e15",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "The End of Spain’s ‘Frankenstein’ Coalition? Presidential Plotting in Paris, Kushner & Kremlin Trap",
-      "url": "https://www.france24.com/en/tv-shows/the-world-this-week/20261127-the-end-of-spain-s-frankenstein-coalition-presidential-plotting-in-paris-kushner-kremlin-trap",
-      "published_at": "2026-11-27T20:14:37Z",
-      "collected_at": "2026-11-27T21:01:09Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "a01161ef490c2dd12a15470b",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1127,6 +1039,20 @@
         "institutions",
         "politics",
         "policy"
+      ]
+    },
+    {
+      "id": "0a5342090652c7515015df0c",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "A ‘bad’ summit first, an EU budget deal later",
+      "url": "https://euobserver.com/251964/a-bad-summit-first-a-eu-budget-deal-later",
+      "published_at": "2026-11-26T20:49:49Z",
+      "collected_at": "2026-11-29T04:30:58Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
       ]
     },
     {
@@ -1340,20 +1266,6 @@
       ]
     },
     {
-      "id": "8f3be67f44318847f0bb668a",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Russia-Ukraine war extends to Baltic, Mediterranean",
-      "url": "https://www.dw.com/en/russia-ukraine-war-extends-to-baltic-mediterranean/a-80054604?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-11-26T09:27:00Z",
-      "collected_at": "2026-11-27T22:01:10Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
       "id": "407a8a3519425078990717b9",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1447,6 +1359,20 @@
       "collected_at": "2026-11-28T08:01:12Z",
       "topics": [
         "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "4aad219997b17696397958f8",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Poland and US sign defence technology cooperation agreement",
+      "url": "https://notesfrompoland.com/2026/11/24/poland-and-us-sign-defence-technology-cooperation-agreement",
+      "published_at": "2026-11-24T20:15:01Z",
+      "collected_at": "2026-11-29T04:30:58Z",
+      "topics": [
+        "central_europe",
         "politics",
         "society"
       ]
@@ -1571,20 +1497,6 @@
       "url": "https://english.elpais.com/science-tech/2026-11-24/the-250000-ai-generated-pages-claiming-to-solve-an-unsolvable-mystery-shake-the-mathematics-world.html",
       "published_at": "2026-11-24T10:12:02Z",
       "collected_at": "2026-11-28T13:01:13Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "fcef0b5d86130113f590fae0",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Trump’s Great Persecution: Carlos Joaquín and Balin, life in the eye of the deportation storm",
-      "url": "https://english.elpais.com/usa/2026-11-23/trumps-great-persecution-carlos-joaquin-and-balin-life-in-the-eye-of-the-deportation-storm.html",
-      "published_at": "2026-11-23T20:12:07Z",
-      "collected_at": "2026-11-27T21:01:09Z",
       "topics": [
         "politics",
         "society",
