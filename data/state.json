@@ -296,9 +296,24 @@
     "8084dde7c0157f70cef93f3c": "2026-11-29T08:31:01Z",
     "99f6dcb965926864077828e2": "2026-11-29T08:31:01Z",
     "0128179b91523bc3822b2525": "2026-11-29T08:31:01Z",
-    "5eb3f5fadc253585c05dd94f": "2026-11-29T08:31:01Z"
+    "5eb3f5fadc253585c05dd94f": "2026-11-29T08:31:01Z",
+    "9009d47a4c952789dbcd3591": "2026-11-29T09:01:04Z"
   },
   "radar": [
+    {
+      "id": "9009d47a4c952789dbcd3591",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "The unlikely hobby bringing young people back into nature",
+      "url": "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature",
+      "published_at": "2026-11-29T08:50:13Z",
+      "collected_at": "2026-11-29T09:01:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "99f6dcb965926864077828e2",
       "source_id": "france24",
@@ -1992,14 +2007,6 @@
   ],
   "recent_topics": [
     {
-      "at": "2026-11-27T21:01:09Z",
-      "title": "Maritime Incident Near Ibiza"
-    },
-    {
-      "at": "2026-11-27T21:31:09Z",
-      "title": "Spanish General Election Campaign Reaches Final Stage"
-    },
-    {
       "at": "2026-11-27T21:31:09Z",
       "title": "Poland Secures Major Defense Technology Agreement"
     },
@@ -2310,16 +2317,25 @@
     {
       "at": "2026-11-29T08:31:01Z",
       "title": "French Nationwide Demonstrations"
+    },
+    {
+      "at": "2026-11-29T09:01:04Z",
+      "title": "Spanish Political Elections"
+    },
+    {
+      "at": "2026-11-29T09:01:04Z",
+      "title": "Slovak Policy and Financial Controversies"
     }
   ],
   "alerts": [],
   "last_selection": {
     "europe_now": [
       {
-        "title": "Spain Holds Snap General Elections",
-        "summary": "Polls opened across Spain on November 29 for a national election that could potentially bring the far-right Vox party into government. Campaign narratives and voting processes have drawn widespread attention across Europe as an early test in the region's electoral calendar.",
+        "title": "Spain's Snap National Elections",
+        "summary": "Voters across Spain are casting ballots in consequential parliamentary elections that could potentially bring the far-right Vox party into government. Polling stations opened early as the country initiated a broader European electoral cycle.",
         "article_ids": [
           "99f6dcb965926864077828e2",
+          "5b2e9dc7d30df5b7860aef9f",
           "882cf5de0292c5e2765a6984"
         ],
         "sources": [
@@ -2339,8 +2355,58 @@
         "source_count": 2
       },
       {
-        "title": "Slovakia Blocks EU Funding for Ukraine Amid Domestic Disputes",
-        "summary": "Slovak Prime Minister Robert Fico has blocked European Union financial assistance designated for Ukraine. The policy move coincides with increasing scrutiny regarding domestic spending controversies within Slovakia.",
+        "title": "Nationwide Demonstrations Across France",
+        "summary": "Crowds gathered across France to participate in coordinated marches addressing gender-based violence and systemic safety concerns. Demonstrators highlighted rising figures regarding femicides and called for stronger government action.",
+        "article_ids": [
+          "84000d08a9455a5f1ed1929f",
+          "0c801d43ad02efb6b23d58f4",
+          "ca43db64738e86e0152264b8"
+        ],
+        "sources": [
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
+            "headline": "France holds nationwide protests against violence towards women",
+            "published_at": "2026-11-28T14:00:25Z"
+          },
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/france-holds-nationwide-protests-against-violence-towards-women",
+            "headline": "France holds nationwide protests against violence towards women",
+            "published_at": "2026-11-28T11:25:52Z"
+          }
+        ],
+        "source_count": 1
+      }
+    ],
+    "top_stories": [
+      {
+        "title": "Spanish Political Elections",
+        "summary": "Spain has kicked off a major regional electoral cycle with high-stakes parliamentary voting. Candidate activities and local tight races have framed the national political narrative during the weekend polls.",
+        "article_ids": [
+          "b722f988f9c79ab8e1f1a5d9",
+          "e972501ff2b5c60bc3445875",
+          "92bc2d39a8d1c048f1186fbd"
+        ],
+        "sources": [
+          {
+            "publisher": "EL PAÍS English",
+            "url": "https://english.elpais.com/spain/2026-11-29/spain-kicks-off-an-electoral-supercycle-in-europe.html",
+            "headline": "Spain kicks off an electoral supercycle in Europe",
+            "published_at": "2026-11-29T04:45:00Z"
+          },
+          {
+            "publisher": "POLITICO Europe",
+            "url": "https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day",
+            "headline": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
+            "published_at": "2026-11-28T15:49:49Z"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "title": "Slovak Policy and Financial Controversies",
+        "summary": "Slovakia's leadership has blocked European Union financial assistance designated for Ukraine. Simultaneously, domestic spending scandals have continued to mount within the country.",
         "article_ids": [
           "ac176dc207a537458cc5c42c"
         ],
@@ -2354,55 +2420,7 @@
         ],
         "source_count": 1
       }
-    ],
-    "top_stories": [
-      {
-        "title": "Spanish Elections and Political Landscape",
-        "summary": "Voters across Spain cast ballots in a high-stakes national election on November 29. The outcomes of these snap elections could reshape the country's political leadership and influence broader European political dynamics.",
-        "article_ids": [
-          "99f6dcb965926864077828e2",
-          "5b2e9dc7d30df5b7860aef9f"
-        ],
-        "sources": [
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
-            "headline": "🔴 Polls open in election that could see Spain's far right enter government",
-            "published_at": "2026-11-29T08:16:20Z"
-          },
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
-            "headline": "Spain votes in election that could see far-right Vox enter government",
-            "published_at": "2026-11-29T06:14:36Z"
-          }
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "French Nationwide Demonstrations",
-        "summary": "Citizens across France participated in organized protests addressing structural issues and gender-based violence. Demonstrators gathered to demand stronger government action regarding safety statistics and protective legislation.",
-        "article_ids": [
-          "593defeb71ede89dd219f8e5",
-          "84000d08a9455a5f1ed1929f"
-        ],
-        "sources": [
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/protesters-blame-french-government-for-structural-issues-fueling-gender-based-violence",
-            "headline": "Protesters against gender-based violence denounce 149 femicides in France",
-            "published_at": "2026-11-28T15:35:54Z"
-          },
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
-            "headline": "France holds nationwide protests against violence towards women",
-            "published_at": "2026-11-28T14:00:25Z"
-          }
-        ],
-        "source_count": 1
-      }
     ]
   },
-  "last_collection_at": "2026-11-29T08:31:01Z"
+  "last_collection_at": "2026-11-29T09:01:04Z"
 }
