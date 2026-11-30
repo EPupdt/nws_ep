@@ -377,9 +377,25 @@
     "53d2f4042e7617b773213993": "2026-11-30T21:01:11Z",
     "efeea8cc518c8c3fe402d2f5": "2026-11-30T21:31:08Z",
     "6598ab5b285299089043230e": "2026-11-30T22:01:08Z",
-    "33a18717a7b9e7b9c92420aa": "2026-11-30T22:01:08Z"
+    "33a18717a7b9e7b9c92420aa": "2026-11-30T22:01:08Z",
+    "c3741d99b87a789de9a312ce": "2026-11-30T22:31:05Z",
+    "52d5fb2b14da89ea42f3a5b6": "2026-11-30T22:31:05Z"
   },
   "radar": [
+    {
+      "id": "c3741d99b87a789de9a312ce",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T22:03:24Z",
+      "collected_at": "2026-11-30T22:31:05Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
     {
       "id": "6598ab5b285299089043230e",
       "source_id": "france24",
@@ -738,6 +754,20 @@
       "url": "https://euobserver.com/252600/french-palestinian-mep-rima-hassann-given-six-month-suspended-jail-term-for-glorifying-terrorism",
       "published_at": "2026-11-30T16:52:02Z",
       "collected_at": "2026-11-30T17:01:13Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "52d5fb2b14da89ea42f3a5b6",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "French-Palestinian MEP Rima Hassan given six-month suspended jail term for ‘glorifying terrorism’",
+      "url": "https://euobserver.com/252600/french-palestinian-mep-rima-hassann-given-six-month-suspended-jail-term-for-glorifying-terrorism",
+      "published_at": "2026-11-30T16:52:02Z",
+      "collected_at": "2026-11-30T22:31:05Z",
       "topics": [
         "institutions",
         "policy",
@@ -2834,14 +2864,6 @@
   "recent_topics": [
     {
       "at": "2026-11-29T18:01:06Z",
-      "title": "Spanish Election Turnout"
-    },
-    {
-      "at": "2026-11-29T18:01:06Z",
-      "title": "Swiss Arms Export Referendum"
-    },
-    {
-      "at": "2026-11-29T18:01:06Z",
       "title": "Migration Influx in Crete"
     },
     {
@@ -3151,37 +3173,70 @@
     {
       "at": "2026-11-30T22:01:08Z",
       "title": "EU Response to US Chip Legislation"
+    },
+    {
+      "at": "2026-11-30T22:31:05Z",
+      "title": "French Court Rejects Sarkozy Appeal"
+    },
+    {
+      "at": "2026-11-30T22:31:05Z",
+      "title": "EU Opposition to US Chip Legislation"
     }
   ],
   "alerts": [],
   "last_selection": {
     "europe_now": [
       {
-        "title": "Spain's Political Transition",
-        "summary": "Following recent legislative election results, right-wing parties in Spain are working to form a coalition government as Prime Minister Pedro Sánchez resigns as leader of the Socialist Party. European far-right leaders have expressed strong support for this political shift.",
+        "title": "Spain's Political Shift",
+        "summary": "Spanish Prime Minister Pedro Sánchez resigned as leader of the Socialist Party following a significant electoral defeat. Right-wing parties are now pursuing coalition talks in the wake of the political transition.",
         "article_ids": [
-          "cb8ae95f748eaeb3094c17bb",
-          "61b7438cdeea4d1d258287d4"
+          "61b7438cdeea4d1d258287d4",
+          "c938de01855165722d8f41ad"
         ],
         "sources": [
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists",
-            "headline": "European far-right leaders cheer Spain's swing away from socialists",
-            "published_at": "2026-11-30T20:35:23Z"
-          },
           {
             "publisher": "BBC News Europe",
             "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
             "headline": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
             "published_at": "2026-11-30T15:46:43Z"
+          },
+          {
+            "publisher": "BBC News Europe",
+            "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+            "headline": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+            "published_at": "2026-11-30T15:46:43Z"
+          }
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Estonia Border Closure",
+        "summary": "Estonia is proceeding with the shutdown of its border with Russia, prompting logistical challenges and concerns for families. Pedestrians have been making their final crossings as security measures take effect.",
+        "article_ids": [
+          "c3741d99b87a789de9a312ce",
+          "08ef0e0cd9b46eb42100b01f"
+        ],
+        "sources": [
+          {
+            "publisher": "BBC News Europe",
+            "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+            "headline": "Estonia's border shutdown with Russia poses dilemma for families",
+            "published_at": "2026-11-30T22:03:24Z"
+          },
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261130-last-pedestrians-cross-as-estonia-prepares-to-close-border-with-russia",
+            "headline": "Last pedestrians cross as Estonia prepares to close border with Russia",
+            "published_at": "2026-11-30T15:44:01Z"
           }
         ],
         "source_count": 2
-      },
+      }
+    ],
+    "top_stories": [
       {
         "title": "French Court Rejects Sarkozy Appeal",
-        "summary": "A Paris appeals court has upheld the five-year prison sentence of former French President Nicolas Sarkozy in a campaign financing and conspiracy case. Sarkozy plans to take his case to the country's top court.",
+        "summary": "A Paris appeals court upheld the five-year prison sentence for former French president Nicolas Sarkozy in a campaign financing case. Sarkozy will now take his appeal to the country's top court.",
         "article_ids": [
           "45da0af3b4fe2269f2d108bf",
           "df86fd657cb91cf308e175bc"
@@ -3201,12 +3256,10 @@
           }
         ],
         "source_count": 2
-      }
-    ],
-    "top_stories": [
+      },
       {
-        "title": "EU Response to US Chip Legislation",
-        "summary": "European Union trade officials and member countries are rallying in opposition to United States legislation targeting Dutch semiconductor giant ASML. EU trade leadership raised serious concerns over the extraterritorial chip rules.",
+        "title": "EU Opposition to US Chip Legislation",
+        "summary": "European Union officials have raised serious concerns regarding United States chip export regulations targeting Dutch semiconductor giant ASML. Multiple EU member states have rallied behind the Netherlands to oppose the proposed legislation.",
         "article_ids": [
           "2c7524a300242914ffc33d21",
           "f6fe3adf682e789245106118"
@@ -3229,5 +3282,5 @@
       }
     ]
   },
-  "last_collection_at": "2026-11-30T22:01:08Z"
+  "last_collection_at": "2026-11-30T22:31:05Z"
 }
