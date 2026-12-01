@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-01T06:01:13Z",
-  "last_successful_collection_at": "2026-12-01T06:01:13Z",
+  "generated_at": "2026-12-01T06:30:57Z",
+  "last_successful_collection_at": "2026-12-01T06:30:57Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-01T06:01:13Z"
+      "at": "2026-12-01T06:30:57Z"
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "31",
-      "at": "2026-12-01T06:01:13Z"
+      "at": "2026-12-01T06:30:57Z"
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-01T06:01:13Z"
+      "at": "2026-12-01T06:30:57Z"
     },
     {
       "id": "euractiv",
@@ -29,43 +29,59 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-01T06:01:13Z"
+      "at": "2026-12-01T06:30:57Z"
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-01T06:01:13Z"
+      "at": "2026-12-01T06:30:57Z"
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-01T06:01:13Z"
+      "at": "2026-12-01T06:30:57Z"
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-01T06:01:13Z"
+      "at": "2026-12-01T06:30:57Z"
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-01T06:01:13Z"
+      "at": "2026-12-01T06:30:57Z"
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-01T06:01:13Z"
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-01T06:30:57Z"
     }
   ],
   "europe_now": [
     {
-      "title": "EU Challenges US Chip Restrictions",
-      "summary": "The European Union has formally pushed back against proposed United States legislation targeting semiconductor sales to China, raising serious concerns over its impact on European tech companies like ASML.",
+      "title": "Poland and Baltic Defense Commitment",
+      "summary": "Polish officials stated that the country would declare war on Russia if it launches an attack against the Baltic states, invoking mutual defense principles. The declaration emphasizes heightened regional security concerns and NATO's collective defense stance.",
+      "article_ids": [
+        "5ae5e5dcda31ecd9bcdeea9b"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5",
+          "headline": "Poland would declare war on Russia if it attacks the Baltics, say officials",
+          "published_at": "2026-11-30T18:33:15Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "EU Resistance to US Chip Regulations",
+      "summary": "European Union trade leadership has raised serious concerns regarding proposed United States legislation targeting technology exports and semiconductor sales involving companies like Dutch giant ASML. The policy friction highlights growing trade tensions between Washington and Brussels over strategic tech supply chains.",
       "article_ids": [
         "04c0c87482000afbb1adeb86",
         "2c7524a300242914ffc33d21"
@@ -85,31 +101,15 @@
         }
       ],
       "source_count": 2
-    },
-    {
-      "title": "Polish Presidential Vetoes on Abortion Bills",
-      "summary": "Polish President Karol Nawrocki has vetoed two legislative bills that sought to liberalize the country's strict abortion restrictions.",
-      "article_ids": [
-        "c5c9bd6ed2c5861949285e14",
-        "56c23a10bb9288cec5570757"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/poland-karol-nawrocki-vetoes-two-bills-easing-abortion-restrictions",
-          "headline": "Poland’s Nawrocki vetoes two bills on abortion restrictions",
-          "published_at": "2026-11-30T18:27:05Z"
-        }
-      ],
-      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "Spanish Political Developments",
-      "summary": "Following recent electoral shifts, political analysts are examining the potential coalition dynamics and the broader European implications of Spain's changing political landscape. Far-right figures have voiced support for the country's apparent swing away from socialist leadership.",
+      "title": "Spanish Political Transition",
+      "summary": "Recent political developments in Spain have triggered widespread debate regarding potential shifts toward conservative and right-wing leadership coalitions across the country. Analysts and European observers are closely monitoring how these domestic changes might influence broader continental politics.",
       "article_ids": [
         "e6b43f5e35ab5844061e2796",
+        "d2c6af1343f953f3d8a538fc",
         "cb8ae95f748eaeb3094c17bb"
       ],
       "sources": [
@@ -129,8 +129,8 @@
       "source_count": 2
     },
     {
-      "title": "French Legal and Judicial Actions",
-      "summary": "Former French President Nicolas Sarkozy lost his appeal against a conspiracy conviction and plans to take his case to the country's highest court. In a separate legal proceeding, a prominent former Islamic State propagandist received a lengthy prison sentence.",
+      "title": "French Legal Developments",
+      "summary": "Former French President Nicolas Sarkozy lost his appeal against a criminal conspiracy conviction and plans to challenge the ruling in the country's highest court. Meanwhile, domestic courts delivered notable sentences in security-related trials involving high-profile extremists.",
       "article_ids": [
         "45da0af3b4fe2269f2d108bf",
         "91d3a37a0c43bce1f5ff9243"
@@ -187,27 +187,6 @@
       ]
     },
     {
-      "label": "war · Merz · Russia · Ukraine",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-11-30T21:39:44Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
-          "headline": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
-          "published_at": "2026-11-30T21:39:44Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5",
-          "headline": "Poland would declare war on Russia if it attacks the Baltics, say officials",
-          "published_at": "2026-11-30T18:33:15Z"
-        }
-      ]
-    },
-    {
       "label": "election · Spain",
       "origin": "convergence",
       "source_count": 2,
@@ -248,9 +227,44 @@
           "published_at": "2026-11-30T15:44:01Z"
         }
       ]
+    },
+    {
+      "label": "Europe · Ukraine",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-11-30T21:40:37Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/implementation-of-le-pen-s-ukraine-retreat-could-create-domino-effect-in-europe-analyst-says",
+          "headline": "Implementation of Le Pen's Ukraine retreat could create 'domino effect' in Europe, analyst says",
+          "published_at": "2026-11-30T21:40:37Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/252416/buckle-up-escalation-is-inevitable-russias-war-is-spreading-across-europe-and-beyond-blame-the-kremlin-not-ukraine",
+          "headline": "Buckle up: escalation is inevitable. Russia’s war is spreading across Europe and beyond. Blame the Kremlin, not Ukraine",
+          "published_at": "2026-11-30T11:12:14Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "5500f27e1a33498fe3834f9d",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Anthropic delays release of its next models by at least 6 weeks",
+      "url": "https://www.politico.eu/article/anthropic-delays-release-of-its-next-models-by-at-least-6-weeks",
+      "published_at": "2026-12-01T06:28:12Z",
+      "collected_at": "2026-12-01T06:30:57Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
     {
       "id": "590e58b50883b7971f97bf7c",
       "source_id": "politico_europe",
@@ -277,6 +291,20 @@
         "institutions",
         "politics",
         "policy"
+      ]
+    },
+    {
+      "id": "6b9ce4e4bcf2708db385e691",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "North Korea's Kim Jong Un in China for state visit with Xi",
+      "url": "https://www.france24.com/en/live-news/20261201-north-korea-s-kim-jong-un-in-china-for-state-visit-with-xi",
+      "published_at": "2026-12-01T04:49:15Z",
+      "collected_at": "2026-12-01T06:30:57Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -2240,20 +2268,6 @@
       ]
     },
     {
-      "id": "5349fe4a5a27d45f40793609",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Live: Saudi-led coalition, Houthis trade strikes after evacuation warnings",
-      "url": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force",
-      "published_at": "2026-11-30T01:34:53Z",
-      "collected_at": "2026-11-30T06:01:14Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "530353d04779c1dd25ee4e8d",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -2433,76 +2447,6 @@
         "institutions",
         "policy",
         "rights"
-      ]
-    },
-    {
-      "id": "0986079dfabca8eaf4757686",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "André Janones, the strategist who leads Lula’s digital army in Brazil: ‘I want to help put an end to the global far right’",
-      "url": "https://english.elpais.com/international/2026-11-28/andre-janones-the-strategist-who-leads-lulas-digital-army-in-brazil-i-want-to-help-put-an-end-to-the-global-far-right.html",
-      "published_at": "2026-11-28T04:30:00Z",
-      "collected_at": "2026-11-30T06:01:14Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "0ffb5b5434a4f7dac4b5d3fa",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Sheryl Crow: ‘I tell my teenage sons: ‘Does a woman’s success or someone changing their sex encroach on your freedom?’",
-      "url": "https://english.elpais.com/culture/2026-11-28/sheryl-crow-i-tell-my-teenage-sons-does-a-womans-success-or-someone-changing-their-sex-encroach-on-your-freedom.html",
-      "published_at": "2026-11-28T04:30:00Z",
-      "collected_at": "2026-11-30T06:01:14Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "c175b6435f9d0a20ca7e68fa",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "In Cameroon, women lead the ‘Red Friday’ movement against femicide: ‘My husband chased me with a machete’",
-      "url": "https://english.elpais.com/international/2026-11-28/in-cameroon-women-lead-the-red-friday-movement-against-femicide-my-husband-chased-me-with-a-machete.html",
-      "published_at": "2026-11-28T04:30:00Z",
-      "collected_at": "2026-11-30T06:01:14Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "95836fda79f11f33ce890157",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Peter Mullan, actor and director: ‘Militant left-wing filmmakers are on the verge of extinction’",
-      "url": "https://english.elpais.com/culture/2026-11-28/peter-mullan-actor-and-director-militant-left-wing-filmmakers-are-on-the-verge-of-extinction.html",
-      "published_at": "2026-11-28T04:30:00Z",
-      "collected_at": "2026-11-30T06:01:14Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "36643652e5f54bada1b17441",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Photographs forgotten in a drawer that now tell the story of Tierra del Fuego",
-      "url": "https://english.elpais.com/culture/2026-11-28/photographs-forgotten-in-a-drawer-that-now-tell-the-story-of-tierra-del-fuego.html",
-      "published_at": "2026-11-28T04:30:00Z",
-      "collected_at": "2026-11-30T06:01:14Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     },
     {
