@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-01T15:01:24Z",
-  "last_successful_collection_at": "2026-12-01T15:01:24Z",
+  "generated_at": "2026-12-01T15:31:14Z",
+  "last_successful_collection_at": "2026-12-01T15:31:14Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-01T15:01:24Z"
+      "at": "2026-12-01T15:31:14Z"
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-01T15:01:24Z"
+      "at": "2026-12-01T15:31:14Z"
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-01T15:01:24Z"
+      "at": "2026-12-01T15:31:14Z"
     },
     {
       "id": "euractiv",
@@ -29,63 +29,54 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-01T15:01:24Z"
+      "at": "2026-12-01T15:31:14Z"
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-01T15:01:24Z"
+      "at": "2026-12-01T15:31:14Z"
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "62",
-      "at": "2026-12-01T15:01:24Z"
+      "at": "2026-12-01T15:31:14Z"
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-01T15:01:24Z"
+      "at": "2026-12-01T15:31:14Z"
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-01T15:01:24Z"
+      "at": "2026-12-01T15:31:14Z"
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-01T15:01:24Z"
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-01T15:31:14Z"
     }
   ],
   "europe_now": [
     {
-      "title": "Estonian Border Closure",
-      "summary": "Estonia has closed its border with Russia following an incident involving alleged sabotage. The border measures reflect heightened regional security concerns and diplomatic tensions.",
+      "title": "Russian Strikes in Kyiv",
+      "summary": "Russian strikes in Kyiv have resulted in at least five deaths. Additionally, a UK diplomatic residence in the city was impacted by shrapnel during the attack.",
       "article_ids": [
-        "0a52cb6ea87e35f03d79549b"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261201-estonia-closes-its-border-with-russia-over-alleged-sabotage",
-          "headline": "Estonia closes its border with Russia over alleged sabotage",
-          "published_at": "2026-12-01T13:58:14Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Ukrainian Residence Hit",
-      "summary": "A residential property associated with the UK in Kyiv has been struck by shrapnel during a recent Russian military attack. The incident underscores ongoing security risks for diplomatic missions in the capital.",
-      "article_ids": [
+        "0103b8c6d7eb74eb408fa002",
         "a9f554fd3d85d951995c0f5a"
       ],
       "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/russia-strikes-kill-at-least-5-kyiv-ukraine",
+          "headline": "Russian strikes kill at least 5 in Kyiv",
+          "published_at": "2026-12-01T15:01:41Z"
+        },
         {
           "publisher": "POLITICO Europe",
           "url": "https://www.politico.eu/article/uk-residence-kyiv-struck-by-russian-attack",
@@ -94,35 +85,35 @@
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "Automotive Industry Retrenchment in Germany",
-      "summary": "Ford has announced plans to terminate car production operations in Germany, dealing a severe blow to the country's struggling manufacturing sector. Regional authorities are currently reviewing the potential acquisition of the factory sites following the closure.",
+      "title": "Ford Ends German Production",
+      "summary": "Ford is ending its car production operations in Germany, dealing a severe blow to the country's struggling automotive sector. Regional authorities are currently reviewing options to acquire the vacated industrial land.",
       "article_ids": [
-        "96169a3ecdde2dea5384ec84",
-        "84d2e28247ea2df68a8d96e3"
+        "84d2e28247ea2df68a8d96e3",
+        "96169a3ecdde2dea5384ec84"
       ],
       "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/ford-will-end-car-production-in-germany-as-ailing-auto-industry-suffers-fresh-blow",
-          "headline": "Ford will end car production in Germany as ailing auto industry suffers fresh blow",
-          "published_at": "2026-12-01T12:27:26Z"
-        },
         {
           "publisher": "POLITICO Europe",
           "url": "https://www.politico.eu/article/land-prueft-kauf-von-ford-flaechen-nach-ende-der-auto-produktion",
           "headline": "Land prüft Kauf von Ford-Flächen nach Ende der Auto-Produktion",
           "published_at": "2026-12-01T13:32:20Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/ford-will-end-car-production-in-germany-as-ailing-auto-industry-suffers-fresh-blow",
+          "headline": "Ford will end car production in Germany as ailing auto industry suffers fresh blow",
+          "published_at": "2026-12-01T12:27:26Z"
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "Polish Presidential Vetoes on Judicial Legislation",
-      "summary": "Poland's president has officially vetoed a government-backed legislative bill designed to resolve the legal status of controversially appointed judges. The decision highlights ongoing political friction between the executive office and the administration regarding judicial reforms.",
+      "title": "Polish Presidential Veto",
+      "summary": "Poland's president has vetoed a government legislative bill designed to address the status of controversially appointed judges. The veto creates further friction within the country's legal and political landscape.",
       "article_ids": [
         "e17ea019aa013c6174ef2db5"
       ],
@@ -135,14 +126,30 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Cyprus Schengen Integration",
+      "summary": "The European Commission is set to announce that Cyprus has met the necessary criteria to join the Schengen area. This development marks a significant integration milestone for the Mediterranean nation.",
+      "article_ids": [
+        "ff7745675f8e8647d054f1af"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/cyprus-ready-to-join-schengen-european-commission",
+          "headline": "Cyprus is ready to join Schengen area, European Commission to announce",
+          "published_at": "2026-12-01T14:09:45Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "developing": [
     {
       "label": "Spain · right · coalition · leaders",
       "origin": "convergence",
-      "source_count": 6,
-      "item_count": 10,
+      "source_count": 5,
+      "item_count": 9,
       "latest_at": "2026-12-01T14:35:15Z",
       "sources": [
         {
@@ -172,35 +179,56 @@
       ]
     },
     {
-      "label": "Sarkozy · Appeals · case · Court",
+      "label": "Huang · Nvidia · Congress · Jensen",
       "origin": "convergence",
-      "source_count": 4,
-      "item_count": 4,
-      "latest_at": "2026-11-30T15:42:06Z",
+      "source_count": 3,
+      "item_count": 5,
+      "latest_at": "2026-12-01T15:17:44Z",
       "sources": [
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-          "headline": "Court rejects Sarkozy appeal in Libya campaign financing case",
-          "published_at": "2026-11-30T15:42:06Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261201-nvidia-s-huang-appears-for-questioning-at-us-congress",
+          "headline": "Nvidia's Huang appears for questioning at US Congress",
+          "published_at": "2026-12-01T15:17:44Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-01/jensen-huang-tells-congress-he-never-believed-alice-huang-was-a-spy.html",
+          "headline": "Jensen Huang tells Congress he never believed Alice Huang was ‘a spy’",
+          "published_at": "2026-12-01T14:23:02Z"
         },
         {
           "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/nicolas-sarkozy-guilty-again-moammar-gadhafi-case-escapes-immediate-prison-time",
-          "headline": "Sarkozy found guilty but avoids immediate prison time in Gadhafi case",
-          "published_at": "2026-11-30T15:28:00Z"
-        },
+          "url": "https://www.politico.com/news/2026/12/01/emmanuel-macron-waiting-for-clarification-from-us-on-jensen-huang-01185985",
+          "headline": "Macron ‘waiting for clarification’ from US on Nvidia’s Huang",
+          "published_at": "2026-12-01T12:25:36Z"
+        }
+      ]
+    },
+    {
+      "label": "chip · EU · US · Dutch",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 4,
+      "latest_at": "2026-12-01T00:18:47Z",
+      "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/sarkozy-libya-trial-foreign-election-financing-undermines-voter-sovereignty-democratic-integrity",
-          "headline": "Sarkozy Libya trial: Foreign election financing ‘undermines’ voter sovereignty, democratic integrity",
-          "published_at": "2026-11-30T15:26:25Z"
+          "url": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
+          "headline": "EU pushes back on proposed US curbs on chip sales to China",
+          "published_at": "2026-12-01T00:18:47Z"
         },
         {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-eu-2092-rdf",
-          "headline": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
-          "published_at": "2026-11-30T15:07:00Z"
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/252617/eu-trade-boss-sefcovic-raises-serious-concerns-over-us-chip-law-targeting-dutch-giant-asml",
+          "headline": "EU trade boss Šefčovič raises ‘serious concerns’ over US chip law targeting Dutch giant ASML",
+          "published_at": "2026-11-30T17:13:56Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill",
+          "headline": "EU countries rally behind Dutch in opposing US chip export bill",
+          "published_at": "2026-11-30T16:37:18Z"
         }
       ]
     },
@@ -224,30 +252,51 @@
           "published_at": "2026-12-01T12:54:52Z"
         }
       ]
-    },
-    {
-      "label": "crimes · humanity · Lebanon · UN",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 4,
-      "latest_at": "2026-12-01T12:17:37Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261201-un-slams-likely-israeli-crimes-against-humanity-in-lebanon",
-          "headline": "UN slams likely Israeli 'crimes against humanity' in Lebanon",
-          "published_at": "2026-12-01T12:17:37Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/un-finds-likely-israel-war-crimes-against-humanity-lebanon",
-          "headline": "UN believes Israel may have committed crimes against humanity in Lebanon",
-          "published_at": "2026-12-01T11:37:12Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "a195d0d19b72af4ca9942b53",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Nvidia's Huang appears for questioning at US Congress",
+      "url": "https://www.france24.com/en/video/20261201-nvidia-s-huang-appears-for-questioning-at-us-congress",
+      "published_at": "2026-12-01T15:17:44Z",
+      "collected_at": "2026-12-01T15:31:14Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "e3f35f92b692c3fa62ef0a22",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Jeremy Dutcher: The multi-award-winning Indigenous artist reshaping Canada's musical story",
+      "url": "https://www.france24.com/en/tv-shows/arts24/20261201-jeremy-dutcher-the-multi-award-winning-indigenous-artist-reshaping-canada-s-musical-story",
+      "published_at": "2026-12-01T15:12:05Z",
+      "collected_at": "2026-12-01T15:31:14Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "0103b8c6d7eb74eb408fa002",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Russian strikes kill at least 5 in Kyiv",
+      "url": "https://www.politico.eu/article/russia-strikes-kill-at-least-5-kyiv-ukraine",
+      "published_at": "2026-12-01T15:01:41Z",
+      "collected_at": "2026-12-01T15:31:14Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
     {
       "id": "a74b3fa316d137f3e9b3c7a1",
       "source_id": "el_pais_english",
@@ -274,6 +323,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "0ac4cc43274b5769ee5d86aa",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Toxic cocktail: Scientists warn of microplastics and chemicals shed by car tyres",
+      "url": "https://www.france24.com/en/tv-shows/down-to-earth/20261201-toxic-cocktail-scientists-warn-of-microplastics-and-chemicals-shed-by-car-tyres",
+      "published_at": "2026-12-01T14:28:34Z",
+      "collected_at": "2026-12-01T15:31:14Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -2433,90 +2496,6 @@
       ]
     },
     {
-      "id": "85f43147835267dc19b4a6b5",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Sarkozy found guilty but avoids immediate prison time in Gadhafi case",
-      "url": "https://www.politico.eu/article/nicolas-sarkozy-guilty-again-moammar-gadhafi-case-escapes-immediate-prison-time",
-      "published_at": "2026-11-30T15:28:00Z",
-      "collected_at": "2026-11-30T15:31:07Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "c0ac16e48d5d8f6b9b2c43c1",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Sarkozy Libya trial: Foreign election financing ‘undermines’ voter sovereignty, democratic integrity",
-      "url": "https://www.france24.com/en/sarkozy-libya-trial-foreign-election-financing-undermines-voter-sovereignty-democratic-integrity",
-      "published_at": "2026-11-30T15:26:25Z",
-      "collected_at": "2026-11-30T15:31:07Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "f7444546b9a4dbcb0cdc4a61",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "[Interview] ‘You cannot train for wartime stress’: Ukrainian commander reveals the weakness of Western armies",
-      "url": "https://euobserver.com/250015/interview-you-cannot-train-for-wartime-stress-ukrainian-commander-reveals-the-weakness-of-western-armies",
-      "published_at": "2026-11-30T15:22:20Z",
-      "collected_at": "2026-11-30T15:31:07Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "485aa28018d1716ebbd3f03b",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
-      "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-11-30T15:07:00Z",
-      "collected_at": "2026-11-30T15:31:07Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
-      "id": "881f9f759f5e5bc15491fd3a",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Spain’s Vox win fires up far-right allies across Europe and beyond",
-      "url": "https://euobserver.com/252513/spains-vox-win-fires-up-far-right-allies-across-europe-and-beyond",
-      "published_at": "2026-11-30T15:04:30Z",
-      "collected_at": "2026-11-30T15:31:07Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "08496719c810fad68ab0b32d",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Merz warns Ukraine not to widen war with strikes on Russian ships",
-      "url": "https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships",
-      "published_at": "2026-11-30T15:03:27Z",
-      "collected_at": "2026-11-30T15:31:07Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
       "id": "ba06895cc478608be351d843",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2528,34 +2507,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "89c53b06cf4fe9f4604638ef",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-30T14:28:39Z",
-      "collected_at": "2026-11-30T15:31:07Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "e64ab044c8843b296dff88ec",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Spain's left ‘utterly distraught’ as far right poised to enter government",
-      "url": "https://www.france24.com/en/video/20261130-spain-s-left-utterly-distraught-as-far-right-set-to-return-to-power",
-      "published_at": "2026-11-30T14:02:13Z",
-      "collected_at": "2026-11-30T15:31:07Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -2680,6 +2631,20 @@
       "collected_at": "2026-12-01T09:01:09Z",
       "topics": [
         "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "f72a3989fa9d8bca8fdbcc31",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Poland releases international expert findings that Smolensk air disaster was an accident",
+      "url": "https://notesfrompoland.com/2026/11/27/poland-releases-international-expert-findings-confirming-smolensk-air-disaster-was-an-accident",
+      "published_at": "2026-11-27T14:45:24Z",
+      "collected_at": "2026-12-01T15:31:14Z",
+      "topics": [
+        "central_europe",
         "politics",
         "society"
       ]
