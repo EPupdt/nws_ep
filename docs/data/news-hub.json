@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-01T09:30:54Z",
-  "last_successful_collection_at": "2026-12-01T09:30:54Z",
+  "generated_at": "2026-12-01T10:01:15Z",
+  "last_successful_collection_at": "2026-12-01T10:01:15Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-01T09:30:54Z"
+      "at": "2026-12-01T10:01:15Z"
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "31",
-      "at": "2026-12-01T09:30:54Z"
+      "at": "2026-12-01T10:01:15Z"
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-01T09:30:54Z"
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-01T10:01:15Z"
     },
     {
       "id": "euractiv",
@@ -29,43 +29,43 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-01T09:30:54Z"
+      "at": "2026-12-01T10:01:15Z"
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-01T09:30:54Z"
+      "at": "2026-12-01T10:01:15Z"
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-01T09:30:54Z"
+      "at": "2026-12-01T10:01:15Z"
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-01T09:30:54Z"
+      "at": "2026-12-01T10:01:15Z"
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-01T09:30:54Z"
+      "at": "2026-12-01T10:01:15Z"
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-01T09:30:54Z"
+      "at": "2026-12-01T10:01:15Z"
     }
   ],
   "europe_now": [
     {
-      "title": "Estonian Border Restrictions Affecting Families",
-      "summary": "Estonia has implemented a border shutdown with Russia, creating significant operational and personal challenges for families divided across the frontier.",
+      "title": "Estonian Border Closures With Russia",
+      "summary": "Estonia has implemented a complete border shutdown with Russia, creating significant humanitarian dilemmas and logistical challenges for families living across the frontier region.",
       "article_ids": [
         "c3741d99b87a789de9a312ce"
       ],
@@ -78,35 +78,10 @@
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Political Realignment and Electoral Shifts in Spain",
-      "summary": "Recent electoral outcomes in Spain have signaled a substantial political swing away from the incumbent socialist administration. European far-right leaders have publicly welcomed these shifting coalition dynamics and conservative gains.",
-      "article_ids": [
-        "bfdf060c38ba27269fb60c72",
-        "cb8ae95f748eaeb3094c17bb"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-          "headline": "What Spain's election means for Europe",
-          "published_at": "2026-11-30T19:23:04Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists",
-          "headline": "European far-right leaders cheer Spain's swing away from socialists",
-          "published_at": "2026-11-30T20:35:23Z"
-        }
-      ],
-      "source_count": 2
     },
     {
-      "title": "Transatlantic Semiconductor and Trade Policy Disagreements",
-      "summary": "The European Union has formally pushed back against proposed United States restrictions regarding chip sales to China. These developments highlight ongoing disagreements between transatlantic partners concerning technology export controls.",
+      "title": "EU Resistance to US Semiconductor Restrictions",
+      "summary": "European Union officials have formally pushed back against proposed United States measures seeking to curb advanced chip sales to China, citing potential harm to regional interests.",
       "article_ids": [
         "04c0c87482000afbb1adeb86"
       ],
@@ -119,6 +94,31 @@
         }
       ],
       "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Political Transition and Electoral Shifts in Spain",
+      "summary": "Spain has experienced a notable shift away from socialist governance following a recent conservative electoral victory. European far-right leaders have publicly welcomed the political realignment as coalition negotiations commence.",
+      "article_ids": [
+        "f1431c85cac3ce93eb945404",
+        "cb8ae95f748eaeb3094c17bb"
+      ],
+      "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-01/what-will-be-the-international-impact-of-the-conservative-victory-in-spain.html",
+          "headline": "What impact will the conservative victory in Spain have on the international stage?",
+          "published_at": "2026-12-01T08:57:30Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists",
+          "headline": "European far-right leaders cheer Spain's swing away from socialists",
+          "published_at": "2026-11-30T20:35:23Z"
+        }
+      ],
+      "source_count": 2
     }
   ],
   "developing": [
@@ -183,27 +183,6 @@
       ]
     },
     {
-      "label": "Spain · conservative · right · victory",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 5,
-      "latest_at": "2026-12-01T08:57:30Z",
-      "sources": [
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-01/what-will-be-the-international-impact-of-the-conservative-victory-in-spain.html",
-          "headline": "What impact will the conservative victory in Spain have on the international stage?",
-          "published_at": "2026-12-01T08:57:30Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261130-spain-s-election-winner-feijoo-moderate-conservative-or-far-right-ally",
-          "headline": "Spain’s election winner: Feijoo, moderate conservative or far-right ally?",
-          "published_at": "2026-11-30T12:45:41Z"
-        }
-      ]
-    },
-    {
       "label": "EU · Defence · deploys · financial",
       "origin": "convergence",
       "source_count": 2,
@@ -223,9 +202,44 @@
           "published_at": "2026-11-30T15:40:48Z"
         }
       ]
+    },
+    {
+      "label": "war · Merz · Russia · Ukraine",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-11-30T21:39:44Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+          "headline": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+          "published_at": "2026-11-30T21:39:44Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5",
+          "headline": "Poland would declare war on Russia if it attacks the Baltics, say officials",
+          "published_at": "2026-11-30T18:33:15Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "d0e976e4cc7225f02b91f4bd",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Listen: How is the new migration and asylum pact implementation going?",
+      "url": "https://euobserver.com/252711/listen-how-is-the-new-migration-and-asylum-pact-implementation-going",
+      "published_at": "2026-12-01T09:23:55Z",
+      "collected_at": "2026-12-01T10:01:15Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "42fc3a6fdc26e841f1b0d3bf",
       "source_id": "euobserver",
@@ -2243,90 +2257,6 @@
       ]
     },
     {
-      "id": "88eb70c4c64710447c26cc02",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Listen: Is human trafficking increasing in Europe?",
-      "url": "https://euobserver.com/252430/listen-is-human-trafficking-increasing-in-europe",
-      "published_at": "2026-11-30T09:53:57Z",
-      "collected_at": "2026-11-30T10:01:11Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "4acf7e1112fabca034048efc",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Drug lords are exploiting the Amazon's 'lawless frontiers' for illicit traffic",
-      "url": "https://www.france24.com/en/tv-shows/press-review/20261130-drug-lords-are-exploiting-the-amazon-s-lawless-frontiers-for-illicit-traffic",
-      "published_at": "2026-11-30T09:53:06Z",
-      "collected_at": "2026-11-30T10:01:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "b2abb5f303ada4214fccbf8b",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Alternation or regression",
-      "url": "https://english.elpais.com/opinion/2026-11-30/alternation-or-regression.html",
-      "published_at": "2026-11-30T09:52:58Z",
-      "collected_at": "2026-11-30T10:01:11Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "bb9ebe4b788f8dde7435825f",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "China and Hong Kong are using Interpol’s red notices for political ends",
-      "url": "https://euobserver.com/252404/china-and-hong-kong-are-using-interpols-red-notices-for-political-ends",
-      "published_at": "2026-11-30T09:39:09Z",
-      "collected_at": "2026-11-30T10:01:11Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "ab5b5dcd7315d63e850bf278",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Vox populi: PP election victory raises prospect of Spain's first far-right ministers since Franco",
-      "url": "https://www.france24.com/en/vox-populi-after-pp-election-win-spain-faces-prospect-of-first-far-right-ministers-since-franco",
-      "published_at": "2026-11-30T09:33:23Z",
-      "collected_at": "2026-11-30T10:01:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "919e565783d927c3ef282c69",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Profile | Pedro Sánchez: The eternal gambler’s last dance?",
-      "url": "https://english.elpais.com/spain/2026-11-30/profile-pedro-sanchez-the-eternal-gamblers-last-dance.html",
-      "published_at": "2026-11-30T09:24:44Z",
-      "collected_at": "2026-11-30T09:30:59Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "375a21761543f8faad73e5ea",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2338,48 +2268,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "62a4e6ea9cd940feedad009e",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Ex-Philippines leader Duterte pleads not guilty as landmark ICC trial begins",
-      "url": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity",
-      "published_at": "2026-11-30T03:09:22Z",
-      "collected_at": "2026-11-30T09:30:59Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "bb18dc51e52a408a82045783",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "North Korea’s Kim to meet with Xi on first official state visit to China",
-      "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
-      "published_at": "2026-11-30T02:28:04Z",
-      "collected_at": "2026-11-30T09:30:59Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "568cb5c1b9c119ddd8729bb6",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Estonia closing the Russian border: Fair or folly?",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly",
-      "published_at": "2026-11-29T20:20:21Z",
-      "collected_at": "2026-11-30T10:01:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -2509,6 +2397,20 @@
       ]
     },
     {
+      "id": "e4c1e2935c25b3470373fbd7",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "[Interview] Putin’s latest wonder-weapon – a nuclear-armed ‘Death Star’ satellite – may be ‘sheer hysteria’, expert warns",
+      "url": "https://euobserver.com/252074/interview-putins-latest-secret-weapon-nuclear-armed-death-star-satellite-may-be-sheer-hysteria-expert-warns",
+      "published_at": "2026-11-28T10:32:00Z",
+      "collected_at": "2026-12-01T10:01:15Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
       "id": "ef58e90915b0c901ee71fbf2",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2565,6 +2467,20 @@
       ]
     },
     {
+      "id": "cda7bd14ff33080c4b54af1a",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
+      "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-27T06:09:31Z",
+      "collected_at": "2026-12-01T10:01:15Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "7b5c70930263a1f90092ee38",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2590,6 +2506,20 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "3142a4df1c38a3d6dd2faf74",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "After Putin’s photo op, Europe must rejoin great-power diplomacy",
+      "url": "https://ecfr.eu/article/after-putins-photo-op-europe-must-rejoin-great-power-diplomacy",
+      "published_at": "2026-11-25T08:13:59Z",
+      "collected_at": "2026-12-01T10:01:15Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     },
     {
