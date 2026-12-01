@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-01T13:01:18Z",
-  "last_successful_collection_at": "2026-12-01T13:01:18Z",
+  "generated_at": "2026-12-01T13:30:57Z",
+  "last_successful_collection_at": "2026-12-01T13:30:57Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-01T13:01:18Z"
+      "at": "2026-12-01T13:30:57Z"
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-01T13:01:18Z"
+      "at": "2026-12-01T13:30:57Z"
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-01T13:01:18Z"
+      "at": "2026-12-01T13:30:57Z"
     },
     {
       "id": "euractiv",
@@ -29,43 +29,59 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-01T13:01:18Z"
+      "at": "2026-12-01T13:30:57Z"
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-01T13:01:18Z"
+      "at": "2026-12-01T13:30:57Z"
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-01T13:01:18Z"
+      "at": "2026-12-01T13:30:57Z"
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-01T13:01:18Z"
+      "at": "2026-12-01T13:30:57Z"
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-01T13:01:18Z"
+      "at": "2026-12-01T13:30:57Z"
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-01T13:01:18Z"
+      "at": "2026-12-01T13:30:57Z"
     }
   ],
   "europe_now": [
     {
-      "title": "Estonia Shuts Border with Russia",
-      "summary": "Estonia has closed its border with Russia, affecting families and cross-border movement amid ongoing regional security tensions.",
+      "title": "Poland President Vetoes Judge Bill",
+      "summary": "Poland's president has vetoed a government bill aimed at resolving the legal status of judges appointed under previous reforms. The legislative move deepens ongoing domestic tensions over judicial independence and institutional governance.",
+      "article_ids": [
+        "e17ea019aa013c6174ef2db5"
+      ],
+      "sources": [
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/01/polands-president-vetoes-government-bill-to-resolve-status-of-illegitimately-appointed-judges",
+          "headline": "Poland’s president vetoes government bill to resolve status of illegitimately appointed judges",
+          "published_at": "2026-12-01T13:18:17Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Estonia Closes Border with Russia",
+      "summary": "Estonia has officially closed its border crossing with Russia, forcing families to make emotional farewells amid heightened regional security concerns. The measure reflects a broader tightening of border controls across Europe's eastern flank.",
       "article_ids": [
         "6bcb37339712323d8913cb76",
         "aaed946691f272140655fc60"
@@ -85,14 +101,24 @@
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "France Threatens Block on Trade Policy",
-      "summary": "France has threatened to block the 'Made in Europe' initiative if South Korea and Japan are included in the scope.",
+      "title": "European Industry and Trade Policies",
+      "summary": "Ford has announced it will end automobile manufacturing in Germany, marking a severe blow to the country's ailing industrial sector. Meanwhile, France has threatened to block the 'Made in Europe' initiative if South Korea and Japan are included in the framework.",
       "article_ids": [
+        "5c44675cd62be9cb003e167b",
+        "96169a3ecdde2dea5384ec84",
         "59a8b61569908fc4eeab0229"
       ],
       "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/ford-will-end-car-production-in-germany-as-ailing-auto-industry-suffers-fresh-blow",
+          "headline": "Ford will end car production in Germany as ailing auto industry suffers fresh blow",
+          "published_at": "2026-12-01T12:27:26Z"
+        },
         {
           "publisher": "POLITICO Europe",
           "url": "https://www.politico.eu/article/france-threatens-to-block-made-in-europe-if-korea-and-japan-are-included",
@@ -101,32 +127,21 @@
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Ford Ends German Production",
-      "summary": "Ford has announced that it will end car production in Germany. This decision delivers a fresh blow to the ailing European automotive industry.",
-      "article_ids": [
-        "96169a3ecdde2dea5384ec84"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/ford-will-end-car-production-in-germany-as-ailing-auto-industry-suffers-fresh-blow",
-          "headline": "Ford will end car production in Germany as ailing auto industry suffers fresh blow",
-          "published_at": "2026-12-01T12:27:26Z"
-        }
-      ],
-      "source_count": 1
     },
     {
-      "title": "EU Ministers Demand Global AI Safety Pact",
-      "summary": "European Union ministers have called for a global artificial intelligence safety pact following a new warning from Anthropic. The initiative highlights growing regulatory concerns over advanced technology deployment.",
+      "title": "Artificial Intelligence and International Aid",
+      "summary": "European Union ministers are calling for a binding global artificial intelligence safety pact following recent warnings from Anthropic. In addition, critics warn that EU funding cuts for HIV programs in eastern Europe and Africa risk harming vulnerable populations.",
       "article_ids": [
+        "148ec7d795c6781b0a96519e",
         "553bb0eb192b5d241806aec3"
       ],
       "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/252467/hiv-victims-at-risk-in-eastern-europe-and-africa-as-eu-follows-us-in-cutting-funds",
+          "headline": "HIV victims at risk in eastern Europe and Africa, as EU follows US in cutting funds",
+          "published_at": "2026-12-01T12:46:47Z"
+        },
         {
           "publisher": "POLITICO Europe",
           "url": "https://www.politico.eu/article/eu-ministers-call-for-global-ai-safety-pact-after-new-anthropic-warning",
@@ -134,7 +149,7 @@
           "published_at": "2026-12-01T10:41:50Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     }
   ],
   "developing": [
@@ -142,7 +157,7 @@
       "label": "right · Spain · leaders · coalition",
       "origin": "convergence",
       "source_count": 5,
-      "item_count": 12,
+      "item_count": 11,
       "latest_at": "2026-12-01T03:00:00Z",
       "sources": [
         {
@@ -205,33 +220,6 @@
       ]
     },
     {
-      "label": "EU · US · chip · Dutch",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 6,
-      "latest_at": "2026-12-01T12:46:47Z",
-      "sources": [
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/252467/hiv-victims-at-risk-in-eastern-europe-and-africa-as-eu-follows-us-in-cutting-funds",
-          "headline": "HIV victims at risk in eastern Europe and Africa, as EU follows US in cutting funds",
-          "published_at": "2026-12-01T12:46:47Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
-          "headline": "EU pushes back on proposed US curbs on chip sales to China",
-          "published_at": "2026-12-01T00:18:47Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill",
-          "headline": "EU countries rally behind Dutch in opposing US chip export bill",
-          "published_at": "2026-11-30T16:37:18Z"
-        }
-      ]
-    },
-    {
       "label": "Huang · Nvidia · US · Jensen",
       "origin": "convergence",
       "source_count": 3,
@@ -257,9 +245,72 @@
           "published_at": "2026-12-01T08:06:00Z"
         }
       ]
+    },
+    {
+      "label": "North · state · visit · China",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 4,
+      "latest_at": "2026-12-01T12:54:52Z",
+      "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-01/xi-jinping-welcomes-kim-jong-un-in-beijing-for-the-first-state-visit-by-a-north-korean-leader-in-44-years.html",
+          "headline": "Xi Jinping welcomes Kim Jong-un in Beijing for the first state visit by a North Korean leader in 44 years",
+          "published_at": "2026-12-01T12:54:52Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261201-status-and-an-economic-lifeline-north-korea-s-kim-meets-xi-on-china-state-visit",
+          "headline": "'Status and an economic lifeline': North Korea's Kim meets Xi on China state visit",
+          "published_at": "2026-12-01T10:54:44Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "5c44675cd62be9cb003e167b",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Frankreich droht, „Made in Europe“ zu blockieren",
+      "url": "https://www.politico.eu/article/frankreich-droht-made-in-europe-zu-blockieren",
+      "published_at": "2026-12-01T13:20:31Z",
+      "collected_at": "2026-12-01T13:30:57Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "e17ea019aa013c6174ef2db5",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Poland’s president vetoes government bill to resolve status of illegitimately appointed judges",
+      "url": "https://notesfrompoland.com/2026/12/01/polands-president-vetoes-government-bill-to-resolve-status-of-illegitimately-appointed-judges",
+      "published_at": "2026-12-01T13:18:17Z",
+      "collected_at": "2026-12-01T13:30:57Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "f9f759701384f0d382631a0c",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Mélenchon cements status as top Le Pen challenger with likely Green endorsement",
+      "url": "https://www.politico.eu/article/jean-luc-melenchon-cements-status-as-top-marine-le-pen-challenger-with-likely-green-endorsement",
+      "published_at": "2026-12-01T12:59:06Z",
+      "collected_at": "2026-12-01T13:30:57Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
     {
       "id": "b52bc1df9b68485ba8d1e17d",
       "source_id": "el_pais_english",
@@ -296,6 +347,20 @@
       "url": "https://www.dw.com/en/great-sea-interconnector-gsi-project-electricity-cable-linking-greece-cyprus-and-israel-faces-political-and-financial-hurdles/a-80105761?maca=en-rss-en-eu-2092-rdf",
       "published_at": "2026-12-01T12:46:00Z",
       "collected_at": "2026-12-01T13:01:18Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "e35083f3351ef24b823a630b",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Greece-Cyprus-Israel power cable faces political and financial hurdles",
+      "url": "https://www.dw.com/en/greece-cyprus-israel-power-cable-faces-political-and-financial-hurdles/a-80105761?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-01T12:46:00Z",
+      "collected_at": "2026-12-01T13:30:57Z",
       "topics": [
         "politics",
         "society",
@@ -2720,62 +2785,6 @@
       "collected_at": "2026-12-01T11:01:10Z",
       "topics": [
         "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "12bd73dc3d2d5f31daf9a702",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Chrysalis to butterfly: How Europe can help Serbia’s Student List spread its wings",
-      "url": "https://ecfr.eu/article/chrysalis-to-butterfly-how-europe-can-help-serbias-student-list-spread-its-wings",
-      "published_at": "2026-11-27T09:28:25Z",
-      "collected_at": "2026-12-01T11:31:01Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
-      "id": "9443160245974a349b7c8c31",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Italy's former police chief rejected mafia inquiry allegations before death",
-      "url": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-27T07:28:10Z",
-      "collected_at": "2026-12-01T09:01:09Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "a67cfbda9bc46e407f3c7266",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Europe’s year of elections",
-      "url": "https://ecfr.eu/podcasts/episode/europes-year-of-elections",
-      "published_at": "2026-11-27T06:15:00Z",
-      "collected_at": "2026-12-01T08:01:12Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
-      "id": "31058f208bdc17910e64120c",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "EU leaders fail to bridge budget splits as talks stall",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gnm3m9deno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-27T06:11:55Z",
-      "collected_at": "2026-12-01T09:01:09Z",
-      "topics": [
-        "breaking",
         "politics",
         "society"
       ]
