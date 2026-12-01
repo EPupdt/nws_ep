@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-01T16:31:07Z",
-  "last_successful_collection_at": "2026-12-01T16:31:07Z",
+  "generated_at": "2026-12-01T17:01:21Z",
+  "last_successful_collection_at": "2026-12-01T17:01:21Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-01T16:31:07Z"
+      "at": "2026-12-01T17:01:21Z"
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-01T16:31:07Z"
+      "at": "2026-12-01T17:01:21Z"
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-01T16:31:07Z"
+      "at": "2026-12-01T17:01:21Z"
     },
     {
       "id": "euractiv",
@@ -29,68 +29,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-01T16:31:07Z"
+      "at": "2026-12-01T17:01:21Z"
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-01T16:31:07Z"
+      "at": "2026-12-01T17:01:21Z"
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "62",
-      "at": "2026-12-01T16:31:07Z"
+      "at": "2026-12-01T17:01:21Z"
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-01T16:31:07Z"
+      "at": "2026-12-01T17:01:21Z"
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-01T16:31:07Z"
+      "at": "2026-12-01T17:01:21Z"
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-01T16:31:07Z"
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-01T17:01:21Z"
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Strikes and Embassy Impact in Kyiv",
-      "summary": "Recent Russian daytime strikes in Kyiv have resulted in multiple fatalities and caused shrapnel damage to the UK diplomatic residence. The ongoing attacks highlight escalating security risks within the Ukrainian capital.",
+      "title": "Russian Strikes and Security Incidents Impact Kyiv",
+      "summary": "Russian attacks on Kyiv resulted in multiple fatalities and caused shrapnel damage to the UK embassy residence. Meanwhile, German authorities charged two individuals over an alleged Russian plot targeting a drone supplier for Ukraine.",
       "article_ids": [
+        "693782ed57d5f2215ca8a87a",
+        "c564dc0f5483863cd2c98ab3",
+        "9d7d8224667a90fc9b424c3d",
         "0103b8c6d7eb74eb408fa002",
         "a9f554fd3d85d951995c0f5a"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/russia-strikes-kill-at-least-5-kyiv-ukraine",
-          "headline": "Russian strikes kill at least 5 in Kyiv",
-          "published_at": "2026-12-01T15:01:41Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/uk-residence-kyiv-struck-by-russian-attack",
-          "headline": "UK residence in Kyiv struck by shrapnel from Russian attack",
-          "published_at": "2026-12-01T13:33:32Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "German Charges in Alleged Russian Plot",
-      "summary": "German authorities have filed charges against two individuals involved in an alleged Russian conspiracy targeting a domestic drone supplier. The case underscores heightened counterintelligence concerns regarding critical infrastructure and defense supply chains.",
-      "article_ids": [
-        "693782ed57d5f2215ca8a87a"
       ],
       "sources": [
         {
@@ -98,15 +79,19 @@
           "url": "https://www.politico.eu/article/germany-charges-2-over-alleged-russian-plot-drone-supplier-ukraine",
           "headline": "Germany charges 2 over alleged Russian plot to kill drone supplier to Ukraine",
           "published_at": "2026-12-01T16:07:24Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/252783/russian-shrapnel-hits-uk-embassy-in-kyiv-as-russia-suffers-its-potentially-worst-yet-fuel-crisis-ukraine-battlefield-update-day-1741",
+          "headline": "Russian shrapnel hits UK embassy in Kyiv, as Russia suffers its potentially worst-yet fuel crisis (Ukraine Battlefield update, Day 1,741)",
+          "published_at": "2026-12-01T15:35:33Z"
         }
       ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
+      "source_count": 2
+    },
     {
-      "title": "Judicial Disputes in Poland",
-      "summary": "Poland's president has officially vetoed government legislation intended to address the status of controversially appointed judges. This decision marks another political standoff between the administration and the presidency over judicial reforms.",
+      "title": "Polish Presidential Veto on Judicial Legislation",
+      "summary": "Poland's president vetoed a key government bill aimed at resolving the legal status of disputed judges. The decision underscores ongoing political and institutional friction regarding judicial reforms in the country.",
       "article_ids": [
         "e17ea019aa013c6174ef2db5"
       ],
@@ -119,10 +104,12 @@
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "top_stories": [
     {
       "title": "German Industrial Retrenchment",
-      "summary": "Regional authorities are evaluating the acquisition of industrial properties following the cessation of vehicle manufacturing operations by Ford. The transition highlights ongoing structural pressures and economic shifts within Germany's industrial sector.",
+      "summary": "Regional authorities are evaluating the acquisition of Ford factory land following the conclusion of automotive manufacturing operations at the site. This move highlights ongoing structural pressures within the German automotive industrial sector.",
       "article_ids": [
         "84d2e28247ea2df68a8d96e3"
       ],
@@ -135,6 +122,30 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Spanish Political Developments",
+      "summary": "Following a recent election victory, Spain's political leaders are navigating complex coalition dynamics and potential shifts in international alliances. Key figures have emphasized a pragmatic approach to governance rather than clinging to power unconditionally.",
+      "article_ids": [
+        "db39d8f96197ca4da40cefc4",
+        "96d786e6f591bc9f8dfcf190",
+        "8d027e0c61ff24865ec68d3e"
+      ],
+      "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/spain/2026-12-01/spains-feijoo-and-cuba-old-photos-with-raul-castro-and-diaz-canel-resurface-after-election-victory.html",
+          "headline": "Spain’s Feijóo and Cuba: Old photos with Raúl Castro and Díaz-Canel resurface after election victory",
+          "published_at": "2026-12-01T16:22:51Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+          "headline": "Spain's vote-winner vows to govern but not cling to power at all costs",
+          "published_at": "2026-12-01T15:36:57Z"
+        }
+      ],
+      "source_count": 2
     }
   ],
   "developing": [
@@ -162,33 +173,6 @@
           "url": "https://www.politico.com/news/2026/12/01/emmanuel-macron-waiting-for-clarification-from-us-on-jensen-huang-01185985",
           "headline": "Macron ‘waiting for clarification’ from US on Nvidia’s Huang",
           "published_at": "2026-12-01T12:25:36Z"
-        }
-      ]
-    },
-    {
-      "label": "chip · EU · US · Dutch",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 4,
-      "latest_at": "2026-12-01T00:18:47Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
-          "headline": "EU pushes back on proposed US curbs on chip sales to China",
-          "published_at": "2026-12-01T00:18:47Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/252617/eu-trade-boss-sefcovic-raises-serious-concerns-over-us-chip-law-targeting-dutch-giant-asml",
-          "headline": "EU trade boss Šefčovič raises ‘serious concerns’ over US chip law targeting Dutch giant ASML",
-          "published_at": "2026-11-30T17:13:56Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill",
-          "headline": "EU countries rally behind Dutch in opposing US chip export bill",
-          "published_at": "2026-11-30T16:37:18Z"
         }
       ]
     },
@@ -233,9 +217,44 @@
           "published_at": "2026-12-01T11:37:12Z"
         }
       ]
+    },
+    {
+      "label": "border · Estonia · Russia · Families",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 4,
+      "latest_at": "2026-12-01T13:58:14Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261201-estonia-closes-its-border-with-russia-over-alleged-sabotage",
+          "headline": "Estonia closes its border with Russia over alleged sabotage",
+          "published_at": "2026-12-01T13:58:14Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+          "headline": "Estonia's border shutdown with Russia poses dilemma for families",
+          "published_at": "2026-11-30T22:03:24Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "25ff5a6015c5747561ac714e",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "EU agrees new digital travel app, to be rolled out by same agency behind its botched ‘entry/exit’ system",
+      "url": "https://euobserver.com/252886/eu-agrees-new-digital-travel-app-to-be-rolled-out-by-same-agency-behind-its-botched-entry-exit-system",
+      "published_at": "2026-12-01T16:29:39Z",
+      "collected_at": "2026-12-01T17:01:21Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "4f54b883b22a03eb73f66fa6",
       "source_id": "bbc_europe",
@@ -244,6 +263,20 @@
       "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-01T16:25:14Z",
       "collected_at": "2026-12-01T16:31:07Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "99f6ec9d73e516e1a94b46d3",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T16:25:14Z",
+      "collected_at": "2026-12-01T17:01:21Z",
       "topics": [
         "breaking",
         "politics",
@@ -2407,20 +2440,6 @@
       ]
     },
     {
-      "id": "4a8de65f36e8268a6979bc3c",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "French-Palestinian MEP Rima Hassann given six-month suspended jail term for ‘glorifying terrorism’",
-      "url": "https://euobserver.com/252600/french-palestinian-mep-rima-hassann-given-six-month-suspended-jail-term-for-glorifying-terrorism",
-      "published_at": "2026-11-30T16:52:02Z",
-      "collected_at": "2026-11-30T17:01:13Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "52d5fb2b14da89ea42f3a5b6",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -2432,62 +2451,6 @@
         "institutions",
         "policy",
         "rights"
-      ]
-    },
-    {
-      "id": "3f66a2fc19b2f7ccd75af0c6",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Paris appeals court sentences Sarkozy to five years in jail",
-      "url": "https://www.france24.com/en/video/20261130-paris-appeals-court-sentences-sarkozy-to-five-years-in-jail",
-      "published_at": "2026-11-30T16:49:28Z",
-      "collected_at": "2026-11-30T17:01:13Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "8b27b5065a04911f71d96e9b",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Lisnard prend l’ascendant sur Philippe",
-      "url": "https://www.politico.eu/podcast/playbook-paris-podcast/lisnard-prend-lascendant-sur-philippe",
-      "published_at": "2026-11-30T16:46:27Z",
-      "collected_at": "2026-11-30T17:01:13Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "a149b49ce49dd35af6905f4e",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
-      "url": "https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations",
-      "published_at": "2026-11-30T16:37:49Z",
-      "collected_at": "2026-11-30T17:01:13Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "f6fe3adf682e789245106118",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "EU countries rally behind Dutch in opposing US chip export bill",
-      "url": "https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill",
-      "published_at": "2026-11-30T16:37:18Z",
-      "collected_at": "2026-11-30T17:01:13Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
       ]
     },
     {
@@ -2754,6 +2717,34 @@
         "analysis",
         "foreign_policy",
         "security"
+      ]
+    },
+    {
+      "id": "42524281b7c1ec7a60e284a5",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "‘I watched up and down and I looked at his ass...’: Why Trump seems obsessed with praising male physiques",
+      "url": "https://english.elpais.com/usa/2026-10-28/i-watched-up-and-down-and-i-looked-at-his-ass-why-trump-seems-obsessed-with-praising-male-physiques.html",
+      "published_at": "2026-10-28T12:45:28Z",
+      "collected_at": "2026-12-01T17:01:21Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "9e0a227b9159734c55b28e7c",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "EL PAÍS offers free Spanish lessons with Gymglish",
+      "url": "https://english.elpais.com/economy-and-business/2021-11-15/el-pais-offers-free-spanish-lessons-with-gymglish.html",
+      "published_at": "2021-11-15T14:10:11Z",
+      "collected_at": "2026-12-01T17:01:21Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     }
   ]
