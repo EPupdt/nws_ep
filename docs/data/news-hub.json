@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-01T20:31:05Z",
-  "last_successful_collection_at": "2026-12-01T20:31:05Z",
+  "generated_at": "2026-12-01T21:01:14Z",
+  "last_successful_collection_at": "2026-12-01T21:01:14Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-01T20:31:05Z"
+      "at": "2026-12-01T21:01:14Z"
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-01T20:31:05Z"
+      "at": "2026-12-01T21:01:14Z"
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-01T20:31:05Z"
+      "at": "2026-12-01T21:01:14Z"
     },
     {
       "id": "euractiv",
@@ -29,43 +29,43 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-01T20:31:05Z"
+      "at": "2026-12-01T21:01:14Z"
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-01T20:31:05Z"
+      "at": "2026-12-01T21:01:14Z"
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "63",
-      "at": "2026-12-01T20:31:05Z"
+      "at": "2026-12-01T21:01:14Z"
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-01T20:31:05Z"
+      "at": "2026-12-01T21:01:14Z"
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-01T20:31:05Z"
+      "at": "2026-12-01T21:01:14Z"
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-01T20:31:05Z"
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-01T21:01:14Z"
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Strikes and Security Incidents in Ukraine",
-      "summary": "Recent Russian missile attacks in Kyiv have resulted in multiple casualties and significant infrastructural damage. Additionally, diplomatic missions in the capital have reported minor damage from surrounding military activity.",
+      "title": "Russian strikes hit Kyiv and damage UK embassy",
+      "summary": "Recent Russian attacks in Kyiv resulted in multiple casualties and caused shrapnel damage to the British embassy building. The strikes come amid broader military escalations and severe fuel shortages affecting Russia.",
       "article_ids": [
         "9d7d8224667a90fc9b424c3d",
         "0103b8c6d7eb74eb408fa002"
@@ -87,17 +87,17 @@
       "source_count": 2
     },
     {
-      "title": "Estonia Border Closure",
-      "summary": "Estonia has closed its border crossing with Russia due to heightened concerns regarding potential sabotage and security threats. Authorities have compared the new barrier measures to historical fortifications as regional tensions persist.",
+      "title": "German authorities charge two individuals over alleged Russian plot",
+      "summary": "German prosecutors have filed charges against two suspects involved in an alleged Russian conspiracy targeting a supplier of drones to Ukraine. The arrests underscore ongoing security concerns regarding targeted sabotage operations on European soil.",
       "article_ids": [
-        "8d67df927b90091284557570"
+        "693782ed57d5f2215ca8a87a"
       ],
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261201-like-the-berlin-wall-estonia-closes-its-border-with-russia-amid-sabotage-fears",
-          "headline": "'Like the Berlin Wall': Estonia closes its border with Russia amid sabotage fears",
-          "published_at": "2026-12-01T16:55:34Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/germany-charges-2-over-alleged-russian-plot-drone-supplier-ukraine",
+          "headline": "Germany charges 2 over alleged Russian plot to kill drone supplier to Ukraine",
+          "published_at": "2026-12-01T16:07:24Z"
         }
       ],
       "source_count": 1
@@ -105,31 +105,8 @@
   ],
   "top_stories": [
     {
-      "title": "Schengen Area Expansion and Border Policy",
-      "summary": "The European Commission has indicated that Cyprus is legally prepared to enter the Schengen travel zone. However, discussions remain complex regarding the management of its Green Line division.",
-      "article_ids": [
-        "17c6d50436e44629d95a4c79",
-        "ff7745675f8e8647d054f1af"
-      ],
-      "sources": [
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/252944/cyprus-legally-ready-to-join-schengen-travel-zone-but-its-green-line-with-turkish-republic-may-prove-hard-to-swallow",
-          "headline": "Cyprus legally ready to join Schengen travel zone, but its Green Line with Turkish republic may prove hard to swallow",
-          "published_at": "2026-12-01T17:13:50Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/cyprus-ready-to-join-schengen-european-commission",
-          "headline": "Cyprus is ready to join Schengen area, European Commission to announce",
-          "published_at": "2026-12-01T14:09:45Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "French Political Developments and Legal Inquiries",
-      "summary": "French investigators have conducted a raid on the office of former President Nicolas Sarkozy as part of a probe related to the FIFA World Cup in Qatar. Meanwhile, recent polling indicates shifting dynamics among political figures ahead of upcoming presidential elections.",
+      "title": "French political developments and investigations",
+      "summary": "French investigators recently raided the office of former President Nicolas Sarkozy regarding a probe into the FIFA World Cup in Qatar. Meanwhile, recent polling indicates shifting dynamics among potential candidates for the upcoming French presidential election.",
       "article_ids": [
         "9a205fef5459a178cc8425b4",
         "32a8c521e27ea4979a053212"
@@ -149,21 +126,44 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Death of renowned British actor Michael Caine",
+      "summary": "Oscar-winning British actor Michael Caine has passed away at the age of 93. Tributes have poured in from cultural figures and international media recognizing his legendary cinematic career.",
+      "article_ids": [
+        "85f15f067ffa25040c3f3808",
+        "4d3fe494c0761aba1b321470"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/michael-caine-cinema-s-coolest-cockney-passes-away-at-93",
+          "headline": "Michael Caine: cinema's coolest Cockney passes away at 93",
+          "published_at": "2026-12-01T19:31:58Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/culture/20261201-british-actor-and-oscar-winner-michael-caine-dies-at-93",
+          "headline": "🔴 British Oscar-winning actor Michael Caine dies at 93",
+          "published_at": "2026-12-01T17:49:43Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "developing": [
     {
-      "label": "Huang · Nvidia · Congress · Jensen",
+      "label": "Huang · Nvidia · Jensen · Congress",
       "origin": "convergence",
       "source_count": 3,
-      "item_count": 5,
-      "latest_at": "2026-12-01T15:17:44Z",
+      "item_count": 6,
+      "latest_at": "2026-12-01T20:21:35Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261201-nvidia-s-huang-appears-for-questioning-at-us-congress",
-          "headline": "Nvidia's Huang appears for questioning at US Congress",
-          "published_at": "2026-12-01T15:17:44Z"
+          "url": "https://www.france24.com/en/tv-shows/the-debate/20261201-too-big-to-regulate-jensen-huang-nvidia-and-ai-oversight",
+          "headline": "Too big to regulate? Jensen Huang, Nvidia and AI oversight",
+          "published_at": "2026-12-01T20:21:35Z"
         },
         {
           "publisher": "EL PAÍS English",
@@ -176,6 +176,27 @@
           "url": "https://www.politico.com/news/2026/12/01/emmanuel-macron-waiting-for-clarification-from-us-on-jensen-huang-01185985",
           "headline": "Macron ‘waiting for clarification’ from US on Nvidia’s Huang",
           "published_at": "2026-12-01T12:25:36Z"
+        }
+      ]
+    },
+    {
+      "label": "border · Estonia · Russia · closes",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 5,
+      "latest_at": "2026-12-01T16:55:34Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261201-like-the-berlin-wall-estonia-closes-its-border-with-russia-amid-sabotage-fears",
+          "headline": "'Like the Berlin Wall': Estonia closes its border with Russia amid sabotage fears",
+          "published_at": "2026-12-01T16:55:34Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+          "headline": "Estonia's border shutdown with Russia poses dilemma for families",
+          "published_at": "2026-11-30T22:03:24Z"
         }
       ]
     },
@@ -197,27 +218,6 @@
           "url": "https://www.politico.eu/article/un-finds-likely-israel-war-crimes-against-humanity-lebanon",
           "headline": "UN believes Israel may have committed crimes against humanity in Lebanon",
           "published_at": "2026-12-01T11:37:12Z"
-        }
-      ]
-    },
-    {
-      "label": "actor · Caine · dies · Michael",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-01T17:55:26Z",
-      "sources": [
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/culture/2026-12-01/legendary-actor-michael-caine-dies-at-93.html",
-          "headline": "Legendary actor Michael Caine dies at 93",
-          "published_at": "2026-12-01T17:55:26Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/culture/20261201-british-actor-and-oscar-winner-michael-caine-dies-at-93",
-          "headline": "🔴 British Oscar-winning actor Michael Caine dies at 93",
-          "published_at": "2026-12-01T17:49:43Z"
         }
       ]
     },
@@ -245,6 +245,62 @@
   ],
   "radar": [
     {
+      "id": "fd7148e41ae741af1634e101",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "AI-generated kissing photos of Donald Trump and Natalie Harp go viral again",
+      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261201-ai-generated-kissing-photos-of-donald-trump-and-natalie-harp-go-viral-again",
+      "published_at": "2026-12-01T20:47:54Z",
+      "collected_at": "2026-12-01T21:01:14Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "3f138d6e0741c766a2e84d5a",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Advances in HIV treatment allow patients 'to live a normal, healthy life'",
+      "url": "https://www.france24.com/en/advances-in-hiv-treatment-allow-patients-to-live-a-normal-healthy-life",
+      "published_at": "2026-12-01T20:28:38Z",
+      "collected_at": "2026-12-01T21:01:14Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "41f990a8a7163abaac9b8c24",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Too big to regulate? Jensen Huang, Nvidia and AI oversight",
+      "url": "https://www.france24.com/en/tv-shows/the-debate/20261201-too-big-to-regulate-jensen-huang-nvidia-and-ai-oversight",
+      "published_at": "2026-12-01T20:21:35Z",
+      "collected_at": "2026-12-01T21:01:14Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "85f15f067ffa25040c3f3808",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Michael Caine: cinema's coolest Cockney passes away at 93",
+      "url": "https://www.france24.com/en/michael-caine-cinema-s-coolest-cockney-passes-away-at-93",
+      "published_at": "2026-12-01T19:31:58Z",
+      "collected_at": "2026-12-01T21:01:14Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
       "id": "1913e719b9310a4c77faa43c",
       "source_id": "notes_from_poland",
       "source_name": "Notes from Poland",
@@ -270,6 +326,20 @@
         "institutions",
         "policy",
         "rights"
+      ]
+    },
+    {
+      "id": "9b555e0e28c6cd9f6f9184b3",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "'Court of last resort': ICC prosecution 'presents pretty compelling case' against Duterte",
+      "url": "https://www.france24.com/en/tv-shows/spotlight/20261201-court-of-last-resort-icc-prosecution-presents-pretty-compelling-case-against-duterte",
+      "published_at": "2026-12-01T18:55:54Z",
+      "collected_at": "2026-12-01T21:01:14Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -546,6 +616,20 @@
       "url": "https://www.france24.com/en/media/20261201-20-years-of-france-24-read-our-prize-winning-web-documentaries",
       "published_at": "2026-12-01T16:09:45Z",
       "collected_at": "2026-12-01T16:31:07Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "103cf910b08474e3df401cfe",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Schumer defeats leftist challenge to lead US Senate Democrats",
+      "url": "https://www.france24.com/en/live-news/20261201-schumer-defeats-leftist-challenge-to-lead-us-senate-democrats",
+      "published_at": "2026-12-01T16:09:21Z",
+      "collected_at": "2026-12-01T21:01:14Z",
       "topics": [
         "politics",
         "security",
@@ -2261,20 +2345,6 @@
       ]
     },
     {
-      "id": "98837f2c2c554054c0474e16",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Board of Peace officials brief Trump as Israel approves international stabilisation force in Gaza",
-      "url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
-      "published_at": "2026-11-30T20:59:57Z",
-      "collected_at": "2026-11-30T21:01:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "efeea8cc518c8c3fe402d2f5",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -2282,34 +2352,6 @@
       "url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
       "published_at": "2026-11-30T20:59:57Z",
       "collected_at": "2026-11-30T21:31:08Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "cb8ae95f748eaeb3094c17bb",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "European far-right leaders cheer Spain's swing away from socialists",
-      "url": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists",
-      "published_at": "2026-11-30T20:35:23Z",
-      "collected_at": "2026-11-30T21:01:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "53d2f4042e7617b773213993",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Spain after Sanchez: How far will Europe swing to the right?",
-      "url": "https://www.france24.com/en/tv-shows/the-debate/20261130-spain-after-sanchez-how-far-will-europe-swing-to-the-right",
-      "published_at": "2026-11-30T20:34:42Z",
-      "collected_at": "2026-11-30T21:01:11Z",
       "topics": [
         "politics",
         "security",
