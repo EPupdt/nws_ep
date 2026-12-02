@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-02T11:01:14Z",
-  "last_successful_collection_at": "2026-12-02T11:01:14Z",
+  "generated_at": "2026-12-02T11:31:09Z",
+  "last_successful_collection_at": "2026-12-02T11:31:09Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-02T11:01:14Z"
+      "at": "2026-12-02T11:31:09Z"
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-02T11:01:14Z"
+      "at": "2026-12-02T11:31:09Z"
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-02T11:01:14Z"
+      "at": "2026-12-02T11:31:09Z"
     },
     {
       "id": "euractiv",
@@ -29,43 +29,43 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-02T11:01:14Z"
+      "at": "2026-12-02T11:31:09Z"
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-02T11:01:14Z"
+      "at": "2026-12-02T11:31:09Z"
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "62",
-      "at": "2026-12-02T11:01:14Z"
+      "at": "2026-12-02T11:31:09Z"
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-02T11:01:14Z"
+      "at": "2026-12-02T11:31:09Z"
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-02T11:01:14Z"
+      "at": "2026-12-02T11:31:09Z"
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-02T11:01:14Z"
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-02T11:31:09Z"
     }
   ],
   "europe_now": [
     {
       "title": "Poland Surveillance Data Access",
-      "summary": "Polish Prime Minister Donald Tusk stated that an Israeli spyware firm had full access to national surveillance data. The disclosure has raised significant concerns regarding institutional security and data protection.",
+      "summary": "Polish Prime Minister Donald Tusk stated that an Israeli spyware firm had full access to the country's surveillance data. The disclosure highlights ongoing concerns regarding national security and the governance of digital intelligence tools.",
       "article_ids": [
         "edb20896b12d937d2ad8dbf8"
       ],
@@ -80,8 +80,8 @@
       "source_count": 1
     },
     {
-      "title": "European LNG Imports Surge Ahead of Ban",
-      "summary": "European imports of Russian liquefied natural gas have surged significantly ahead of an impending ban scheduled for January. This trend highlights ongoing challenges in decoupling regional energy supplies from Russian sources.",
+      "title": "European Imports of Russian Liquefied Natural Gas",
+      "summary": "European imports of Russian LNG have surged significantly ahead of a scheduled January ban. The sharp increase reflects ongoing reliance on energy supplies despite impending restrictive measures.",
       "article_ids": [
         "68ed9f8213767cb2de37f5ba"
       ],
@@ -98,34 +98,12 @@
   ],
   "top_stories": [
     {
-      "title": "Cross-Border Strikes in the Ukraine Conflict",
-      "summary": "A massive drone attack attributed to Ukraine resulted in at least three fatalities within Russian territory according to authorities. Concurrently, Moscow launched a deadly strike targeting the Ukrainian city of Kharkiv.",
-      "article_ids": [
-        "8a362faeedeb5dcc8c9b7e08",
-        "c384080a2995865958e739b3"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
-          "headline": "Massive Ukraine drone attack kills at least three people in Russia, authorities say",
-          "published_at": "2026-12-02T08:19:26Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
-          "headline": "Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv",
-          "published_at": "2026-12-02T08:19:26Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "NATO Air Defense and Security Debates",
-      "summary": "NATO allies remain divided over proposals to intercept missiles directly over Ukrainian airspace. Meanwhile, the alliance continues to face severe shortages and challenges in plugging air-defense gaps along its eastern flank.",
+      "title": "Cross-Border Drone Attacks and Air Defense Challenges",
+      "summary": "A massive drone attack in Russia resulted in multiple fatalities, while Moscow launched a deadly strike on Kharkiv. Meanwhile, NATO allies remain split on proposals to shoot down incoming missiles over Ukraine.",
       "article_ids": [
         "96a486cfc7873f75189d4e2e",
-        "31094f5c9e2e6d0a32d5937d"
+        "8a362faeedeb5dcc8c9b7e08",
+        "c384080a2995865958e739b3"
       ],
       "sources": [
         {
@@ -135,10 +113,26 @@
           "published_at": "2026-12-02T10:02:36Z"
         },
         {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
+          "headline": "Massive Ukraine drone attack kills at least three people in Russia, authorities say",
+          "published_at": "2026-12-02T08:19:26Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "French Political Debates on NATO and Security",
+      "summary": "The French foreign minister strongly criticized domestic political figures for suggesting an exit from NATO. The exchange highlights deep divisions within France regarding international security alliances and foreign policy.",
+      "article_ids": [
+        "9016e5ec76413c05271544e0"
+      ],
+      "sources": [
+        {
           "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/nato-struggles-plug-eastern-air-defense-gaps",
-          "headline": "‘Stretched’ NATO struggles to plug eastern air-defense gaps",
-          "published_at": "2026-12-02T06:00:00Z"
+          "url": "https://www.politico.eu/article/frances-barrot-slams-melenchon-le-pen-for-pitching-nato-exit",
+          "headline": "French foreign minister slams Mélenchon and Le Pen for pitching NATO exit",
+          "published_at": "2026-12-02T10:10:30Z"
         }
       ],
       "source_count": 1
@@ -173,6 +167,27 @@
       ]
     },
     {
+      "label": "Huang · Jensen · Nvidia · regulate",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 4,
+      "latest_at": "2026-12-01T20:21:35Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/tv-shows/the-debate/20261201-too-big-to-regulate-jensen-huang-nvidia-and-ai-oversight",
+          "headline": "Too big to regulate? Jensen Huang, Nvidia and AI oversight",
+          "published_at": "2026-12-01T20:21:35Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-01/jensen-huang-tells-congress-he-never-believed-alice-huang-was-a-spy.html",
+          "headline": "Jensen Huang tells Congress he never believed Alice Huang was ‘a spy’",
+          "published_at": "2026-12-01T14:23:02Z"
+        }
+      ]
+    },
+    {
       "label": "Caine · Michael · actor · dies",
       "origin": "convergence",
       "source_count": 2,
@@ -190,27 +205,6 @@
           "url": "https://english.elpais.com/culture/2026-12-01/legendary-actor-michael-caine-dies-at-93.html",
           "headline": "Legendary actor Michael Caine dies at 93",
           "published_at": "2026-12-01T17:55:26Z"
-        }
-      ]
-    },
-    {
-      "label": "French · minister · Mélenchon · NATO",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-02T10:10:30Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/frances-barrot-slams-melenchon-le-pen-for-pitching-nato-exit",
-          "headline": "French foreign minister slams Mélenchon and Le Pen for pitching NATO exit",
-          "published_at": "2026-12-02T10:10:30Z"
-        },
-        {
-          "publisher": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2026/12/02/poland-would-aid-neighbours-under-attack-even-if-nato-did-not-act-says-defence-minister",
-          "headline": "Poland would aid neighbours under attack even if NATO did not act, says defence minister",
-          "published_at": "2026-12-02T09:57:31Z"
         }
       ]
     },
@@ -237,6 +231,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "4acd09052c0a759da6815522",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Children with diabetes in Gaza survive thanks to a clandestine insulin network: ‘There is no alternative’",
+      "url": "https://english.elpais.com/international/2026-12-02/children-with-diabetes-in-gaza-survive-thanks-to-a-clandestine-insulin-network-there-is-no-alternative.html",
+      "published_at": "2026-12-02T11:04:30Z",
+      "collected_at": "2026-12-02T11:31:09Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "005666637ed583c621f4849a",
       "source_id": "france24",
@@ -973,6 +981,20 @@
       "url": "https://www.france24.com/en/tv-shows/the-debate/20261201-too-big-to-regulate-jensen-huang-nvidia-and-ai-oversight",
       "published_at": "2026-12-01T20:21:35Z",
       "collected_at": "2026-12-02T11:01:14Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "281a958be86c5e8967b174ed",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "'Too big to regulate'? Jensen Huang, Nvidia and AI oversight",
+      "url": "https://www.france24.com/en/tv-shows/the-debate/20261201-too-big-to-regulate-jensen-huang-nvidia-and-ai-oversight",
+      "published_at": "2026-12-01T20:21:35Z",
+      "collected_at": "2026-12-02T11:31:09Z",
       "topics": [
         "politics",
         "security",
@@ -2184,34 +2206,6 @@
       ]
     },
     {
-      "id": "ec5769a1b11dddea0edb37f1",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Our reporters look back at the war in Ukraine – FRANCE 24's 20th anniversary",
-      "url": "https://www.france24.com/en/video/20261201-our-reporters-look-back-at-the-war-in-ukraine-%E2%80%93-france-24-s-20th-anniversary",
-      "published_at": "2026-12-01T11:20:33Z",
-      "collected_at": "2026-12-01T11:31:01Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "5bef51602fd6c55eb04d7865",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Haiti's gangs 'living in fear' as Salvadoran troops step in",
-      "url": "https://www.france24.com/en/tv-shows/the-observers/20261201-haiti-gangs-fear-salvadoran-troops",
-      "published_at": "2026-12-01T11:18:57Z",
-      "collected_at": "2026-12-01T11:31:01Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "68162acac90f63081b38ddfd",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2222,34 +2216,6 @@
       "topics": [
         "breaking",
         "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "7f517083271d8f7066fa5a04",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "20 years of France 24: Covering the Maidan Revolution and the war in Ukraine",
-      "url": "https://www.france24.com/en/video/20261201-20-years-of-france-24-covering-the-maidan-revolution-and-the-war-in-ukraine",
-      "published_at": "2026-12-01T11:10:56Z",
-      "collected_at": "2026-12-01T11:31:01Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "5ad0f38c5bf049a7bf2bea25",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "US postpones execution of Fort Hood shooter Nidal Hasan",
-      "url": "https://www.france24.com/en/video/20261201-us-postpones-execution-of-fort-hood-shooter-nidal-hasan",
-      "published_at": "2026-12-01T10:58:13Z",
-      "collected_at": "2026-12-01T11:31:01Z",
-      "topics": [
-        "politics",
-        "security",
         "society"
       ]
     },
@@ -2265,20 +2231,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "e50646b43869183edfbc2ece",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "France to receive two new pandas from China in January 2027",
-      "url": "https://www.france24.com/en/france/20261201-france-to-recieve-two-new-pandas-from-china-in-january",
-      "published_at": "2026-12-01T10:29:21Z",
-      "collected_at": "2026-12-01T11:31:01Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -2306,20 +2258,6 @@
       "topics": [
         "breaking",
         "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "cf51fa327dd93fdb4493f3ea",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Live: At least four killed in Kyiv by Russian daytime strikes",
-      "url": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes",
-      "published_at": "2026-12-01T03:15:25Z",
-      "collected_at": "2026-12-01T11:31:01Z",
-      "topics": [
-        "politics",
-        "security",
         "society"
       ]
     },
@@ -2401,20 +2339,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-29T14:09:46Z",
       "collected_at": "2026-12-01T16:31:07Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "95c66d3881f8aa94d3d92e95",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Why Spain's election is so important",
-      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T08:41:47Z",
-      "collected_at": "2026-12-01T11:31:01Z",
       "topics": [
         "breaking",
         "politics",
