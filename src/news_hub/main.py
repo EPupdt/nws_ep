@@ -376,6 +376,7 @@ def llm_selection(articles: list[dict[str, Any]], policy: dict[str, Any], recent
         for attempt in range(1, retry.get("max_retries", 2) + 2):
             record: dict[str, Any] = {"provider": provider, "requested_model": model, "attempt": attempt}
             audit.append(record)
+            started = time.monotonic()
             try:
                 result, status = llm_request(request)
                 record["http_status"] = status
@@ -422,6 +423,8 @@ def llm_selection(articles: list[dict[str, Any]], policy: dict[str, Any], recent
                 record.update(outcome="response-error", error_type=type(error).__name__)
                 log_llm_failure(provider, model, safe_llm_error_detail(error, key))
                 break
+            finally:
+                record["duration_ms"] = round((time.monotonic() - started) * 1000)
     return {"europe_now": [], "top_stories": []}, "failed"
 
 
@@ -540,7 +543,9 @@ def main() -> None:
     all_articles: list[Article] = []
     health: list[dict[str, str]] = []
     for source in source_config["sources"]:
+        source_started = time.monotonic()
         articles, report = collect_source(source, now)
+        report["duration_ms"] = round((time.monotonic() - source_started) * 1000)
         all_articles.extend(articles)
         health.append(report)
     seen_cutoff = now - timedelta(hours=policy["seen_window_hours"])
@@ -572,6 +577,11 @@ def main() -> None:
             model = f"{model}-kept-previous"
     else:
         selection, model = state.get("last_selection", {"europe_now": [], "top_stories": []}), "not-run-no-new-items"
+    # No new articles is normal; only actual selection failures count.
+    if model == "failed-kept-previous":
+        state["consecutive_llm_failures"] = state.get("consecutive_llm_failures", 0) + 1
+    elif model != "not-run-no-new-items":
+        state["consecutive_llm_failures"] = 0
     # Whatever route the selection arrived by, its sources are checked once here
     # before anything is written, and the repaired copy replaces the stored one
     # so a bad attribution cannot survive in state and come back on a quiet run.
@@ -608,7 +618,9 @@ def main() -> None:
     with (LOG_DIR / f"{now:%Y-%m}.jsonl").open("a", encoding="utf-8") as log:
         log.write(json.dumps({"at": iso(now), "model": model, "input_count": len(candidates), "new_items": len(new_articles),
                               "top_story_count": len(selection["top_stories"]), "alert_count": len(selection["europe_now"]),
-                              "developing_count": len(developing), "llm_attempts": llm_attempts}, ensure_ascii=False) + "\n")
+                              "developing_count": len(developing), "llm_attempts": llm_attempts,
+                              "source_health": health,
+                              "consecutive_llm_failures": state.get("consecutive_llm_failures", 0)}, ensure_ascii=False) + "\n")
     print(f"Collected {len(all_articles)} items; {len(new_articles)} new; model={model}; developing={len(developing)}")
 
 
