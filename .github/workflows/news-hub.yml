@@ -53,3 +53,6 @@ jobs:
           git diff --cached --quiet || git commit -m "chore: update news hub output"
           git pull --rebase origin main
           git push
+      - name: Report repeated model failures
+        run: |
+          python -c 'import json,sys; s=json.load(open("data/state.json", encoding="utf-8")); n=s.get("consecutive_llm_failures", 0); print("Consecutive selection failures:", n); sys.exit(1 if n >= 3 else 0)'
