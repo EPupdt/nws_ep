@@ -231,6 +231,30 @@ class LlmRetryTests(unittest.TestCase):
                          [record["requested_model"] for record in audit])
         self.assertEqual([], sleeps)
 
+    def test_daily_quota_persists_until_pacific_midnight_then_recovers(self):
+        policy = {**self.policy, "models": {**self.policy["models"],
+                  "gemini": "gemini-4-hydrogen", "gemini_fallbacks": ["gemini-3.5-flash-lite"]}}
+        quota = {}
+        audit = []
+        daily = {"error": {"code": 429, "details": [{"violations": [{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]}]}}
+        first = datetime(2026, 12, 2, 20, 0, tzinfo=UTC)
+        with patch.dict(os.environ, self.keys, clear=True), patch.object(news_main, "utcnow", return_value=first):
+            with patch.object(news_main, "urlopen", side_effect=[self.error(429, payload=daily), self.response()]):
+                _, model = news_main.llm_selection(self.articles, policy, [], audit, quota)
+        self.assertEqual("gemini:gemini-3.5-flash-lite", model)
+        self.assertEqual("2026-12-03T08:00:00Z", quota["gemini:gemini-4-hydrogen"])
+        audit.clear()
+        with patch.dict(os.environ, self.keys, clear=True), patch.object(news_main, "utcnow", return_value=first):
+            with patch.object(news_main, "urlopen", return_value=self.response()) as request:
+                news_main.llm_selection(self.articles, policy, [], audit, quota)
+        self.assertEqual("quota-cooldown", audit[0]["reason"])
+        self.assertIn("gemini-3.5-flash-lite", request.call_args.args[0].full_url)
+        with patch.dict(os.environ, self.keys, clear=True), patch.object(news_main, "utcnow", return_value=datetime(2026, 12, 3, 8, 0, tzinfo=UTC)):
+            with patch.object(news_main, "urlopen", return_value=self.response()) as request:
+                news_main.llm_selection(self.articles, policy, [], [], quota)
+        self.assertIn("gemini-4-hydrogen", request.call_args.args[0].full_url)
+        self.assertNotIn("gemini:gemini-4-hydrogen", quota)
+
     def test_both_providers_exhaust_retries_and_return_failed(self):
         selected, model, audit, calls, sleeps, _ = self.select([self.error(429) for _ in range(6)])
         self.assertEqual("failed", model)

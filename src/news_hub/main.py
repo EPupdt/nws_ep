@@ -316,7 +316,8 @@ def llm_retry_delay(error: LlmApiError, attempt: int, waited: float,
 
 
 def llm_selection(articles: list[dict[str, Any]], policy: dict[str, Any], recent_topics: list[dict[str, Any]],
-                  attempt_log: list[dict[str, Any]] | None = None) -> tuple[dict[str, Any], str]:
+                  attempt_log: list[dict[str, Any]] | None = None,
+                  quota_state: dict[str, str] | None = None) -> tuple[dict[str, Any], str]:
     """Return empty selection on any model/network/JSON failure; collection remains authoritative."""
     if not articles:
         return {"europe_now": [], "top_stories": []}, "not-run"
@@ -350,7 +351,17 @@ def llm_selection(articles: list[dict[str, Any]], policy: dict[str, Any], recent
             attempts.append(("openrouter", model, os.environ["OR_API_KEY"]))
     else:
         audit.append({"provider": "openrouter", "outcome": "skipped", "reason": "missing-api-key"})
+    quota_state = quota_state if quota_state is not None else {}
     for provider, model, key in attempts:
+        quota_key = f"{provider}:{model}"
+        try:
+            blocked_until = datetime.fromisoformat(quota_state.get(quota_key, "").replace("Z", "+00:00"))
+        except ValueError:
+            blocked_until = None
+        if blocked_until and blocked_until.tzinfo and utcnow() < blocked_until:
+            audit.append({"provider": provider, "requested_model": model, "outcome": "skipped", "reason": "quota-cooldown"})
+            continue
+        quota_state.pop(quota_key, None)
         if provider == "gemini":
             endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
             body = {"contents": [{"parts": [{"text": raw}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1}}
@@ -393,6 +404,14 @@ def llm_selection(articles: list[dict[str, Any]], policy: dict[str, Any], recent
                 record.update(outcome="api-error", http_status=error.http_status, error_code=error.status,
                               error_type=sanitize_llm_detail(error.error_type, key), daily_quota=error.daily_quota)
                 log_llm_failure(provider, model, safe_llm_error_detail(error, key), error.status)
+                if error.daily_quota:
+                    now = utcnow()
+                    if provider == "gemini":
+                        local = now.astimezone(ZoneInfo("America/Los_Angeles"))
+                        reset = (local + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+                        quota_state[quota_key] = iso(reset.astimezone(UTC))
+                    else:
+                        quota_state[quota_key] = iso((now + timedelta(days=1)).replace(hour=0, minute=0, second=0))
                 delay = llm_retry_delay(error, attempt, waited, retry)
                 if delay is None:
                     break
@@ -539,7 +558,7 @@ def main() -> None:
     candidates = [item for item in state["radar"] if "analysis" not in item.get("topics", [])][:policy["max_llm_items"]]
     llm_attempts: list[dict[str, Any]] = []
     if new_articles:
-        selection, model = llm_selection(candidates, policy, state.get("recent_topics", []), llm_attempts)
+        selection, model = llm_selection(candidates, policy, state.get("recent_topics", []), llm_attempts, state.setdefault("llm_quota_cooldowns", {}))
         selection = enrich_selection(selection, state["radar"])
         if selection["europe_now"] or selection["top_stories"]:
             state["last_selection"] = selection

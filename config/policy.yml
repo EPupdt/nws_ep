@@ -28,9 +28,10 @@ schedule_bands:
       end: "22:00"
       every_minutes: 20
 models:
-  gemini: gemini-3.8-flash
+  gemini: gemini-4-hydrogen
   # Retain the proven free-tier model if the newer model is unavailable.
   gemini_fallbacks:
+    - gemini-3.8-flash
     - gemini-3.5-flash-lite
   openrouter:
     # OpenRouter's free-only router. Never replace this with a paid model ID.
