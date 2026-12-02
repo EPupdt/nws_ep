@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-02T13:31:01Z",
-  "last_successful_collection_at": "2026-12-02T13:31:01Z",
+  "generated_at": "2026-12-02T14:01:20Z",
+  "last_successful_collection_at": "2026-12-02T14:01:20Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-02T13:31:01Z"
+      "at": "2026-12-02T14:01:20Z"
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-02T13:31:01Z"
+      "at": "2026-12-02T14:01:20Z"
     },
     {
       "id": "france24",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-02T13:31:01Z"
+      "status": "ok",
+      "count": "24",
+      "at": "2026-12-02T14:01:20Z"
     },
     {
       "id": "euractiv",
@@ -29,46 +29,71 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-02T13:31:01Z"
+      "at": "2026-12-02T14:01:20Z"
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-02T13:31:01Z"
+      "at": "2026-12-02T14:01:20Z"
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-02T13:31:01Z"
+      "at": "2026-12-02T14:01:20Z"
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-02T13:31:01Z"
+      "at": "2026-12-02T14:01:20Z"
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-02T13:31:01Z"
+      "at": "2026-12-02T14:01:20Z"
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-02T13:31:01Z"
+      "at": "2026-12-02T14:01:20Z"
     }
   ],
   "europe_now": [
     {
-      "title": "Cross-Border Strikes in Eastern Europe",
-      "summary": "Authorities report that a massive drone attack resulted in fatalities within Russia while simultaneous strikes hit Kharkiv. The escalating cross-border violence continues to impact regional stability.",
+      "title": "EU Commission changes energy rules",
+      "summary": "The European Commission has scrapped mandatory winter gas storage targets as part of an energy security overhaul despite record-low stocks. The policy shift comes as European imports of Russian liquefied natural gas have surged ahead of an upcoming ban.",
+      "article_ids": [
+        "9dbf7bc1cb76d51845715087",
+        "df784caabc1d0dd8232e739c",
+        "68ed9f8213767cb2de37f5ba"
+      ],
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/253074/eu-commission-scraps-gas-storage-target-despite-record-low-stocks-ahead-of-winter",
+          "headline": "EU Commission scraps gas-storage target, despite record-low stocks ahead of winter",
+          "published_at": "2026-12-02T13:41:25Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul",
+          "headline": "EU abandons winter gas storage rules in energy security overhaul",
+          "published_at": "2026-12-02T10:44:11Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Cross-border conflict escalation",
+      "summary": "A massive drone attack attributed to Ukraine killed at least three people in Russia while Moscow launched deadly strikes on Kharkiv. Meanwhile, NATO allies remain split on proposals to intercept and shoot down missiles over Ukrainian airspace.",
       "article_ids": [
         "8a362faeedeb5dcc8c9b7e08",
-        "c384080a2995865958e739b3"
+        "c384080a2995865958e739b3",
+        "96a486cfc7873f75189d4e2e"
       ],
       "sources": [
         {
@@ -78,33 +103,10 @@
           "published_at": "2026-12-02T08:19:26Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
-          "headline": "Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv",
-          "published_at": "2026-12-02T08:19:26Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "EU Energy Security Overhaul",
-      "summary": "The European Union has decided to abandon winter gas storage rules as part of a broader energy security restructuring. Meanwhile, European imports of Russian liquefied natural gas have surged ahead of an upcoming ban.",
-      "article_ids": [
-        "df784caabc1d0dd8232e739c",
-        "68ed9f8213767cb2de37f5ba"
-      ],
-      "sources": [
-        {
           "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul",
-          "headline": "EU abandons winter gas storage rules in energy security overhaul",
-          "published_at": "2026-12-02T10:44:11Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/economy-and-business/2026-12-02/european-imports-of-russian-lng-soar-ahead-of-january-ban.html",
-          "headline": "European imports of Russian LNG soar ahead of January ban",
-          "published_at": "2026-12-02T09:42:29Z"
+          "url": "https://www.politico.eu/article/nato-allies-split-over-proposal-to-shoot-down-missiles-over-ukraine",
+          "headline": "NATO allies split on proposal to shoot down missiles over Ukraine",
+          "published_at": "2026-12-02T10:02:36Z"
         }
       ],
       "source_count": 2
@@ -112,41 +114,33 @@
   ],
   "top_stories": [
     {
-      "title": "Conflict Escalation and Regional Defense",
-      "summary": "Officials report multiple casualties resulting from drone attacks and strikes involving Russia and Ukraine. Regional defense strategies face heightened scrutiny as governments assess security capabilities.",
+      "title": "UK sanctions Russian technology network",
+      "summary": "The United Kingdom has announced new sanctions targeting Russia's alternative to the Starlink satellite communication system. The measure forms part of ongoing efforts by Western nations to restrict critical technological infrastructure supporting Russian operations.",
       "article_ids": [
-        "8a362faeedeb5dcc8c9b7e08",
-        "c384080a2995865958e739b3"
+        "9bf4f795b54fd6f05946b6db"
       ],
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
-          "headline": "Massive Ukraine drone attack kills at least three people in Russia, authorities say",
-          "published_at": "2026-12-02T08:19:26Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
-          "headline": "Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv",
-          "published_at": "2026-12-02T08:19:26Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+          "headline": "UK to sanction 'Russia's answer' to Starlink satellite system",
+          "published_at": "2026-12-02T11:20:30Z"
         }
       ],
       "source_count": 1
     },
     {
-      "title": "European Energy Policy Shifts",
-      "summary": "The European Union has moved away from established winter gas storage regulations in a significant policy shift. Data also shows an increase in Russian liquefied natural gas imports prior to the implementation of new bans.",
+      "title": "Polish surveillance data inquiry",
+      "summary": "Polish Prime Minister Donald Tusk stated that an Israeli spyware firm had full access to national surveillance data under previous administrations. The disclosure highlights ongoing political and intelligence inquiries within Poland regarding domestic security practices.",
       "article_ids": [
-        "df784caabc1d0dd8232e739c",
-        "68ed9f8213767cb2de37f5ba"
+        "edb20896b12d937d2ad8dbf8"
       ],
       "sources": [
         {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/economy-and-business/2026-12-02/european-imports-of-russian-lng-soar-ahead-of-january-ban.html",
-          "headline": "European imports of Russian LNG soar ahead of January ban",
-          "published_at": "2026-12-02T09:42:29Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/poland-donald-tusk-israel-spyware-firm-full-access-surveillance-data",
+          "headline": "Tusk says Israeli spyware firm had ‘full access’ to Polish surveillance data",
+          "published_at": "2026-12-02T10:14:57Z"
         }
       ],
       "source_count": 1
@@ -245,6 +239,62 @@
     }
   ],
   "radar": [
+    {
+      "id": "9dbf7bc1cb76d51845715087",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "EU Commission scraps gas-storage target, despite record-low stocks ahead of winter",
+      "url": "https://euobserver.com/253074/eu-commission-scraps-gas-storage-target-despite-record-low-stocks-ahead-of-winter",
+      "published_at": "2026-12-02T13:41:25Z",
+      "collected_at": "2026-12-02T14:01:20Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "1561e50e89405ba344df08a4",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Products exported from Israeli settlements to France despite planned ban",
+      "url": "https://www.france24.com/en/tv-shows/focus/20261202-products-exported-from-israeli-settlements-to-france-despite-planned-ban",
+      "published_at": "2026-12-02T13:31:34Z",
+      "collected_at": "2026-12-02T14:01:20Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "a9666715ae6cb27828db1c9c",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Belgian scientists use AI to make alcohol-free beer taste more like the real thing",
+      "url": "https://english.elpais.com/science-tech/2026-12-02/belgian-scientists-use-ai-to-make-alcohol-free-beer-taste-more-like-the-real-thing.html",
+      "published_at": "2026-12-02T13:25:09Z",
+      "collected_at": "2026-12-02T14:01:20Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "852c0c1e11c64cb2d0d94e17",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Carles Puigdemont, former Catalan premier: “What benefits has ‘Spainification’ brought to Catalonia?”",
+      "url": "https://english.elpais.com/international/2026-12-02/carles-puigdemont-former-catalan-premier-what-benefits-has-spainification-brought-to-catalonia.html",
+      "published_at": "2026-12-02T13:18:10Z",
+      "collected_at": "2026-12-02T14:01:20Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "42686e1783aed6f301300c5d",
       "source_id": "politico_europe",
@@ -2066,118 +2116,6 @@
       ]
     },
     {
-      "id": "0a52cb6ea87e35f03d79549b",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Estonia closes its border with Russia over alleged sabotage",
-      "url": "https://www.france24.com/en/video/20261201-estonia-closes-its-border-with-russia-over-alleged-sabotage",
-      "published_at": "2026-12-01T13:58:14Z",
-      "collected_at": "2026-12-01T14:01:14Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "ccc3ba4ee0ceedad2a2a3e4e",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "No more excuses on citizens’ petitions, after End the Cage Age victory tells EU commission to put dates on its promises",
-      "url": "https://euobserver.com/252743/no-more-excuses-on-citizens-petitions-after-eu-court-sets-hard-deadline-for-end-the-cage-age-appeal",
-      "published_at": "2026-12-01T13:53:00Z",
-      "collected_at": "2026-12-01T14:01:14Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "a9f554fd3d85d951995c0f5a",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "UK residence in Kyiv struck by shrapnel from Russian attack",
-      "url": "https://www.politico.eu/article/uk-residence-kyiv-struck-by-russian-attack",
-      "published_at": "2026-12-01T13:33:32Z",
-      "collected_at": "2026-12-01T14:01:14Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "84d2e28247ea2df68a8d96e3",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Land prüft Kauf von Ford-Flächen nach Ende der Auto-Produktion",
-      "url": "https://www.politico.eu/article/land-prueft-kauf-von-ford-flaechen-nach-ende-der-auto-produktion",
-      "published_at": "2026-12-01T13:32:20Z",
-      "collected_at": "2026-12-01T14:01:14Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "bb228684f065f04c4f87c3a6",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "'HIV and AIDS are a formidable adversary': The Global Fund",
-      "url": "https://www.france24.com/en/tv-shows/perspective/20261201-hiv-and-aids-are-a-formidable-adversary-the-global-fund",
-      "published_at": "2026-12-01T13:31:21Z",
-      "collected_at": "2026-12-01T14:01:14Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "5640bb566a9284fe00df4175",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "How the soul of Lisbon is dying due to real estate speculation and the housing crisis",
-      "url": "https://english.elpais.com/international/2026-12-01/how-the-soul-of-lisbon-is-dying-due-to-real-estate-speculation-and-the-housing-crisis.html",
-      "published_at": "2026-12-01T13:24:10Z",
-      "collected_at": "2026-12-01T14:01:14Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "4b75cce0ea2e2527697375e8",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Brussels clears payments to Babiš-linked Czech companies despite conflict concerns",
-      "url": "https://www.politico.eu/article/brussels-clears-payments-to-babis-linked-companies-despite-conflict-concerns",
-      "published_at": "2026-12-01T13:12:18Z",
-      "collected_at": "2026-12-01T14:01:14Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "317dc8e1d9d497c63dbb8478",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Turkey’s Erdoğan reconciliation process with the Kurds has hit a brick wall",
-      "url": "https://euobserver.com/251950/turkeys-erdogans-reconciliation-process-with-the-kurds-has-hit-a-brick-wall",
-      "published_at": "2026-12-01T11:29:27Z",
-      "collected_at": "2026-12-01T14:01:14Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "b8fa90e0dc8f3789b599ce2c",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -2189,6 +2127,20 @@
         "institutions",
         "policy",
         "rights"
+      ]
+    },
+    {
+      "id": "06250cfe260df3276ea11a21",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Three women who don’t speak to each other hold the future of Venezuela in their hands",
+      "url": "https://english.elpais.com/international/2026-11-30/three-women-who-dont-speak-to-each-other-hold-the-future-of-venezuela-in-their-hands.html",
+      "published_at": "2026-11-30T13:35:51Z",
+      "collected_at": "2026-12-02T14:01:20Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -2287,6 +2239,34 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "ce874bd804b4256c4b70307f",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
+      "url": "https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-11-28T12:52:00Z",
+      "collected_at": "2026-12-02T14:01:20Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "664426d5673e72e36589ddf4",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Ukraine's expertise comes in handy for international drone alliances",
+      "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-11-28T12:52:00Z",
+      "collected_at": "2026-12-02T14:01:20Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
       ]
     },
     {
@@ -2399,6 +2379,20 @@
         "politics",
         "society",
         "security"
+      ]
+    },
+    {
+      "id": "8eec0ebb76bce808dd646699",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Palestinian ambulances become ‘direct targets’ in the West Bank",
+      "url": "https://english.elpais.com/international/2026-11-24/palestinian-ambulances-become-direct-targets-in-the-west-bank.html",
+      "published_at": "2026-11-24T12:28:19Z",
+      "collected_at": "2026-12-02T14:01:20Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
