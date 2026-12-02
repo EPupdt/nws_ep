@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-02T16:31:08Z",
-  "last_successful_collection_at": "2026-12-02T16:31:08Z",
+  "generated_at": "2026-12-02T17:01:17Z",
+  "last_successful_collection_at": "2026-12-02T17:01:17Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-02T16:31:08Z"
+      "at": "2026-12-02T17:01:17Z"
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-02T16:31:08Z"
+      "at": "2026-12-02T17:01:17Z"
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-02T16:31:08Z"
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-02T17:01:17Z"
     },
     {
       "id": "euractiv",
@@ -29,61 +29,83 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-02T16:31:08Z"
+      "at": "2026-12-02T17:01:17Z"
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-02T16:31:08Z"
+      "at": "2026-12-02T17:01:17Z"
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-02T16:31:08Z"
+      "at": "2026-12-02T17:01:17Z"
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-02T16:31:08Z"
+      "at": "2026-12-02T17:01:17Z"
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-02T16:31:08Z"
+      "at": "2026-12-02T17:01:17Z"
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-02T16:31:08Z"
+      "at": "2026-12-02T17:01:17Z"
     }
   ],
   "europe_now": [
     {
-      "title": "Escalation of Conflict and Regional Security Threats",
-      "summary": "Officials have warned that the ongoing conflict in Ukraine carries significant risks of spreading beyond current borders, prompting discussions on enhanced regional air defense and missile interception measures. Meanwhile, major attacks continue to impact critical infrastructure within Ukraine, intensifying security concerns across the continent.",
+      "title": "Escalation in Ukraine Conflict",
+      "summary": "Russia launched a deadly drone attack on central Kyiv and destroyed the first bridge across the Dnipro river with strategic bomber missiles. Meanwhile, international officials warned that the conflict risks spreading beyond Ukraine's borders.",
       "article_ids": [
         "cc3c38be6e80fc9c681585fd",
         "7fdf0a8e19309cb20a986b18",
-        "bc9cc02128e74ca63afef372",
-        "ec61937bbfca7f3e2dd5c837"
+        "bc9cc02128e74ca63afef372"
       ],
       "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
+          "headline": "Russia unleashes deadly drone attack on central Kyiv",
+          "published_at": "2026-12-02T16:30:06Z"
+        },
         {
           "publisher": "BBC News Europe",
           "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
           "headline": "Rubio warns Ukraine war risks spreading into other countries",
           "published_at": "2026-12-02T15:39:51Z"
-        },
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "EU Migrant Policy and Security Measures",
+      "summary": "EU home affairs ministers gathered to discuss a new pact covering migrant sharing and financing. Separately, Greek officials stated that the first migrant deportations to Rwanda could take place in April.",
+      "article_ids": [
+        "1b3f8525014bcad5d3bd3035",
+        "241100de9d1e024e595be9d0"
+      ],
+      "sources": [
         {
           "publisher": "EUobserver",
-          "url": "https://euobserver.com/253121/russia-destroys-first-bridge-across-the-dnipro-cherkasy-hit-by-missiles-fired-from-tu-160-strategic-bombers-ukraine-battlefield-update-day-1742",
-          "headline": "Russia destroys first bridge across Ukraine’s Dnipro river, as Cherkasy hit by missiles fired from Tu-160 strategic bombers (Ukraine Battlefield update, Day 1,742)",
-          "published_at": "2026-12-02T15:30:24Z"
+          "url": "https://euobserver.com/253146/eu-home-affairs-ministers-bid-for-pact-on-migrant-sharing-and-financing",
+          "headline": "EU home affairs ministers bid for pact on migrant sharing and financing",
+          "published_at": "2026-12-02T16:31:00Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/first-migrant-transfer-rwanda-april-eu-greece-minister",
+          "headline": "First migrant deportations to Rwanda could take place in April, Greece says",
+          "published_at": "2026-12-02T16:15:55Z"
         }
       ],
       "source_count": 2
@@ -91,42 +113,107 @@
   ],
   "top_stories": [
     {
-      "title": "Defense and Security Posture",
-      "summary": "NATO foreign ministers have convened to address escalating security threats and strategic defense alignment across member nations. In parallel, European military branches are exploring novel recruitment and preparedness strategies to address growing regional tensions.",
+      "title": "Ukraine Conflict and Regional Defense",
+      "summary": "Russia targeted central Kyiv in a deadly drone attack and struck Cherkasy with missiles from strategic bombers. Polish officials have urged NATO to consider intercepting incoming missiles near regional borders.",
       "article_ids": [
-        "845f4b8d3e56aabf0ff50559",
-        "f66f146c106ce6e239a9a8c0",
-        "510c1b699ae0009ec6a4ac5d"
+        "cc3c38be6e80fc9c681585fd",
+        "ec61937bbfca7f3e2dd5c837"
       ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
+          "headline": "Russia unleashes deadly drone attack on central Kyiv",
+          "published_at": "2026-12-02T16:30:06Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato",
+          "headline": "Rubio warns Ukraine war could spread beyond borders as Poland seeks missile shootdowns at NATO",
+          "published_at": "2026-12-02T14:37:04Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "European Union Policy and Migrant Debates",
+      "summary": "EU home affairs ministers met to work toward a comprehensive pact regarding migrant sharing and financial support. Meanwhile, Greece announced that initial migrant deportations under specific external agreements could occur by April.",
+      "article_ids": [
+        "1b3f8525014bcad5d3bd3035",
+        "241100de9d1e024e595be9d0"
+      ],
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/253146/eu-home-affairs-ministers-bid-for-pact-on-migrant-sharing-and-financing",
+          "headline": "EU home affairs ministers bid for pact on migrant sharing and financing",
+          "published_at": "2026-12-02T16:31:00Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/first-migrant-transfer-rwanda-april-eu-greece-minister",
+          "headline": "First migrant deportations to Rwanda could take place in April, Greece says",
+          "published_at": "2026-12-02T16:15:55Z"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "developing": [
+    {
+      "label": "Ukraine · missiles · Russia",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 3,
+      "latest_at": "2026-12-02T15:30:24Z",
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/253121/russia-destroys-first-bridge-across-the-dnipro-cherkasy-hit-by-missiles-fired-from-tu-160-strategic-bombers-ukraine-battlefield-update-day-1742",
+          "headline": "Russia destroys first bridge across Ukraine’s Dnipro river, as Cherkasy hit by missiles fired from Tu-160 strategic bombers (Ukraine Battlefield update, Day 1,742)",
+          "published_at": "2026-12-02T15:30:24Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/nato-allies-split-over-proposal-to-shoot-down-missiles-over-ukraine",
+          "headline": "NATO allies split on proposal to shoot down missiles over Ukraine",
+          "published_at": "2026-12-02T10:02:36Z"
+        },
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Azerbaijan between Ukraine and Russia: a risky balancing act?",
+          "published_at": "2026-12-02T08:23:00Z"
+        }
+      ]
+    },
+    {
+      "label": "ministers · NATO · Foreign",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 3,
+      "latest_at": "2026-12-02T15:14:47Z",
       "sources": [
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/video/20261202-reckless-campaign-of-aggression-nato-foreign-ministers-hold-talks-amid-russian-threats",
           "headline": "'Reckless campaign of aggression': NATO Foreign ministers hold talks amid Russian threats",
           "published_at": "2026-12-02T15:14:47Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Energy Infrastructure and Regulation",
-      "summary": "European institutions have introduced new measures centered on grid security to safeguard regional energy networks ahead of the winter season. The European Commission has also adjusted gas-storage targets despite reports of low reserve levels.",
-      "article_ids": [
-        "da6972498ad9aba35b68824e",
-        "9dbf7bc1cb76d51845715087"
-      ],
-      "sources": [
+        },
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/253074/eu-commission-scraps-gas-storage-target-despite-record-low-stocks-ahead-of-winter",
-          "headline": "EU Commission scraps gas-storage target, despite record-low stocks ahead of winter",
-          "published_at": "2026-12-02T13:41:25Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/frances-barrot-slams-melenchon-le-pen-for-pitching-nato-exit",
+          "headline": "French foreign minister slams Mélenchon and Le Pen for pitching NATO exit",
+          "published_at": "2026-12-02T10:10:30Z"
+        },
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/02/poland-would-aid-neighbours-under-attack-even-if-nato-did-not-act-says-defence-minister",
+          "headline": "Poland would aid neighbours under attack even if NATO did not act, says defence minister",
+          "published_at": "2026-12-02T09:57:31Z"
         }
-      ],
-      "source_count": 1
-    }
-  ],
-  "developing": [
+      ]
+    },
     {
       "label": "US · Allies · security",
       "origin": "convergence",
@@ -155,27 +242,6 @@
       ]
     },
     {
-      "label": "attack · Deadly · drone · Kyiv",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 5,
-      "latest_at": "2026-12-02T16:30:06Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
-          "headline": "Russia unleashes deadly drone attack on central Kyiv",
-          "published_at": "2026-12-02T16:30:06Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
-          "headline": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-          "published_at": "2026-12-02T01:54:24Z"
-        }
-      ]
-    },
-    {
       "label": "Caine · Michael · actor · dies",
       "origin": "convergence",
       "source_count": 2,
@@ -195,30 +261,37 @@
           "published_at": "2026-12-01T17:55:26Z"
         }
       ]
-    },
-    {
-      "label": "California · flooding · storm",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-02T15:09:00Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261202-massive-southern-california-storm-unleashes-mudslides-and-widespread-flooding",
-          "headline": "Massive Southern California storm unleashes mudslides and widespread flooding",
-          "published_at": "2026-12-02T15:09:00Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/usa/2026-12-02/el-nino-pounds-california-and-northern-mexico-with-flooding-and-landslides.html",
-          "headline": "El Niño pounds California and northern Mexico with flooding and landslides",
-          "published_at": "2026-12-02T09:05:16Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "9db80b76f8dec495a53054ed",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "MEPs back EU carbon market overhaul, but warn deal ‘is not perfect’ and further amendments are likely",
+      "url": "https://euobserver.com/253239/meps-back-eu-carbon-market-overhaul-but-warn-deal-is-not-perfect-and-further-amendments-are-likely",
+      "published_at": "2026-12-02T16:56:06Z",
+      "collected_at": "2026-12-02T17:01:17Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "1b3f8525014bcad5d3bd3035",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "EU home affairs ministers bid for pact on migrant sharing and financing",
+      "url": "https://euobserver.com/253146/eu-home-affairs-ministers-bid-for-pact-on-migrant-sharing-and-financing",
+      "published_at": "2026-12-02T16:31:00Z",
+      "collected_at": "2026-12-02T17:01:17Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "cc3c38be6e80fc9c681585fd",
       "source_id": "france24",
