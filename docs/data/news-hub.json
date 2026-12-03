@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-03T12:31:16Z",
-  "last_successful_collection_at": "2026-12-03T12:31:16Z",
+  "generated_at": "2026-12-03T13:01:18Z",
+  "last_successful_collection_at": "2026-12-03T13:01:18Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-03T12:31:16Z",
-      "duration_ms": 345
+      "at": "2026-12-03T13:01:18Z",
+      "duration_ms": 1100
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-03T12:31:16Z",
-      "duration_ms": 88
+      "at": "2026-12-03T13:01:18Z",
+      "duration_ms": 260
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-03T12:31:16Z",
-      "duration_ms": 145
+      "at": "2026-12-03T13:01:18Z",
+      "duration_ms": 164
     },
     {
       "id": "euractiv",
@@ -33,92 +33,53 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-03T12:31:16Z",
-      "duration_ms": 87
+      "at": "2026-12-03T13:01:18Z",
+      "duration_ms": 106
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-03T12:31:16Z",
-      "duration_ms": 1227
+      "at": "2026-12-03T13:01:18Z",
+      "duration_ms": 1212
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-03T12:31:16Z",
-      "duration_ms": 133
+      "at": "2026-12-03T13:01:18Z",
+      "duration_ms": 150
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-03T12:31:16Z",
-      "duration_ms": 93
+      "at": "2026-12-03T13:01:18Z",
+      "duration_ms": 168
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-03T12:31:16Z",
-      "duration_ms": 195
+      "at": "2026-12-03T13:01:18Z",
+      "duration_ms": 246
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-03T12:31:16Z",
-      "duration_ms": 531
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-03T13:01:18Z",
+      "duration_ms": 74
     }
   ],
   "europe_now": [
     {
-      "title": "Russian strikes hit Kyiv causing casualties and damage",
-      "summary": "Recent Russian military strikes across Ukraine have resulted in numerous fatalities and significant infrastructure damage, affecting diplomatic and cultural locations in Kyiv.",
+      "title": "Russian strikes cause heavy casualties and damage in Ukraine",
+      "summary": "Recent Russian missile and drone strikes across Ukraine have resulted in dozens of deaths and significant infrastructural damage, including hits near cultural and diplomatic sites in Kyiv. Meanwhile, cross-border drone operations and military escalations continue to intensify across the region.",
       "article_ids": [
         "e22ddee978025fd663853824",
-        "e014426bf84a00002ddac97e"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261203-russian-strikes-leave-24-dead-across-ukraine-opera-and-german-embassy-hit",
-          "headline": "Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit",
-          "published_at": "2026-12-03T11:20:28Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-          "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "published_at": "2026-12-03T08:42:30Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "UK public sector banned from paying ransomware hackers",
-      "summary": "The United Kingdom has implemented a formal ban preventing public sector organizations from yielding to cyber extortion demands by paying off hackers.",
-      "article_ids": [
-        "35f06ac98fa1d28073a8e8e8"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/uk-bans-public-sector-from-paying-off-hackers",
-          "headline": "UK bans public sector from paying off hackers",
-          "published_at": "2026-12-03T10:46:39Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Conflict escalation in Ukraine",
-      "summary": "Russian military strikes across Ukraine resulted in multiple casualties and affected diplomatic facilities in Kyiv. Concurrently, intense drone activity and regional missile attacks escalated hostilities between the nations.",
-      "article_ids": [
-        "e22ddee978025fd663853824",
+        "c5d9dd650f3d21fb0ddaf958",
+        "e014426bf84a00002ddac97e",
         "b4ce6370ce9d74e5ad0005cd"
       ],
       "sources": [
@@ -129,17 +90,35 @@
           "published_at": "2026-12-03T11:20:28Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
-          "headline": "Ukraine launches hundreds of drones at Russia as Moscow hits Black Sea ships",
-          "published_at": "2026-12-03T07:02:53Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/at-least-9-killed-dozens-injured-in-ukraine-as-russia-scales-daytime-attacks",
+          "headline": "At least 9 killed, dozens injured in Ukraine as Russia ramps up daytime attacks",
+          "published_at": "2026-12-03T10:56:06Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Security alert shuts down public spaces in Brussels",
+      "summary": "A bomb alert forced the temporary closure of a major shopping mall and metro station in Brussels, prompting an immediate security response. Authorities continue to monitor and address urban safety risks across European institutional hubs.",
+      "article_ids": [
+        "6cfb5b2babdd024c48215b73"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/bomb-alert-shuts-brussels-mall-and-metro-station",
+          "headline": "Bomb alert shuts Brussels mall and metro station",
+          "published_at": "2026-12-03T12:34:50Z"
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "European Union policy and regulatory challenges",
-      "summary": "The European Commission stated that Meta failed to address scam advertisements on its platforms over several years. Additionally, internal technical failures disrupted normal network operations for EU officials.",
+      "title": "European Union digital policy and institutional regulations",
+      "summary": "The European Commission stated that Meta failed to prevent years of scam advertisements on Facebook and Instagram. Additionally, technical disruptions briefly knocked out internal network systems at the European Commission.",
       "article_ids": [
         "154d6ab399360991469089a4",
         "c87f0b715987e5e3f651865a"
@@ -156,6 +135,29 @@
           "url": "https://www.politico.eu/article/eu-commission-networks-down-leaving-officials-without-emails",
           "headline": "EU Commission networks go down, leaving officials in digital limbo",
           "published_at": "2026-12-03T10:42:26Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Political alignments and leadership shifts in Europe",
+      "summary": "French political figure Marine Le Pen stated she shares a common vision with Italian leader Giorgia Meloni ahead of a planned meeting. In Norway, lawmakers voted to remove the chair of the Nobel Peace Prize committee in an unexpected move.",
+      "article_ids": [
+        "2f4f00068929642c0eb3944c",
+        "606e58de47daa156e60e679f"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/we-share-the-same-vision-le-pen-makes-eyes-at-meloni",
+          "headline": "Le Pen says she and Meloni ‘share the same vision’ for Europe ahead of rare meeting",
+          "published_at": "2026-12-03T12:38:17Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/in-shock-move-norway-s-lawmakers-oust-nobel-peace-prize-chair",
+          "headline": "In shock move, Norway's lawmakers oust Nobel Peace Prize chair",
+          "published_at": "2026-12-03T11:09:41Z"
         }
       ],
       "source_count": 2
@@ -248,6 +250,62 @@
     }
   ],
   "radar": [
+    {
+      "id": "4166491ea3b998612713e1d2",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Alarms, notifications, virtual assistants: How do constant distractions affect our brains?",
+      "url": "https://english.elpais.com/science-tech/2026-12-03/alarms-notifications-virtual-assistants-how-do-constant-distractions-affect-our-brains.html",
+      "published_at": "2026-12-03T12:44:42Z",
+      "collected_at": "2026-12-03T13:01:18Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "31593f2a0e99c46ba0c61765",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Shocks and geopolitics are forcing Europe to step up its efforts to stop being a digital colony",
+      "url": "https://english.elpais.com/international/2026-12-03/shocks-and-geopolitics-are-forcing-europe-to-step-up-its-efforts-to-stop-being-a-digital-colony.html",
+      "published_at": "2026-12-03T12:42:35Z",
+      "collected_at": "2026-12-03T13:01:18Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "2f4f00068929642c0eb3944c",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Le Pen says she and Meloni ‘share the same vision’ for Europe ahead of rare meeting",
+      "url": "https://www.politico.eu/article/we-share-the-same-vision-le-pen-makes-eyes-at-meloni",
+      "published_at": "2026-12-03T12:38:17Z",
+      "collected_at": "2026-12-03T13:01:18Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "6cfb5b2babdd024c48215b73",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Bomb alert shuts Brussels mall and metro station",
+      "url": "https://www.politico.eu/article/bomb-alert-shuts-brussels-mall-and-metro-station",
+      "published_at": "2026-12-03T12:34:50Z",
+      "collected_at": "2026-12-03T13:01:18Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
     {
       "id": "7d1cfe01f0d9fb2d59d30175",
       "source_id": "politico_europe",
@@ -2709,62 +2767,6 @@
       "topics": [
         "politics",
         "society",
-        "security"
-      ]
-    },
-    {
-      "id": "39427b058863e28109a196ab",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Elon Musk to give two shares of SpaceX to every child in the US in a deal worth $18 billion",
-      "url": "https://english.elpais.com/usa/2026-11-26/elon-musk-to-give-two-shares-of-spacex-to-every-child-in-the-us-in-a-deal-worth-18-billion.html",
-      "published_at": "2026-11-26T14:14:20Z",
-      "collected_at": "2026-12-02T15:31:02Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "f3fa053ca09b1a0e3e0442ea",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Crew member dies after diesel tanker sinks off Ibiza coast",
-      "url": "https://www.dw.com/en/crew-member-dies-after-diesel-tanker-sinks-off-ibiza-coast/a-80059054?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-11-26T11:58:00Z",
-      "collected_at": "2026-12-02T13:01:19Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
-      "id": "3142a4df1c38a3d6dd2faf74",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "After Putin’s photo op, Europe must rejoin great-power diplomacy",
-      "url": "https://ecfr.eu/article/after-putins-photo-op-europe-must-rejoin-great-power-diplomacy",
-      "published_at": "2026-11-25T08:13:59Z",
-      "collected_at": "2026-12-03T10:31:05Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
-      "id": "c4e36ea1136a3a91c4a1a6ed",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Cleaner together: Why energy cooperation is vital for a fossil-free Europe",
-      "url": "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe",
-      "published_at": "2026-11-24T23:01:00Z",
-      "collected_at": "2026-12-03T11:01:20Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
         "security"
       ]
     }
