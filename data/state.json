@@ -386,7 +386,9 @@
     "8c08b94264cdd00d4101fea3": "2026-12-04T07:31:05Z",
     "d5846f7ab4f34bd100b4e296": "2026-12-04T07:31:05Z",
     "74f31f168d5386115a78565c": "2026-12-04T08:01:19Z",
-    "8e8c69611b5bec8396243588": "2026-12-04T08:01:19Z"
+    "8e8c69611b5bec8396243588": "2026-12-04T08:01:19Z",
+    "56c7de5a09b0208d0d6d6418": "2026-12-04T08:31:03Z",
+    "6912d4495f44f225fb109225": "2026-12-04T08:31:03Z"
   },
   "radar": [
     {
@@ -432,6 +434,20 @@
       ]
     },
     {
+      "id": "56c7de5a09b0208d0d6d6418",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Live: France summons Russian envoy over 'fake' transcript of Macron-Burnham call",
+      "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+      "published_at": "2026-12-04T06:37:57Z",
+      "collected_at": "2026-12-04T08:31:03Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
       "id": "d5846f7ab4f34bd100b4e296",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -439,6 +455,20 @@
       "url": "https://ecfr.eu/podcasts/episode/the-future-of-the-eu",
       "published_at": "2026-12-04T06:30:00Z",
       "collected_at": "2026-12-04T07:31:05Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "6912d4495f44f225fb109225",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "The new right’s vision for Europe",
+      "url": "https://ecfr.eu/podcasts/episode/the-future-of-the-eu",
+      "published_at": "2026-12-04T06:30:00Z",
+      "collected_at": "2026-12-04T08:31:03Z",
       "topics": [
         "analysis",
         "foreign_policy",
@@ -2730,14 +2760,6 @@
   ],
   "recent_topics": [
     {
-      "at": "2026-12-02T20:31:09Z",
-      "title": "AI Regulation and Enforcement in Europe"
-    },
-    {
-      "at": "2026-12-02T21:01:06Z",
-      "title": "Migrant Boat Tragedy Off Senegal"
-    },
-    {
       "at": "2026-12-02T21:01:06Z",
       "title": "EU Artificial Intelligence Regulation and Enforcement"
     },
@@ -3048,14 +3070,22 @@
     {
       "at": "2026-12-04T08:01:19Z",
       "title": "European Union Migration Policy Adjustments"
+    },
+    {
+      "at": "2026-12-04T08:31:03Z",
+      "title": "Energy Infrastructure and Regional Conflict"
+    },
+    {
+      "at": "2026-12-04T08:31:03Z",
+      "title": "Diplomatic Fallout Over Fabricated Call"
     }
   ],
   "alerts": [],
   "last_selection": {
     "europe_now": [
       {
-        "title": "Russian Strikes Target Energy Infrastructure",
-        "summary": "Overnight Russian airstrikes targeted power substations surrounding Kyiv and Dnipro, compounding regional security pressures and infrastructure damage in Ukraine.",
+        "title": "Russian Strikes Target Ukrainian Power Infrastructure",
+        "summary": "Russian overnight airstrikes targeted power substations surrounding Kyiv and Dnipro. The regional conflict continues to heavily impact essential infrastructure.",
         "article_ids": [
           "22ee580e6ce9e642bc646ac0"
         ],
@@ -3070,12 +3100,19 @@
         "source_count": 1
       },
       {
-        "title": "Diplomatic Friction Over Fabricated Audio",
-        "summary": "Russia summoned the British and French ambassadors following the circulation of a fabricated telephone call involving Emmanuel Macron and Andy Burnham.",
+        "title": "Diplomatic Friction Rises Over Forged Audio",
+        "summary": "France and the United Kingdom faced diplomatic repercussions after Russia summoned ambassadors regarding a fabricated call transcript. The forged communication involved Emmanuel Macron and Andy Burnham.",
         "article_ids": [
+          "56c7de5a09b0208d0d6d6418",
           "bbe13acdec94d764ea6c410a"
         ],
         "sources": [
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+            "headline": "Live: France summons Russian envoy over 'fake' transcript of Macron-Burnham call",
+            "published_at": "2026-12-04T06:37:57Z"
+          },
           {
             "publisher": "France 24 English",
             "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
@@ -3088,8 +3125,8 @@
     ],
     "top_stories": [
       {
-        "title": "Regional Conflict and Infrastructure Strikes",
-        "summary": "Russian overnight missile and drone strikes hit several power substations around Kyiv and Dnipro. These military actions continue to strain energy grids and regional stability.",
+        "title": "Energy Infrastructure and Regional Conflict",
+        "summary": "Russian military strikes hit multiple power substations around Kyiv and Dnipro during overnight attacks. These continuous assaults highlight ongoing security pressures across the region.",
         "article_ids": [
           "22ee580e6ce9e642bc646ac0"
         ],
@@ -3104,54 +3141,31 @@
         "source_count": 1
       },
       {
-        "title": "Diplomatic Repercussions Over Fabricated Call",
-        "summary": "Moscow summoned the UK and French ambassadors following the emergence of a forged audio recording involving European leaders. Officials and commentators have condemned the incident as part of an ongoing propaganda effort.",
+        "title": "Diplomatic Fallout Over Fabricated Call",
+        "summary": "Russia summoned ambassadors from the United Kingdom and France following the circulation of a fake transcript involving political leaders. European officials have condemned the episode as a crude forgery used for propaganda.",
         "article_ids": [
-          "bbe13acdec94d764ea6c410a",
-          "964fcb6f97f1113a4fdd2f71"
+          "56c7de5a09b0208d0d6d6418",
+          "bbe13acdec94d764ea6c410a"
         ],
         "sources": [
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+            "headline": "Live: France summons Russian envoy over 'fake' transcript of Macron-Burnham call",
+            "published_at": "2026-12-04T06:37:57Z"
+          },
           {
             "publisher": "France 24 English",
             "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
             "headline": "Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
             "published_at": "2026-12-03T17:13:53Z"
-          },
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
-            "headline": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
-            "published_at": "2026-12-03T17:13:53Z"
           }
         ],
         "source_count": 1
-      },
-      {
-        "title": "European Union Migration Policy Adjustments",
-        "summary": "Poland secured an additional one-year exemption from mandatory EU migrant relocation rules. Meanwhile, broader discussions regarding solidarity mechanisms and financial contributions continue across member states.",
-        "article_ids": [
-          "84d064a27b3c882c3838e921",
-          "d8f775026935c4b0b1ad61f6"
-        ],
-        "sources": [
-          {
-            "publisher": "Notes from Poland",
-            "url": "https://notesfrompoland.com/2026/12/03/poland-exempted-from-migrant-relocations-by-eu-for-a-further-year",
-            "headline": "Poland exempted from migrant relocations by EU for a further year",
-            "published_at": "2026-12-03T16:48:38Z"
-          },
-          {
-            "publisher": "EUobserver",
-            "url": "https://euobserver.com/253564/most-eu-states-pay-to-avoid-hosting-migrants-in-2027-under-so-called-solidarity-mechanism",
-            "headline": "Most EU states pay to avoid hosting migrants in 2027, under so-called ‘solidarity’ mechanism",
-            "published_at": "2026-12-03T17:42:00Z"
-          }
-        ],
-        "source_count": 2
       }
     ]
   },
-  "last_collection_at": "2026-12-04T08:01:19Z",
+  "last_collection_at": "2026-12-04T08:31:03Z",
   "llm_quota_cooldowns": {},
   "consecutive_llm_failures": 0
 }
