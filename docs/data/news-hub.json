@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-04T19:01:19Z",
-  "last_successful_collection_at": "2026-12-04T19:01:19Z",
+  "generated_at": "2026-12-04T19:30:58Z",
+  "last_successful_collection_at": "2026-12-04T19:30:58Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-04T19:01:19Z",
-      "duration_ms": 216
+      "at": "2026-12-04T19:30:58Z",
+      "duration_ms": 233
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-04T19:01:19Z",
-      "duration_ms": 167
+      "at": "2026-12-04T19:30:58Z",
+      "duration_ms": 469
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-04T19:01:19Z",
-      "duration_ms": 67
+      "at": "2026-12-04T19:30:58Z",
+      "duration_ms": 81
     },
     {
       "id": "euractiv",
@@ -33,43 +33,43 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-04T19:01:19Z",
-      "duration_ms": 69
+      "at": "2026-12-04T19:30:58Z",
+      "duration_ms": 107
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-04T19:01:19Z",
-      "duration_ms": 1209
+      "at": "2026-12-04T19:30:58Z",
+      "duration_ms": 777
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-04T19:01:19Z",
-      "duration_ms": 144
+      "at": "2026-12-04T19:30:58Z",
+      "duration_ms": 154
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-04T19:01:19Z",
-      "duration_ms": 149
+      "at": "2026-12-04T19:30:58Z",
+      "duration_ms": 184
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-04T19:01:19Z",
-      "duration_ms": 237
+      "at": "2026-12-04T19:30:58Z",
+      "duration_ms": 296
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-04T19:01:19Z",
-      "duration_ms": 347
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-04T19:30:58Z",
+      "duration_ms": 60
     }
   ],
   "europe_now": [
@@ -156,27 +156,6 @@
   ],
   "developing": [
     {
-      "label": "EU · European · journey · part",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-04T16:35:27Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-1",
-          "headline": "Romania's 20 years in the EU: An unfinished European journey (part 1)",
-          "published_at": "2026-12-04T16:35:27Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/european-and-us-tech-lobbies-join-forces-to-block-eu-tech-tax",
-          "headline": "European and US tech lobbies join forces to block EU digital tax",
-          "published_at": "2026-12-03T19:19:03Z"
-        }
-      ]
-    },
-    {
       "label": "exile · returns · Urrutia · Venezuela",
       "origin": "convergence",
       "source_count": 2,
@@ -236,6 +215,21 @@
           "url": "https://www.france24.com/en/france/20261204-victims-of-french-racist-shooting-outraged-that-far-right-is-attending-memorial",
           "headline": "Victims of French racist shooting outraged that far right planned to attend memorial",
           "published_at": "2026-12-04T09:33:23Z"
+        }
+      ]
+    },
+    {
+      "label": "attack · France · victims · Tribute",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 5,
+      "latest_at": "2026-12-04T16:31:46Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines",
+          "headline": "France: Tribute to the victims of the racist attack in the Yvelines",
+          "published_at": "2026-12-04T16:31:46Z"
         }
       ]
     }
