@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-04T21:01:11Z",
-  "last_successful_collection_at": "2026-12-04T21:01:11Z",
+  "generated_at": "2026-12-04T21:31:11Z",
+  "last_successful_collection_at": "2026-12-04T21:31:11Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-04T21:01:11Z",
-      "duration_ms": 183
+      "at": "2026-12-04T21:31:11Z",
+      "duration_ms": 210
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-04T21:01:11Z",
-      "duration_ms": 67
+      "at": "2026-12-04T21:31:11Z",
+      "duration_ms": 503
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-04T21:01:11Z",
-      "duration_ms": 177
+      "at": "2026-12-04T21:31:11Z",
+      "duration_ms": 90
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-04T21:01:11Z",
-      "duration_ms": 247
+      "at": "2026-12-04T21:31:11Z",
+      "duration_ms": 83
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-04T21:01:11Z",
-      "duration_ms": 900
+      "at": "2026-12-04T21:31:11Z",
+      "duration_ms": 1242
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-04T21:01:11Z",
-      "duration_ms": 157
+      "at": "2026-12-04T21:31:11Z",
+      "duration_ms": 150
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-04T21:01:11Z",
-      "duration_ms": 240
+      "at": "2026-12-04T21:31:11Z",
+      "duration_ms": 116
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-04T21:01:11Z",
-      "duration_ms": 494
+      "at": "2026-12-04T21:31:11Z",
+      "duration_ms": 219
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-04T21:01:11Z",
-      "duration_ms": 110
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-04T21:31:11Z",
+      "duration_ms": 332
     }
   ],
   "europe_now": [
     {
       "title": "Russian nuclear facility incident",
-      "summary": "An emergency at a major Russian nuclear facility resulted in five fatalities, prompting assurances from the Kremlin that the situation remains under control.",
+      "summary": "Officials reported that five people were killed following an explosion at a major Russian nuclear center. The Kremlin stated that the situation remains under control.",
       "article_ids": [
         "b7657f640c862283dc22fd84",
         "b8f343c6571de52cb39e653b"
@@ -97,33 +97,8 @@
       "source_count": 2
     },
     {
-      "title": "Diplomatic friction over fabricated transcript",
-      "summary": "Russia summoned UK and French ambassadors following the circulation of an alleged call transcript between political figures, which European officials have dismissed as fake.",
-      "article_ids": [
-        "9eb13effd32c750215097d5c",
-        "e18c9d80e5d40c15f66358f4"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
-          "headline": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
-          "published_at": "2026-12-04T16:30:03Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
-          "headline": "Russia says hard to imagine negotiating with Europe as 'transcript' dispute escalates",
-          "published_at": "2026-12-04T16:25:01Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "EU export measures on critical minerals",
-      "summary": "The European Union is planning to slash exports of critical minerals and scrap metal. This legislative move is designed to tackle the bloc's dependence on China.",
+      "title": "EU critical mineral export restrictions",
+      "summary": "The European Union is planning to significantly reduce exports of critical minerals and scrap metal to address dependence on China. This legislative initiative forms part of broader European industrial policy measures.",
       "article_ids": [
         "ff6396e635baa2bcd3e102de"
       ],
@@ -136,10 +111,35 @@
         }
       ],
       "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Diplomatic friction over disputed transcript",
+      "summary": "Russia summoned the UK and French ambassadors following a dispute regarding a fabricated call transcript involving Emmanuel Macron. London and Paris strongly condemned the Russian claims as entirely unfounded.",
+      "article_ids": [
+        "33cc2c0c78ce3eb823634930",
+        "9eb13effd32c750215097d5c"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+          "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+          "published_at": "2026-12-04T17:30:48Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
+          "headline": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
+          "published_at": "2026-12-04T16:30:03Z"
+        }
+      ],
+      "source_count": 2
     },
     {
       "title": "Deportation of academic from France",
-      "summary": "France has deported Swedish climate academic Andreas Malm. The decision follows controversial comments he made regarding the events of October 7.",
+      "summary": "French authorities have deported Swedish climate academic Andreas Malm following public comments he made regarding October 7. The decision has drawn considerable attention across European academic and political circles.",
       "article_ids": [
         "478b6854f6c460cbd0a81bd0"
       ],
@@ -173,6 +173,27 @@
           "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
           "headline": "Venezuela opposition figure González Urrutia returns home from exile",
           "published_at": "2026-12-04T03:49:54Z"
+        }
+      ]
+    },
+    {
+      "label": "drops · Havana · leaflets · Plane",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-04T21:16:54Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
+          "headline": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
+          "published_at": "2026-12-04T21:16:54Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-04/plane-drops-leaflets-over-havana-calling-for-end-of-the-communist-regime.html",
+          "headline": "Plane drops leaflets over Havana calling for end of the communist regime",
+          "published_at": "2026-12-04T18:49:41Z"
         }
       ]
     },
@@ -217,30 +238,23 @@
           "published_at": "2026-12-04T14:41:44Z"
         }
       ]
-    },
-    {
-      "label": "French · right",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-04T15:09:08Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/dropping-air-france-from-airlines-corporate-name-riles-french-right",
-          "headline": "Dropping ‘Air France’ from airline’s corporate name riles French right",
-          "published_at": "2026-12-04T15:09:08Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261204-victims-of-french-racist-shooting-outraged-that-far-right-is-attending-memorial",
-          "headline": "Victims of French racist shooting outraged that far right planned to attend memorial",
-          "published_at": "2026-12-04T09:33:23Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "5870b984361ed73ad9663960",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
+      "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
+      "published_at": "2026-12-04T21:16:54Z",
+      "collected_at": "2026-12-04T21:31:11Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "d91ad85670002f4af15d34ad",
       "source_id": "france24",
@@ -1754,20 +1768,6 @@
       ]
     },
     {
-      "id": "c97cd84ebefed18e34ff8679",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Gambia President Adama Barrow seeks controversial third term",
-      "url": "https://www.france24.com/en/gambia-president-adama-barrow-seeks-controversial-third-term",
-      "published_at": "2026-12-03T21:28:49Z",
-      "collected_at": "2026-12-03T21:31:00Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "fd610cc8b7869c4af849b6a8",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1789,20 +1789,6 @@
       "url": "https://www.politico.eu/article/dire-us-encryption-warnings-leave-europe-out-of-the-loop",
       "published_at": "2026-12-03T21:16:10Z",
       "collected_at": "2026-12-04T04:31:03Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "8aea15c1523d4c248247e686",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Fake call between Macron and Burnham feeds Putin’s propaganda pantomime",
-      "url": "https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine",
-      "published_at": "2026-12-03T21:07:23Z",
-      "collected_at": "2026-12-03T21:31:00Z",
       "topics": [
         "institutions",
         "politics",
@@ -1852,34 +1838,6 @@
       ]
     },
     {
-      "id": "60439a360c89072dcb98c504",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Salvadoran soldiers in Haiti: A PR win for President Bukele or real progress on the ground?",
-      "url": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
-      "published_at": "2026-12-03T18:46:17Z",
-      "collected_at": "2026-12-03T21:01:26Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "0bfd2e84b229f6810b2e0ebc",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground?",
-      "url": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
-      "published_at": "2026-12-03T18:46:17Z",
-      "collected_at": "2026-12-03T21:31:00Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "554196b14c8a60de692b92c0",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1890,34 +1848,6 @@
       "topics": [
         "breaking",
         "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "7bc8b5adeba54289d2dfc45d",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Our reporters look back the war in Gaza – FRANCE 24's 20th anniversary",
-      "url": "https://www.france24.com/en/video/20261203-covering-%E2%80%93-our-reporters-look-back-the-war-in-gaza-%E2%80%93-france-24-s-20th-anniversary",
-      "published_at": "2026-12-03T16:21:07Z",
-      "collected_at": "2026-12-03T21:31:00Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "f89c5d2bf118c87f952a1933",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Fort Hood shooter files last-minute Supreme Court appeal to halt firing squad execution",
-      "url": "https://www.france24.com/en/americas/20261203-fort-hood-shooter-files-last-ditch-appeal-to-stop-firing-squad-execution",
-      "published_at": "2026-12-03T14:39:20Z",
-      "collected_at": "2026-12-03T21:01:26Z",
-      "topics": [
-        "politics",
-        "security",
         "society"
       ]
     },
