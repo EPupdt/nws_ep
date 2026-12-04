@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-04T11:01:07Z",
-  "last_successful_collection_at": "2026-12-04T11:01:07Z",
+  "generated_at": "2026-12-04T11:31:08Z",
+  "last_successful_collection_at": "2026-12-04T11:31:08Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-04T11:01:07Z",
-      "duration_ms": 528
+      "at": "2026-12-04T11:31:08Z",
+      "duration_ms": 536
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-04T11:01:07Z",
-      "duration_ms": 205
+      "at": "2026-12-04T11:31:08Z",
+      "duration_ms": 265
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-04T11:01:07Z",
-      "duration_ms": 238
+      "at": "2026-12-04T11:31:08Z",
+      "duration_ms": 257
     },
     {
       "id": "euractiv",
@@ -33,74 +33,52 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-04T11:01:07Z",
-      "duration_ms": 130
+      "at": "2026-12-04T11:31:08Z",
+      "duration_ms": 140
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-04T11:01:07Z",
-      "duration_ms": 1031
+      "at": "2026-12-04T11:31:08Z",
+      "duration_ms": 1191
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-04T11:01:07Z",
-      "duration_ms": 229
+      "at": "2026-12-04T11:31:08Z",
+      "duration_ms": 314
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-04T11:01:07Z",
-      "duration_ms": 158
+      "at": "2026-12-04T11:31:08Z",
+      "duration_ms": 295
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-04T11:01:07Z",
-      "duration_ms": 219
+      "at": "2026-12-04T11:31:08Z",
+      "duration_ms": 408
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-04T11:01:07Z",
-      "duration_ms": 79
+      "at": "2026-12-04T11:31:08Z",
+      "duration_ms": 84
     }
   ],
   "europe_now": [
     {
-      "title": "France Summons Russian Envoy Over Fabricated Audio",
-      "summary": "France summoned the Russian envoy following the release of a falsified transcript and phone call recording involving Emmanuel Macron. The diplomatic friction highlights growing concerns over state-sponsored disinformation campaigns targeting European leadership.",
-      "article_ids": [
-        "56c7de5a09b0208d0d6d6418",
-        "8aea15c1523d4c248247e686"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
-          "headline": "Live: France summons Russian envoy over 'fake' transcript of Macron-Burnham call",
-          "published_at": "2026-12-04T06:37:57Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine",
-          "headline": "Fake call between Macron and Burnham feeds Putin’s propaganda pantomime",
-          "published_at": "2026-12-03T21:07:23Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "Incident at Russian Nuclear Facility Kills Five",
-      "summary": "An explosion or serious accident at a Russian nuclear research center resulted in the deaths of five staff members. Regional monitors and international observers are assessing the situation following reports of the fatal site incident.",
+      "title": "Incident at Russian nuclear facility",
+      "summary": "Officials report that five people died following a serious incident and fire at a Russian nuclear center. Emergency responses and investigations into the causes of the accident are currently underway.",
       "article_ids": [
         "66a0a0e2d33045b3213c395d",
+        "5ecf6fc8740f092fcfbbcb5d",
         "95d1184194e722be1e7d7d8d"
       ],
       "sources": [
@@ -118,15 +96,38 @@
         }
       ],
       "source_count": 2
+    },
+    {
+      "title": "Diplomatic friction over fabricated call",
+      "summary": "France summoned the Russian envoy following the release of a fake transcript and audio recording concerning a call involving Emmanuel Macron. European officials have criticized the incident as an escalation of propaganda efforts.",
+      "article_ids": [
+        "56c7de5a09b0208d0d6d6418",
+        "8aea15c1523d4c248247e686",
+        "02335393cb0ad3c6b69d4f65"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+          "headline": "Live: France summons Russian envoy over 'fake' transcript of Macron-Burnham call",
+          "published_at": "2026-12-04T06:37:57Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine",
+          "headline": "Fake call between Macron and Burnham feeds Putin’s propaganda pantomime",
+          "published_at": "2026-12-03T21:07:23Z"
+        }
+      ],
+      "source_count": 2
     }
   ],
   "top_stories": [
     {
-      "title": "Regional Infrastructure and Security Impacts",
-      "summary": "Overnight military strikes hit power substations around Kyiv and Dnipro, disrupting local utility grids. Meanwhile, European authorities continue to grapple with broader regional security challenges stemming from ongoing conflict.",
+      "title": "Infrastructure strikes in Ukraine",
+      "summary": "Russian overnight missile and drone strikes targeted power substations in areas surrounding Kyiv and Dnipro. These attacks have caused additional disruptions to regional energy infrastructure and power supplies.",
       "article_ids": [
-        "22ee580e6ce9e642bc646ac0",
-        "90a2473f261570cbe7877226"
+        "22ee580e6ce9e642bc646ac0"
       ],
       "sources": [
         {
@@ -137,6 +138,38 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Serbia election developments",
+      "summary": "The political party led by Aleksandar Vučić announced plans to boycott the upcoming Serbian presidential election. This decision marks a significant shift in the country's domestic political landscape ahead of the vote.",
+      "article_ids": [
+        "16acbc0fe19678a2b81dea7b"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/serbia-aleksandar-vucic-party-boycott-president-election",
+          "headline": "Vučić’s party to boycott Serbia’s presidential election",
+          "published_at": "2026-12-04T08:37:46Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Marriage trends in Poland",
+      "summary": "Data from Poland indicates that a majority of marriage ceremonies were non-Catholic for the first time on record. This statistical shift highlights changing societal and cultural trends within the country.",
+      "article_ids": [
+        "f5dced12db9b3be27fc598f9"
+      ],
+      "sources": [
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/04/majority-of-marriage-ceremonies-in-poland-non-catholic-for-first-time-on-record",
+          "headline": "Majority of marriage ceremonies in Poland non-Catholic for first time on record",
+          "published_at": "2026-12-04T11:27:41Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "developing": [
@@ -144,7 +177,7 @@
       "label": "Huang · Nvidia · Jensen · CEO",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 10,
+      "item_count": 9,
       "latest_at": "2026-12-03T19:44:58Z",
       "sources": [
         {
@@ -227,6 +260,48 @@
   ],
   "radar": [
     {
+      "id": "f5dced12db9b3be27fc598f9",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Majority of marriage ceremonies in Poland non-Catholic for first time on record",
+      "url": "https://notesfrompoland.com/2026/12/04/majority-of-marriage-ceremonies-in-poland-non-catholic-for-first-time-on-record",
+      "published_at": "2026-12-04T11:27:41Z",
+      "collected_at": "2026-12-04T11:31:08Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "19f2c23280581cb3d1969bed",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Exxon’s lawsuit shows the Energy Charter Treaty is a loaded gun aimed at climate action",
+      "url": "https://euobserver.com/253355/exxons-lawsuit-shows-the-energy-charter-treaty-is-a-loaded-gun-aimed-at-climate-action",
+      "published_at": "2026-12-04T11:23:11Z",
+      "collected_at": "2026-12-04T11:31:08Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "759ad84d20531f4b52dea60c",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Fort Hood shooter appeals to Supreme Court ahead of planned firing squad execution",
+      "url": "https://www.france24.com/en/video/20261204-fort-hood-shooter-appeals-to-supreme-court-ahead-of-planned-firing-squad-execution",
+      "published_at": "2026-12-04T11:01:29Z",
+      "collected_at": "2026-12-04T11:31:08Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
       "id": "ee13dd12b732c9376d6016e9",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -266,6 +341,20 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "10c80fdc363618fdd346e8ba",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "US ‘concerned’ by BBC license fee proposals",
+      "url": "https://www.politico.eu/article/trump-admin-bbc-license-fee",
+      "published_at": "2026-12-04T10:47:25Z",
+      "collected_at": "2026-12-04T11:31:08Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
       ]
     },
     {
@@ -1991,76 +2080,6 @@
       ]
     },
     {
-      "id": "c5d9dd650f3d21fb0ddaf958",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "At least 9 killed, dozens injured in Ukraine as Russia ramps up daytime attacks",
-      "url": "https://www.politico.eu/article/at-least-9-killed-dozens-injured-in-ukraine-as-russia-scales-daytime-attacks",
-      "published_at": "2026-12-03T10:56:06Z",
-      "collected_at": "2026-12-03T11:01:20Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "ad9105cd209f7b68738262f4",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Trump’s immigration policies will accelerate the first population decline in US history, according to a study",
-      "url": "https://english.elpais.com/usa/2026-12-03/trumps-immigration-policies-will-accelerate-the-first-population-decline-in-us-history-according-to-a-study.html",
-      "published_at": "2026-12-03T10:47:55Z",
-      "collected_at": "2026-12-03T11:01:20Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "35f06ac98fa1d28073a8e8e8",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "UK bans public sector from paying off hackers",
-      "url": "https://www.politico.eu/article/uk-bans-public-sector-from-paying-off-hackers",
-      "published_at": "2026-12-03T10:46:39Z",
-      "collected_at": "2026-12-03T11:01:20Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "c87f0b715987e5e3f651865a",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "EU Commission networks go down, leaving officials in digital limbo",
-      "url": "https://www.politico.eu/article/eu-commission-networks-down-leaving-officials-without-emails",
-      "published_at": "2026-12-03T10:42:26Z",
-      "collected_at": "2026-12-03T11:01:20Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "bc67989089d5e28264099005",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "AI's business revolution: Why companies need to rethink the way they work",
-      "url": "https://www.france24.com/en/tv-shows/business/20261203-ai-s-business-revolution-why-companies-need-to-rethink-the-way-they-work",
-      "published_at": "2026-12-03T10:39:48Z",
-      "collected_at": "2026-12-03T11:01:20Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "6c001ab876c2fd4bc1c269cf",
       "source_id": "notes_from_poland",
       "source_name": "Notes from Poland",
@@ -2310,34 +2329,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "4fbd851dfb8a84c7cbf9bb7a",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Poland’s National Museum displays painting by chimpanzee from Warsaw Zoo",
-      "url": "https://notesfrompoland.com/2026/12/01/polands-national-museum-displays-painting-by-chimpanzee-from-warsaw-zoo",
-      "published_at": "2026-12-01T10:35:45Z",
-      "collected_at": "2026-12-03T11:01:20Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "6d56fb697cdd345d7cbf23cd",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Fact check: Far-right rally videos falsely linked to Spanish election",
-      "url": "https://www.dw.com/en/fact-check-far-right-rally-videos-falsely-linked-to-spanish-election/a-80098821?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-11-30T18:24:00Z",
-      "collected_at": "2026-12-03T11:01:20Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     },
     {
