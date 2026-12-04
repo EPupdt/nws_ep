@@ -1,7 +1,5 @@
 {
   "seen": {
-    "410aba0b6f8a97452873e217": "2026-12-02T07:01:04Z",
-    "f0e1095ea90ee9352665c553": "2026-12-02T07:01:04Z",
     "168e51c1219d54b263d02d87": "2026-12-02T07:31:01Z",
     "8a362faeedeb5dcc8c9b7e08": "2026-12-02T08:31:04Z",
     "6ceae3775aa531557882a7fe": "2026-12-02T08:31:04Z",
@@ -382,9 +380,24 @@
     "36643652e5f54bada1b17441": "2026-12-04T06:31:01Z",
     "0ffb5b5434a4f7dac4b5d3fa": "2026-12-04T06:31:01Z",
     "9ea252bfa1d68d21549af20f": "2026-12-04T06:31:01Z",
-    "87619e4dafdc98940e8e9aa0": "2026-12-04T06:31:01Z"
+    "87619e4dafdc98940e8e9aa0": "2026-12-04T06:31:01Z",
+    "22ee580e6ce9e642bc646ac0": "2026-12-04T07:01:11Z"
   },
   "radar": [
+    {
+      "id": "22ee580e6ce9e642bc646ac0",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Live: Russia hits power substations around Kyiv and Dnipro in overnight strikes",
+      "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+      "published_at": "2026-12-04T06:37:57Z",
+      "collected_at": "2026-12-04T07:01:11Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "b1f871b5390a6e17224f168e",
       "source_id": "france24",
@@ -2136,20 +2149,6 @@
       ]
     },
     {
-      "id": "54891a22d28a71e9b1a8f7fa",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "[Exclusive] Leaked documents reveal EU Commission plans to delete millions of internal files amid AI adoption push, creating a black hole in history and transparency",
-      "url": "https://euobserver.com/252755/exclusive-leaked-documents-reveal-eu-commission-planning-to-quietly-delete-millions-of-internal-files-creating-a-black-hole-for-history-and-transparency",
-      "published_at": "2026-12-03T06:00:00Z",
-      "collected_at": "2026-12-03T06:31:04Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "ec9af2462358c10791cd2243",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -2174,34 +2173,6 @@
       "topics": [
         "breaking",
         "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "9d2a9f4d75221b16dd6ab515",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes",
-      "url": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes",
-      "published_at": "2026-12-03T03:53:58Z",
-      "collected_at": "2026-12-03T06:31:04Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "73107bfb95f548df54f79024",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Nvidia CEO considered hiring suspected Chinese spy for government relations role, US lawmaker says",
-      "url": "https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role",
-      "published_at": "2026-12-03T03:47:31Z",
-      "collected_at": "2026-12-03T06:31:04Z",
-      "topics": [
-        "politics",
-        "security",
         "society"
       ]
     },
@@ -2796,10 +2767,6 @@
   ],
   "recent_topics": [
     {
-      "at": "2026-12-02T17:31:04Z",
-      "title": "Migration Policy and External Borders"
-    },
-    {
       "at": "2026-12-02T18:01:05Z",
       "title": "Energy Network Regulation and Infrastructure"
     },
@@ -3114,18 +3081,36 @@
     {
       "at": "2026-12-04T05:01:16Z",
       "title": "European Union Regulatory and Migration Policies"
+    },
+    {
+      "at": "2026-12-04T07:01:11Z",
+      "title": "Infrastructure Attacks"
     }
   ],
   "alerts": [],
   "last_selection": {
     "europe_now": [
       {
-        "title": "Diplomatic friction over fabricated audio",
-        "summary": "Russia summoned the French and UK ambassadors following the circulation of a fabricated telephone conversation involving Emmanuel Macron and Andy Burnham. Officials criticized the audio as a crude forgery designed to fuel propaganda efforts surrounding the ongoing conflict in Ukraine.",
+        "title": "Russian Strikes Hit Ukrainian Energy Infrastructure",
+        "summary": "Overnight missile and drone attacks targeted power substations around Kyiv and Dnipro, impacting regional security.",
         "article_ids": [
-          "bbe13acdec94d764ea6c410a",
-          "964fcb6f97f1113a4fdd2f71",
-          "02335393cb0ad3c6b69d4f65"
+          "22ee580e6ce9e642bc646ac0"
+        ],
+        "sources": [
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+            "headline": "Live: Russia hits power substations around Kyiv and Dnipro in overnight strikes",
+            "published_at": "2026-12-04T06:37:57Z"
+          }
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Diplomatic Tensions Rise Over Forged Audio",
+        "summary": "Russia summoned UK and French ambassadors following the circulation of a fabricated telephone call involving European officials.",
+        "article_ids": [
+          "bbe13acdec94d764ea6c410a"
         ],
         "sources": [
           {
@@ -3133,43 +3118,31 @@
             "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
             "headline": "Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
             "published_at": "2026-12-03T17:13:53Z"
-          },
-          {
-            "publisher": "BBC News Europe",
-            "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-            "headline": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-            "published_at": "2026-12-03T18:48:17Z"
           }
         ],
-        "source_count": 2
-      },
+        "source_count": 1
+      }
+    ],
+    "top_stories": [
       {
-        "title": "Poland maintains exemption from EU migrant relocations",
-        "summary": "Poland has secured an extension exempting the country from participating in European Union migrant relocation mechanisms for an additional year. Meanwhile, broader discussions continue across member states regarding financial contributions tied to solidarity rules for 2027.",
+        "title": "Infrastructure Attacks",
+        "summary": "Overnight strikes targeted critical electrical infrastructure in Ukrainian regions including Kyiv and Dnipro. These military actions continue to exert severe pressure on regional stability and energy networks.",
         "article_ids": [
-          "84d064a27b3c882c3838e921",
-          "d8f775026935c4b0b1ad61f6"
+          "22ee580e6ce9e642bc646ac0"
         ],
         "sources": [
           {
-            "publisher": "Notes from Poland",
-            "url": "https://notesfrompoland.com/2026/12/03/poland-exempted-from-migrant-relocations-by-eu-for-a-further-year",
-            "headline": "Poland exempted from migrant relocations by EU for a further year",
-            "published_at": "2026-12-03T16:48:38Z"
-          },
-          {
-            "publisher": "EUobserver",
-            "url": "https://euobserver.com/253564/most-eu-states-pay-to-avoid-hosting-migrants-in-2027-under-so-called-solidarity-mechanism",
-            "headline": "Most EU states pay to avoid hosting migrants in 2027, under so-called ‘solidarity’ mechanism",
-            "published_at": "2026-12-03T17:42:00Z"
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+            "headline": "Live: Russia hits power substations around Kyiv and Dnipro in overnight strikes",
+            "published_at": "2026-12-04T06:37:57Z"
           }
         ],
-        "source_count": 2
+        "source_count": 1
       }
-    ],
-    "top_stories": []
+    ]
   },
-  "last_collection_at": "2026-12-04T06:31:01Z",
+  "last_collection_at": "2026-12-04T07:01:11Z",
   "llm_quota_cooldowns": {
     "gemini:gemini-4-hydrogen": "2026-12-04T08:00:00Z",
     "gemini:gemini-3.8-flash": "2026-12-04T08:00:00Z"
