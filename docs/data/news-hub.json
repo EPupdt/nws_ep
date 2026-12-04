@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-04T15:01:15Z",
-  "last_successful_collection_at": "2026-12-04T15:01:15Z",
+  "generated_at": "2026-12-04T15:31:09Z",
+  "last_successful_collection_at": "2026-12-04T15:31:09Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-04T15:01:15Z",
-      "duration_ms": 371
+      "at": "2026-12-04T15:31:09Z",
+      "duration_ms": 137
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-04T15:01:15Z",
-      "duration_ms": 390
+      "at": "2026-12-04T15:31:09Z",
+      "duration_ms": 204
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-04T15:01:15Z",
-      "duration_ms": 69
+      "at": "2026-12-04T15:31:09Z",
+      "duration_ms": 84
     },
     {
       "id": "euractiv",
@@ -33,43 +33,43 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-04T15:01:15Z",
-      "duration_ms": 298
+      "at": "2026-12-04T15:31:09Z",
+      "duration_ms": 74
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-04T15:01:15Z",
-      "duration_ms": 814
+      "at": "2026-12-04T15:31:09Z",
+      "duration_ms": 1219
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-04T15:01:15Z",
-      "duration_ms": 171
+      "at": "2026-12-04T15:31:09Z",
+      "duration_ms": 160
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-04T15:01:15Z",
-      "duration_ms": 161
+      "at": "2026-12-04T15:31:09Z",
+      "duration_ms": 94
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-04T15:01:15Z",
-      "duration_ms": 432
+      "at": "2026-12-04T15:31:09Z",
+      "duration_ms": 225
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-04T15:01:15Z",
-      "duration_ms": 224
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-04T15:31:09Z",
+      "duration_ms": 233
     }
   ],
   "europe_now": [
@@ -196,6 +196,33 @@
   ],
   "developing": [
     {
+      "label": "Burnham · Macron · call · Fake",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 11,
+      "latest_at": "2026-12-04T15:10:59Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261204-why-is-russia-digging-in-over-fake-burnham-macron-call-transcript",
+          "headline": "Why is Russia digging in over 'fake' Burnham-Macron call transcript?",
+          "published_at": "2026-12-04T15:10:59Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/emmanuel-macron-andy-burnham-and-the-unlikely-phone-call",
+          "headline": "Macron, Burnham and the unlikely phone call",
+          "published_at": "2026-12-04T03:00:00Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+          "headline": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "published_at": "2026-12-03T18:48:17Z"
+        }
+      ]
+    },
+    {
       "label": "Huang · Jensen · Nvidia · CEO",
       "origin": "convergence",
       "source_count": 2,
@@ -213,27 +240,6 @@
           "url": "https://www.france24.com/en/nvidia-ceo-huang-s-public-hearing-reveals-new-details-on-timeline-discrepancies",
           "headline": "Nvidia CEO Huang's public hearing reveals new details on timeline discrepancies",
           "published_at": "2026-12-03T17:52:01Z"
-        }
-      ]
-    },
-    {
-      "label": "call · Ukraine · ambassadors · Burnham",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-04T14:09:10Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks",
-          "headline": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
-          "published_at": "2026-12-04T14:09:10Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
-          "headline": "Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
-          "published_at": "2026-12-03T17:13:53Z"
         }
       ]
     },
@@ -259,28 +265,84 @@
       ]
     },
     {
-      "label": "EU · migrants",
+      "label": "EU · European",
       "origin": "convergence",
       "source_count": 2,
       "item_count": 2,
-      "latest_at": "2026-12-03T17:42:00Z",
+      "latest_at": "2026-12-04T14:57:46Z",
       "sources": [
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/253564/most-eu-states-pay-to-avoid-hosting-migrants-in-2027-under-so-called-solidarity-mechanism",
-          "headline": "Most EU states pay to avoid hosting migrants in 2027, under so-called ‘solidarity’ mechanism",
-          "published_at": "2026-12-03T17:42:00Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-2",
+          "headline": "Romania's 20 years in the EU: An unfinished European journey (part 2)",
+          "published_at": "2026-12-04T14:57:46Z"
         },
         {
-          "publisher": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2026/12/03/poland-exempted-from-migrant-relocations-by-eu-for-a-further-year",
-          "headline": "Poland exempted from migrant relocations by EU for a further year",
-          "published_at": "2026-12-03T16:48:38Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/european-and-us-tech-lobbies-join-forces-to-block-eu-tech-tax",
+          "headline": "European and US tech lobbies join forces to block EU digital tax",
+          "published_at": "2026-12-03T19:19:03Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "ace4453ef4f5ed5f2ec10109",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "World's largest sculpture of the sun finds home in London university",
+      "url": "https://www.france24.com/en/video/20261204-world-s-largest-sculpture-of-the-sun-finds-home-in-london-university",
+      "published_at": "2026-12-04T15:14:05Z",
+      "collected_at": "2026-12-04T15:31:09Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "ce22165442e798d36a40c5a3",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Why is Russia digging in over 'fake' Burnham-Macron call transcript?",
+      "url": "https://www.france24.com/en/video/20261204-why-is-russia-digging-in-over-fake-burnham-macron-call-transcript",
+      "published_at": "2026-12-04T15:10:59Z",
+      "collected_at": "2026-12-04T15:31:09Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "3232c11e1bf65523acd51013",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Dropping ‘Air France’ from airline’s corporate name riles French right",
+      "url": "https://www.politico.eu/article/dropping-air-france-from-airlines-corporate-name-riles-french-right",
+      "published_at": "2026-12-04T15:09:08Z",
+      "collected_at": "2026-12-04T15:31:09Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "b3e15124c1a0102579ed094a",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "French local official 'worried' a racist terror attack could happen in his city",
+      "url": "https://www.france24.com/en/french-local-official-worried-a-racist-terror-attack-could-happen-in-his-city",
+      "published_at": "2026-12-04T15:00:49Z",
+      "collected_at": "2026-12-04T15:31:09Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "7b0b0afa68813a62ae01a722",
       "source_id": "el_pais_english",
@@ -293,6 +355,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "f7eb8db1fecd0999af2cc992",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Romania's 20 years in the EU: An unfinished European journey (part 2)",
+      "url": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-2",
+      "published_at": "2026-12-04T14:57:46Z",
+      "collected_at": "2026-12-04T15:31:09Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -2284,6 +2360,20 @@
       ]
     },
     {
+      "id": "fa86012f0d67c567b5c1318f",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "From spacecraft to Taikonauts: China steps up efforts to make its big leap to the Moon",
+      "url": "https://english.elpais.com/international/2026-11-30/from-spacecraft-to-taikonauts-china-steps-up-efforts-to-make-its-big-leap-to-the-moon.html",
+      "published_at": "2026-11-30T14:25:21Z",
+      "collected_at": "2026-12-04T15:31:09Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "06250cfe260df3276ea11a21",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2522,6 +2612,34 @@
       ]
     },
     {
+      "id": "f9b6b1504c2fd6b1305489c5",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "FIFA says a cyberattack against it targeted a 'limited set of personal and business information'",
+      "url": "https://www.dw.com/en/fifa-says-a-cyberattack-against-it-targeted-a-limited-set-of-personal-and-business-information/a-80062660?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-11-26T14:45:00Z",
+      "collected_at": "2026-12-04T15:31:09Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "39427b058863e28109a196ab",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Elon Musk to give two shares of SpaceX to every child in the US in a deal worth $18 billion",
+      "url": "https://english.elpais.com/usa/2026-11-26/elon-musk-to-give-two-shares-of-spacex-to-every-child-in-the-us-in-a-deal-worth-18-billion.html",
+      "published_at": "2026-11-26T14:14:20Z",
+      "collected_at": "2026-12-04T15:31:09Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "f3fa053ca09b1a0e3e0442ea",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -2687,48 +2805,6 @@
         "analysis",
         "foreign_policy",
         "security"
-      ]
-    },
-    {
-      "id": "556cab91133f0d2083623ca2",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "A $2 million bribe and two mystery accomplices: The FBI’s hunt for Ryan Wedding, the ‘king of cocaine’",
-      "url": "https://english.elpais.com/usa/2026-11-16/a-2-million-bribe-and-two-mystery-accomplices-the-fbis-hunt-for-ryan-wedding-the-king-of-cocaine.html",
-      "published_at": "2026-11-16T10:57:25Z",
-      "collected_at": "2026-12-04T13:31:05Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "9ea252bfa1d68d21549af20f",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Small avocado growers’ strike cuts Mexican exports to the United States",
-      "url": "https://english.elpais.com/economy-and-business/2026-10-28/small-avocado-growers-strike-cuts-mexican-exports-to-the-united-states.html",
-      "published_at": "2026-10-28T17:43:50Z",
-      "collected_at": "2026-12-04T06:31:01Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "433992979e2f8ae7b4798274",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "The story of Billy Childish, a tormented British punk icon: ‘Professional art kills art’",
-      "url": "https://english.elpais.com/culture/2026-10-17/the-story-of-billy-childish-a-tormented-british-punk-icon-professional-art-kills-art.html",
-      "published_at": "2026-10-17T04:00:00Z",
-      "collected_at": "2026-12-04T10:01:24Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     }
   ]
