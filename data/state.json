@@ -383,9 +383,26 @@
     "6f82da3fe5d7a044f1c8d9f4": "2026-12-04T10:01:24Z",
     "cb5fcfb91103b446069d0c17": "2026-12-04T10:01:24Z",
     "433992979e2f8ae7b4798274": "2026-12-04T10:01:24Z",
-    "6c001ab876c2fd4bc1c269cf": "2026-12-04T10:01:24Z"
+    "6c001ab876c2fd4bc1c269cf": "2026-12-04T10:01:24Z",
+    "c90a1f367afa8c2c4a0318d5": "2026-12-04T10:31:00Z",
+    "95d1184194e722be1e7d7d8d": "2026-12-04T10:31:00Z",
+    "201a5b7788ce25da5a4965c4": "2026-12-04T10:31:00Z"
   },
   "radar": [
+    {
+      "id": "201a5b7788ce25da5a4965c4",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Edmundo González Urrutia returns to Venezuela from exile in Spain",
+      "url": "https://english.elpais.com/international/2026-12-04/edmundo-gonzalez-urrutia-returns-to-venezuela-from-exile-in-spain.html",
+      "published_at": "2026-12-04T10:15:46Z",
+      "collected_at": "2026-12-04T10:31:00Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "cb5fcfb91103b446069d0c17",
       "source_id": "politico_europe",
@@ -398,6 +415,20 @@
         "institutions",
         "politics",
         "policy"
+      ]
+    },
+    {
+      "id": "c90a1f367afa8c2c4a0318d5",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Victims of French racist shooting outraged that far right planned to attend memorial",
+      "url": "https://www.france24.com/en/france/20261204-victims-of-french-racist-shooting-outraged-that-far-right-is-attending-memorial",
+      "published_at": "2026-12-04T09:33:23Z",
+      "collected_at": "2026-12-04T10:31:00Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -534,6 +565,20 @@
       "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
       "published_at": "2026-12-04T06:37:57Z",
       "collected_at": "2026-12-04T08:31:03Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "95d1184194e722be1e7d7d8d",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Live: Fire at Russian nuclear research centre kills five staff members",
+      "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+      "published_at": "2026-12-04T06:37:57Z",
+      "collected_at": "2026-12-04T10:31:00Z",
       "topics": [
         "politics",
         "security",
@@ -2713,14 +2758,6 @@
   ],
   "recent_topics": [
     {
-      "at": "2026-12-03T04:31:04Z",
-      "title": "Regional Security and NATO Defense Strategy"
-    },
-    {
-      "at": "2026-12-03T05:31:02Z",
-      "title": "Regional Security and Diplomatic Impacts"
-    },
-    {
       "at": "2026-12-03T06:01:18Z",
       "title": "Regional Security and Diplomatic Impacts"
     },
@@ -3031,6 +3068,14 @@
     {
       "at": "2026-12-04T10:01:24Z",
       "title": "European Union Migration Policy Shifts"
+    },
+    {
+      "at": "2026-12-04T10:31:00Z",
+      "title": "Regional Infrastructure Attacks"
+    },
+    {
+      "at": "2026-12-04T10:31:00Z",
+      "title": "European Union Migration Policy"
     }
   ],
   "alerts": [],
@@ -3038,10 +3083,11 @@
     "europe_now": [
       {
         "title": "Russian nuclear facility incident",
-        "summary": "Officials reported a serious incident at a Russian nuclear center resulting in five fatalities.",
+        "summary": "Official reports state that five people died during a serious incident at a Russian nuclear centre. Emergency and regional updates highlight ongoing concerns over security and safety at the site.",
         "article_ids": [
           "66a0a0e2d33045b3213c395d",
-          "5ecf6fc8740f092fcfbbcb5d"
+          "5ecf6fc8740f092fcfbbcb5d",
+          "95d1184194e722be1e7d7d8d"
         ],
         "sources": [
           {
@@ -3051,28 +3097,23 @@
             "published_at": "2026-12-04T09:21:24Z"
           },
           {
-            "publisher": "BBC News Europe",
-            "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-            "headline": "Five reported dead in serious incident at Russian nuclear centre",
-            "published_at": "2026-12-04T09:00:43Z"
-          }
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "Overnight strikes on Ukrainian infrastructure",
-        "summary": "Russian overnight strikes targeted power substations surrounding Kyiv and Dnipro.",
-        "article_ids": [
-          "22ee580e6ce9e642bc646ac0",
-          "56c7de5a09b0208d0d6d6418"
-        ],
-        "sources": [
-          {
             "publisher": "France 24 English",
             "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
-            "headline": "Live: Russia hits power substations around Kyiv and Dnipro in overnight strikes",
+            "headline": "Live: Fire at Russian nuclear research centre kills five staff members",
             "published_at": "2026-12-04T06:37:57Z"
-          },
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "title": "Diplomatic friction over fabricated call",
+        "summary": "France summoned the Russian envoy following the circulation of a fabricated transcript involving political figures. Officials have criticized the incident as part of broader disinformation efforts.",
+        "article_ids": [
+          "56c7de5a09b0208d0d6d6418",
+          "8aea15c1523d4c248247e686",
+          "02335393cb0ad3c6b69d4f65"
+        ],
+        "sources": [
           {
             "publisher": "France 24 English",
             "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
@@ -3085,42 +3126,29 @@
     ],
     "top_stories": [
       {
-        "title": "Diplomatic Fallout Over Fabricated Call",
-        "summary": "France summoned the Russian envoy following the circulation of a fabricated transcript and audio involving a call between Emmanuel Macron and Andy Burnham. Russia subsequently summoned British and French ambassadors over the incident.",
+        "title": "Regional Infrastructure Attacks",
+        "summary": "Overnight strikes targeted power substations surrounding Kyiv and Dnipro. These attacks form part of ongoing regional conflicts impacting local energy infrastructure.",
         "article_ids": [
-          "56c7de5a09b0208d0d6d6418",
-          "bbe13acdec94d764ea6c410a"
+          "22ee580e6ce9e642bc646ac0"
         ],
         "sources": [
           {
             "publisher": "France 24 English",
             "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
-            "headline": "Live: France summons Russian envoy over 'fake' transcript of Macron-Burnham call",
+            "headline": "Live: Russia hits power substations around Kyiv and Dnipro in overnight strikes",
             "published_at": "2026-12-04T06:37:57Z"
-          },
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
-            "headline": "Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
-            "published_at": "2026-12-03T17:13:53Z"
           }
         ],
         "source_count": 1
       },
       {
-        "title": "European Union Migration Policy Shifts",
-        "summary": "Most European Union member states are opting to pay financial contributions to avoid hosting migrants under the solidarity mechanism for 2027. Meanwhile, EU conservatives are moving to formalize a political break with the center-left regarding migration policies.",
+        "title": "European Union Migration Policy",
+        "summary": "Most European Union member states have chosen to pay financial contributions rather than host migrants under the solidarity mechanism for 2027. Meanwhile, conservative factions are formalizing political shifts regarding migration regulations.",
         "article_ids": [
-          "aece7d1959cd191d8c22719d",
-          "d8f775026935c4b0b1ad61f6"
+          "d8f775026935c4b0b1ad61f6",
+          "aece7d1959cd191d8c22719d"
         ],
         "sources": [
-          {
-            "publisher": "POLITICO Europe",
-            "url": "https://www.politico.eu/article/eu-conservatives-break-socialists-epp-sd",
-            "headline": "EU conservatives to formalize break with center left on migration",
-            "published_at": "2026-12-03T19:26:34Z"
-          },
           {
             "publisher": "EUobserver",
             "url": "https://euobserver.com/253564/most-eu-states-pay-to-avoid-hosting-migrants-in-2027-under-so-called-solidarity-mechanism",
@@ -3128,11 +3156,11 @@
             "published_at": "2026-12-03T17:42:00Z"
           }
         ],
-        "source_count": 2
+        "source_count": 1
       }
     ]
   },
-  "last_collection_at": "2026-12-04T10:01:24Z",
+  "last_collection_at": "2026-12-04T10:31:00Z",
   "llm_quota_cooldowns": {},
   "consecutive_llm_failures": 0
 }
