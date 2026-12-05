@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-05T14:01:11Z",
-  "last_successful_collection_at": "2026-12-05T14:01:11Z",
+  "generated_at": "2026-12-05T14:31:08Z",
+  "last_successful_collection_at": "2026-12-05T14:31:08Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-05T14:01:11Z",
-      "duration_ms": 190
+      "at": "2026-12-05T14:31:08Z",
+      "duration_ms": 376
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-05T14:01:11Z",
-      "duration_ms": 300
+      "at": "2026-12-05T14:31:08Z",
+      "duration_ms": 112
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-05T14:01:11Z",
-      "duration_ms": 81
+      "at": "2026-12-05T14:31:08Z",
+      "duration_ms": 137
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-05T14:01:11Z",
-      "duration_ms": 99
+      "at": "2026-12-05T14:31:08Z",
+      "duration_ms": 92
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-05T14:01:11Z",
-      "duration_ms": 767
+      "at": "2026-12-05T14:31:08Z",
+      "duration_ms": 1235
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-05T14:01:11Z",
-      "duration_ms": 165
+      "at": "2026-12-05T14:31:08Z",
+      "duration_ms": 151
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-05T14:01:11Z",
-      "duration_ms": 157
+      "at": "2026-12-05T14:31:08Z",
+      "duration_ms": 130
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-05T14:01:11Z",
-      "duration_ms": 247
+      "at": "2026-12-05T14:31:08Z",
+      "duration_ms": 263
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-05T14:01:11Z",
-      "duration_ms": 207
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-05T14:31:08Z",
+      "duration_ms": 238
     }
   ],
   "europe_now": [
     {
       "title": "UK Spy Chief Warns of AI Weapons Threat",
-      "summary": "The head of British intelligence has issued an urgent warning regarding the rapidly advancing threat posed by artificial intelligence in military applications. Authorities stress that immediate international action is necessary to address security risks associated with autonomous weapon systems.",
+      "summary": "The UK top intelligence official has issued a warning regarding the escalating threat posed by artificial intelligence in weaponry. Authorities emphasize the critical need for immediate action to address these emerging security challenges.",
       "article_ids": [
         "2f84ecfc68e1f27244bd57ff"
       ],
@@ -91,7 +91,7 @@
     },
     {
       "title": "EU and UK Target Russian Shadow Fleet",
-      "summary": "European and British authorities are intensifying coordinated measures to dismantle the maritime network used to evade petroleum restrictions. The diplomatic and economic push aims to close loopholes exploited by Moscow to maintain oil exports.",
+      "summary": "European Union and British authorities are intensifying efforts to disrupt maritime vessels utilized to bypass oil sanctions. The joint initiative aims to close loopholes used by Moscow to maintain petroleum exports.",
       "article_ids": [
         "f712d1db8676453804698679"
       ],
@@ -108,11 +108,33 @@
   ],
   "top_stories": [
     {
-      "title": "Military Preparedness and Security on European Borders",
-      "summary": "Military exercises are currently underway near the Estonian border to evaluate regional defense capabilities against potential threats. Concurrently, British intelligence officials have clarified their strategic stance concerning ongoing conflicts involving Russia.",
+      "title": "European Security and Russian Relations",
+      "summary": "UK intelligence leadership stated that the nation is not actively pursuing the strategic defeat of Russia. Meanwhile, diplomatic tensions persist as European officials condemn alleged fabrications in official transcripts.",
       "article_ids": [
-        "ea0ddc3661f4e81de6553ece",
-        "4b43ed90764c14b101594f5c"
+        "4b43ed90764c14b101594f5c",
+        "ea157dc3da7f33ae638a84f1"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia",
+          "headline": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech",
+          "published_at": "2026-12-05T11:20:09Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/uk-and-france-accuse-russia-of-stooping-to-new-low-over-fake-transcript",
+          "headline": "UK and France accuse Russia of stooping to 'new low' over fake transcript",
+          "published_at": "2026-12-05T10:14:11Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Military Readiness on European Borders",
+      "summary": "NATO forces are conducting military exercises near the Estonian border to test defensive capabilities. These drills underscore heightened regional readiness amid ongoing geopolitical friction with Moscow.",
+      "article_ids": [
+        "ea0ddc3661f4e81de6553ece"
       ],
       "sources": [
         {
@@ -120,60 +142,12 @@
           "url": "https://www.france24.com/en/is-nato-ready-for-a-russian-attack-on-estonia-military-exercises-on-the-border",
           "headline": "Is NATO ready for a Russian attack on Estonia? Military exercises on the border",
           "published_at": "2026-12-05T10:21:42Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia",
-          "headline": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech",
-          "published_at": "2026-12-05T11:20:09Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
   "developing": [
-    {
-      "label": "Europe · peace · Russia · talks",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-05T12:58:22Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
-          "headline": "Europe pushes for Ukraine peace talks as Russia fuels new controversy",
-          "published_at": "2026-12-05T12:58:22Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks",
-          "headline": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
-          "published_at": "2026-12-04T14:09:10Z"
-        }
-      ]
-    },
-    {
-      "label": "nuclear · Russian · centre",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-04T18:13:57Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5",
-          "headline": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
-          "published_at": "2026-12-04T18:13:57Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "headline": "Five killed in explosion at Russian nuclear centre, officials say",
-          "published_at": "2026-12-04T15:41:38Z"
-        }
-      ]
-    },
     {
       "label": "French · right",
       "origin": "convergence",
@@ -215,9 +189,65 @@
           "published_at": "2026-12-04T18:49:41Z"
         }
       ]
+    },
+    {
+      "label": "Davos · ECB · Lagarde",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-04T20:03:00Z",
+      "sources": [
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+          "published_at": "2026-12-04T20:03:00Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/ecb-christine-lagarde-is-heading-to-davos",
+          "headline": "ECB’s Lagarde is heading to Davos",
+          "published_at": "2026-12-04T18:07:52Z"
+        }
+      ]
+    },
+    {
+      "label": "nuclear · Russian",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-04T18:13:57Z",
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5",
+          "headline": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+          "published_at": "2026-12-04T18:13:57Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+          "published_at": "2026-12-04T15:41:38Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "136531f778399e3261efd989",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Ligue 1: Paris Saint-Germain make it 10 wins in a row with victory at Toulouse",
+      "url": "https://www.france24.com/en/tv-shows/sports/20261205-ligue-1-paris-saint-germain-make-it-10-wins-in-a-row-with-victory-at-toulouse",
+      "published_at": "2026-12-05T13:56:03Z",
+      "collected_at": "2026-12-05T14:31:08Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "2f84ecfc68e1f27244bd57ff",
       "source_id": "dw_europe",
@@ -1493,76 +1523,6 @@
       ]
     },
     {
-      "id": "431e9beb0fcc96053eca1e32",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Tampered passport, false visa claim: Belgian state struggles to justify Rwandan dancer’s ordeal that destroyed his life",
-      "url": "https://euobserver.com/253729/tampered-passport-false-visa-claim-belgian-state-struggles-to-justify-rwandan-dancers-ordeal-that-destroyed-his-life",
-      "published_at": "2026-12-04T14:11:56Z",
-      "collected_at": "2026-12-04T14:30:58Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "1595fd6b34fdf6a338f75e8e",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
-      "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks",
-      "published_at": "2026-12-04T14:09:10Z",
-      "collected_at": "2026-12-04T14:30:58Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "cc4b3556b77f3faac0f7a76d",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "HIV/AIDS: Treatment has greatly improved, but ‘the burden is still on the person because of stigma’",
-      "url": "https://www.france24.com/en/hiv-aids-treatment-has-greatly-improved-but-the-burden-is-still-on-the-person-because-of-stigma",
-      "published_at": "2026-12-04T14:05:14Z",
-      "collected_at": "2026-12-04T14:30:58Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "c3328d40ef2e3fdf93c9f577",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Law of silence and fear in Trappes: ‘We never thought we could be the target of a racist attack’",
-      "url": "https://english.elpais.com/international/2026-12-04/law-of-silence-and-fear-in-trappes-we-never-thought-we-could-be-the-target-of-a-racist-attack.html",
-      "published_at": "2026-12-04T13:51:03Z",
-      "collected_at": "2026-12-04T14:01:14Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "59bdef2c9e2c6744a541e8d7",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Russia: Diplomatic row over alleged Macron-Burnham transcript",
-      "url": "https://www.france24.com/en/video/20261204-russia-diplomatic-row-over-alleged-macron-burnham-transcript",
-      "published_at": "2026-12-04T13:39:23Z",
-      "collected_at": "2026-12-04T14:30:58Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "b0e8574c6eace050edf7c1ba",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1616,6 +1576,34 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "45331e8a16e4531c14e802bd",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Poland’s sheep-driving tradition added to UNESCO list of Intangible Cultural Heritage",
+      "url": "https://notesfrompoland.com/2026/12/03/polands-sheep-driving-tradition-added-to-unesco-list-of-intangible-cultural-heritage",
+      "published_at": "2026-12-03T13:52:19Z",
+      "collected_at": "2026-12-05T14:31:08Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "08a1d0f42c062e674af8eddb",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Two years on: How Europeans can help Syria’s transition hold",
+      "url": "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold",
+      "published_at": "2026-12-03T13:33:26Z",
+      "collected_at": "2026-12-05T14:31:08Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     },
     {
@@ -1871,13 +1859,13 @@
       ]
     },
     {
-      "id": "852c0c1e11c64cb2d0d94e17",
+      "id": "5640bb566a9284fe00df4175",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
-      "title": "Carles Puigdemont, former Catalan premier: “What benefits has ‘Spainification’ brought to Catalonia?”",
-      "url": "https://english.elpais.com/international/2026-12-02/carles-puigdemont-former-catalan-premier-what-benefits-has-spainification-brought-to-catalonia.html",
-      "published_at": "2026-12-02T13:18:10Z",
-      "collected_at": "2026-12-04T14:30:58Z",
+      "title": "How the soul of Lisbon is dying due to real estate speculation and the housing crisis",
+      "url": "https://english.elpais.com/international/2026-12-01/how-the-soul-of-lisbon-is-dying-due-to-real-estate-speculation-and-the-housing-crisis.html",
+      "published_at": "2026-12-01T13:24:10Z",
+      "collected_at": "2026-12-05T14:31:08Z",
       "topics": [
         "politics",
         "society",
@@ -2067,20 +2055,6 @@
       ]
     },
     {
-      "id": "06250cfe260df3276ea11a21",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Three women who don’t speak to each other hold the future of Venezuela in their hands",
-      "url": "https://english.elpais.com/international/2026-11-30/three-women-who-dont-speak-to-each-other-hold-the-future-of-venezuela-in-their-hands.html",
-      "published_at": "2026-11-30T13:35:51Z",
-      "collected_at": "2026-12-04T14:30:58Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "e06104ed42328c344c96a65e",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2120,34 +2094,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "ce874bd804b4256c4b70307f",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
-      "url": "https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-11-28T12:52:00Z",
-      "collected_at": "2026-12-04T14:30:58Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
-      "id": "664426d5673e72e36589ddf4",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Ukraine's expertise comes in handy for international drone alliances",
-      "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-11-28T12:52:00Z",
-      "collected_at": "2026-12-04T14:30:58Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     },
     {
@@ -2260,20 +2206,6 @@
         "analysis",
         "foreign_policy",
         "security"
-      ]
-    },
-    {
-      "id": "8eec0ebb76bce808dd646699",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Palestinian ambulances become ‘direct targets’ in the West Bank",
-      "url": "https://english.elpais.com/international/2026-11-24/palestinian-ambulances-become-direct-targets-in-the-west-bank.html",
-      "published_at": "2026-11-24T12:28:19Z",
-      "collected_at": "2026-12-04T14:30:58Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     },
     {
