@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-05T06:31:00Z",
-  "last_successful_collection_at": "2026-12-05T06:31:00Z",
+  "generated_at": "2026-12-05T07:01:14Z",
+  "last_successful_collection_at": "2026-12-05T07:01:14Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-05T06:31:00Z",
-      "duration_ms": 60
+      "at": "2026-12-05T07:01:14Z",
+      "duration_ms": 855
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-05T06:31:00Z",
-      "duration_ms": 27
+      "at": "2026-12-05T07:01:14Z",
+      "duration_ms": 302
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-05T06:31:00Z",
-      "duration_ms": 55
+      "at": "2026-12-05T07:01:14Z",
+      "duration_ms": 154
     },
     {
       "id": "euractiv",
@@ -33,61 +33,77 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-05T06:31:00Z",
-      "duration_ms": 42
+      "at": "2026-12-05T07:01:14Z",
+      "duration_ms": 157
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-05T06:31:00Z",
-      "duration_ms": 728
+      "at": "2026-12-05T07:01:14Z",
+      "duration_ms": 1014
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-05T06:31:00Z",
-      "duration_ms": 96
+      "at": "2026-12-05T07:01:14Z",
+      "duration_ms": 259
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-05T06:31:00Z",
-      "duration_ms": 95
+      "at": "2026-12-05T07:01:14Z",
+      "duration_ms": 176
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-05T06:31:00Z",
-      "duration_ms": 385
+      "at": "2026-12-05T07:01:14Z",
+      "duration_ms": 319
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-05T06:31:00Z",
-      "duration_ms": 406
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-05T07:01:14Z",
+      "duration_ms": 91
     }
   ],
   "europe_now": [
     {
-      "title": "Explosion at Russian nuclear facility",
-      "summary": "An explosion at a major Russian nuclear research center resulted in five fatalities, prompting the Kremlin to state that the situation is under control.",
+      "title": "Diplomatic Dispute Over Faked Transcript",
+      "summary": "Russia summoned the UK and French ambassadors following a disputed transcript involving European leaders that both nations condemned as entirely fabricated. Tensions have escalated as Moscow claimed negotiations with Europe have become increasingly difficult.",
       "article_ids": [
-        "b8f343c6571de52cb39e653b",
+        "9eb13effd32c750215097d5c",
+        "33cc2c0c78ce3eb823634930"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
+          "headline": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
+          "published_at": "2026-12-04T16:30:03Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+          "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+          "published_at": "2026-12-04T17:30:48Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Fatal Blast at Russian Nuclear Facility",
+      "summary": "An explosion at a major Russian nuclear research center resulted in multiple fatalities, drawing international concern regarding regional safety and infrastructure. The Kremlin asserted that the situation remains under control despite the severity of the incident.",
+      "article_ids": [
         "bc6a5ac2125391b57f99bf12",
         "b7657f640c862283dc22fd84"
       ],
       "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "headline": "Five killed in explosion at Russian nuclear centre, officials say",
-          "published_at": "2026-12-04T15:41:38Z"
-        },
         {
           "publisher": "POLITICO Europe",
           "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5",
@@ -95,37 +111,13 @@
           "published_at": "2026-12-04T18:13:57Z"
         }
       ],
-      "source_count": 2
-    },
-    {
-      "title": "Escalating diplomatic dispute between Russia and European nations",
-      "summary": "Russia summoned the UK and French ambassadors following a controversy regarding a disputed conversation transcript, with Moscow stating that negotiations with Europe are increasingly difficult.",
-      "article_ids": [
-        "33cc2c0c78ce3eb823634930",
-        "9eb13effd32c750215097d5c",
-        "e18c9d80e5d40c15f66358f4"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-          "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-          "published_at": "2026-12-04T17:30:48Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
-          "headline": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
-          "published_at": "2026-12-04T16:30:03Z"
-        }
-      ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "EU export restrictions on critical minerals",
-      "summary": "The European Union is planning to slash exports of critical minerals and scrap metal to reduce its reliance on China. This policy move aims to address supply chain vulnerabilities and economic dependence.",
+      "title": "European Union Critical Minerals Policy",
+      "summary": "The European Union announced plans to significantly reduce exports of critical minerals and scrap metal to foreign markets. This strategic measure is designed to curb long-term dependency on Chinese supply chains.",
       "article_ids": [
         "ff6396e635baa2bcd3e102de"
       ],
@@ -140,50 +132,23 @@
       "source_count": 1
     },
     {
-      "title": "Deportation of academic from France",
-      "summary": "French authorities deported Swedish climate academic Andreas Malm following public comments he made regarding the October 7 events. The decision highlights ongoing tensions surrounding freedom of speech and political expression.",
+      "title": "Leadership Transitions in International Finance",
+      "summary": "European Central Bank leader Christine Lagarde has been elected to direct the World Economic Forum in Davos. This appointment coincides with the final stage of her current tenure overseeing the central bank.",
       "article_ids": [
-        "478b6854f6c460cbd0a81bd0"
+        "79357727a7b8a5d8906d3d30"
       ],
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261204-france-deports-swedish-climate-academic-andreas-malm-over-october-7-comments",
-          "headline": "France deports Swedish climate academic Andreas Malm over October 7 comments",
-          "published_at": "2026-12-04T17:53:33Z"
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+          "published_at": "2026-12-04T20:03:00Z"
         }
       ],
       "source_count": 1
     }
   ],
   "developing": [
-    {
-      "label": "Ukraine · Soldiers · war",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 3,
-      "latest_at": "2026-12-05T04:00:00Z",
-      "sources": [
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-05/soldiers-who-lost-limbs-in-the-war-in-ukraine-and-long-to-return-to-colombia-the-mental-pain-is-almost-as-hard-as-the-physical-pain.html",
-          "headline": "Soldiers who lost limbs in the war in Ukraine and long to return to Colombia: ‘The mental pain is almost as hard as the physical pain’",
-          "published_at": "2026-12-05T04:00:00Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/253770/ukrainians-find-a-formula-for-advancing-in-the-kill-zone-as-more-than-2000-russians-soldiers-a-day-killed-in-november-ukraine-battlefield-update-day-1744",
-          "headline": "Ukrainians find a formula for advancing in the ‘kill zone’, as more than 2,000 Russian soldiers a day killed in November (Ukraine Battlefield update, Day 1,744)",
-          "published_at": "2026-12-04T14:41:44Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
-          "headline": "Live: French envoy slams 'astronomical' human cost of Ukraine war",
-          "published_at": "2026-12-04T06:37:57Z"
-        }
-      ]
-    },
     {
       "label": "Court · Supreme",
       "origin": "convergence",
@@ -202,6 +167,27 @@
           "url": "https://www.france24.com/en/video/20261204-fort-hood-shooter-appeals-to-supreme-court-ahead-of-planned-firing-squad-execution",
           "headline": "Fort Hood shooter appeals to Supreme Court ahead of planned firing squad execution",
           "published_at": "2026-12-04T11:01:29Z"
+        }
+      ]
+    },
+    {
+      "label": "Soldiers · Ukraine",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-05T04:00:00Z",
+      "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-05/soldiers-who-lost-limbs-in-the-war-in-ukraine-and-long-to-return-to-colombia-the-mental-pain-is-almost-as-hard-as-the-physical-pain.html",
+          "headline": "Soldiers who lost limbs in the war in Ukraine and long to return to Colombia: ‘The mental pain is almost as hard as the physical pain’",
+          "published_at": "2026-12-05T04:00:00Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/253770/ukrainians-find-a-formula-for-advancing-in-the-kill-zone-as-more-than-2000-russians-soldiers-a-day-killed-in-november-ukraine-battlefield-update-day-1744",
+          "headline": "Ukrainians find a formula for advancing in the ‘kill zone’, as more than 2,000 Russian soldiers a day killed in November (Ukraine Battlefield update, Day 1,744)",
+          "published_at": "2026-12-04T14:41:44Z"
         }
       ]
     },
@@ -249,6 +235,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "7c1c5839a044b770d78782f2",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Gambians to vote with marbles as Barrow seeks third term",
+      "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
+      "published_at": "2026-12-05T06:34:09Z",
+      "collected_at": "2026-12-05T07:01:14Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "39bf224e6f9e2465eb187db1",
       "source_id": "france24",
@@ -1748,20 +1748,6 @@
       ]
     },
     {
-      "id": "22ee580e6ce9e642bc646ac0",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Live: Russia hits power substations around Kyiv and Dnipro in overnight strikes",
-      "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
-      "published_at": "2026-12-04T06:37:57Z",
-      "collected_at": "2026-12-04T07:01:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "56c7de5a09b0208d0d6d6418",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1843,20 +1829,6 @@
         "analysis",
         "foreign_policy",
         "security"
-      ]
-    },
-    {
-      "id": "581b1b23e19d67da6744c2f3",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
-      "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
-      "published_at": "2026-12-04T03:49:54Z",
-      "collected_at": "2026-12-04T06:31:01Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -2210,34 +2182,6 @@
       ]
     },
     {
-      "id": "d4bbe1500a7dd7710888b690",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-      "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-02T01:54:24Z",
-      "collected_at": "2026-12-04T06:31:01Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "22b50124c954c672fb945c9e",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-02T00:23:36Z",
-      "collected_at": "2026-12-04T06:31:01Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "6f82da3fe5d7a044f1c8d9f4",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2462,48 +2406,6 @@
       ]
     },
     {
-      "id": "95836fda79f11f33ce890157",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Peter Mullan, actor and director: ‘Militant left-wing filmmakers are on the verge of extinction’",
-      "url": "https://english.elpais.com/culture/2026-11-28/peter-mullan-actor-and-director-militant-left-wing-filmmakers-are-on-the-verge-of-extinction.html",
-      "published_at": "2026-11-28T04:30:00Z",
-      "collected_at": "2026-12-04T06:31:01Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "36643652e5f54bada1b17441",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Photographs forgotten in a drawer that now tell the story of Tierra del Fuego",
-      "url": "https://english.elpais.com/culture/2026-11-28/photographs-forgotten-in-a-drawer-that-now-tell-the-story-of-tierra-del-fuego.html",
-      "published_at": "2026-11-28T04:30:00Z",
-      "collected_at": "2026-12-04T06:31:01Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "0ffb5b5434a4f7dac4b5d3fa",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Sheryl Crow: ‘I tell my teenage sons: ‘Does a woman’s success or someone changing their sex encroach on your freedom?’",
-      "url": "https://english.elpais.com/culture/2026-11-28/sheryl-crow-i-tell-my-teenage-sons-does-a-womans-success-or-someone-changing-their-sex-encroach-on-your-freedom.html",
-      "published_at": "2026-11-28T04:30:00Z",
-      "collected_at": "2026-12-04T06:31:01Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "f9b6b1504c2fd6b1305489c5",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -2539,20 +2441,6 @@
       "url": "https://www.dw.com/en/crew-member-dies-after-diesel-tanker-sinks-off-ibiza-coast/a-80059054?maca=en-rss-en-eu-2092-rdf",
       "published_at": "2026-11-26T11:58:00Z",
       "collected_at": "2026-12-04T13:31:05Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
-      "id": "9df5427dcf95f677746135dc",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Can Rassvet, 'Russia's Starlink' change the course of the war in Ukraine?",
-      "url": "https://www.dw.com/en/can-rassvet-russia-s-starlink-change-the-course-of-the-war-in-ukraine/a-80052579?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-11-26T05:45:00Z",
-      "collected_at": "2026-12-04T06:31:01Z",
       "topics": [
         "politics",
         "society",
@@ -2599,20 +2487,6 @@
         "analysis",
         "foreign_policy",
         "security"
-      ]
-    },
-    {
-      "id": "87619e4dafdc98940e8e9aa0",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Toby Kiers, biologist: 'Fungi can teach us to make decisions differently'",
-      "url": "https://english.elpais.com/science-tech/2026-11-22/toby-kiers-biologist-fungi-can-teach-us-to-make-decisions-differently.html",
-      "published_at": "2026-11-22T04:00:00Z",
-      "collected_at": "2026-12-04T06:31:01Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     },
     {
