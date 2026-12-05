@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-05T09:31:04Z",
-  "last_successful_collection_at": "2026-12-05T09:31:04Z",
+  "generated_at": "2026-12-05T10:01:09Z",
+  "last_successful_collection_at": "2026-12-05T10:01:09Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-05T09:31:04Z",
-      "duration_ms": 102
+      "at": "2026-12-05T10:01:09Z",
+      "duration_ms": 542
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-05T09:31:04Z",
-      "duration_ms": 230
+      "at": "2026-12-05T10:01:09Z",
+      "duration_ms": 37
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-05T09:31:04Z",
-      "duration_ms": 102
+      "at": "2026-12-05T10:01:09Z",
+      "duration_ms": 137
     },
     {
       "id": "euractiv",
@@ -33,71 +33,94 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-05T09:31:04Z",
-      "duration_ms": 89
+      "at": "2026-12-05T10:01:09Z",
+      "duration_ms": 241
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-05T09:31:04Z",
-      "duration_ms": 1196
+      "at": "2026-12-05T10:01:09Z",
+      "duration_ms": 1221
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-05T09:31:04Z",
-      "duration_ms": 135
+      "at": "2026-12-05T10:01:09Z",
+      "duration_ms": 191
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-05T09:31:04Z",
-      "duration_ms": 123
+      "at": "2026-12-05T10:01:09Z",
+      "duration_ms": 152
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-05T09:31:04Z",
-      "duration_ms": 207
+      "at": "2026-12-05T10:01:09Z",
+      "duration_ms": 231
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-05T09:31:04Z",
-      "duration_ms": 249
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-05T10:01:09Z",
+      "duration_ms": 72
     }
   ],
-  "europe_now": [],
-  "top_stories": [
+  "europe_now": [
     {
-      "title": "Dutch Stance on Semiconductor Export Controls",
-      "summary": "The Dutch prime minister has sharply criticized a United States legislative proposal aimed at tightening export controls on semiconductor equipment. The Netherlands cautioned against the unilateral trade restrictions, describing the approach as unwise.",
+      "title": "Nuclear Facility Emergency in Russia",
+      "summary": "An emergency incident at a major Russian nuclear facility resulted in five fatalities, prompting assurances from the Kremlin that the situation remains under control.",
       "article_ids": [
-        "b718105f2681c494da7bd864"
+        "b7657f640c862283dc22fd84",
+        "bc6a5ac2125391b57f99bf12"
       ],
       "sources": [
         {
           "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act",
-          "headline": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls",
-          "published_at": "2026-12-04T17:36:03Z"
+          "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5",
+          "headline": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+          "published_at": "2026-12-04T18:13:57Z"
+        },
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Russia: What really happened at the nuclear research center blast?",
+          "published_at": "2026-12-04T23:59:00Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "EU Critical Minerals Export Restrictions",
+      "summary": "The European Union has announced plans to implement strict export reductions on critical minerals and scrap metal in order to address its reliance on China.",
+      "article_ids": [
+        "ff6396e635baa2bcd3e102de"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence",
+          "headline": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
+          "published_at": "2026-12-04T17:48:07Z"
         }
       ],
       "source_count": 1
     }
   ],
-  "developing": [
+  "top_stories": [
     {
-      "label": "Russia · Burnham · Macron · call",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 5,
-      "latest_at": "2026-12-04T17:30:48Z",
+      "title": "Diplomatic Dispute Over Disputed Transcript",
+      "summary": "UK and French officials strongly condemned Russian claims regarding a purported transcript as a new low in diplomatic tensions. Subsequently, Moscow summoned the ambassadors of the United Kingdom and France over the contested record.",
+      "article_ids": [
+        "33cc2c0c78ce3eb823634930",
+        "9eb13effd32c750215097d5c"
+      ],
       "sources": [
         {
           "publisher": "BBC News Europe",
@@ -111,29 +134,34 @@
           "headline": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
           "published_at": "2026-12-04T16:30:03Z"
         }
-      ]
+      ],
+      "source_count": 2
     },
     {
-      "label": "nuclear · Russian · centre",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-04T18:13:57Z",
+      "title": "Leadership Changes in International Finance",
+      "summary": "Christine Lagarde has been elected to lead the World Economic Forum in Davos as her current tenure at the European Central Bank concludes. The transition marks a notable shift in leadership for prominent international economic institutions.",
+      "article_ids": [
+        "79357727a7b8a5d8906d3d30",
+        "fe69266e7b3daecf5baf474c"
+      ],
       "sources": [
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5",
-          "headline": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
-          "published_at": "2026-12-04T18:13:57Z"
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+          "published_at": "2026-12-04T20:03:00Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "headline": "Five killed in explosion at Russian nuclear centre, officials say",
-          "published_at": "2026-12-04T15:41:38Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/ecb-christine-lagarde-is-heading-to-davos",
+          "headline": "ECB’s Lagarde is heading to Davos",
+          "published_at": "2026-12-04T18:07:52Z"
         }
-      ]
-    },
+      ],
+      "source_count": 2
+    }
+  ],
+  "developing": [
     {
       "label": "Court · Supreme",
       "origin": "convergence",
@@ -173,6 +201,48 @@
           "url": "https://euobserver.com/253770/ukrainians-find-a-formula-for-advancing-in-the-kill-zone-as-more-than-2000-russians-soldiers-a-day-killed-in-november-ukraine-battlefield-update-day-1744",
           "headline": "Ukrainians find a formula for advancing in the ‘kill zone’, as more than 2,000 Russian soldiers a day killed in November (Ukraine Battlefield update, Day 1,744)",
           "published_at": "2026-12-04T14:41:44Z"
+        }
+      ]
+    },
+    {
+      "label": "Return · Spain",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-04T22:36:44Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/tv-shows/the-world-this-week/20261204-return-of-the-mac-ron-handling-the-kremlin-a-new-reign-in-spain-beijing-s-dictator-diplomacy",
+          "headline": "Return of the Mac(ron)? Handling the Kremlin, A new reign in Spain, & Beijing’s ‘Dictator Diplomacy’",
+          "published_at": "2026-12-04T22:36:44Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-04/edmundo-gonzalez-urrutia-returns-to-venezuela-from-exile-in-spain.html",
+          "headline": "Edmundo González Urrutia returns to Venezuela from exile in Spain",
+          "published_at": "2026-12-04T10:15:46Z"
+        }
+      ]
+    },
+    {
+      "label": "drops · Havana · leaflets · Plane",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-04T21:16:54Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
+          "headline": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
+          "published_at": "2026-12-04T21:16:54Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-04/plane-drops-leaflets-over-havana-calling-for-end-of-the-communist-regime.html",
+          "headline": "Plane drops leaflets over Havana calling for end of the communist regime",
+          "published_at": "2026-12-04T18:49:41Z"
         }
       ]
     }
@@ -242,6 +312,20 @@
       "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
       "published_at": "2026-12-05T06:34:09Z",
       "collected_at": "2026-12-05T09:31:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "ffb87c46de16863e1593b845",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Gambians to vote with marbles for the next president as Barrow seeks third term",
+      "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
+      "published_at": "2026-12-05T06:34:09Z",
+      "collected_at": "2026-12-05T10:01:09Z",
       "topics": [
         "politics",
         "security",
@@ -1730,6 +1814,20 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "814207833e909663a0b360e2",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Rino, Latin America’s oldest rhinoceros, dies at age 38",
+      "url": "https://english.elpais.com/international/2026-12-03/rino-latin-americas-oldest-rhinoceros-dies-at-age-38.html",
+      "published_at": "2026-12-03T09:24:33Z",
+      "collected_at": "2026-12-05T10:01:09Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {

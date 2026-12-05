@@ -1,9 +1,5 @@
 {
   "seen": {
-    "8084dde7c0157f70cef93f3c": "2026-12-03T09:31:04Z",
-    "4aef3c16998e0c1dcb5f553c": "2026-12-03T09:31:04Z",
-    "a31150148bd553d55e082b02": "2026-12-03T09:31:04Z",
-    "814207833e909663a0b360e2": "2026-12-03T09:31:04Z",
     "314c2888f471a365d8c4729c": "2026-12-03T10:01:09Z",
     "545b86de62d095d754734432": "2026-12-03T10:01:09Z",
     "b1353ae4a240d91b72431f49": "2026-12-03T10:01:09Z",
@@ -367,7 +363,9 @@
     "e014426bf84a00002ddac97e": "2026-12-05T09:01:14Z",
     "7a09fad9c33d6e427e3617c8": "2026-12-05T09:31:04Z",
     "475a817fafa926dcbf5f3254": "2026-12-05T09:31:04Z",
-    "254e2315b95989c75e094073": "2026-12-05T09:31:04Z"
+    "254e2315b95989c75e094073": "2026-12-05T09:31:04Z",
+    "ffb87c46de16863e1593b845": "2026-12-05T10:01:09Z",
+    "814207833e909663a0b360e2": "2026-12-05T10:01:09Z"
   },
   "radar": [
     {
@@ -434,6 +432,20 @@
       "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
       "published_at": "2026-12-05T06:34:09Z",
       "collected_at": "2026-12-05T09:31:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "ffb87c46de16863e1593b845",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Gambians to vote with marbles for the next president as Barrow seeks third term",
+      "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
+      "published_at": "2026-12-05T06:34:09Z",
+      "collected_at": "2026-12-05T10:01:09Z",
       "topics": [
         "politics",
         "security",
@@ -1925,6 +1937,20 @@
       ]
     },
     {
+      "id": "814207833e909663a0b360e2",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Rino, Latin America’s oldest rhinoceros, dies at age 38",
+      "url": "https://english.elpais.com/international/2026-12-03/rino-latin-americas-oldest-rhinoceros-dies-at-age-38.html",
+      "published_at": "2026-12-03T09:24:33Z",
+      "collected_at": "2026-12-05T10:01:09Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "ec9af2462358c10791cd2243",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -2718,14 +2744,6 @@
   ],
   "recent_topics": [
     {
-      "at": "2026-12-03T21:31:00Z",
-      "title": "EU Migration Policy Shifts"
-    },
-    {
-      "at": "2026-12-03T21:31:00Z",
-      "title": "Escalating Conflict Impacts Kyiv"
-    },
-    {
       "at": "2026-12-04T04:31:03Z",
       "title": "Diplomatic tensions rise over fabricated audio"
     },
@@ -3036,31 +3054,109 @@
     {
       "at": "2026-12-05T09:31:04Z",
       "title": "Dutch Stance on Semiconductor Export Controls"
+    },
+    {
+      "at": "2026-12-05T10:01:09Z",
+      "title": "Diplomatic Dispute Over Disputed Transcript"
+    },
+    {
+      "at": "2026-12-05T10:01:09Z",
+      "title": "Leadership Changes in International Finance"
     }
   ],
   "alerts": [],
   "last_selection": {
-    "europe_now": [],
-    "top_stories": [
+    "europe_now": [
       {
-        "title": "Dutch Stance on Semiconductor Export Controls",
-        "summary": "The Dutch prime minister has sharply criticized a United States legislative proposal aimed at tightening export controls on semiconductor equipment. The Netherlands cautioned against the unilateral trade restrictions, describing the approach as unwise.",
+        "title": "Nuclear Facility Emergency in Russia",
+        "summary": "An emergency incident at a major Russian nuclear facility resulted in five fatalities, prompting assurances from the Kremlin that the situation remains under control.",
         "article_ids": [
-          "b718105f2681c494da7bd864"
+          "b7657f640c862283dc22fd84",
+          "bc6a5ac2125391b57f99bf12"
         ],
         "sources": [
           {
             "publisher": "POLITICO Europe",
-            "url": "https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act",
-            "headline": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls",
-            "published_at": "2026-12-04T17:36:03Z"
+            "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5",
+            "headline": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+            "published_at": "2026-12-04T18:13:57Z"
+          },
+          {
+            "publisher": "Deutsche Welle",
+            "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-eu-2092-rdf",
+            "headline": "Russia: What really happened at the nuclear research center blast?",
+            "published_at": "2026-12-04T23:59:00Z"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "title": "EU Critical Minerals Export Restrictions",
+        "summary": "The European Union has announced plans to implement strict export reductions on critical minerals and scrap metal in order to address its reliance on China.",
+        "article_ids": [
+          "ff6396e635baa2bcd3e102de"
+        ],
+        "sources": [
+          {
+            "publisher": "POLITICO Europe",
+            "url": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence",
+            "headline": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
+            "published_at": "2026-12-04T17:48:07Z"
           }
         ],
         "source_count": 1
       }
+    ],
+    "top_stories": [
+      {
+        "title": "Diplomatic Dispute Over Disputed Transcript",
+        "summary": "UK and French officials strongly condemned Russian claims regarding a purported transcript as a new low in diplomatic tensions. Subsequently, Moscow summoned the ambassadors of the United Kingdom and France over the contested record.",
+        "article_ids": [
+          "33cc2c0c78ce3eb823634930",
+          "9eb13effd32c750215097d5c"
+        ],
+        "sources": [
+          {
+            "publisher": "BBC News Europe",
+            "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+            "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+            "published_at": "2026-12-04T17:30:48Z"
+          },
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
+            "headline": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
+            "published_at": "2026-12-04T16:30:03Z"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "title": "Leadership Changes in International Finance",
+        "summary": "Christine Lagarde has been elected to lead the World Economic Forum in Davos as her current tenure at the European Central Bank concludes. The transition marks a notable shift in leadership for prominent international economic institutions.",
+        "article_ids": [
+          "79357727a7b8a5d8906d3d30",
+          "fe69266e7b3daecf5baf474c"
+        ],
+        "sources": [
+          {
+            "publisher": "Deutsche Welle",
+            "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-eu-2092-rdf",
+            "headline": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+            "published_at": "2026-12-04T20:03:00Z"
+          },
+          {
+            "publisher": "POLITICO Europe",
+            "url": "https://www.politico.eu/article/ecb-christine-lagarde-is-heading-to-davos",
+            "headline": "ECB’s Lagarde is heading to Davos",
+            "published_at": "2026-12-04T18:07:52Z"
+          }
+        ],
+        "source_count": 2
+      }
     ]
   },
-  "last_collection_at": "2026-12-05T09:31:04Z",
+  "last_collection_at": "2026-12-05T10:01:09Z",
   "llm_quota_cooldowns": {},
   "consecutive_llm_failures": 0
 }
