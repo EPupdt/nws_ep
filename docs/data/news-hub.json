@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-05T17:01:03Z",
-  "last_successful_collection_at": "2026-12-05T17:01:03Z",
+  "generated_at": "2026-12-05T17:31:05Z",
+  "last_successful_collection_at": "2026-12-05T17:31:05Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-05T17:01:03Z",
-      "duration_ms": 541
+      "at": "2026-12-05T17:31:05Z",
+      "duration_ms": 220
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-05T17:01:03Z",
-      "duration_ms": 352
+      "at": "2026-12-05T17:31:05Z",
+      "duration_ms": 125
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-05T17:01:03Z",
-      "duration_ms": 1140
+      "at": "2026-12-05T17:31:05Z",
+      "duration_ms": 50
     },
     {
       "id": "euractiv",
@@ -33,65 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-05T17:01:03Z",
-      "duration_ms": 101
+      "at": "2026-12-05T17:31:05Z",
+      "duration_ms": 268
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-05T17:01:03Z",
-      "duration_ms": 1173
+      "at": "2026-12-05T17:31:05Z",
+      "duration_ms": 734
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-05T17:01:03Z",
-      "duration_ms": 178
+      "at": "2026-12-05T17:31:05Z",
+      "duration_ms": 108
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-05T17:01:03Z",
-      "duration_ms": 132
+      "at": "2026-12-05T17:31:05Z",
+      "duration_ms": 105
     },
     {
       "id": "ecfr",
-      "status": "ok",
-      "count": "25",
-      "at": "2026-12-05T17:01:03Z",
-      "duration_ms": 192
+      "status": "error",
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-05T17:31:05Z",
+      "duration_ms": 77
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-05T17:01:03Z",
-      "duration_ms": 56
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-05T17:31:05Z",
+      "duration_ms": 364
     }
   ],
   "europe_now": [
     {
-      "title": "French Visa Restrictions and Security Measures",
-      "summary": "France announced plans to halve the number of tourist visas issued to Russian nationals amid mounting concerns over foreign interference. The move comes as European nations strengthen their vigilance regarding security and intelligence threats.",
-      "article_ids": [
-        "68830d2b5d15bf0892512233"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference",
-          "headline": "France to halve number of tourist visas to Russians amid growing fears of foreign interference",
-          "published_at": "2026-12-05T15:27:36Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
       "title": "NATO Border Readiness Drills",
-      "summary": "Military exercises are being conducted near the Estonian border to test alliance readiness against potential regional attacks. These drills involve allied forces collaborating to evaluate defense capabilities along Europe's eastern flank.",
+      "summary": "French and British military personnel are conducting joint exercises in Estonia to evaluate collective defense readiness against potential external threats.",
       "article_ids": [
         "ea0ddc3661f4e81de6553ece",
         "dfa55c532a568eca743dfdee"
@@ -115,9 +99,33 @@
   ],
   "top_stories": [
     {
-      "title": "Russian Asset Utilization for Ukraine",
-      "summary": "European institutions and member states are exploring mechanisms to transform substantial frozen Russian assets into a dedicated fund for Ukraine. Discussions continue regarding the legal and financial feasibility of establishing this support before upcoming political cycles.",
+      "title": "Diplomatic Reactions to Fabricated Transcripts",
+      "summary": "UK and French officials have strongly condemned the release of a forged communication transcript attributed to international leaders. Observers are analyzing the motives behind the recent disinformation effort originating from Moscow.",
       "article_ids": [
+        "1899fcc800887f44c15a5c35",
+        "ea157dc3da7f33ae638a84f1"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
+          "headline": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
+          "published_at": "2026-12-05T15:55:18Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/uk-and-france-accuse-russia-of-stooping-to-new-low-over-fake-transcript",
+          "headline": "UK and France accuse Russia of stooping to 'new low' over fake transcript",
+          "published_at": "2026-12-05T10:14:11Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Discussions on Russian Asset Utilization",
+      "summary": "European institutions are exploring mechanisms to transition substantial frozen funds into a dedicated support framework before upcoming electoral cycles. Meanwhile, senior Russian officials maintain strict opposition regarding future geopolitical security alignments.",
+      "article_ids": [
+        "2a66d00ac418daa2ab2f3309",
         "daa444a4d3c090fd9c224692"
       ],
       "sources": [
@@ -129,43 +137,69 @@
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "developing": [
     {
-      "title": "Enforcement of Maritime and Sanctions Measures",
-      "summary": "European authorities are intensifying operations directed at shadow fleets utilized to bypass international oil sanctions. Collaborative efforts between the UK and European partners aim to close loopholes that sustain restricted trade.",
-      "article_ids": [
-        "f712d1db8676453804698679"
-      ],
+      "label": "Russia · UK",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-12-05T11:20:09Z",
       "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia",
+          "headline": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech",
+          "published_at": "2026-12-05T11:20:09Z"
+        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/eu-and-uk-double-down-their-efforts-to-curb-russia-s-shadow-fleet-used-to-dodge-oil-sanctions",
           "headline": "EU and UK double down their efforts to curb Russia's 'shadow fleet', used to dodge oil sanctions",
           "published_at": "2026-12-05T10:17:34Z"
         }
-      ],
-      "source_count": 1
-    }
-  ],
-  "developing": [
+      ]
+    },
     {
-      "label": "Burnham · call · Macron",
+      "label": "France · presidential",
       "origin": "convergence",
       "source_count": 2,
       "item_count": 2,
-      "latest_at": "2026-12-05T15:55:18Z",
+      "latest_at": "2026-12-05T17:21:05Z",
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
-          "headline": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
-          "published_at": "2026-12-05T15:55:18Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/jean-luc-melenchon-right-wing-david-lisnard-france-presidential-race-2027",
+          "headline": "France’s Mélenchon targets right-wing Lisnard as presidential race heats up",
+          "published_at": "2026-12-05T17:21:05Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-          "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-          "published_at": "2026-12-04T17:30:48Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france-s-presidential-candidates-clash-on-how-to-achieve-ai-sovereignty",
+          "headline": "France's presidential candidates clash on how to achieve AI sovereignty",
+          "published_at": "2026-12-05T11:54:34Z"
+        }
+      ]
+    },
+    {
+      "label": "AI · chief · UK",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-05T13:45:00Z",
+      "sources": [
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-eu-2092-rdf",
+          "headline": "'Act now' on AI weapons threat, warns UK spy chief",
+          "published_at": "2026-12-05T13:45:00Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/live-news/20261205-uk-spy-chief-urges-collective-action-over-ai-peril",
+          "headline": "UK spy chief urges collective action over AI 'peril'",
+          "published_at": "2026-12-05T12:17:20Z"
         }
       ]
     },
@@ -189,45 +223,65 @@
           "published_at": "2026-12-04T18:49:41Z"
         }
       ]
-    },
-    {
-      "label": "Davos · ECB · Lagarde",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-04T20:03:00Z",
-      "sources": [
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-eu-2092-rdf",
-          "headline": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
-          "published_at": "2026-12-04T20:03:00Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/ecb-christine-lagarde-is-heading-to-davos",
-          "headline": "ECB’s Lagarde is heading to Davos",
-          "published_at": "2026-12-04T18:07:52Z"
-        }
-      ]
-    },
-    {
-      "label": "control · everything · facility · Kremlin",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-04T18:13:57Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5",
-          "headline": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
-          "published_at": "2026-12-04T18:13:57Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "c1f648e9f03b1e6ac0e809ef",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "France’s Mélenchon targets right-wing Lisnard as presidential race heats up",
+      "url": "https://www.politico.eu/article/jean-luc-melenchon-right-wing-david-lisnard-france-presidential-race-2027",
+      "published_at": "2026-12-05T17:21:05Z",
+      "collected_at": "2026-12-05T17:31:05Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "fda9a5db557428db21746b00",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Emmanuel Macron defends his legacy",
+      "url": "https://www.france24.com/en/tv-shows/a-week-in-france/20261205-emmanuel-macron-defends-his-legacy",
+      "published_at": "2026-12-05T16:39:25Z",
+      "collected_at": "2026-12-05T17:31:05Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "a4204379146479be57c89ef7",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+      "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
+      "published_at": "2026-12-05T16:25:48Z",
+      "collected_at": "2026-12-05T17:31:05Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "c903ec7793c0f3599362d0ea",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
+      "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
+      "published_at": "2026-12-05T16:24:29Z",
+      "collected_at": "2026-12-05T17:31:05Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "23ec17d01e1b2b870abdac23",
       "source_id": "france24",
@@ -488,6 +542,20 @@
       "url": "https://www.france24.com/en/video/20261205-our-reporters-look-back-at-the-arab-springs-%E2%80%93-france-24-s-20th-anniversary",
       "published_at": "2026-12-05T12:25:02Z",
       "collected_at": "2026-12-05T13:30:52Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "6f519c82d52aadfb56da1735",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "UK spy chief urges collective action over AI 'peril'",
+      "url": "https://www.france24.com/en/live-news/20261205-uk-spy-chief-urges-collective-action-over-ai-peril",
+      "published_at": "2026-12-05T12:17:20Z",
+      "collected_at": "2026-12-05T17:31:05Z",
       "topics": [
         "politics",
         "security",
@@ -1237,48 +1305,6 @@
       ]
     },
     {
-      "id": "97ec73f35f58770bf396236f",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Bowie, Madonna, Jagger: Photographer Rankin shares the stories behind his star portraits",
-      "url": "https://www.france24.com/en/tv-shows/arts24/20261204-bowie-madonna-jagger-photographer-rankin-shares-the-stories-behind-his-star-portraits",
-      "published_at": "2026-12-04T16:58:58Z",
-      "collected_at": "2026-12-04T17:30:59Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "7f99a62b0db577d7f135bc85",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Italy allows ill asylum-seekers be detained, after crackdown on doctors",
-      "url": "https://euobserver.com/253859/italy-allows-ill-asylum-seekers-be-detained-after-crackdown-on-doctors",
-      "published_at": "2026-12-04T16:49:32Z",
-      "collected_at": "2026-12-04T17:01:18Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "c5971367b938bc6eaad58ccd",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Photo reveals Starlink equipment in the ranks of Iran’s Revolutionary Guards",
-      "url": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use",
-      "published_at": "2026-12-04T16:47:46Z",
-      "collected_at": "2026-12-04T17:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "f1d51828f68c5425ac279a9d",
       "source_id": "politico_europe",
       "source_name": "POLITICO Europe",
@@ -1290,90 +1316,6 @@
         "institutions",
         "politics",
         "policy"
-      ]
-    },
-    {
-      "id": "bc5ec87ddc2ad9a0da722449",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Romania's 20 years in the EU: An unfinished European journey (part 1)",
-      "url": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-1",
-      "published_at": "2026-12-04T16:35:27Z",
-      "collected_at": "2026-12-04T17:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "9e8ab72f56817b04f93f2093",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "France: Tribute to the victims of the racist attack in the Yvelines",
-      "url": "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines",
-      "published_at": "2026-12-04T16:31:46Z",
-      "collected_at": "2026-12-04T17:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "9eb13effd32c750215097d5c",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
-      "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
-      "published_at": "2026-12-04T16:30:03Z",
-      "collected_at": "2026-12-04T17:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "8c8acacba68c05264e232019",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Black man killed in racially motivated attack near Paris honored at national tribute",
-      "url": "https://www.france24.com/en/video/20261204-black-man-killed-in-racially-motivated-attack-near-paris-honored-at-national-tribute",
-      "published_at": "2026-12-04T16:28:06Z",
-      "collected_at": "2026-12-04T17:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "e18c9d80e5d40c15f66358f4",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Russia says hard to imagine negotiating with Europe as 'transcript' dispute escalates",
-      "url": "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
-      "published_at": "2026-12-04T16:25:01Z",
-      "collected_at": "2026-12-04T17:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "9ec9e5a6ff522554de59a6e4",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Estonia's border closure with Russia leaves families divided as others dig in",
-      "url": "https://www.france24.com/en/video/20261204-estonia-s-border-closure-with-russia-leaves-families-divided-as-others-dig-in",
-      "published_at": "2026-12-04T16:17:53Z",
-      "collected_at": "2026-12-04T17:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -1400,6 +1342,48 @@
       "collected_at": "2026-12-05T09:01:14Z",
       "topics": [
         "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "0d66b5a4cfef8942ebac08f4",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Ro Khanna, the lawmaker who questioned Jensen Huang for 11 hours: ‘The Trump administration put profits ahead of national security’",
+      "url": "https://english.elpais.com/usa/2026-12-03/ro-khanna-the-lawmaker-who-questioned-jensen-huang-for-11-hours-the-trump-administration-put-profits-ahead-of-national-security.html",
+      "published_at": "2026-12-03T17:21:04Z",
+      "collected_at": "2026-12-05T17:31:05Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "6a5e21c0e969324462c5b076",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Son of former governor of Hungarian National Bank has likely fled to Moscow (Day 205 of the Tisza government)",
+      "url": "https://euobserver.com/253487/son-of-former-governor-of-hungarian-national-bank-has-likely-fled-to-moscow-day-205-of-the-tisza-government",
+      "published_at": "2026-12-03T16:55:55Z",
+      "collected_at": "2026-12-05T17:31:05Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "84d064a27b3c882c3838e921",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Poland exempted from migrant relocations by EU for a further year",
+      "url": "https://notesfrompoland.com/2026/12/03/poland-exempted-from-migrant-relocations-by-eu-for-a-further-year",
+      "published_at": "2026-12-03T16:48:38Z",
+      "collected_at": "2026-12-05T17:31:05Z",
+      "topics": [
+        "central_europe",
         "politics",
         "society"
       ]
@@ -1699,27 +1683,27 @@
       ]
     },
     {
-      "id": "a9ce27241c405a975b8f00d9",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Explained: The Channel Islands and the EU",
-      "url": "https://www.bbc.co.uk/news/videos/cm2d9z8w6r6jo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-02T15:05:11Z",
-      "collected_at": "2026-12-04T17:01:18Z",
+      "id": "7e180fac1e704b4ff60372b1",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "British court approves extradition of opposition-linked suspect to Poland",
+      "url": "https://notesfrompoland.com/2026/12/01/british-court-approves-extradition-of-opposition-linked-suspect-to-poland",
+      "published_at": "2026-12-01T17:01:39Z",
+      "collected_at": "2026-12-05T17:31:05Z",
       "topics": [
-        "breaking",
+        "central_europe",
         "politics",
         "society"
       ]
     },
     {
-      "id": "5aa782f52250957444d976ac",
+      "id": "99f6ec9d73e516e1a94b46d3",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-02T13:50:57Z",
-      "collected_at": "2026-12-04T17:01:18Z",
+      "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T16:25:14Z",
+      "collected_at": "2026-12-05T17:31:05Z",
       "topics": [
         "breaking",
         "politics",
@@ -1951,6 +1935,34 @@
       ]
     },
     {
+      "id": "314cd634585aa3e7f4126dc6",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Divisions deepen between EU member states after tense budget summit",
+      "url": "https://www.dw.com/en/divisions-deepen-between-eu-member-states-after-tense-budget-summit/a-80078599?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-11-27T16:51:00Z",
+      "collected_at": "2026-12-05T17:31:05Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "99ca60315bf8972b132ca70e",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong",
+      "url": "https://www.dw.com/en/dutch-authorities-seize-26-critically-endangered-turtles-from-luggage-of-passenger-bound-for-hong-kong/a-80077824?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-11-27T15:48:00Z",
+      "collected_at": "2026-12-05T17:31:05Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
       "id": "150609850bb1aeeaa95fd547",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -2119,20 +2131,6 @@
       ]
     },
     {
-      "id": "503d3cce10265578b2f20a8f",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Networked nationalism: The global ambitions of Spain’s Vox party",
-      "url": "https://ecfr.eu/article/networked-nationalism-the-global-ambitions-of-spains-vox-party",
-      "published_at": "2026-11-24T14:47:55Z",
-      "collected_at": "2026-12-04T17:01:18Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
       "id": "7bef4173c6c1fe89c3bd1ae6",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -2168,6 +2166,34 @@
       "url": "https://english.elpais.com/culture/2026-11-11/emmanuel-carrere-writer-there-is-only-one-rule-do-no-harm-and-i-broke-it-with-my-mother-and-girlfriend-at-the-time.html",
       "published_at": "2026-11-11T09:30:00Z",
       "collected_at": "2026-12-05T14:01:11Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "2924b165a303d62cf8c774e5",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The Swiss file on Nazi Josef Mengele: Dead ends and an alleged Israeli spy",
+      "url": "https://english.elpais.com/international/2026-11-09/the-swiss-file-on-nazi-josef-mengele-dead-ends-and-an-alleged-israeli-spy.html",
+      "published_at": "2026-11-09T12:01:24Z",
+      "collected_at": "2026-12-05T17:31:05Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "42524281b7c1ec7a60e284a5",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "‘I watched up and down and I looked at his ass...’: Why Trump seems obsessed with praising male physiques",
+      "url": "https://english.elpais.com/usa/2026-10-28/i-watched-up-and-down-and-i-looked-at-his-ass-why-trump-seems-obsessed-with-praising-male-physiques.html",
+      "published_at": "2026-10-28T12:45:28Z",
+      "collected_at": "2026-12-05T17:31:05Z",
       "topics": [
         "politics",
         "society",
@@ -2291,6 +2317,20 @@
         "economy",
         "energy",
         "climate"
+      ]
+    },
+    {
+      "id": "9e0a227b9159734c55b28e7c",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "EL PAÍS offers free Spanish lessons with Gymglish",
+      "url": "https://english.elpais.com/economy-and-business/2021-11-15/el-pais-offers-free-spanish-lessons-with-gymglish.html",
+      "published_at": "2021-11-15T14:10:11Z",
+      "collected_at": "2026-12-05T17:31:05Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     }
   ]
