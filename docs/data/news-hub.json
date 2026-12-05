@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-05T09:01:14Z",
-  "last_successful_collection_at": "2026-12-05T09:01:14Z",
+  "generated_at": "2026-12-05T09:31:04Z",
+  "last_successful_collection_at": "2026-12-05T09:31:04Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-05T09:01:14Z",
-      "duration_ms": 562
+      "at": "2026-12-05T09:31:04Z",
+      "duration_ms": 102
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-05T09:01:14Z",
-      "duration_ms": 94
+      "at": "2026-12-05T09:31:04Z",
+      "duration_ms": 230
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-05T09:01:14Z",
-      "duration_ms": 131
+      "at": "2026-12-05T09:31:04Z",
+      "duration_ms": 102
     },
     {
       "id": "euractiv",
@@ -33,71 +33,71 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-05T09:01:14Z",
-      "duration_ms": 84
+      "at": "2026-12-05T09:31:04Z",
+      "duration_ms": 89
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-05T09:01:14Z",
-      "duration_ms": 1217
+      "at": "2026-12-05T09:31:04Z",
+      "duration_ms": 1196
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-05T09:01:14Z",
-      "duration_ms": 1576
+      "at": "2026-12-05T09:31:04Z",
+      "duration_ms": 135
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-05T09:01:14Z",
-      "duration_ms": 185
+      "at": "2026-12-05T09:31:04Z",
+      "duration_ms": 123
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-05T09:01:14Z",
-      "duration_ms": 306
+      "at": "2026-12-05T09:31:04Z",
+      "duration_ms": 207
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-05T09:01:14Z",
-      "duration_ms": 195
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-05T09:31:04Z",
+      "duration_ms": 249
     }
   ],
-  "europe_now": [
+  "europe_now": [],
+  "top_stories": [
     {
-      "title": "Critical Russian Nuclear Facility Incident",
-      "summary": "An emergency at a major Russian nuclear facility resulted in five fatalities, prompting assurances from the Kremlin that the situation remains under control.",
+      "title": "Dutch Stance on Semiconductor Export Controls",
+      "summary": "The Dutch prime minister has sharply criticized a United States legislative proposal aimed at tightening export controls on semiconductor equipment. The Netherlands cautioned against the unilateral trade restrictions, describing the approach as unwise.",
       "article_ids": [
-        "bc6a5ac2125391b57f99bf12",
-        "b7657f640c862283dc22fd84"
+        "b718105f2681c494da7bd864"
       ],
       "sources": [
         {
           "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5",
-          "headline": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
-          "published_at": "2026-12-04T18:13:57Z"
+          "url": "https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act",
+          "headline": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls",
+          "published_at": "2026-12-04T17:36:03Z"
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "developing": [
     {
-      "title": "Escalating Diplomatic Dispute Over Disputed Transcript",
-      "summary": "Tensions have risen between European nations and Russia after UK and French officials dismissed an alleged diplomatic transcript as fake, leading to ambassador summons.",
-      "article_ids": [
-        "33cc2c0c78ce3eb823634930",
-        "9eb13effd32c750215097d5c",
-        "e18c9d80e5d40c15f66358f4"
-      ],
+      "label": "Russia · Burnham · Macron · call",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 5,
+      "latest_at": "2026-12-04T17:30:48Z",
       "sources": [
         {
           "publisher": "BBC News Europe",
@@ -111,45 +111,29 @@
           "headline": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
           "published_at": "2026-12-04T16:30:03Z"
         }
-      ],
-      "source_count": 2
-    }
-  ],
-  "top_stories": [
+      ]
+    },
     {
-      "title": "EU Critical Minerals Export Policy",
-      "summary": "The European Union is preparing to significantly reduce exports of critical minerals and scrap metal. This strategic shift aims to decrease the bloc's overall economic dependence on China.",
-      "article_ids": [
-        "ff6396e635baa2bcd3e102de"
-      ],
+      "label": "nuclear · Russian · centre",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-12-04T18:13:57Z",
       "sources": [
         {
           "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence",
-          "headline": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
-          "published_at": "2026-12-04T17:48:07Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Deportation of Academic from France",
-      "summary": "French authorities have deported Swedish climate academic Andreas Malm. The decision followed public commentary he made regarding the events of October 7.",
-      "article_ids": [
-        "478b6854f6c460cbd0a81bd0"
-      ],
-      "sources": [
+          "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5",
+          "headline": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+          "published_at": "2026-12-04T18:13:57Z"
+        },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261204-france-deports-swedish-climate-academic-andreas-malm-over-october-7-comments",
-          "headline": "France deports Swedish climate academic Andreas Malm over October 7 comments",
-          "published_at": "2026-12-04T17:53:33Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+          "published_at": "2026-12-04T15:41:38Z"
         }
-      ],
-      "source_count": 1
-    }
-  ],
-  "developing": [
+      ]
+    },
     {
       "label": "Court · Supreme",
       "origin": "convergence",
@@ -191,51 +175,23 @@
           "published_at": "2026-12-04T14:41:44Z"
         }
       ]
-    },
-    {
-      "label": "Return · Spain",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-04T22:36:44Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/the-world-this-week/20261204-return-of-the-mac-ron-handling-the-kremlin-a-new-reign-in-spain-beijing-s-dictator-diplomacy",
-          "headline": "Return of the Mac(ron)? Handling the Kremlin, A new reign in Spain, & Beijing’s ‘Dictator Diplomacy’",
-          "published_at": "2026-12-04T22:36:44Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-04/edmundo-gonzalez-urrutia-returns-to-venezuela-from-exile-in-spain.html",
-          "headline": "Edmundo González Urrutia returns to Venezuela from exile in Spain",
-          "published_at": "2026-12-04T10:15:46Z"
-        }
-      ]
-    },
-    {
-      "label": "drops · Havana · leaflets · Plane",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-04T21:16:54Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
-          "headline": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
-          "published_at": "2026-12-04T21:16:54Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-04/plane-drops-leaflets-over-havana-calling-for-end-of-the-communist-regime.html",
-          "headline": "Plane drops leaflets over Havana calling for end of the communist regime",
-          "published_at": "2026-12-04T18:49:41Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "7a09fad9c33d6e427e3617c8",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Starstruck in Cannes: FRANCE 24’s two decades at the world’s top film festival",
+      "url": "https://www.france24.com/en/culture/20261205-starstruck-in-cannes-france-24-two-decades-covering-world-top-film-festival",
+      "published_at": "2026-12-05T09:03:04Z",
+      "collected_at": "2026-12-05T09:31:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "9a4fcddcf0c254e2de0ea16a",
       "source_id": "france24",
@@ -279,6 +235,20 @@
       ]
     },
     {
+      "id": "475a817fafa926dcbf5f3254",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Gambians to vote with marbles as incumbent Barrow seeks third term",
+      "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
+      "published_at": "2026-12-05T06:34:09Z",
+      "collected_at": "2026-12-05T09:31:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
       "id": "39bf224e6f9e2465eb187db1",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -286,6 +256,20 @@
       "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
       "published_at": "2026-12-05T06:12:11Z",
       "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "254e2315b95989c75e094073",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "At least 30 hostages taken at Canadian-run mine in Pakistan",
+      "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+      "published_at": "2026-12-05T06:12:11Z",
+      "collected_at": "2026-12-05T09:31:04Z",
       "topics": [
         "politics",
         "security",
@@ -1651,20 +1635,6 @@
       ]
     },
     {
-      "id": "66a0a0e2d33045b3213c395d",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T09:21:24Z",
-      "collected_at": "2026-12-04T09:31:03Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "a8de5cadc40235ab94089f30",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1676,34 +1646,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "1ca64234ae2fa5c8f915ef4d",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "UNESCO recognises mining traditions shared by Poland, Austria and Luxembourg",
-      "url": "https://notesfrompoland.com/2026/12/04/unesco-recognises-mining-traditions-shared-by-poland-austria-and-luxembourg",
-      "published_at": "2026-12-04T09:19:59Z",
-      "collected_at": "2026-12-04T09:31:03Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "fedf547ac650142939635feb",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Faced with overcrowded prisons, Europe is releasing inmates early",
-      "url": "https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-04T09:09:00Z",
-      "collected_at": "2026-12-04T09:31:03Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     },
     {
@@ -2068,20 +2010,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "d341f4ec3eb536cb689762c0",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Azerbaijan between Ukraine and Russia: a risky balancing act?",
-      "url": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-02T08:23:00Z",
-      "collected_at": "2026-12-04T09:31:03Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     },
     {
