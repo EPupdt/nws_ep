@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-05T06:01:05Z",
-  "last_successful_collection_at": "2026-12-05T06:01:05Z",
+  "generated_at": "2026-12-05T06:31:00Z",
+  "last_successful_collection_at": "2026-12-05T06:31:00Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-05T06:01:05Z",
-      "duration_ms": 450
+      "at": "2026-12-05T06:31:00Z",
+      "duration_ms": 60
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-05T06:01:05Z",
-      "duration_ms": 339
+      "at": "2026-12-05T06:31:00Z",
+      "duration_ms": 27
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-05T06:01:05Z",
-      "duration_ms": 145
+      "at": "2026-12-05T06:31:00Z",
+      "duration_ms": 55
     },
     {
       "id": "euractiv",
@@ -33,51 +33,52 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-05T06:01:05Z",
-      "duration_ms": 76
+      "at": "2026-12-05T06:31:00Z",
+      "duration_ms": 42
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-05T06:01:05Z",
-      "duration_ms": 1373
+      "at": "2026-12-05T06:31:00Z",
+      "duration_ms": 728
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-05T06:01:05Z",
-      "duration_ms": 209
+      "at": "2026-12-05T06:31:00Z",
+      "duration_ms": 96
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-05T06:01:05Z",
-      "duration_ms": 150
+      "at": "2026-12-05T06:31:00Z",
+      "duration_ms": 95
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-05T06:01:05Z",
-      "duration_ms": 720
+      "at": "2026-12-05T06:31:00Z",
+      "duration_ms": 385
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-05T06:01:05Z",
-      "duration_ms": 67
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-05T06:31:00Z",
+      "duration_ms": 406
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Nuclear Facility Explosion",
-      "summary": "An explosion at a major Russian nuclear research center resulted in five fatalities, prompting assurances from the Kremlin that the situation remains under control.",
+      "title": "Explosion at Russian nuclear facility",
+      "summary": "An explosion at a major Russian nuclear research center resulted in five fatalities, prompting the Kremlin to state that the situation is under control.",
       "article_ids": [
         "b8f343c6571de52cb39e653b",
+        "bc6a5ac2125391b57f99bf12",
         "b7657f640c862283dc22fd84"
       ],
       "sources": [
@@ -97,26 +98,8 @@
       "source_count": 2
     },
     {
-      "title": "EU Critical Mineral Export Restrictions",
-      "summary": "The European Union has announced plans to slash exports of critical minerals and scrap metal to reduce its reliance on external suppliers like China.",
-      "article_ids": [
-        "ff6396e635baa2bcd3e102de"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence",
-          "headline": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
-          "published_at": "2026-12-04T17:48:07Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Diplomatic Friction and Transcript Dispute",
-      "summary": "Russia summoned British and French ambassadors following an escalating dispute over an alleged transcript involving European leaders. UK and French officials dismissed the claims as a new low, while Moscow stated that negotiating with Europe has become increasingly difficult.",
+      "title": "Escalating diplomatic dispute between Russia and European nations",
+      "summary": "Russia summoned the UK and French ambassadors following a controversy regarding a disputed conversation transcript, with Moscow stating that negotiations with Europe are increasingly difficult.",
       "article_ids": [
         "33cc2c0c78ce3eb823634930",
         "9eb13effd32c750215097d5c",
@@ -137,10 +120,28 @@
         }
       ],
       "source_count": 2
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "EU export restrictions on critical minerals",
+      "summary": "The European Union is planning to slash exports of critical minerals and scrap metal to reduce its reliance on China. This policy move aims to address supply chain vulnerabilities and economic dependence.",
+      "article_ids": [
+        "ff6396e635baa2bcd3e102de"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence",
+          "headline": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
+          "published_at": "2026-12-04T17:48:07Z"
+        }
+      ],
+      "source_count": 1
     },
     {
-      "title": "Deportation of Academic from France",
-      "summary": "French authorities deported Swedish climate academic Andreas Malm following remarks made regarding the events of October 7. The decision has drawn significant attention amidst ongoing debates concerning security and political expression in Europe.",
+      "title": "Deportation of academic from France",
+      "summary": "French authorities deported Swedish climate academic Andreas Malm following public comments he made regarding the October 7 events. The decision highlights ongoing tensions surrounding freedom of speech and political expression.",
       "article_ids": [
         "478b6854f6c460cbd0a81bd0"
       ],
@@ -248,6 +249,34 @@
     }
   ],
   "radar": [
+    {
+      "id": "39bf224e6f9e2465eb187db1",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "At least 30 hostages taken at Canadian-run Reko Diq copper-gold mine in Pakistan",
+      "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+      "published_at": "2026-12-05T06:12:11Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "2bb0784c369e6d63597730cc",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Trump appoints UN Ambassador Mike Waltz as White House press secretary",
+      "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary",
+      "published_at": "2026-12-05T06:00:46Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "14f6dc6d56d261380c448e76",
       "source_id": "politico_europe",
@@ -2363,6 +2392,34 @@
       ]
     },
     {
+      "id": "8d9b41dcee4ab6daf3c61a70",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The luxury of longevity clinics: Living better (and perhaps longer) if you can afford it",
+      "url": "https://english.elpais.com/health/2026-11-29/the-luxury-of-longevity-clinics-living-better-and-perhaps-longer-if-you-can-afford-it.html",
+      "published_at": "2026-11-29T04:30:00Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "4673ec6d2e0187db467e0334",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Christine Baranski: ‘I have one piece of advice for women: Don’t apologize’",
+      "url": "https://english.elpais.com/culture/2026-11-29/christine-baranski-i-have-one-piece-of-advice-for-women-dont-apologize.html",
+      "published_at": "2026-11-29T04:30:00Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "ce874bd804b4256c4b70307f",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -2584,6 +2641,139 @@
         "analysis",
         "foreign_policy",
         "security"
+      ]
+    },
+    {
+      "id": "2cfeb46bec03fe166894e58e",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Passion flower perfume and peach palm sunscreen: The industry emerging around Colombia’s 2,500 species of fruits",
+      "url": "https://english.elpais.com/economy-and-business/2026-11-15/passion-flower-perfume-and-peach-palm-sunscreen-the-industry-emerging-around-colombias-2500-species-of-fruits.html",
+      "published_at": "2026-11-15T04:00:00Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "dffaa72c90845c6e1ec2dd5f",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The Madrid bear sculpture meant for a Miami roundabout that ended up inside a restaurant instead",
+      "url": "https://english.elpais.com/international/2026-10-07/the-madrid-bear-sculpture-meant-for-a-miami-roundabout-that-ended-up-inside-a-restaurant-instead.html",
+      "published_at": "2026-10-07T14:09:26Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "c0d3911d5f6dc69a26c8c66d",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Session 5b: The path to Ukraine’s membership of the EU: conversation with Ambassador-designate Kachka",
+      "url": "https://www.bruegel.org/node/12486",
+      "published_at": "2026-08-19T09:43:45Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "5a3e3db96cb218692abd7084",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Session 2a: Can the EU's better regulation agenda deliver competitiveness?",
+      "url": "https://www.bruegel.org/node/12451",
+      "published_at": "2026-07-23T09:23:23Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "d1b8e11cb3441dfa0a9ba6df",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Lunch",
+      "url": "https://www.bruegel.org/node/12382",
+      "published_at": "2026-07-03T09:24:08Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "b885317f8b1de2f3d05260d3",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Session 1b: Global monetary issues",
+      "url": "https://www.bruegel.org/node/12381",
+      "published_at": "2026-07-03T09:23:49Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "76143c5a3c61bc287c36d006",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Session 2b: What would make the European Economy secure in 2030?",
+      "url": "https://www.bruegel.org/node/12380",
+      "published_at": "2026-07-03T09:22:32Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "f36c6e1eec887d0c4440b1c9",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Coffee break",
+      "url": "https://www.bruegel.org/node/12379",
+      "published_at": "2026-07-03T09:21:33Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "f146d1b8cdec80f00d59f44d",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Session 1a: Europe's digital sovereignty: lessons from China's AI quest",
+      "url": "https://www.bruegel.org/node/12377",
+      "published_at": "2026-07-03T09:19:55Z",
+      "collected_at": "2026-12-05T06:31:00Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
       ]
     }
   ]
