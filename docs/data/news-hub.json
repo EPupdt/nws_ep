@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-06T07:30:57Z",
-  "last_successful_collection_at": "2026-12-06T07:30:57Z",
+  "generated_at": "2026-12-06T08:01:07Z",
+  "last_successful_collection_at": "2026-12-06T08:01:07Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-06T07:30:57Z",
-      "duration_ms": 240
+      "at": "2026-12-06T08:01:07Z",
+      "duration_ms": 600
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-06T07:30:57Z",
-      "duration_ms": 125
+      "at": "2026-12-06T08:01:07Z",
+      "duration_ms": 180
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-06T07:30:57Z",
-      "duration_ms": 108
+      "at": "2026-12-06T08:01:07Z",
+      "duration_ms": 257
     },
     {
       "id": "euractiv",
@@ -33,65 +33,66 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-06T07:30:57Z",
-      "duration_ms": 666
+      "at": "2026-12-06T08:01:07Z",
+      "duration_ms": 81
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-06T07:30:57Z",
-      "duration_ms": 1370
+      "at": "2026-12-06T08:01:07Z",
+      "duration_ms": 1175
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-06T07:30:57Z",
-      "duration_ms": 204
+      "at": "2026-12-06T08:01:07Z",
+      "duration_ms": 213
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-06T07:30:57Z",
-      "duration_ms": 152
+      "at": "2026-12-06T08:01:07Z",
+      "duration_ms": 145
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-06T07:30:57Z",
-      "duration_ms": 229
+      "at": "2026-12-06T08:01:07Z",
+      "duration_ms": 228
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-06T07:30:57Z",
-      "duration_ms": 53
+      "at": "2026-12-06T08:01:07Z",
+      "duration_ms": 69
     }
   ],
-  "europe_now": [
+  "europe_now": [],
+  "top_stories": [
     {
-      "title": "Greece tax portal temporarily taken offline following cyber-attack",
-      "summary": "Greek authorities temporarily suspended the national tax web portal after detecting a cyber-attack against the digital infrastructure. The incident prompted immediate technical interventions to secure taxpayer data and restore normal operations.",
+      "title": "Talks on European Political Alliances",
+      "summary": "French political figure Marine Le Pen is traveling to Rome for scheduled talks with Italian Prime Minister Giorgia Meloni. The bilateral discussions focus on exploring prospective political partnerships across the continent.",
       "article_ids": [
-        "fcb5dd03e222d409c26b2e21"
+        "66e460f4db07d419d32a94c6"
       ],
       "sources": [
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-          "headline": "Greece tax site temporarily taken offline over cyber-attack",
-          "published_at": "2026-12-05T20:16:36Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
+          "headline": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
+          "published_at": "2026-12-06T06:23:21Z"
         }
       ],
       "source_count": 1
     },
     {
-      "title": "France moves to halve tourist visas for Russian nationals amid security concerns",
-      "summary": "The French government announced plans to reduce the issuance of tourist visas to Russian citizens by fifty percent. Officials cited growing concerns regarding potential foreign interference and security threats facing the country.",
+      "title": "French Restrictions on Russian Tourist Visas",
+      "summary": "French authorities have decided to reduce the number of tourist visas granted to Russian travelers by fifty percent. The policy change comes in response to escalating worries over foreign interference.",
       "article_ids": [
         "68830d2b5d15bf0892512233"
       ],
@@ -104,38 +105,19 @@
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "UK Intelligence Warning on Artificial Intelligence",
-      "summary": "The head of British intelligence issued a public warning regarding the catastrophic risks posed by artificial intelligence. The official called for urgent collective international action to address the mounting perils associated with AI technologies.",
-      "article_ids": [
-        "de14e44e49065cba11e12ef5"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril",
-          "headline": "MI6 chief warns of AI's 'catastropics risks', urges collective action over 'peril'",
-          "published_at": "2026-12-05T12:17:20Z"
-        }
-      ],
-      "source_count": 1
     },
     {
-      "title": "Diplomatic Controversy Over Fabricated Transcripts",
-      "summary": "European leaders responded to a manufactured call transcript involving French and British figures, questioning Moscow's strategic intent behind the leak. Observers noted that the incident underscores ongoing hybrid information warfare targeting European diplomatic relations.",
+      "title": "Cyberattack on Greek Tax Portal",
+      "summary": "Greece temporarily suspended access to its primary tax portal after being hit by a cyberattack. The digital system was taken offline as a consequence of the online assault.",
       "article_ids": [
-        "1899fcc800887f44c15a5c35",
-        "28c5b93a7a4bc1e35a150cbf"
+        "fcb5dd03e222d409c26b2e21"
       ],
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
-          "headline": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
-          "published_at": "2026-12-05T15:55:18Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+          "headline": "Greece tax site temporarily taken offline over cyber-attack",
+          "published_at": "2026-12-05T20:16:36Z"
         }
       ],
       "source_count": 1
@@ -1175,6 +1157,20 @@
       ]
     },
     {
+      "id": "554196b14c8a60de692b92c0",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "What we know about the Senegal migrant boat tragedy",
+      "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T16:26:47Z",
+      "collected_at": "2026-12-06T08:01:07Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "edc683e267791e978fc2db52",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1214,20 +1210,6 @@
         "institutions",
         "policy",
         "rights"
-      ]
-    },
-    {
-      "id": "009d69ad6c400f5fedd0b236",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03T15:17:53Z",
-      "collected_at": "2026-12-05T07:30:57Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
       ]
     },
     {
@@ -1284,6 +1266,20 @@
         "analysis",
         "foreign_policy",
         "security"
+      ]
+    },
+    {
+      "id": "e9b59b8c4657501b937d269c",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "How Genk goalkeepers became envy of Europe",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T13:16:31Z",
+      "collected_at": "2026-12-06T08:01:07Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
@@ -1368,20 +1364,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "ec9af2462358c10791cd2243",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "[Exclusive] Leaked documents reveal EU Commission plans to delete millions of internal files amid AI adoption push – creating a black hole in history and transparency",
-      "url": "https://euobserver.com/252755/exclusive-leaked-documents-reveal-eu-commission-planning-to-quietly-delete-millions-of-internal-files-creating-a-black-hole-for-history-and-transparency",
-      "published_at": "2026-12-03T06:00:00Z",
-      "collected_at": "2026-12-05T07:30:57Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
       ]
     },
     {
