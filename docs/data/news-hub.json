@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-07T16:01:07Z",
-  "last_successful_collection_at": "2026-12-07T16:01:07Z",
+  "generated_at": "2026-12-07T16:31:02Z",
+  "last_successful_collection_at": "2026-12-07T16:31:02Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-07T16:01:07Z",
-      "duration_ms": 190
+      "at": "2026-12-07T16:31:02Z",
+      "duration_ms": 189
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "26",
-      "at": "2026-12-07T16:01:07Z",
-      "duration_ms": 127
+      "at": "2026-12-07T16:31:02Z",
+      "duration_ms": 253
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-07T16:01:07Z",
-      "duration_ms": 179
+      "at": "2026-12-07T16:31:02Z",
+      "duration_ms": 118
     },
     {
       "id": "euractiv",
@@ -33,51 +33,52 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-07T16:01:07Z",
-      "duration_ms": 174
+      "at": "2026-12-07T16:31:02Z",
+      "duration_ms": 334
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-07T16:01:07Z",
-      "duration_ms": 1162
+      "at": "2026-12-07T16:31:02Z",
+      "duration_ms": 916
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-07T16:01:07Z",
-      "duration_ms": 1364
+      "at": "2026-12-07T16:31:02Z",
+      "duration_ms": 189
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-07T16:01:07Z",
-      "duration_ms": 182
+      "at": "2026-12-07T16:31:02Z",
+      "duration_ms": 156
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-07T16:01:07Z",
-      "duration_ms": 266
+      "at": "2026-12-07T16:31:02Z",
+      "duration_ms": 457
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-07T16:01:07Z",
-      "duration_ms": 88
+      "at": "2026-12-07T16:31:02Z",
+      "duration_ms": 266
     }
   ],
   "europe_now": [
     {
-      "title": "EU States Readiness for Peace Talks",
-      "summary": "European Union officials stated that the bloc is fully prepared to engage in peace negotiations concerning Ukraine. Representatives emphasized that any subsequent initiative must now originate from Moscow.",
+      "title": "EU States Position on Ukraine Peace Talks",
+      "summary": "The European Union has stated its readiness to engage in peace talks regarding the conflict in Ukraine, emphasizing that the next initiative must come from Russia. Meanwhile, military commanders on the front lines continue to assess ongoing operational challenges.",
       "article_ids": [
-        "304ede45de60b0aecb9fbdb3"
+        "304ede45de60b0aecb9fbdb3",
+        "e43b568c170d12127c5b9323"
       ],
       "sources": [
         {
@@ -85,22 +86,35 @@
           "url": "https://www.politico.eu/article/eu-ready-for-ukraine-peace-talks-next-move-must-come-from-russia",
           "headline": "EU says it’s ready for Ukraine peace talks, next move must come from Russia",
           "published_at": "2026-12-07T13:28:29Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/254021/i-know-we-will-win-a-ukrainian-army-commander-details-the-most-difficult-sections-of-the-front-ukraine-battlefield-update-day-1747",
+          "headline": "‘I know we will win’ — A Ukrainian army commander details the most difficult sections of the front (Ukraine Battlefield update, Day 1,747)",
+          "published_at": "2026-12-07T13:36:57Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
-      "title": "UK and Switzerland Update Bilateral Trade",
-      "summary": "The United Kingdom has successfully signed an upgraded free trade agreement with Switzerland. The pact aims to strengthen bilateral economic ties and expand market access between the two nations.",
+      "title": "French Billionaire Bolloré Trial Opens in Paris",
+      "summary": "French media tycoon Vincent Bolloré has appeared in court to face corruption and bribery charges related to African elections. The high-profile opening session also drew public attention following an incident outside the courthouse.",
       "article_ids": [
-        "49dfa7d90731078196c717f4"
+        "abbf9e9eaff6a75fb50fd3fb",
+        "a3cf6d7c4d55ed8cfefa353e"
       ],
       "sources": [
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/uk-signs-upgraded-free-trade-agreement-with-switzerland",
-          "headline": "UK signs upgraded free trade agreement with Switzerland",
-          "published_at": "2026-12-07T11:01:04Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261207-vincent-bollor%C3%A9-french-media-tycoon-slapped-while-entering-court",
+          "headline": "Vincent Bolloré: French media tycoon slapped while entering court",
+          "published_at": "2026-12-07T14:52:55Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections",
+          "headline": "🔴French media tycoon Bolloré slapped in courthouse as Togo bribery trial opens",
+          "published_at": "2026-12-07T13:27:06Z"
         }
       ],
       "source_count": 1
@@ -108,31 +122,31 @@
   ],
   "top_stories": [
     {
-      "title": "French Media Tycoon Stands Trial",
-      "summary": "French billionaire media executive Vincent Bolloré has appeared in court to face corruption-related charges. The legal proceedings center on past election processes in Togo and Guinea.",
+      "title": "Notre-Dame Cathedral Unveils New Stained-Glass Windows",
+      "summary": "Controversial new stained-glass windows have been officially unveiled at the historic Notre-Dame Cathedral in Paris. The installation follows a prolonged debate regarding the aesthetic direction of the ongoing restoration project.",
       "article_ids": [
-        "a3cf6d7c4d55ed8cfefa353e",
-        "01f5986870075d5d9211c1fe"
+        "2ecfc1d075c3323a92b27f9d",
+        "6937a22e4eee90707eb9257c"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections",
-          "headline": "🔴French media tycoon Bolloré slapped in courthouse as Togo bribery trial opens",
-          "published_at": "2026-12-07T13:27:06Z"
+          "url": "https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud",
+          "headline": "The stained-glass standoff: How Notre-Dame's windows became the restoration's longest feud",
+          "published_at": "2026-12-07T16:10:35Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261207-french-billionaire-media-tycoon-bollor%C3%A9-stands-trial-on-corruption-charges",
-          "headline": "French billionaire media tycoon Bolloré stands trial on corruption charges",
-          "published_at": "2026-12-07T11:46:23Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+          "headline": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+          "published_at": "2026-12-07T13:43:25Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
-      "title": "Hostility Experienced by Ukrainian Refugees in Poland",
-      "summary": "A comprehensive new research study reveals that half of all Ukrainian refugees residing in Poland experience hostility. The findings highlight mounting social pressures within host communities.",
+      "title": "Study Highlights Hostility Facing Ukrainian Refugees in Poland",
+      "summary": "A comprehensive new study indicates that approximately half of all Ukrainian refugees currently residing in Poland report experiencing various forms of hostility. The findings shed light on the social integration challenges confronting displaced populations in Central Europe.",
       "article_ids": [
         "632deb9dba4b98b6194d43b8"
       ],
@@ -212,22 +226,148 @@
       ]
     },
     {
-      "label": "Bolloré · French · trial · media",
+      "label": "hates · Russia · UK · warns",
       "origin": "radar",
       "source_count": 1,
-      "item_count": 9,
-      "latest_at": "2026-12-07T14:52:55Z",
+      "item_count": 3,
+      "latest_at": "2026-12-07T07:41:57Z",
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261207-vincent-bollor%C3%A9-french-media-tycoon-slapped-while-entering-court",
-          "headline": "Vincent Bolloré: French media tycoon slapped while entering court",
-          "published_at": "2026-12-07T14:52:55Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+          "headline": "Zelensky warns UK that Russia 'hates you'",
+          "published_at": "2026-12-07T07:41:57Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "a827a05659093746519ebf79",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Le Pen-Meloni ou les limites d’un rapprochement",
+      "url": "https://www.politico.eu/podcast/playbook-paris-podcast/le-pen-meloni-ou-les-limites-dun-rapprochement",
+      "published_at": "2026-12-07T16:24:58Z",
+      "collected_at": "2026-12-07T16:31:02Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "2ecfc1d075c3323a92b27f9d",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "The stained-glass standoff: How Notre-Dame's windows became the restoration's longest feud",
+      "url": "https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud",
+      "published_at": "2026-12-07T16:10:35Z",
+      "collected_at": "2026-12-07T16:31:02Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "91a1fdb25b43801f9fe45e4e",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Nouvelle Vague's date with Depeche Mode",
+      "url": "https://www.france24.com/en/tv-shows/arts24/20261207-nouvelle-vague-s-date-with-depeche-mode",
+      "published_at": "2026-12-07T16:10:06Z",
+      "collected_at": "2026-12-07T16:31:02Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "66e333ca7de8fc747e5a89e9",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Sheinbaum maintains 68% approval rating despite Morena’s decline",
+      "url": "https://english.elpais.com/international/2026-12-07/sheinbaum-maintains-68-approval-rating-despite-morenas-decline.html",
+      "published_at": "2026-12-07T16:06:38Z",
+      "collected_at": "2026-12-07T16:31:02Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "a7f054612d79293371fc0cac",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
+      "url": "https://www.france24.com/en/video/20261207-idf-says-foiled-jihadist-attack-in-southern-syria",
+      "published_at": "2026-12-07T16:01:15Z",
+      "collected_at": "2026-12-07T16:31:02Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "149baa479bdc65fc7d9f0a30",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Controversial new Notre-Dame windows unveiled in Paris",
+      "url": "https://www.france24.com/en/video/20261207-controversial-new-notre-dame-windows-unveiled-in-paris",
+      "published_at": "2026-12-07T15:59:11Z",
+      "collected_at": "2026-12-07T16:31:02Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "9b13707f92ee96059bfa05dd",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Heavy rains in Ecuador unleash deadly landslide and floods",
+      "url": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods",
+      "published_at": "2026-12-07T15:56:58Z",
+      "collected_at": "2026-12-07T16:31:02Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "8f2698f46d77921bc5c935ab",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing",
+      "url": "https://www.france24.com/en/video/20261207-sad-and-angry-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing",
+      "published_at": "2026-12-07T15:55:51Z",
+      "collected_at": "2026-12-07T16:31:02Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "238daa5c119def101e281a14",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Cara Delevingne: ‘I’ve never regretted doing drugs. I think I have learned a lot about myself’",
+      "url": "https://english.elpais.com/culture/2026-12-07/cara-delevingne-ive-never-regretted-doing-drugs-i-think-i-have-learned-a-lot-about-myself.html",
+      "published_at": "2026-12-07T15:41:56Z",
+      "collected_at": "2026-12-07T16:31:02Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "64437ccfc786ecda5c46199f",
       "source_id": "france24",
@@ -240,6 +380,20 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "9ae67c98f3b8a092fafae7e8",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Meta startet KI-Assistent Muse in der EU",
+      "url": "https://www.politico.eu/article/meta-startet-ki-assistent-muse-in-der-eu",
+      "published_at": "2026-12-07T15:21:44Z",
+      "collected_at": "2026-12-07T16:31:02Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
       ]
     },
     {
@@ -268,6 +422,20 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "bccb541cc422e4558a7a3507",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Meta launches AI assistant Muse in EU",
+      "url": "https://www.politico.eu/article/meta-launches-ai-assistent-muse-in-the-eu",
+      "published_at": "2026-12-07T14:51:01Z",
+      "collected_at": "2026-12-07T16:31:02Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
       ]
     },
     {
@@ -1517,20 +1685,6 @@
       ]
     },
     {
-      "id": "ceb8b1c67c8a3cc48be5790a",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Gambia calm as citizens await presidential election marble count",
-      "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
-      "published_at": "2026-12-06T16:07:15Z",
-      "collected_at": "2026-12-06T16:31:00Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "c3ef1ccdafe87fbc1c2d26c0",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1559,20 +1713,6 @@
       ]
     },
     {
-      "id": "7033b46d6fce31c071418549",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Some scientists have linked tear gas to reproduction issues",
-      "url": "https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-06T16:03:00Z",
-      "collected_at": "2026-12-06T16:31:00Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
       "id": "53f6c1497f530f267f5e72d5",
       "source_id": "politico_europe",
       "source_name": "POLITICO Europe",
@@ -1584,48 +1724,6 @@
         "institutions",
         "politics",
         "policy"
-      ]
-    },
-    {
-      "id": "bd2aa1c201f869febe5aa384",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
-      "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-      "published_at": "2026-12-06T15:44:27Z",
-      "collected_at": "2026-12-06T16:01:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "8b4295c99a156aa68999be46",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Israel : Opposition parties devided over how to end Netanyahu's rule",
-      "url": "https://www.france24.com/en/israel-opposition-parties-devided-over-how-to-end-netanyahu-s-rule",
-      "published_at": "2026-12-06T15:43:36Z",
-      "collected_at": "2026-12-06T16:01:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "26ce0a6d683f32030ee70392",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
-      "url": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
-      "published_at": "2026-12-06T15:37:26Z",
-      "collected_at": "2026-12-06T16:01:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -1643,20 +1741,6 @@
       ]
     },
     {
-      "id": "0413de2691abfe555922aa75",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "France's Le Pen proposes to reform 'technocratic' EU during Meloni address in Rome",
-      "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
-      "published_at": "2026-12-06T06:23:21Z",
-      "collected_at": "2026-12-06T16:31:00Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "9d8afa653b47bdf000f2a15e",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1664,20 +1748,6 @@
       "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
       "published_at": "2026-12-06T06:23:21Z",
       "collected_at": "2026-12-06T17:01:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "035dc6f26e08db4ac12e10b1",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
-      "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-      "published_at": "2026-12-06T06:15:29Z",
-      "collected_at": "2026-12-06T16:01:11Z",
       "topics": [
         "politics",
         "security",
@@ -2035,20 +2105,6 @@
       ]
     },
     {
-      "id": "b8f343c6571de52cb39e653b",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T18:19:52Z",
-      "collected_at": "2026-12-06T16:31:00Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "6137efb69a3c892b8d0b3b27",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2287,20 +2343,6 @@
       ]
     },
     {
-      "id": "7fdf0a8e19309cb20a986b18",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-02T23:41:16Z",
-      "collected_at": "2026-12-06T16:31:00Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "bb05294d67e2184b425eb9df",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -2354,20 +2396,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "f66f146c106ce6e239a9a8c0",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Soldiers wanted: Germany aims to recruit new military personnel through influencers, video game conventions, and social media",
-      "url": "https://english.elpais.com/international/2026-12-02/soldiers-wanted-germany-aims-to-recruit-new-military-personnel-through-influencers-video-game-conventions-and-social-media.html",
-      "published_at": "2026-12-02T14:17:21Z",
-      "collected_at": "2026-12-06T16:31:00Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     },
     {
@@ -2525,20 +2553,6 @@
       ]
     },
     {
-      "id": "485aa28018d1716ebbd3f03b",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
-      "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-11-30T15:07:00Z",
-      "collected_at": "2026-12-06T16:31:00Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
       "id": "ba06895cc478608be351d843",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2546,20 +2560,6 @@
       "url": "https://english.elpais.com/science-tech/2026-11-30/questions-mount-over-the-worlds-biggest-scientific-publisher-50000-papers-a-year-ai-driven-errors-and-millions-in-revenue.html",
       "published_at": "2026-11-30T14:37:05Z",
       "collected_at": "2026-12-06T19:30:57Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "fa86012f0d67c567b5c1318f",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "From spacecraft to Taikonauts: China steps up efforts to make its big leap to the Moon",
-      "url": "https://english.elpais.com/international/2026-11-30/from-spacecraft-to-taikonauts-china-steps-up-efforts-to-make-its-big-leap-to-the-moon.html",
-      "published_at": "2026-11-30T14:25:21Z",
-      "collected_at": "2026-12-06T16:01:11Z",
       "topics": [
         "politics",
         "society",
