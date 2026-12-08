@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-08T22:01:18Z",
-  "last_successful_collection_at": "2026-12-08T22:01:18Z",
+  "generated_at": "2026-12-08T22:30:59Z",
+  "last_successful_collection_at": "2026-12-08T22:30:59Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-08T22:01:18Z",
-      "duration_ms": 189
+      "at": "2026-12-08T22:30:59Z",
+      "duration_ms": 590
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-08T22:01:18Z",
-      "duration_ms": 351
+      "at": "2026-12-08T22:30:59Z",
+      "duration_ms": 243
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-08T22:01:18Z",
-      "duration_ms": 160
+      "at": "2026-12-08T22:30:59Z",
+      "duration_ms": 170
     },
     {
       "id": "euractiv",
@@ -33,43 +33,43 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-08T22:01:18Z",
-      "duration_ms": 238
+      "at": "2026-12-08T22:30:59Z",
+      "duration_ms": 140
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-08T22:01:18Z",
-      "duration_ms": 1245
+      "at": "2026-12-08T22:30:59Z",
+      "duration_ms": 978
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "57",
-      "at": "2026-12-08T22:01:18Z",
-      "duration_ms": 200
+      "at": "2026-12-08T22:30:59Z",
+      "duration_ms": 239
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-08T22:01:18Z",
-      "duration_ms": 143
+      "at": "2026-12-08T22:30:59Z",
+      "duration_ms": 153
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-08T22:01:18Z",
-      "duration_ms": 288
+      "at": "2026-12-08T22:30:59Z",
+      "duration_ms": 402
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-08T22:01:18Z",
-      "duration_ms": 409
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-08T22:30:59Z",
+      "duration_ms": 104
     }
   ],
   "europe_now": [
@@ -236,33 +236,6 @@
       ]
     },
     {
-      "label": "media · social · UK · start",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 3,
-      "latest_at": "2026-12-08T08:04:00Z",
-      "sources": [
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-eu-2092-rdf",
-          "headline": "UK youth social media ban set to start in May",
-          "published_at": "2026-12-08T08:04:00Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
-          "headline": "UK sets May 2027 start date for sweeping social media ban on under-16s",
-          "published_at": "2026-12-07T22:52:37Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/the-uk-social-media-ban-kicks-in-on-may-26-heres-what-to-expect",
-          "headline": "The UK social media ban kicks in on May 26. Here’s what to expect.",
-          "published_at": "2026-12-07T22:30:00Z"
-        }
-      ]
-    },
-    {
       "label": "NASA · Roman · Telescope · images",
       "origin": "convergence",
       "source_count": 2,
@@ -280,6 +253,27 @@
           "url": "https://english.elpais.com/science-tech/2026-12-08/nasa-opens-a-window-on-the-great-enigmas-of-the-universe-first-images-from-the-nancy-grace-roman-telescope.html",
           "headline": "NASA opens a window on the great enigmas of the universe: first images from the ‘Nancy Grace Roman’ telescope",
           "published_at": "2026-12-08T09:02:47Z"
+        }
+      ]
+    },
+    {
+      "label": "announces · Cortez · Ocasio · Senate",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-12-08T16:45:29Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261208-alexandria-ocasio-cortez-announces-run-for-us-senate",
+          "headline": "Alexandria Ocasio-Cortez announces run for US Senate",
+          "published_at": "2026-12-08T16:45:29Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-08/alexandria-ocasio-cortez-announces-senate-run-in-2028-ruling-out-a-presidential-bid.html",
+          "headline": "Alexandria Ocasio-Cortez announces Senate run in 2028, ruling out a presidential bid",
+          "published_at": "2026-12-08T15:06:24Z"
         }
       ]
     }
@@ -2243,48 +2237,6 @@
         "institutions",
         "politics",
         "policy"
-      ]
-    },
-    {
-      "id": "1b3b0039bf1420ff417d6c1e",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "What's behind growing warnings about AI and quantum risks?",
-      "url": "https://www.france24.com/en/tv-shows/business/20261207-what-s-behind-growing-warnings-about-ai-and-quantum-risks",
-      "published_at": "2026-12-07T22:19:06Z",
-      "collected_at": "2026-12-07T22:30:58Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "8ca8db174a1d596ee25e1244",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Military exemptions demand by ultra-Orthodox places Eisenkot in bind",
-      "url": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
-      "published_at": "2026-12-07T22:07:32Z",
-      "collected_at": "2026-12-07T22:30:58Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "d3764082c6cde10f1dc9e020",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Military exemptions demand by ultra-Orthodox places Eisenkot in bind",
-      "url": "https://www.france24.com/en/military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
-      "published_at": "2026-12-07T22:05:57Z",
-      "collected_at": "2026-12-07T22:30:58Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
