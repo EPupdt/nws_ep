@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-08T18:30:54Z",
-  "last_successful_collection_at": "2026-12-08T18:30:54Z",
+  "generated_at": "2026-12-08T19:01:04Z",
+  "last_successful_collection_at": "2026-12-08T19:01:04Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-08T18:30:54Z",
-      "duration_ms": 713
+      "at": "2026-12-08T19:01:04Z",
+      "duration_ms": 439
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-08T18:30:54Z",
-      "duration_ms": 445
+      "at": "2026-12-08T19:01:04Z",
+      "duration_ms": 286
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-08T18:30:54Z",
-      "duration_ms": 148
+      "at": "2026-12-08T19:01:04Z",
+      "duration_ms": 109
     },
     {
       "id": "euractiv",
@@ -33,49 +33,97 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-08T18:30:54Z",
-      "duration_ms": 131
+      "at": "2026-12-08T19:01:04Z",
+      "duration_ms": 123
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-08T18:30:54Z",
-      "duration_ms": 1039
+      "at": "2026-12-08T19:01:04Z",
+      "duration_ms": 746
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-08T18:30:54Z",
-      "duration_ms": 237
+      "at": "2026-12-08T19:01:04Z",
+      "duration_ms": 153
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-08T18:30:54Z",
-      "duration_ms": 195
+      "at": "2026-12-08T19:01:04Z",
+      "duration_ms": 196
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-08T18:30:54Z",
-      "duration_ms": 275
+      "at": "2026-12-08T19:01:04Z",
+      "duration_ms": 495
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-08T18:30:54Z",
-      "duration_ms": 118
+      "at": "2026-12-08T19:01:04Z",
+      "duration_ms": 236
     }
   ],
   "europe_now": [
     {
-      "title": "Far-right AfD takes power in Saxony-Anhalt",
-      "summary": "The far-right Alternative for Germany party has secured state power in Saxony-Anhalt via a secret ballot. This development breaks a major post-WW2 political taboo in the country.",
+      "title": "Far-right AfD gains power in German state",
+      "summary": "The far-right AfD party has secured power in Saxony-Anhalt through a secret ballot, breaking a long-standing German political taboo. This development marks the first time the party will lead a state government in Germany.",
+      "article_ids": [
+        "383b62ad0ce915aaefda8108",
+        "028ab6b40b818f3806d6cd18"
+      ],
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/254363/secret-ballot-hands-far-right-afd-party-power-in-saxony-anhalt-breaking-germanys-post-ww2-taboo",
+          "headline": "Secret ballot hands far-right AfD party power in Saxony-Anhalt, breaking Germany’s post-WW2 taboo",
+          "published_at": "2026-12-08T17:27:34Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii",
+          "headline": "'Extremist' AfD to lead Germany's first far-right state government since World War II",
+          "published_at": "2026-12-08T16:39:56Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "French government triggers budget ultimatum in parliament",
+      "summary": "The French Prime Minister has forced the social security budget bill through parliament without a traditional vote. The controversial parliamentary action relies on special constitutional powers and has intensified political tensions.",
+      "article_ids": [
+        "424e804c0441aa0e82d8bb0b",
+        "ca693550596a5554d58f4b5e"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote",
+          "headline": "French PM forces social security bill through parliament without vote",
+          "published_at": "2026-12-08T16:04:05Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament",
+          "headline": "All eyes on Le Pen as French government triggers budget ultimatum in parliament",
+          "published_at": "2026-12-08T15:54:47Z"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "German Political Milestone",
+      "summary": "The Alternative for Germany party has achieved a historic breakthrough by gaining regional government control. Political observers are analyzing the broader implications of this regional shift for the country's political landscape.",
       "article_ids": [
         "383b62ad0ce915aaefda8108",
         "baeea0c5048c68b6c8af6cef"
@@ -86,13 +134,19 @@
           "url": "https://euobserver.com/254363/secret-ballot-hands-far-right-afd-party-power-in-saxony-anhalt-breaking-germanys-post-ww2-taboo",
           "headline": "Secret ballot hands far-right AfD party power in Saxony-Anhalt, breaking Germany’s post-WW2 taboo",
           "published_at": "2026-12-08T17:27:34Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261208-far-right-afd-takes-power-in-german-state-europe-shifting-to-the-far-right",
+          "headline": "Far-right AfD takes power in German state: Europe shifting to the far right?",
+          "published_at": "2026-12-08T16:46:39Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
-      "title": "French government pushes budget through parliament",
-      "summary": "The French government has moved forward with its social security and budget bills in parliament without a direct vote. Prime Minister Lecornu utilized special constitutional powers, escalating tensions with opposition parties.",
+      "title": "French Parliamentary Budget Action",
+      "summary": "The French government bypassed a formal parliamentary vote to advance its social security and budget legislation. This legislative move has heightened political scrutiny as opposition figures respond to the maneuver.",
       "article_ids": [
         "79ff8831799ee5936410015e",
         "424e804c0441aa0e82d8bb0b"
@@ -112,53 +166,10 @@
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "German Far-Right Government Formation",
-      "summary": "The far-right AfD party has taken power in a German state for the first time. Observers and political figures have noted the profound significance of this milestone following the Second World War.",
-      "article_ids": [
-        "383b62ad0ce915aaefda8108",
-        "028ab6b40b818f3806d6cd18"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii",
-          "headline": "'Extremist' AfD to lead Germany's first far-right state government since World War II",
-          "published_at": "2026-12-08T16:39:56Z"
-        }
-      ],
-      "source_count": 1
     },
     {
-      "title": "French Parliamentary Budget Action",
-      "summary": "The French government triggered a budget ultimatum in parliament while forcing a social security bill through without a vote. Prime Minister Lecornu's actions have placed intense focus on political opposition figures like Marine Le Pen.",
-      "article_ids": [
-        "79ff8831799ee5936410015e",
-        "424e804c0441aa0e82d8bb0b",
-        "ca693550596a5554d58f4b5e"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261208-french-pm-forces-social-security-bill-through-parliament",
-          "headline": "French PM forces social security bill through parliament",
-          "published_at": "2026-12-08T16:37:09Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament",
-          "headline": "All eyes on Le Pen as French government triggers budget ultimatum in parliament",
-          "published_at": "2026-12-08T15:54:47Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "EU Big Tech and Digital Regulation",
-      "summary": "The European Union has subjected cloud services from major providers like Amazon and Microsoft to stricter digital market regulations. Meanwhile, upcoming EU digital identity plans face fresh scrutiny amid an encryption crisis.",
+      "title": "EU Tech and Digital Regulation",
+      "summary": "European authorities continue to shape digital markets by applying major tech regulations to cloud services from prominent companies. Meanwhile, proposed digital identity frameworks face new scrutiny amid ongoing encryption challenges.",
       "article_ids": [
         "605b31833a70c9e5bea638c3",
         "fb96ef882f269f148f5e8124"
@@ -178,42 +189,26 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Ukraine War and Regional Diplomacy",
+      "summary": "The European Union is exploring potential funding mechanisms for Ukraine through a large-scale crisis fund. At the same time, regional diplomats continue to debate unified approaches regarding international relations and security.",
+      "article_ids": [
+        "e86774a3901bfe40164bb76d",
+        "cfcfff30750671552e46fa32"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-floats-funding-ukraine-from-e395b-crisis-fund",
+          "headline": "EU floats funding Ukraine from €395B crisis fund",
+          "published_at": "2026-12-08T18:07:17Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "developing": [
-    {
-      "label": "German · right · state · power",
-      "origin": "convergence",
-      "source_count": 4,
-      "item_count": 8,
-      "latest_at": "2026-12-08T16:46:39Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261208-far-right-afd-takes-power-in-german-state-europe-shifting-to-the-far-right",
-          "headline": "Far-right AfD takes power in German state: Europe shifting to the far right?",
-          "published_at": "2026-12-08T16:46:39Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "headline": "Far right takes power in German state for first time since World War Two",
-          "published_at": "2026-12-08T12:00:20Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/germanys-far-right-controls-state-government-for-first-time-since-hitler-era",
-          "headline": "Far right takes German state for first time since Nazi era, deepening Merz’s woes",
-          "published_at": "2026-12-08T11:35:34Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/254249/listen-is-the-franco-german-deal-on-made-in-europe-and-cars-dead",
-          "headline": "Listen: Is the Franco-German deal on “Made in Europe” and cars dead?",
-          "published_at": "2026-12-08T09:18:57Z"
-        }
-      ]
-    },
     {
       "label": "threatens · Trump · Ukraine · US",
       "origin": "convergence",
@@ -294,9 +289,100 @@
           "published_at": "2026-12-07T22:30:00Z"
         }
       ]
+    },
+    {
+      "label": "NASA · Roman · Telescope · images",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 5,
+      "latest_at": "2026-12-08T11:54:40Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261208-nasa-stunning-first-images-from-nancy-grace-roman-space-telescope",
+          "headline": "NASA: Stunning first images from Nancy Grace Roman Space Telescope",
+          "published_at": "2026-12-08T11:54:40Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/science-tech/2026-12-08/nasa-opens-a-window-on-the-great-enigmas-of-the-universe-first-images-from-the-nancy-grace-roman-telescope.html",
+          "headline": "NASA opens a window on the great enigmas of the universe: first images from the ‘Nancy Grace Roman’ telescope",
+          "published_at": "2026-12-08T09:02:47Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "cc017976d4b80ac4c0ec31a1",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Prolific comic book artist and filmmaker Frank Miller dies at 69",
+      "url": "https://www.france24.com/en/culture/20261208-prolific-comic-book-artist-and-filmmaker-frank-miller-dies-age-69",
+      "published_at": "2026-12-08T18:54:39Z",
+      "collected_at": "2026-12-08T19:01:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "0081b538be5dc13f71ee0e72",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "EU Parliament’s centrists sign agreement to work together until 2029",
+      "url": "https://www.politico.eu/article/eu-parliament-centrists-sign-agreement-work-together-until-2029-epp-sd-renew",
+      "published_at": "2026-12-08T18:48:02Z",
+      "collected_at": "2026-12-08T19:01:04Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "953b3416d43089b6c2d57ede",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Mass arrests and police violence push EU civic freedoms to record low",
+      "url": "https://euobserver.com/254491/mass-arrests-and-police-violence-push-eu-civic-freedoms-to-record-low",
+      "published_at": "2026-12-08T18:27:38Z",
+      "collected_at": "2026-12-08T19:01:04Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "59d1ae51294224f395df6dc0",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Journalists in Brussels rally to demand EU Commission stop hiding documents",
+      "url": "https://euobserver.com/254455/eu-commission-urged-to-stop-hiding-documents-as-journalists-lose-hope-in-freedom-of-information-laws",
+      "published_at": "2026-12-08T18:22:42Z",
+      "collected_at": "2026-12-08T19:01:04Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "7e7aa0ade8c38b0a25d97eab",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Govt refers weapons case to top court as Hezbollah seeks ‘renegotiation of entire power structure’",
+      "url": "https://www.france24.com/en/govt-refers-weapons-case-to-top-court-as-hezbollah-seeks-renegotiation-of-entire-power-structure",
+      "published_at": "2026-12-08T18:17:29Z",
+      "collected_at": "2026-12-08T19:01:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "e86774a3901bfe40164bb76d",
       "source_id": "politico_europe",
@@ -1005,6 +1091,20 @@
       "url": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power",
       "published_at": "2026-12-08T12:24:44Z",
       "collected_at": "2026-12-08T14:31:05Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "4e2f194a8e452d50fa1e2ce5",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Chancellor Merz calls far-right AfD takeover a 'profound turning point' for Germany",
+      "url": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power",
+      "published_at": "2026-12-08T12:24:44Z",
+      "collected_at": "2026-12-08T19:01:04Z",
       "topics": [
         "politics",
         "security",
@@ -2244,20 +2344,6 @@
       ]
     },
     {
-      "id": "6e9ea2270511a3ac4e085d1b",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "De Cos pledges to prioritize AI at the ECB",
-      "url": "https://www.politico.eu/article/de-cos-pledges-to-make-ai-a-priority-at-the-ecb",
-      "published_at": "2026-12-07T18:55:14Z",
-      "collected_at": "2026-12-07T19:01:02Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
       "id": "a49e2b062dfd4324c9c13307",
       "source_id": "politico_europe",
       "source_name": "POLITICO Europe",
@@ -2297,34 +2383,6 @@
         "politics",
         "security",
         "society"
-      ]
-    },
-    {
-      "id": "53e44ded7909e03220ecece1",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Ukraine peace talks ‘stuck’ due to Russia, Rutte says",
-      "url": "https://www.politico.eu/article/ukraine-peace-talks-stuck-due-russia-nato-rutte-says",
-      "published_at": "2026-12-07T18:21:37Z",
-      "collected_at": "2026-12-07T18:30:59Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "ec81f758e6526dbf2c3c12ba",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Zelenskyy declines to call Trump his ‘friend’",
-      "url": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-declines-to-call-us-donald-trump-his-friend",
-      "published_at": "2026-12-07T18:01:00Z",
-      "collected_at": "2026-12-07T18:30:59Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
       ]
     },
     {
@@ -2608,34 +2666,6 @@
       ]
     },
     {
-      "id": "03c4458566347bb601f8aee5",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Only four EU countries meet deadline to implement law protecting delivery drivers",
-      "url": "https://euobserver.com/253585/only-four-eu-countries-meet-deadline-to-implement-law-protecting-delivery-drivers",
-      "published_at": "2026-12-03T17:45:18Z",
-      "collected_at": "2026-12-07T18:30:59Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "d8f775026935c4b0b1ad61f6",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Most EU states pay to avoid hosting migrants in 2027, under so-called ‘solidarity’ mechanism",
-      "url": "https://euobserver.com/253564/most-eu-states-pay-to-avoid-hosting-migrants-in-2027-under-so-called-solidarity-mechanism",
-      "published_at": "2026-12-03T17:42:00Z",
-      "collected_at": "2026-12-07T18:30:59Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "554196b14c8a60de692b92c0",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2661,6 +2691,20 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "013007a4454ac70f058d8154",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Mission: To preserve Ukrainian seeds in a shelter in the Norwegian Arctic",
+      "url": "https://english.elpais.com/international/2026-12-02/mission-to-preserve-ukrainian-seeds-in-a-shelter-in-the-norwegian-arctic.html",
+      "published_at": "2026-12-02T19:27:53Z",
+      "collected_at": "2026-12-08T19:01:04Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -2773,6 +2817,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "7bef4173c6c1fe89c3bd1ae6",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Western Balkans: This political tsunami could change the region",
+      "url": "https://ecfr.eu/podcasts/episode/western-balkans-how-serbias-political-tsunami-changes-the-region",
+      "published_at": "2026-11-20T15:44:05Z",
+      "collected_at": "2026-12-08T19:01:04Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     }
   ]
