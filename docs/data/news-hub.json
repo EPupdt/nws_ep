@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-09T21:30:57Z",
-  "last_successful_collection_at": "2026-12-09T21:30:57Z",
+  "generated_at": "2026-12-09T22:01:16Z",
+  "last_successful_collection_at": "2026-12-09T22:01:16Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-09T21:30:57Z",
-      "duration_ms": 332
+      "at": "2026-12-09T22:01:16Z",
+      "duration_ms": 284
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-09T21:30:57Z",
-      "duration_ms": 358
+      "at": "2026-12-09T22:01:16Z",
+      "duration_ms": 96
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-09T21:30:57Z",
-      "duration_ms": 121
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-09T22:01:16Z",
+      "duration_ms": 66
     },
     {
       "id": "euractiv",
@@ -33,52 +33,51 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-09T21:30:57Z",
-      "duration_ms": 112
+      "at": "2026-12-09T22:01:16Z",
+      "duration_ms": 138
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-09T21:30:57Z",
-      "duration_ms": 784
+      "at": "2026-12-09T22:01:16Z",
+      "duration_ms": 1192
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "57",
-      "at": "2026-12-09T21:30:57Z",
-      "duration_ms": 192
+      "at": "2026-12-09T22:01:16Z",
+      "duration_ms": 190
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-09T21:30:57Z",
-      "duration_ms": 164
+      "at": "2026-12-09T22:01:16Z",
+      "duration_ms": 143
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-09T21:30:57Z",
-      "duration_ms": 265
+      "at": "2026-12-09T22:01:16Z",
+      "duration_ms": 369
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-09T21:30:57Z",
-      "duration_ms": 240
+      "at": "2026-12-09T22:01:16Z",
+      "duration_ms": 98
     }
   ],
   "europe_now": [
     {
-      "title": "Far-right AfD takes power in Saxony-Anhalt",
-      "summary": "The far-right Alternative for Germany has taken power in the eastern state of Saxony-Anhalt, drawing heavy criticism from mainstream political figures. Meanwhile, Friedrich Merz has denied accusations that his conservative faction helped facilitate the far-right leader's ascent.",
+      "title": "Far-right AfD assumes power in Saxony-Anhalt",
+      "summary": "The far-right Alternative for Germany party has taken power in the eastern state of Saxony-Anhalt, drawing widespread criticism. Mainstream conservative leaders have faced intense scrutiny regarding the political dynamics surrounding the transition.",
       "article_ids": [
         "d6e539ab48cf08decd7b7b2e",
-        "32a20256464fee00c3b0ae3d",
         "55c7eb8bc9a6a76bc81b2c8d"
       ],
       "sources": [
@@ -89,35 +88,17 @@
           "published_at": "2026-12-09T16:44:31Z"
         },
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/germany-friedrich-merz-denies-cdu-helped-elect-afd-leader-saxony-anhalt",
-          "headline": "Merz denies his conservatives helped elect far-right leader in Saxony-Anhalt",
-          "published_at": "2026-12-09T15:52:28Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+          "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+          "published_at": "2026-12-09T15:45:58Z"
         }
       ],
       "source_count": 2
     },
     {
-      "title": "EU judicial backing for emergency action on Meta data",
-      "summary": "European Union judges have backed emergency regulatory action regarding how Meta utilizes personal user data for targeted advertising on Facebook and Instagram. The decision reinforces strict adherence to regional data protection frameworks across the bloc.",
-      "article_ids": [
-        "d6832092447e221cbcf0a152"
-      ],
-      "sources": [
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/254694/eu-judges-back-emergency-action-over-how-meta-used-personal-data-for-ads-on-facebook-and-instagram",
-          "headline": "EU judges back emergency action over how Meta used personal data for ads on Facebook and Instagram",
-          "published_at": "2026-12-09T14:07:46Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "European Union supply chain and trade strategy",
-      "summary": "The European Union is advancing a new strategic plan designed to reduce critical import dependencies and loosen China's grip on regional supply chains. Officials maintain that these trade diversification measures will not provoke a broader international trade conflict.",
+      "title": "EU unveils strategy to reduce supply chain dependency on China",
+      "summary": "The European Union has announced a comprehensive plan to lessen its trade reliance on China. Officials emphasize that the strategic shift is designed to diversify supply chains without triggering a broader trade conflict.",
       "article_ids": [
         "40d161275cce509abd1b50b2",
         "11e6c183859f9e9b159283e0"
@@ -137,19 +118,37 @@
         }
       ],
       "source_count": 2
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "Environmental litigation and climate policy in Europe",
-      "summary": "Norway's major energy firm Equinor faces an impending legal threat to halt several of its new oil projects. The potential lawsuit arrives as organizations highlight rising climate-linked fatalities across the European continent.",
+      "title": "EU animal welfare reforms",
+      "summary": "The European Union has introduced long-awaited plans to implement a caged chicken ban and a phase-out of fur farming. However, members of the European Parliament have criticized the proposed implementation timeline, which could extend up to 12 years.",
       "article_ids": [
-        "0f1ea58c76c282180ed6f3a2"
+        "39ceee1eedc21dfbd282b4c8"
       ],
       "sources": [
         {
           "publisher": "EUobserver",
-          "url": "https://euobserver.com/254912/norways-oil-giant-equinor-threatened-with-lawsuit-to-halt-new-projects-as-climate-linked-deaths-soar-in-europe",
-          "headline": "Norway’s oil giant Equinor threatened with lawsuit to halt new projects, as climate-linked deaths soar in Europe",
-          "published_at": "2026-12-09T16:54:41Z"
+          "url": "https://euobserver.com/254947/eu-finally-plans-caged-chicken-ban-and-fur-farm-phase-out-but-meps-criticise-implementation-of-up-to-12-years",
+          "headline": "EU finally plans caged chicken ban and fur farm phase-out, but MEPs criticise implementation of up to 12 years",
+          "published_at": "2026-12-09T18:01:24Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "European judicial action against Meta",
+      "summary": "European Union judges have supported emergency legal action regarding how Meta utilizes personal data for targeted advertising on Facebook and Instagram. The decision addresses ongoing concerns over data privacy regulations across member states.",
+      "article_ids": [
+        "d6832092447e221cbcf0a152"
+      ],
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/254694/eu-judges-back-emergency-action-over-how-meta-used-personal-data-for-ads-on-facebook-and-instagram",
+          "headline": "EU judges back emergency action over how Meta used personal data for ads on Facebook and Instagram",
+          "published_at": "2026-12-09T14:07:46Z"
         }
       ],
       "source_count": 1
@@ -205,27 +204,6 @@
       ]
     },
     {
-      "label": "Germany · state",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-09T15:45:58Z",
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-          "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-          "published_at": "2026-12-09T15:45:58Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-09/afd-gains-ground-in-germanys-states-as-it-seeks-a-path-to-federal-power.html",
-          "headline": "AfD gains ground in Germany’s states as it seeks a path to federal power",
-          "published_at": "2026-12-09T08:54:21Z"
-        }
-      ]
-    },
-    {
       "label": "House · White",
       "origin": "convergence",
       "source_count": 2,
@@ -243,6 +221,21 @@
           "url": "https://english.elpais.com/usa/2026-12-09/with-alexandria-ocasio-cortez-out-of-the-race-democratic-progressives-search-for-a-white-house-candidate.html",
           "headline": "With Alexandria Ocasio-Cortez out of the race, Democratic progressives search for a White House candidate",
           "published_at": "2026-12-09T09:22:16Z"
+        }
+      ]
+    },
+    {
+      "label": "announces · French · Macron",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 2,
+      "latest_at": "2026-12-09T19:47:32Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20250125-liberation-auschwitz-80-years-on-ginette-kolinka-humour-survive-horror",
+          "headline": "🔴 French Holocaust survivor Ginette Kolinka dies at 101, Macron announces",
+          "published_at": "2026-12-09T19:47:32Z"
         }
       ]
     }
@@ -2069,20 +2062,6 @@
       ]
     },
     {
-      "id": "74e2439281e170a780a282f6",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "AfD embraces 'good old times' of GDR: 'Quite ironic' far-right seeks to 'capture' Soviet nostalgia",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261208-afd-embraces-good-old-times-of-gdr-quite-ironic-far-right-seeks-to-capture-soviet-nostalgia",
-      "published_at": "2026-12-08T20:46:07Z",
-      "collected_at": "2026-12-08T21:31:13Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "56fd1d3439067b8f44e80f85",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2178,6 +2157,20 @@
         "politics",
         "society",
         "security"
+      ]
+    },
+    {
+      "id": "857e2c7eb4d57b153900ea49",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown",
+      "url": "https://english.elpais.com/usa/2026-12-07/trump-threatens-to-pull-troops-from-around-the-world-and-halt-aid-to-ukraine-if-democrats-force-government-shutdown.html",
+      "published_at": "2026-12-07T21:12:32Z",
+      "collected_at": "2026-12-09T22:01:16Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
