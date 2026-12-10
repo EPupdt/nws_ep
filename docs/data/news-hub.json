@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-10T19:01:26Z",
-  "last_successful_collection_at": "2026-12-10T19:01:26Z",
+  "generated_at": "2026-12-10T19:31:07Z",
+  "last_successful_collection_at": "2026-12-10T19:31:07Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-10T19:01:26Z",
-      "duration_ms": 176
+      "at": "2026-12-10T19:31:07Z",
+      "duration_ms": 429
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-10T19:01:26Z",
-      "duration_ms": 263
+      "at": "2026-12-10T19:31:07Z",
+      "duration_ms": 634
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-10T19:01:26Z",
-      "duration_ms": 148
+      "at": "2026-12-10T19:31:07Z",
+      "duration_ms": 92
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-10T19:01:26Z",
-      "duration_ms": 91
+      "at": "2026-12-10T19:31:07Z",
+      "duration_ms": 288
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-10T19:01:26Z",
-      "duration_ms": 1238
+      "at": "2026-12-10T19:31:07Z",
+      "duration_ms": 785
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-10T19:01:26Z",
-      "duration_ms": 150
+      "at": "2026-12-10T19:31:07Z",
+      "duration_ms": 175
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-10T19:01:26Z",
-      "duration_ms": 144
+      "at": "2026-12-10T19:31:07Z",
+      "duration_ms": 140
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-10T19:01:26Z",
-      "duration_ms": 252
+      "at": "2026-12-10T19:31:07Z",
+      "duration_ms": 478
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-10T19:01:26Z",
-      "duration_ms": 288
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-10T19:31:07Z",
+      "duration_ms": 242
     }
   ],
   "europe_now": [
     {
       "title": "EU Budget Summit Delayed",
-      "summary": "Crucial European Union budget negotiations have been postponed to January following statements from Spain's outgoing prime minister regarding negotiation limitations.",
+      "summary": "EU budget discussions have been postponed until January following legal concerns raised regarding negotiations.",
       "article_ids": [
         "cbacfe397dad9727a7a7a633",
         "a5d426c2890db1e2eb006e7c"
@@ -91,8 +91,8 @@
       "source_count": 1
     },
     {
-      "title": "Russian Spy Network Operation in Poland",
-      "summary": "Polish authorities have detained a Ukrainian teenager as part of an ongoing security operation directed against a Russian espionage network operating across the European Union and Ukraine.",
+      "title": "Polish Detainee in Russian Spy Operation",
+      "summary": "Polish authorities detained a Ukrainian teenager during an operation aimed at dismantling a Russian spy network spanning the EU and Ukraine.",
       "article_ids": [
         "15a529797dbb1cb59fbb4cca"
       ],
@@ -109,34 +109,11 @@
   ],
   "top_stories": [
     {
-      "title": "French Defense Strategy and AI",
-      "summary": "French leadership has publicly emphasized the necessity for substantial financial commitments toward military artificial intelligence. Officials argue that these measures are essential to prepare national defense forces for a modern era of warfare.",
-      "article_ids": [
-        "2424514562c0152313fd6c7f",
-        "b8f71ad45526d3b9b3924095"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
-          "headline": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron",
-          "published_at": "2026-12-10T16:12:20Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/france-emmanuel-macron-calls-for-massive-ai-military-investments-to-prepare-for-new-age-of-war",
-          "headline": "Macron calls for massive AI military investments to prepare for ‘new age of war’",
-          "published_at": "2026-12-10T13:15:28Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "Regional Conflict and Diplomatic Updates",
-      "summary": "Russian leadership addressed the ongoing conflict in Ukraine during an annual press conference without offering a specific timeline for resolution. Meanwhile, international observers continue to monitor shifting battlefield tactics and security developments in the region.",
+      "title": "Regional Security and Ukraine Conflict",
+      "summary": "Russian leadership addressed conflict dynamics during a major press event without establishing a timeline for ending hostilities. Meanwhile, Ukrainian institutions called on Brussels for assistance in preserving anti-corruption independence.",
       "article_ids": [
         "6a1789dcd2f9201e5bcfa6e3",
-        "131828c09582e5f72315fb19"
+        "f0c65ed95776acbad61557f7"
       ],
       "sources": [
         {
@@ -146,10 +123,33 @@
           "published_at": "2026-12-10T16:11:58Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-          "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-          "published_at": "2026-12-10T13:44:50Z"
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/255107/ukraines-anti-corruption-watchdogs-call-on-brussels-to-help-guard-their-independence",
+          "headline": "Ukraine’s anti-corruption watchdogs call on Brussels to help guard their independence",
+          "published_at": "2026-12-10T18:24:09Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "European Political Leadership and Strategy",
+      "summary": "European Commission President Ursula von der Leyen confirmed she will not seek a third term in office. President Emmanuel Macron emphasized artificial intelligence investments and military defense innovation.",
+      "article_ids": [
+        "fd3abadc241635d61c70935d",
+        "2424514562c0152313fd6c7f"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/von-der-leyen-rules-out-third-term-says-its-time-to-move-on-politico-28",
+          "headline": "Von der Leyen rules out third term, says it’s time to move on",
+          "published_at": "2026-12-10T19:24:11Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
+          "headline": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron",
+          "published_at": "2026-12-10T16:12:20Z"
         }
       ],
       "source_count": 2
@@ -186,6 +186,27 @@
           "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-eu-2092-rdf",
           "headline": "How Russia's war in Ukraine is changing life in Kaliningrad",
           "published_at": "2026-12-10T05:46:00Z"
+        }
+      ]
+    },
+    {
+      "label": "Macron · military · academy · address",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 4,
+      "latest_at": "2026-12-10T13:15:28Z",
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/france-emmanuel-macron-calls-for-massive-ai-military-investments-to-prepare-for-new-age-of-war",
+          "headline": "Macron calls for massive AI military investments to prepare for ‘new age of war’",
+          "published_at": "2026-12-10T13:15:28Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
+          "headline": "Live: Macron to give 'strategic address' marking anniversary of French military academy",
+          "published_at": "2026-12-10T09:22:48Z"
         }
       ]
     },
@@ -230,30 +251,51 @@
           "published_at": "2026-12-10T11:27:23Z"
         }
       ]
-    },
-    {
-      "label": "call · Ukraine",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-10T18:24:09Z",
-      "sources": [
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/255107/ukraines-anti-corruption-watchdogs-call-on-brussels-to-help-guard-their-independence",
-          "headline": "Ukraine’s anti-corruption watchdogs call on Brussels to help guard their independence",
-          "published_at": "2026-12-10T18:24:09Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-          "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "published_at": "2026-12-09T19:25:51Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "fd3abadc241635d61c70935d",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Von der Leyen rules out third term, says it’s time to move on",
+      "url": "https://www.politico.eu/article/von-der-leyen-rules-out-third-term-says-its-time-to-move-on-politico-28",
+      "published_at": "2026-12-10T19:24:11Z",
+      "collected_at": "2026-12-10T19:31:07Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "977c010dc81ebda38f091733",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Macron will do ‘everything possible’ to secure EU budget deal, von der Leyen says",
+      "url": "https://www.politico.eu/article/macron-eu-budget-deal-von-der-leyen",
+      "published_at": "2026-12-10T19:15:57Z",
+      "collected_at": "2026-12-10T19:31:07Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "d63054a150e63fed701593aa",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Rows about politics with the family over Christmas dinner – is it worth it?",
+      "url": "https://euobserver.com/255130/the-most-frustrating-time-of-the-year-a-letter-to-all-those-skipping-political-engagement-this-christmas",
+      "published_at": "2026-12-10T19:00:00Z",
+      "collected_at": "2026-12-10T19:31:07Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "238cfd1294421b5f198e575e",
       "source_id": "france24",
@@ -2201,20 +2243,6 @@
       ]
     },
     {
-      "id": "05158ff3422fbf822090c14f",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Pro-European politicians promise to deliver stability even though they helped normalise far-right extremes",
-      "url": "https://euobserver.com/254913/pro-european-politicians-promise-to-deliver-stability-even-though-they-helped-normalise-far-right-extremes",
-      "published_at": "2026-12-09T19:00:00Z",
-      "collected_at": "2026-12-09T19:30:55Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "d5ec222e6d7a7f68603a7417",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2740,34 +2768,6 @@
       "url": "https://english.elpais.com/science-tech/2026-11-22/toby-kiers-biologist-fungi-can-teach-us-to-make-decisions-differently.html",
       "published_at": "2026-11-22T04:00:00Z",
       "collected_at": "2026-12-10T07:01:15Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "9ea252bfa1d68d21549af20f",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Small avocado growers’ strike cuts Mexican exports to the United States",
-      "url": "https://english.elpais.com/economy-and-business/2026-10-28/small-avocado-growers-strike-cuts-mexican-exports-to-the-united-states.html",
-      "published_at": "2026-10-28T17:43:50Z",
-      "collected_at": "2026-12-10T07:01:15Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "433992979e2f8ae7b4798274",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "The story of Billy Childish, a tormented British punk icon: ‘Professional art kills art’",
-      "url": "https://english.elpais.com/culture/2026-10-17/the-story-of-billy-childish-a-tormented-british-punk-icon-professional-art-kills-art.html",
-      "published_at": "2026-10-17T04:00:00Z",
-      "collected_at": "2026-12-10T11:31:04Z",
       "topics": [
         "politics",
         "society",
