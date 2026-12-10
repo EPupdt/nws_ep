@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-10T13:31:06Z",
-  "last_successful_collection_at": "2026-12-10T13:31:06Z",
+  "generated_at": "2026-12-10T14:01:18Z",
+  "last_successful_collection_at": "2026-12-10T14:01:18Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-10T13:31:06Z",
-      "duration_ms": 255
+      "at": "2026-12-10T14:01:18Z",
+      "duration_ms": 709
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-10T13:31:06Z",
-      "duration_ms": 331
+      "at": "2026-12-10T14:01:18Z",
+      "duration_ms": 236
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-10T13:31:06Z",
-      "duration_ms": 79
+      "at": "2026-12-10T14:01:18Z",
+      "duration_ms": 135
     },
     {
       "id": "euractiv",
@@ -33,53 +33,60 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-10T13:31:06Z",
-      "duration_ms": 120
+      "at": "2026-12-10T14:01:18Z",
+      "duration_ms": 134
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-10T13:31:06Z",
-      "duration_ms": 779
+      "at": "2026-12-10T14:01:18Z",
+      "duration_ms": 1080
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-10T13:31:06Z",
-      "duration_ms": 144
+      "at": "2026-12-10T14:01:18Z",
+      "duration_ms": 1850
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-10T13:31:06Z",
-      "duration_ms": 138
+      "at": "2026-12-10T14:01:18Z",
+      "duration_ms": 199
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-10T13:31:06Z",
-      "duration_ms": 508
+      "at": "2026-12-10T14:01:18Z",
+      "duration_ms": 361
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-10T13:31:06Z",
-      "duration_ms": 45
+      "at": "2026-12-10T14:01:18Z",
+      "duration_ms": 81
     }
   ],
   "europe_now": [
     {
-      "title": "EU Budget Summit Postponed",
-      "summary": "The European Union budget summit has been pushed back to 2027 due to the upcoming Spanish election. Antonio Costa announced the schedule change, affecting the timeline for upcoming institutional financial discussions.",
+      "title": "EU Budget Talks Delayed",
+      "summary": "EU budget discussions have been postponed until January after Spain's outgoing prime minister stated he cannot legally negotiate.",
       "article_ids": [
+        "cbacfe397dad9727a7a7a633",
         "9506c24ba0729f387964f106"
       ],
       "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate",
+          "headline": "Crunch EU budget talks delayed to January, after Spain’s outgoing PM Sánchez says he can’t ‘legally’ negotiate",
+          "published_at": "2026-12-10T13:41:33Z"
+        },
         {
           "publisher": "POLITICO Europe",
           "url": "https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election",
@@ -87,11 +94,11 @@
           "published_at": "2026-12-10T12:41:36Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "title": "French Military AI Strategy",
-      "summary": "Emmanuel Macron has called for substantial investments in military artificial intelligence during an address to top military brass. The strategic initiative aims to prepare the armed forces for a new era of warfare.",
+      "summary": "French leadership has called for massive investments in artificial intelligence for military applications to prepare for modern warfare.",
       "article_ids": [
         "b8f71ad45526d3b9b3924095",
         "e00179ff8213ecf288b8d437"
@@ -115,36 +122,10 @@
   ],
   "top_stories": [
     {
-      "title": "Russian Regional Security and Leadership Remarks",
-      "summary": "Russian President Vladimir Putin addressed the ongoing conflict in Ukraine during his year-end news conference, stating that the conquest of eastern Ukraine is inevitable. He also commented on future French political leadership and announced plans to bolster defense in Kaliningrad.",
+      "title": "EU Digital Currency Agreement",
+      "summary": "The European Union has successfully reached a key agreement regarding the digital euro. This policy development marks a significant step forward in the bloc's financial integration.",
       "article_ids": [
-        "f77a1c7badec51425341cc22",
-        "274216548993155c376b0935",
-        "5fed734d3e417bcfcc2848c1",
-        "f757ba30957f937a09e17635"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-          "headline": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
-          "published_at": "2026-12-10T11:47:06Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/russia-vladimir-putin-to-bolster-kaliningrad-defense-on-the-back-of-fake-emmanuel-macron-andy-burnham-call",
-          "headline": "Putin to bolster Kaliningrad defense on the back of fake Macron-Burnham call",
-          "published_at": "2026-12-10T11:34:52Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "EU Financial and Digital Policy Agreements",
-      "summary": "European Union officials have reached a key agreement regarding the digital euro. Meanwhile, broader institutional policy discussions continue as the bloc addresses economic strategy and external coercion challenges.",
-      "article_ids": [
-        "ea784aec85d5f16572d4342f",
-        "624c68d742752ce83052ef55"
+        "ea784aec85d5f16572d4342f"
       ],
       "sources": [
         {
@@ -152,45 +133,35 @@
           "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-eu-2092-rdf",
           "headline": "EU reaches key agreement on digital euro",
           "published_at": "2026-12-10T09:40:00Z"
-        },
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Ukraine Conflict and Regional Security",
+      "summary": "Russian leadership made year-end statements regarding the ongoing war and territorial objectives in Ukraine. Meanwhile, diplomatic tensions persist across European borders concerning sanctions and defense strategies.",
+      "article_ids": [
+        "527283dfc5ff691cf5578fbe",
+        "f77a1c7badec51425341cc22"
+      ],
+      "sources": [
         {
           "publisher": "EUobserver",
-          "url": "https://euobserver.com/255046/listen-the-eu-wants-to-counter-third-countries-coercion-but-can-it",
-          "headline": "Listen: The EU wants to counter third countries’ coercion. But can it?",
-          "published_at": "2026-12-10T10:24:36Z"
+          "url": "https://euobserver.com/255138/ukraine-sarcastically-thanks-russia-for-fake-war-map-but-is-putin-planning-to-use-it-as-basis-for-peace-talks-ukraine-battlefield-update-day-1750",
+          "headline": "Ukraine sarcastically thanks Russia for fake war map, but is Putin planning to use it as basis for peace talks? (Ukraine Battlefield update, Day 1,750)",
+          "published_at": "2026-12-10T13:49:08Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+          "headline": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
+          "published_at": "2026-12-10T11:47:06Z"
         }
       ],
       "source_count": 2
     }
   ],
   "developing": [
-    {
-      "label": "Ukraine · security · support",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 3,
-      "latest_at": "2026-12-10T08:08:11Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/spotlight/20261210-ukraine-a-core-security-interest-for-europe-growing-asymmetry-between-us-european-support",
-          "headline": "Ukraine 'a core security interest' for Europe: 'Growing asymmetry’ between US & European support",
-          "published_at": "2026-12-10T08:08:11Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-          "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "published_at": "2026-12-09T19:25:51Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/nato-downplays-kushner-ukraine-security-guarantee-talks",
-          "headline": "NATO downplays Kushner’s Ukraine security guarantee talks",
-          "published_at": "2026-12-09T14:25:16Z"
-        }
-      ]
-    },
     {
       "label": "government · shutdown · US · avoid",
       "origin": "convergence",
@@ -209,6 +180,27 @@
           "url": "https://english.elpais.com/usa/2026-12-10/time-is-running-out-to-avoid-a-partial-us-government-shutdown-what-happens-next-in-congress.html",
           "headline": "Time is running out to avoid a partial US government shutdown: What happens next in Congress?",
           "published_at": "2026-12-10T11:27:23Z"
+        }
+      ]
+    },
+    {
+      "label": "support · Ukraine",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-10T08:08:11Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/tv-shows/spotlight/20261210-ukraine-a-core-security-interest-for-europe-growing-asymmetry-between-us-european-support",
+          "headline": "Ukraine 'a core security interest' for Europe: 'Growing asymmetry’ between US & European support",
+          "published_at": "2026-12-10T08:08:11Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "published_at": "2026-12-09T19:25:51Z"
         }
       ]
     },
@@ -256,6 +248,146 @@
     }
   ],
   "radar": [
+    {
+      "id": "f595d647192edfb40c607517",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Spanish police suspect Morocco government role in Ceuta border surge",
+      "url": "https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge",
+      "published_at": "2026-12-10T13:52:17Z",
+      "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "527283dfc5ff691cf5578fbe",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Ukraine sarcastically thanks Russia for fake war map, but is Putin planning to use it as basis for peace talks? (Ukraine Battlefield update, Day 1,750)",
+      "url": "https://euobserver.com/255138/ukraine-sarcastically-thanks-russia-for-fake-war-map-but-is-putin-planning-to-use-it-as-basis-for-peace-talks-ukraine-battlefield-update-day-1750",
+      "published_at": "2026-12-10T13:49:08Z",
+      "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "cbacfe397dad9727a7a7a633",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Crunch EU budget talks delayed to January, after Spain’s outgoing PM Sánchez says he can’t ‘legally’ negotiate",
+      "url": "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate",
+      "published_at": "2026-12-10T13:41:33Z",
+      "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "569857ba71d2a9a55a80ce21",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "France and Denmark clash on banning Russian tourists from EU, as Bulgaria replaces Slovakia in blocking sanctions on Russian athletes",
+      "url": "https://euobserver.com/255129/france-and-denmark-clash-on-banning-russian-tourists-from-eu-as-bulgaria-replaces-slovakia-in-blocking-sanctions-on-russian-sports-teams",
+      "published_at": "2026-12-10T13:37:54Z",
+      "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "e341a176799f4bd10bca211b",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Israel: Who's who in Gadi Eisenkot's proposed government",
+      "url": "https://www.france24.com/en/middle-east/20261210-israel-who-s-who-in-gadi-eisenkot-s-proposed-government",
+      "published_at": "2026-12-10T13:30:43Z",
+      "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "58e5fee9205713e58691c5f9",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "UN Security Council steps up search for Guterres's successor",
+      "url": "https://www.france24.com/en/video/20261210-un-security-council-steps-up-search-for-guterres-s-successor",
+      "published_at": "2026-12-10T13:27:02Z",
+      "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "64cb5527694594db19f0c1d5",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "France's Ginette Kolinka, among last Auschwitz survivors, dies at 101",
+      "url": "https://www.france24.com/en/video/20261210-france-s-ginette-kolinka-among-last-auschwitz-survivors-dies-at-101",
+      "published_at": "2026-12-10T13:25:51Z",
+      "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "2247fb709a4524275fd9e3c8",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "French restaurants: Why are they closing?",
+      "url": "https://www.france24.com/en/tv-shows/france-in-focus/20261210-french-restaurants-why-are-they-closing",
+      "published_at": "2026-12-10T13:24:49Z",
+      "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "e3f707306e86627b2ad8ccec",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Diverse faces from left to right in Eisenkot coalition government",
+      "url": "https://www.france24.com/en/video/20261210-diverse-faces-from-left-to-right-in-eisenkot-coalition-government",
+      "published_at": "2026-12-10T13:22:01Z",
+      "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "ac8b020909b92db3f94ecb60",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Eisenkot on course to become Israel PM, ousting Netanyahu",
+      "url": "https://www.france24.com/en/video/20261210-eisenkot-on-course-to-become-israel-pm-ousting-netanyahu",
+      "published_at": "2026-12-10T13:20:35Z",
+      "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "795c8dfd064ca243214c173a",
       "source_id": "france24",
@@ -2091,20 +2223,6 @@
       ]
     },
     {
-      "id": "11e6c183859f9e9b159283e0",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "EU moves to loosen China’s grip on its supply chains",
-      "url": "https://www.politico.eu/article/eu-trade-diversify-supply-chains-loosen-china-grip",
-      "published_at": "2026-12-09T13:49:45Z",
-      "collected_at": "2026-12-09T14:01:12Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
       "id": "4d02cbaa19895d8c942eb341",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -2126,20 +2244,6 @@
       "url": "https://www.france24.com/en/video/20261209-anthropic-bars-claude-use-for-new-methods-to-break-encryption",
       "published_at": "2026-12-09T13:33:56Z",
       "collected_at": "2026-12-09T15:30:54Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "35e38f6706afb702e073e43b",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Macron announces eight more French nuclear reactors",
-      "url": "https://www.france24.com/en/video/20261209-macron-announces-eight-more-french-nuclear-reactors",
-      "published_at": "2026-12-09T13:29:59Z",
-      "collected_at": "2026-12-09T14:01:12Z",
       "topics": [
         "politics",
         "security",
@@ -2172,20 +2276,6 @@
         "institutions",
         "policy",
         "rights"
-      ]
-    },
-    {
-      "id": "d3346a06f8f49b6129fa6313",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Israeli ultra-Orthodox party backs Eisenkot ahead of vote to approve government",
-      "url": "https://www.france24.com/en/middle-east/20261209-israeli-parliament-to-vote-on-eisenkot-government-as-netanyahu-calls-for-protest",
-      "published_at": "2026-12-09T09:50:57Z",
-      "collected_at": "2026-12-09T14:01:12Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -2483,6 +2573,20 @@
       ]
     },
     {
+      "id": "c09c6660060a087c3cd1e316",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "EU: Far-right ESN party alliance could lose public funding",
+      "url": "https://www.dw.com/en/eu-far-right-esn-party-alliance-could-lose-public-funding/a-80121187?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-02T19:00:00Z",
+      "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
       "id": "d341f4ec3eb536cb689762c0",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -2494,6 +2598,20 @@
         "politics",
         "society",
         "security"
+      ]
+    },
+    {
+      "id": "983cd1f61101f7f1094bb93f",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Francis Halzen, winner of the Nobel Prize in Physics for an experiment he has never visited: ‘It wouldn’t be possible today; it’s too risky’",
+      "url": "https://english.elpais.com/science-tech/2026-12-01/francis-halzen-winner-of-the-nobel-prize-in-physics-for-an-experiment-he-has-never-visited-it-wouldnt-be-possible-today-its-too-risky.html",
+      "published_at": "2026-12-01T19:16:02Z",
+      "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
