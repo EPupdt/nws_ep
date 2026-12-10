@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-10T08:31:03Z",
-  "last_successful_collection_at": "2026-12-10T08:31:03Z",
+  "generated_at": "2026-12-10T09:01:15Z",
+  "last_successful_collection_at": "2026-12-10T09:01:15Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-10T08:31:03Z",
-      "duration_ms": 47
+      "at": "2026-12-10T09:01:15Z",
+      "duration_ms": 339
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-10T08:31:03Z",
-      "duration_ms": 18
+      "at": "2026-12-10T09:01:15Z",
+      "duration_ms": 213
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-10T08:31:03Z",
-      "duration_ms": 41
+      "at": "2026-12-10T09:01:15Z",
+      "duration_ms": 133
     },
     {
       "id": "euractiv",
@@ -33,52 +33,53 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-10T08:31:03Z",
-      "duration_ms": 63
+      "at": "2026-12-10T09:01:15Z",
+      "duration_ms": 124
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-10T08:31:03Z",
-      "duration_ms": 682
+      "at": "2026-12-10T09:01:15Z",
+      "duration_ms": 910
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "57",
-      "at": "2026-12-10T08:31:03Z",
-      "duration_ms": 89
+      "at": "2026-12-10T09:01:15Z",
+      "duration_ms": 161
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-10T08:31:03Z",
-      "duration_ms": 86
+      "at": "2026-12-10T09:01:15Z",
+      "duration_ms": 136
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-10T08:31:03Z",
-      "duration_ms": 203
+      "at": "2026-12-10T09:01:15Z",
+      "duration_ms": 337
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-10T08:31:03Z",
-      "duration_ms": 369
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-10T09:01:15Z",
+      "duration_ms": 64
     }
   ],
   "europe_now": [
     {
-      "title": "Ukraine War and Western Security Dynamics",
-      "summary": "President Volodymyr Zelenskyy warned that Russian efforts to divide Western allies are succeeding as the ongoing conflict continues to generate severe security challenges for Europe. Meanwhile, regional officials note a growing asymmetry between United States and European support, positioning Ukraine as a core security interest for European nations.",
+      "title": "Ukraine War and Security Asymmetry",
+      "summary": "European leaders highlight Ukraine as a core regional security interest amid growing political and support asymmetries with the United States. Meanwhile, ongoing military strikes and diplomatic tensions continue to impact the region as international bodies report high civilian casualties.",
       "article_ids": [
         "f91c04d7353eb0b023b44052",
-        "1e59f8992ea0fe0720cdee82"
+        "1e59f8992ea0fe0720cdee82",
+        "9a3a5273eb3a83d9c4a99c72"
       ],
       "sources": [
         {
@@ -88,16 +89,57 @@
           "published_at": "2026-12-10T08:08:11Z"
         },
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/volodymyr-zelenskyy-warns-vladimir-putin-succeeding-dividing-western-allies",
-          "headline": "Putin’s plan to fracture the West is working, Zelenskyy warns",
-          "published_at": "2026-12-10T05:25:00Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/videos/cm8943j18lw7o?at_medium=RSS&at_campaign=rss",
+          "headline": "Highest civilian deaths in Ukraine since 2022, UN says",
+          "published_at": "2026-12-09T19:35:58Z"
         }
       ],
       "source_count": 2
+    },
+    {
+      "title": "Far-Right Political Shift in Germany",
+      "summary": "Political analysts and institutions are closely examining the growing influence and legislative power of Germany's far-right AfD party, particularly in eastern regions. Mainstream political parties face scrutiny over how their strategies have inadvertently normalized extreme political positions.",
+      "article_ids": [
+        "e3e1dddb0c3812a47aa2f304",
+        "0de8981004d3ac9dfcdfd52b",
+        "05158ff3422fbf822090c14f"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+          "headline": "What can Germany's far-right AfD do with its new power in the east?",
+          "published_at": "2026-12-10T00:26:50Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+          "headline": "What can Germany's far-right AfD do with its new power in east?",
+          "published_at": "2026-12-10T00:26:50Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
-  "top_stories": [],
+  "top_stories": [
+    {
+      "title": "EU Animal Welfare Reforms",
+      "summary": "The European Union has announced plans to implement a caged chicken ban alongside a phase-out of fur farming. However, members of the European Parliament have criticized the proposed implementation timeline, which could extend up to twelve years.",
+      "article_ids": [
+        "39ceee1eedc21dfbd282b4c8"
+      ],
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/254947/eu-finally-plans-caged-chicken-ban-and-fur-farm-phase-out-but-meps-criticise-implementation-of-up-to-12-years",
+          "headline": "EU finally plans caged chicken ban and fur farm phase-out, but MEPs criticise implementation of up to 12 years",
+          "published_at": "2026-12-09T18:01:24Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
   "developing": [
     {
       "label": "Putin · Ukraine · war · conference",
@@ -123,33 +165,6 @@
           "url": "https://euobserver.com/254819/even-russian-war-fanatics-openly-mock-putin-and-military-chief-gerasimovs-fairyland-map-of-ukraine-front-line-ukraine-battlefield-update-day-1749",
           "headline": "Even Russian war fanatics openly mock Putin and military chief Gerasimov’s fairyland map of Ukraine front line (Ukraine Battlefield update, Day 1,749)",
           "published_at": "2026-12-09T15:13:36Z"
-        }
-      ]
-    },
-    {
-      "label": "Germany · power · right · east",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 5,
-      "latest_at": "2026-12-10T00:26:50Z",
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-          "headline": "What can Germany's far-right AfD do with its new power in the east?",
-          "published_at": "2026-12-10T00:26:50Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt",
-          "headline": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
-          "published_at": "2026-12-09T13:00:33Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-09/afd-gains-ground-in-germanys-states-as-it-seeks-a-path-to-federal-power.html",
-          "headline": "AfD gains ground in Germany’s states as it seeks a path to federal power",
-          "published_at": "2026-12-09T08:54:21Z"
         }
       ]
     },
@@ -192,6 +207,27 @@
           "url": "https://english.elpais.com/people/2026-12-09/david-dorfman-the-child-actor-from-the-ring-is-one-of-the-lawyers-who-questioned-jensen-huang-in-the-nvidia-case.html",
           "headline": "David Dorfman, the child actor from ‘The Ring,’ is one of the lawyers who questioned Jensen Huang in the Nvidia case",
           "published_at": "2026-12-09T11:59:36Z"
+        }
+      ]
+    },
+    {
+      "label": "Anhalt · Saxony",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-09T16:44:31Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
+          "headline": "AfD takes power in Saxony-Anhalt",
+          "published_at": "2026-12-09T16:44:31Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/germany-friedrich-merz-denies-cdu-helped-elect-afd-leader-saxony-anhalt",
+          "headline": "Merz denies his conservatives helped elect far-right leader in Saxony-Anhalt",
+          "published_at": "2026-12-09T15:52:28Z"
         }
       ]
     }
@@ -2004,20 +2040,6 @@
       ]
     },
     {
-      "id": "109b3fd511bcd3b6136c2840",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Iranian-British man charged with carrying out surveillance for Tehran",
-      "url": "https://www.france24.com/en/europe/20261209-iranian-british-man-charged-with-carrying-out-surveillance-for-tehran",
-      "published_at": "2026-12-09T08:55:07Z",
-      "collected_at": "2026-12-09T09:01:12Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "d66afa3f035ccdce50b3da5f",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2032,20 +2054,6 @@
       ]
     },
     {
-      "id": "e625a98a65453331d5e66b0e",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "🔴 Live: Lebanese army reopens roads in Beirut region as Hezbollah protests end",
-      "url": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
-      "published_at": "2026-12-09T08:47:45Z",
-      "collected_at": "2026-12-09T09:01:12Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "6ba9320ce199489827ae34a2",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -2057,20 +2065,6 @@
         "institutions",
         "policy",
         "rights"
-      ]
-    },
-    {
-      "id": "956065ec79ab1329e497b2d8",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Live: Lebanese army reopens roads in Beirut region as Hezbollah protests end",
-      "url": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
-      "published_at": "2026-12-08T23:41:50Z",
-      "collected_at": "2026-12-09T09:01:12Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -2434,6 +2428,20 @@
       "topics": [
         "politics",
         "society",
+        "security"
+      ]
+    },
+    {
+      "id": "6912d4495f44f225fb109225",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "The new right’s vision for Europe",
+      "url": "https://ecfr.eu/podcasts/episode/the-future-of-the-eu",
+      "published_at": "2026-12-04T06:30:00Z",
+      "collected_at": "2026-12-10T09:01:15Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
         "security"
       ]
     },
