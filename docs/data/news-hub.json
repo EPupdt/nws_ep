@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-10T14:01:18Z",
-  "last_successful_collection_at": "2026-12-10T14:01:18Z",
+  "generated_at": "2026-12-10T14:31:08Z",
+  "last_successful_collection_at": "2026-12-10T14:31:08Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-10T14:01:18Z",
-      "duration_ms": 709
+      "at": "2026-12-10T14:31:08Z",
+      "duration_ms": 417
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-10T14:01:18Z",
-      "duration_ms": 236
+      "at": "2026-12-10T14:31:08Z",
+      "duration_ms": 330
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-10T14:01:18Z",
-      "duration_ms": 135
+      "at": "2026-12-10T14:31:08Z",
+      "duration_ms": 119
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-10T14:01:18Z",
-      "duration_ms": 134
+      "at": "2026-12-10T14:31:08Z",
+      "duration_ms": 2856
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-10T14:01:18Z",
-      "duration_ms": 1080
+      "at": "2026-12-10T14:31:08Z",
+      "duration_ms": 711
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-10T14:01:18Z",
-      "duration_ms": 1850
+      "at": "2026-12-10T14:31:08Z",
+      "duration_ms": 146
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-10T14:01:18Z",
-      "duration_ms": 199
+      "at": "2026-12-10T14:31:08Z",
+      "duration_ms": 149
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-10T14:01:18Z",
-      "duration_ms": 361
+      "at": "2026-12-10T14:31:08Z",
+      "duration_ms": 352
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-10T14:01:18Z",
-      "duration_ms": 81
+      "at": "2026-12-10T14:31:08Z",
+      "duration_ms": 216
     }
   ],
   "europe_now": [
     {
-      "title": "EU Budget Talks Delayed",
-      "summary": "EU budget discussions have been postponed until January after Spain's outgoing prime minister stated he cannot legally negotiate.",
+      "title": "EU Budget Summit Delayed",
+      "summary": "EU budget discussions have been postponed until January following statements from Spain's outgoing prime minister regarding legal negotiation constraints. The delay impacts broader institutional financial timelines across member states.",
       "article_ids": [
         "cbacfe397dad9727a7a7a633",
         "9506c24ba0729f387964f106"
@@ -95,14 +95,65 @@
         }
       ],
       "source_count": 2
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Regional Security and Ukraine Conflict Developments",
+      "summary": "Russian leadership addressed regional defense strategies and ongoing military campaigns during year-end conferences. Meanwhile, diplomatic frictions persist as European nations debate various sanctions and border security measures.",
+      "article_ids": [
+        "569857ba71d2a9a55a80ce21",
+        "f77a1c7badec51425341cc22",
+        "5fed734d3e417bcfcc2848c1"
+      ],
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/255129/france-and-denmark-clash-on-banning-russian-tourists-from-eu-as-bulgaria-replaces-slovakia-in-blocking-sanctions-on-russian-sports-teams",
+          "headline": "France and Denmark clash on banning Russian tourists from EU, as Bulgaria replaces Slovakia in blocking sanctions on Russian athletes",
+          "published_at": "2026-12-10T13:37:54Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+          "headline": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
+          "published_at": "2026-12-10T11:47:06Z"
+        }
+      ],
+      "source_count": 2
     },
     {
-      "title": "French Military AI Strategy",
-      "summary": "French leadership has called for massive investments in artificial intelligence for military applications to prepare for modern warfare.",
+      "title": "French Political Dynamics and Strategic Defense",
+      "summary": "French authorities are navigating domestic budgetary negotiations while considering future electoral scheduling adjustments. Concurrently, leadership has emphasized the necessity of substantial investments in military artificial intelligence.",
       "article_ids": [
         "b8f71ad45526d3b9b3924095",
-        "e00179ff8213ecf288b8d437"
+        "d5d589c5425b1d00e0edc05f",
+        "377201333c96d0372493be1d"
       ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261210-french-parties-to-discuss-change-to-presidential-election-dates",
+          "headline": "French parties to discuss change to presidential election dates",
+          "published_at": "2026-12-10T12:12:31Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/marine-le-pen-party-to-spare-french-government-over-budget-for-now",
+          "headline": "Le Pen’s party to spare French government over budget — for now",
+          "published_at": "2026-12-10T10:59:16Z"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "developing": [
+    {
+      "label": "Macron · military · academy · address",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 4,
+      "latest_at": "2026-12-10T13:15:28Z",
       "sources": [
         {
           "publisher": "POLITICO Europe",
@@ -113,55 +164,32 @@
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
-          "headline": "AI heralds 'new age' in warfare, Macron tells France's top military brass",
+          "headline": "Live: Macron to give 'strategic address' marking anniversary of French military academy",
           "published_at": "2026-12-10T09:22:48Z"
         }
-      ],
-      "source_count": 2
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "EU Digital Currency Agreement",
-      "summary": "The European Union has successfully reached a key agreement regarding the digital euro. This policy development marks a significant step forward in the bloc's financial integration.",
-      "article_ids": [
-        "ea784aec85d5f16572d4342f"
-      ],
-      "sources": [
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-eu-2092-rdf",
-          "headline": "EU reaches key agreement on digital euro",
-          "published_at": "2026-12-10T09:40:00Z"
-        }
-      ],
-      "source_count": 1
+      ]
     },
     {
-      "title": "Ukraine Conflict and Regional Security",
-      "summary": "Russian leadership made year-end statements regarding the ongoing war and territorial objectives in Ukraine. Meanwhile, diplomatic tensions persist across European borders concerning sanctions and defense strategies.",
-      "article_ids": [
-        "527283dfc5ff691cf5578fbe",
-        "f77a1c7badec51425341cc22"
-      ],
+      "label": "dies · Ginette · Kolinka · survivors",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-12-10T13:25:51Z",
       "sources": [
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/255138/ukraine-sarcastically-thanks-russia-for-fake-war-map-but-is-putin-planning-to-use-it-as-basis-for-peace-talks-ukraine-battlefield-update-day-1750",
-          "headline": "Ukraine sarcastically thanks Russia for fake war map, but is Putin planning to use it as basis for peace talks? (Ukraine Battlefield update, Day 1,750)",
-          "published_at": "2026-12-10T13:49:08Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261210-france-s-ginette-kolinka-among-last-auschwitz-survivors-dies-at-101",
+          "headline": "France's Ginette Kolinka, among last Auschwitz survivors, dies at 101",
+          "published_at": "2026-12-10T13:25:51Z"
         },
         {
           "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-          "headline": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
-          "published_at": "2026-12-10T11:47:06Z"
+          "url": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss",
+          "headline": "Auschwitz survivor Ginette Kolinka dies aged 101",
+          "published_at": "2026-12-10T11:11:34Z"
         }
-      ],
-      "source_count": 2
-    }
-  ],
-  "developing": [
+      ]
+    },
     {
       "label": "government · shutdown · US · avoid",
       "origin": "convergence",
@@ -184,70 +212,42 @@
       ]
     },
     {
-      "label": "support · Ukraine",
+      "label": "Director · FBI · Kash · Patel",
       "origin": "convergence",
       "source_count": 2,
       "item_count": 2,
-      "latest_at": "2026-12-10T08:08:11Z",
+      "latest_at": "2026-12-10T11:20:41Z",
       "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/spotlight/20261210-ukraine-a-core-security-interest-for-europe-growing-asymmetry-between-us-european-support",
-          "headline": "Ukraine 'a core security interest' for Europe: 'Growing asymmetry’ between US & European support",
-          "published_at": "2026-12-10T08:08:11Z"
-        },
         {
           "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-          "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "published_at": "2026-12-09T19:25:51Z"
-        }
-      ]
-    },
-    {
-      "label": "Federal · rate · Reserve · Trump",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-09T21:50:39Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike",
-          "headline": "Federal Reserve defies Trump with second rate hike",
-          "published_at": "2026-12-09T21:50:39Z"
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+          "headline": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+          "published_at": "2026-12-10T11:20:41Z"
         },
         {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/economy-and-business/2026-12-09/federal-reserve-raises-rates-by-a-quarter-point-despite-pressure-from-trump.html",
-          "headline": "Federal Reserve raises rates by a quarter point despite pressure from Trump",
-          "published_at": "2026-12-09T20:05:20Z"
-        }
-      ]
-    },
-    {
-      "label": "Anhalt · Saxony",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-09T16:44:31Z",
-      "sources": [
-        {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
-          "headline": "AfD takes power in Saxony-Anhalt",
-          "published_at": "2026-12-09T16:44:31Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/germany-friedrich-merz-denies-cdu-helped-elect-afd-leader-saxony-anhalt",
-          "headline": "Merz denies his conservatives helped elect far-right leader in Saxony-Anhalt",
-          "published_at": "2026-12-09T15:52:28Z"
+          "url": "https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013",
+          "headline": "Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013",
+          "published_at": "2026-12-10T09:20:07Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "d1887f9457983d1afa61ea22",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "As sexual tourism grows, Japanese lawmakers seek to change prostitution law",
+      "url": "https://www.france24.com/en/tv-shows/focus/20261210-as-sexual-tourism-grows-japanese-lawmakers-seek-to-change-prostitution-law",
+      "published_at": "2026-12-10T13:59:56Z",
+      "collected_at": "2026-12-10T14:31:08Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "f595d647192edfb40c607517",
       "source_id": "france24",
@@ -270,6 +270,20 @@
       "url": "https://euobserver.com/255138/ukraine-sarcastically-thanks-russia-for-fake-war-map-but-is-putin-planning-to-use-it-as-basis-for-peace-talks-ukraine-battlefield-update-day-1750",
       "published_at": "2026-12-10T13:49:08Z",
       "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "85e65a78cb7173f32476280a",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Ukraine sarcastically thanks Russia for fake war map, but is Putin planning to use it as a basis for future peace talks? (Ukraine Battlefield update, Day 1,750)",
+      "url": "https://euobserver.com/255138/ukraine-sarcastically-thanks-russia-for-fake-war-map-but-is-putin-planning-to-use-it-as-basis-for-peace-talks-ukraine-battlefield-update-day-1750",
+      "published_at": "2026-12-10T13:49:08Z",
+      "collected_at": "2026-12-10T14:31:08Z",
       "topics": [
         "institutions",
         "policy",
@@ -711,6 +725,20 @@
       ]
     },
     {
+      "id": "979ee5948e3d75c7ccf65419",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T11:20:41Z",
+      "collected_at": "2026-12-10T14:31:08Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "175b8930d2ce0eb68c99917d",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -735,6 +763,20 @@
       "topics": [
         "politics",
         "security",
+        "society"
+      ]
+    },
+    {
+      "id": "0d52093e40ce133e3d816a95",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Auschwitz survivor Ginette Kolinka dies aged 101",
+      "url": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T11:11:34Z",
+      "collected_at": "2026-12-10T14:31:08Z",
+      "topics": [
+        "breaking",
+        "politics",
         "society"
       ]
     },
@@ -764,6 +806,20 @@
         "institutions",
         "politics",
         "policy"
+      ]
+    },
+    {
+      "id": "f73c7363ac6f8c14e2e3a216",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T10:55:51Z",
+      "collected_at": "2026-12-10T14:31:08Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
@@ -2181,48 +2237,6 @@
       ]
     },
     {
-      "id": "a97bee70ecdf243903f8353a",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "NATO downplays Kushner’s Ukraine security guarantee talks",
-      "url": "https://www.politico.eu/article/nato-downplays-kushner-ukraine-security-guarantee-talks",
-      "published_at": "2026-12-09T14:25:16Z",
-      "collected_at": "2026-12-09T14:31:06Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "d6832092447e221cbcf0a152",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "EU judges back emergency action over how Meta used personal data for ads on Facebook and Instagram",
-      "url": "https://euobserver.com/254694/eu-judges-back-emergency-action-over-how-meta-used-personal-data-for-ads-on-facebook-and-instagram",
-      "published_at": "2026-12-09T14:07:46Z",
-      "collected_at": "2026-12-09T14:31:06Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "d81b3bbd6dfd2e4d8d87691a",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Mind the gap: How the EU can stop accession treaties becoming waiting rooms",
-      "url": "https://ecfr.eu/article/mind-the-gap-how-the-eu-can-stop-accession-treaties-becoming-waiting-rooms",
-      "published_at": "2026-12-09T13:52:47Z",
-      "collected_at": "2026-12-09T14:31:06Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
       "id": "4d02cbaa19895d8c942eb341",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -2587,6 +2601,20 @@
       ]
     },
     {
+      "id": "852c0c1e11c64cb2d0d94e17",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Carles Puigdemont, former Catalan premier: “What benefits has ‘Spainification’ brought to Catalonia?”",
+      "url": "https://english.elpais.com/international/2026-12-02/carles-puigdemont-former-catalan-premier-what-benefits-has-spainification-brought-to-catalonia.html",
+      "published_at": "2026-12-02T13:18:10Z",
+      "collected_at": "2026-12-10T14:31:08Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "d341f4ec3eb536cb689762c0",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -2608,6 +2636,20 @@
       "url": "https://english.elpais.com/science-tech/2026-12-01/francis-halzen-winner-of-the-nobel-prize-in-physics-for-an-experiment-he-has-never-visited-it-wouldnt-be-possible-today-its-too-risky.html",
       "published_at": "2026-12-01T19:16:02Z",
       "collected_at": "2026-12-10T14:01:18Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "06250cfe260df3276ea11a21",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Three women who don’t speak to each other hold the future of Venezuela in their hands",
+      "url": "https://english.elpais.com/international/2026-11-30/three-women-who-dont-speak-to-each-other-hold-the-future-of-venezuela-in-their-hands.html",
+      "published_at": "2026-11-30T13:35:51Z",
+      "collected_at": "2026-12-10T14:31:08Z",
       "topics": [
         "politics",
         "society",
