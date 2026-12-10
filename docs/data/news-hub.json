@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-10T16:01:10Z",
-  "last_successful_collection_at": "2026-12-10T16:01:10Z",
+  "generated_at": "2026-12-10T16:30:57Z",
+  "last_successful_collection_at": "2026-12-10T16:30:57Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-10T16:01:10Z",
-      "duration_ms": 575
+      "at": "2026-12-10T16:30:57Z",
+      "duration_ms": 531
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-10T16:01:10Z",
-      "duration_ms": 199
+      "at": "2026-12-10T16:30:57Z",
+      "duration_ms": 295
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-10T16:01:10Z",
-      "duration_ms": 232
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-10T16:30:57Z",
+      "duration_ms": 148
     },
     {
       "id": "euractiv",
@@ -33,72 +33,72 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-10T16:01:10Z",
-      "duration_ms": 1925
+      "at": "2026-12-10T16:30:57Z",
+      "duration_ms": 777
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-10T16:01:10Z",
-      "duration_ms": 955
+      "at": "2026-12-10T16:30:57Z",
+      "duration_ms": 1073
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-10T16:01:10Z",
-      "duration_ms": 210
+      "at": "2026-12-10T16:30:57Z",
+      "duration_ms": 1854
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-10T16:01:10Z",
-      "duration_ms": 252
+      "at": "2026-12-10T16:30:57Z",
+      "duration_ms": 180
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-10T16:01:10Z",
-      "duration_ms": 477
+      "at": "2026-12-10T16:30:57Z",
+      "duration_ms": 303
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-10T16:01:10Z",
-      "duration_ms": 217
+      "at": "2026-12-10T16:30:57Z",
+      "duration_ms": 115
     }
   ],
   "europe_now": [
     {
-      "title": "EU Budget Summit Postponed to 2027",
-      "summary": "The European Union has delayed its critical budget summit until January following statements from Spain's outgoing leadership regarding negotiation limits.",
+      "title": "EU budget talks delayed",
+      "summary": "European Union budget negotiations have been postponed to January following statements from Spain's outgoing prime minister regarding negotiation limits.",
       "article_ids": [
-        "9506c24ba0729f387964f106",
-        "cbacfe397dad9727a7a7a633"
+        "cbacfe397dad9727a7a7a633",
+        "9506c24ba0729f387964f106"
       ],
       "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election",
-          "headline": "EU budget summit postponed",
-          "published_at": "2026-12-10T12:41:36Z"
-        },
         {
           "publisher": "EUobserver",
           "url": "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate",
           "headline": "Crunch EU budget talks delayed to January, after Spain’s outgoing PM Sánchez says he can’t ‘legally’ negotiate",
           "published_at": "2026-12-10T13:41:33Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election",
+          "headline": "EU budget summit postponed",
+          "published_at": "2026-12-10T12:41:36Z"
         }
       ],
       "source_count": 2
     },
     {
-      "title": "French President Calls for Military AI Investment",
-      "summary": "French leadership has urged substantial financial backing for military artificial intelligence to prepare national defense for future conflicts.",
+      "title": "French military AI investment",
+      "summary": "President Emmanuel Macron has called for substantial investments in military artificial intelligence to prepare for future conflicts.",
       "article_ids": [
         "b8f71ad45526d3b9b3924095"
       ],
@@ -115,11 +115,11 @@
   ],
   "top_stories": [
     {
-      "title": "Ukraine Conflict and Regional Security",
-      "summary": "Russian leadership described the ongoing eastern offensive as inevitable during year-end remarks. Meanwhile, regional actors discussed various diplomatic and territorial updates regarding the ongoing conflict.",
+      "title": "Ukraine conflict and regional security",
+      "summary": "Russian leadership recently commented on the ongoing conflict and territorial advancements in eastern Ukraine. Meanwhile, observers analyzed various battlefield updates and political implications as winter sets in.",
       "article_ids": [
         "131828c09582e5f72315fb19",
-        "f77a1c7badec51425341cc22"
+        "ce0493f045ea4849601ecb18"
       ],
       "sources": [
         {
@@ -129,27 +129,26 @@
           "published_at": "2026-12-10T13:44:50Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-          "headline": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
-          "published_at": "2026-12-10T11:47:06Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261210-ukraine-weighs-putin-s-year-end-remarks-as-war-enters-another-winter",
+          "headline": "Ukraine weighs Putin's year-end remarks as war enters another winter",
+          "published_at": "2026-12-10T12:18:12Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
-      "title": "Border Controls and Immigration Disputes",
-      "summary": "Spanish authorities are investigating potential governmental involvement from Morocco in a recent border surge. Simultaneously, the United Kingdom has blocked certain nationals from entry amid an ongoing asylum disagreement.",
+      "title": "UK immigration measures",
+      "summary": "British authorities have blocked the entry of Eritrean nationals amid an ongoing disagreement over asylum policies. This decision reflects tightening border controls and diplomatic frictions surrounding migration.",
       "article_ids": [
-        "f595d647192edfb40c607517",
         "5c472e75a6016804546cba6e"
       ],
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge",
-          "headline": "Spanish police suspect Morocco government role in Ceuta border surge",
-          "published_at": "2026-12-10T13:52:17Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eritrean-nationals-blocked-from-uk-over-asylum-row",
+          "headline": "Eritrean nationals blocked from UK over asylum row",
+          "published_at": "2026-12-10T12:10:58Z"
         }
       ],
       "source_count": 1
@@ -242,6 +241,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "ef03b7f67f5cdef41759cbde",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Les Français qui pèsent en Europe",
+      "url": "https://www.politico.eu/podcast/playbook-paris-podcast/les-francais-qui-pesent-en-europe",
+      "published_at": "2026-12-10T16:30:39Z",
+      "collected_at": "2026-12-10T16:30:57Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
     {
       "id": "fcdb6986c45f722e57f334c6",
       "source_id": "france24",
