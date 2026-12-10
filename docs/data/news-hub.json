@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-10T09:30:59Z",
-  "last_successful_collection_at": "2026-12-10T09:30:59Z",
+  "generated_at": "2026-12-10T10:01:05Z",
+  "last_successful_collection_at": "2026-12-10T10:01:05Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-10T09:30:59Z",
-      "duration_ms": 531
+      "at": "2026-12-10T10:01:05Z",
+      "duration_ms": 327
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-10T09:30:59Z",
-      "duration_ms": 187
+      "at": "2026-12-10T10:01:05Z",
+      "duration_ms": 199
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-10T09:30:59Z",
-      "duration_ms": 275
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-10T10:01:05Z",
+      "duration_ms": 88
     },
     {
       "id": "euractiv",
@@ -33,51 +33,84 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-10T09:30:59Z",
-      "duration_ms": 99
+      "at": "2026-12-10T10:01:05Z",
+      "duration_ms": 93
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-10T09:30:59Z",
-      "duration_ms": 1109
+      "at": "2026-12-10T10:01:05Z",
+      "duration_ms": 975
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "57",
-      "at": "2026-12-10T09:30:59Z",
-      "duration_ms": 266
+      "at": "2026-12-10T10:01:05Z",
+      "duration_ms": 121
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-10T09:30:59Z",
-      "duration_ms": 135
+      "at": "2026-12-10T10:01:05Z",
+      "duration_ms": 112
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-10T09:30:59Z",
-      "duration_ms": 252
+      "at": "2026-12-10T10:01:05Z",
+      "duration_ms": 190
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-10T09:30:59Z",
-      "duration_ms": 71
+      "at": "2026-12-10T10:01:05Z",
+      "duration_ms": 204
     }
   ],
   "europe_now": [
     {
-      "title": "Russian strikes hit Ukrainian port during Putin's year-end conference",
-      "summary": "Russian forces targeted a Ukrainian port facility as the annual year-end presidential conference commenced. The ongoing conflict continues to drive high civilian casualties, with the United Nations reporting the highest death tolls since 2022.",
+      "title": "EU Reaches Key Digital Euro Agreement",
+      "summary": "The European Union has achieved a significant milestone by finalizing a key agreement concerning the digital euro project. This development marks a substantial step forward for the bloc's digital financial strategy.",
       "article_ids": [
-        "f9b99ee9da6903f344d7a9dd",
+        "ea784aec85d5f16572d4342f"
+      ],
+      "sources": [
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-eu-2092-rdf",
+          "headline": "EU reaches key agreement on digital euro",
+          "published_at": "2026-12-10T09:40:00Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Zelenskyy Warns of Western Disunity",
+      "summary": "Ukrainian leadership has publicly warned that Russian efforts to fracture Western allies are currently proving successful. The ongoing conflict continues to strain geopolitical stability and diplomatic cohesion across Europe.",
+      "article_ids": [
+        "1e59f8992ea0fe0720cdee82"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/volodymyr-zelenskyy-warns-vladimir-putin-succeeding-dividing-western-allies",
+          "headline": "Putin’s plan to fracture the West is working, Zelenskyy warns",
+          "published_at": "2026-12-10T05:25:00Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Regional Security and Ukraine Conflict",
+      "summary": "Russian forces have targeted Ukrainian ports while officials hold high-profile press events regarding the ongoing war. Meanwhile, international bodies note severe civilian impacts and persistent security anxieties across the region.",
+      "article_ids": [
         "de283884e81d08abea276866",
         "9a3a5273eb3a83d9c4a99c72"
       ],
@@ -85,7 +118,7 @@
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on",
-          "headline": "Live: Putin to give annual year-end news conference as Ukraine war drags on",
+          "headline": "Live: Russia targets Ukrainian port as Putin gives year-end news conference",
           "published_at": "2026-12-10T06:35:05Z"
         },
         {
@@ -96,32 +129,12 @@
         }
       ],
       "source_count": 2
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "European Security and Transatlantic Relations",
-      "summary": "European leaders emphasize that Ukraine remains a critical security priority for the continent amid a widening gap between American and European backing. Ukrainian leadership warns that ongoing friction is helping western adversaries fracture international alliances.",
-      "article_ids": [
-        "f91c04d7353eb0b023b44052",
-        "1e59f8992ea0fe0720cdee82"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/spotlight/20261210-ukraine-a-core-security-interest-for-europe-growing-asymmetry-between-us-european-support",
-          "headline": "Ukraine 'a core security interest' for Europe: 'Growing asymmetry’ between US & European support",
-          "published_at": "2026-12-10T08:08:11Z"
-        }
-      ],
-      "source_count": 1
     },
     {
-      "title": "Political Shifts in Germany",
-      "summary": "Political analysts are closely examining the growing influence and rising power of the Alternative for Germany party in eastern regions. Mainstream political parties face scrutiny over how to address these shifting voter dynamics and regional governance challenges.",
+      "title": "Rise of the Far-Right in Germany",
+      "summary": "Political analysts and media outlets are closely examining the expanding influence and power held by Germany's far-right AfD party in the eastern regions. This shift represents a notable change in the country's domestic political landscape.",
       "article_ids": [
-        "e3e1dddb0c3812a47aa2f304",
-        "0de8981004d3ac9dfcdfd52b"
+        "e3e1dddb0c3812a47aa2f304"
       ],
       "sources": [
         {
@@ -129,18 +142,39 @@
           "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
           "headline": "What can Germany's far-right AfD do with its new power in the east?",
           "published_at": "2026-12-10T00:26:50Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-          "headline": "What can Germany's far-right AfD do with its new power in east?",
-          "published_at": "2026-12-10T00:26:50Z"
         }
       ],
       "source_count": 1
     }
   ],
   "developing": [
+    {
+      "label": "Ukraine · security · support",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 3,
+      "latest_at": "2026-12-10T08:08:11Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/tv-shows/spotlight/20261210-ukraine-a-core-security-interest-for-europe-growing-asymmetry-between-us-european-support",
+          "headline": "Ukraine 'a core security interest' for Europe: 'Growing asymmetry’ between US & European support",
+          "published_at": "2026-12-10T08:08:11Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "published_at": "2026-12-09T19:25:51Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/nato-downplays-kushner-ukraine-security-guarantee-talks",
+          "headline": "NATO downplays Kushner’s Ukraine security guarantee talks",
+          "published_at": "2026-12-09T14:25:16Z"
+        }
+      ]
+    },
     {
       "label": "Federal · rate · Reserve · Trump",
       "origin": "convergence",
@@ -203,24 +237,37 @@
           "published_at": "2026-12-09T15:52:28Z"
         }
       ]
-    },
-    {
-      "label": "Eisenkot · government · Israeli · vote",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 4,
-      "latest_at": "2026-12-10T01:31:28Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
-          "headline": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
-          "published_at": "2026-12-10T01:31:28Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "4314412ba55e2a7cda632ac6",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "coming soon",
+      "url": "https://www.politico.eu/sponsored-content/coming-soon",
+      "published_at": "2026-12-10T09:43:12Z",
+      "collected_at": "2026-12-10T10:01:05Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "ea784aec85d5f16572d4342f",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "EU reaches key agreement on digital euro",
+      "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-10T09:40:00Z",
+      "collected_at": "2026-12-10T10:01:05Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
     {
       "id": "75a866744c731b12e158d319",
       "source_id": "france24",
@@ -2056,20 +2103,6 @@
       ]
     },
     {
-      "id": "c0f1f5674bc16720d3ddb468",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Poland moves to introduce fast-track residence permits for migrants from developed countries",
-      "url": "https://notesfrompoland.com/2026/12/09/poland-moves-to-introduce-fast-track-residence-permits-for-migrants-from-developed-countries",
-      "published_at": "2026-12-09T09:20:20Z",
-      "collected_at": "2026-12-09T09:31:04Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "d66afa3f035ccdce50b3da5f",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2123,20 +2156,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "907b39f48d286d34f61ea0f7",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Is the Russia-North Korea alliance on the rocks?",
-      "url": "https://www.dw.com/en/is-the-russia-north-korea-alliance-on-the-rocks/a-80170149?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-08T15:31:00Z",
-      "collected_at": "2026-12-09T09:31:04Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     },
     {
