@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-11T11:01:17Z",
-  "last_successful_collection_at": "2026-12-11T11:01:17Z",
+  "generated_at": "2026-12-11T11:31:04Z",
+  "last_successful_collection_at": "2026-12-11T11:31:04Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-11T11:01:17Z",
-      "duration_ms": 724
+      "at": "2026-12-11T11:31:04Z",
+      "duration_ms": 504
     },
     {
       "id": "bbc_europe",
       "status": "ok",
-      "count": "22",
-      "at": "2026-12-11T11:01:17Z",
-      "duration_ms": 318
+      "count": "23",
+      "at": "2026-12-11T11:31:04Z",
+      "duration_ms": 181
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-11T11:01:17Z",
-      "duration_ms": 142
+      "at": "2026-12-11T11:31:04Z",
+      "duration_ms": 229
     },
     {
       "id": "euractiv",
@@ -33,59 +33,82 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-11T11:01:17Z",
-      "duration_ms": 2625
+      "at": "2026-12-11T11:31:04Z",
+      "duration_ms": 171
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-11T11:01:17Z",
-      "duration_ms": 1138
+      "at": "2026-12-11T11:31:04Z",
+      "duration_ms": 1209
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "57",
-      "at": "2026-12-11T11:01:17Z",
-      "duration_ms": 1382
+      "at": "2026-12-11T11:31:04Z",
+      "duration_ms": 177
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-11T11:01:17Z",
-      "duration_ms": 183
+      "at": "2026-12-11T11:31:04Z",
+      "duration_ms": 144
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-11T11:01:17Z",
-      "duration_ms": 389
+      "at": "2026-12-11T11:31:04Z",
+      "duration_ms": 249
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-11T11:01:17Z",
-      "duration_ms": 84
+      "at": "2026-12-11T11:31:04Z",
+      "duration_ms": 72
     }
   ],
   "europe_now": [
     {
-      "title": "French Prime Minister Faces No-Confidence Votes",
-      "summary": "France's prime minister is navigating parliamentary confidence votes as the government attempts to advance the 2027 budget. The political maneuvering highlights ongoing legislative friction and fiscal debates within the country.",
+      "title": "Targeted car bombing in central Kyiv",
+      "summary": "A car bomb explosion in central Kyiv resulted in four fatalities during an apparent targeted attack. The incident adds to ongoing security concerns as regional strikes continue to impact Ukrainian urban areas.",
       "article_ids": [
-        "cc0d66aae4a5eb94394267cf",
+        "d34eb4da9cff4548bbcf9ae9",
+        "f6c090ab51a766490c70004b"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "headline": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+          "published_at": "2026-12-11T11:28:38Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+          "headline": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
+          "published_at": "2026-12-11T03:57:03Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "French government navigates confidence votes and budget proceedings",
+      "summary": "The French prime minister faced multiple no-confidence votes in parliament while pursuing legislative approval for the upcoming budget. Authorities navigated political challenges surrounding the fiscal measures.",
+      "article_ids": [
+        "89489d76c906367d5403844f",
         "a79b5e05319ecacc52e20c47"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261211-french-pm-lecornu-set-to-survive-no-confidence-votes-with-far-right-support",
-          "headline": "French PM Lecornu set to survive no-confidence votes with far right support",
-          "published_at": "2026-12-11T10:05:58Z"
+          "url": "https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament",
+          "headline": "French PM likely to survive confidence votes, then ram budget through parliament",
+          "published_at": "2026-12-11T10:06:49Z"
         },
         {
           "publisher": "France 24 English",
@@ -95,10 +118,28 @@
         }
       ],
       "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Ursula von der Leyen announces leadership plans",
+      "summary": "The European Commission president has formally stated that she will not seek a third term in office. This announcement marks a forthcoming transition at the highest level of European Union leadership.",
+      "article_ids": [
+        "5644d34c25dfb23bb5a3323a"
+      ],
+      "sources": [
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Ursula von der Leyen rules out third term as EU chief",
+          "published_at": "2026-12-11T04:01:00Z"
+        }
+      ],
+      "source_count": 1
     },
     {
-      "title": "EU Budget Summit Postponed Amid Institutional Delays",
-      "summary": "The European Union's major budget summit has been delayed, altering the anticipated timeline for high-stakes financial negotiations among member states. European leaders are now adjusting their diplomatic and legislative schedules accordingly.",
+      "title": "EU budget summit postponement",
+      "summary": "The European Union's major budget summit has encountered an official delay. Member states and institutional leaders are currently reassessing timelines for upcoming financial negotiations.",
       "article_ids": [
         "97cc797ea97e49f1bddc4354",
         "a5d2e96f1f21eda5a707721f"
@@ -118,84 +159,25 @@
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "French Political Developments",
-      "summary": "French Prime Minister Lecornu is working to secure survival through no-confidence votes with far-right support. The administration is pushing to implement the national budget through parliament despite intense opposition.",
+      "title": "Italian diplomatic positioning in North Africa",
+      "summary": "Italy has emphasized specific geopolitical boundaries regarding North Africa during high-level diplomatic exchanges. Rome continues to spearhead broader European Union influence initiatives in the region.",
       "article_ids": [
-        "cc0d66aae4a5eb94394267cf",
-        "a79b5e05319ecacc52e20c47"
+        "5a65e87ffff7c1511197ef33"
       ],
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261211-french-pm-lecornu-set-to-survive-no-confidence-votes-with-far-right-support",
-          "headline": "French PM Lecornu set to survive no-confidence votes with far right support",
-          "published_at": "2026-12-11T10:05:58Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
-          "headline": "French PM survives second no-confidence motions in parliament",
-          "published_at": "2026-12-11T07:15:02Z"
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/255320/libya-is-red-line-meloni-warns-zelensky-as-italy-leads-eus-bid-for-influence-in-north-africa",
+          "headline": "Libya is ‘red line’ Meloni warns Zelensky as Italy leads EU’s bid for influence in north Africa",
+          "published_at": "2026-12-11T10:28:17Z"
         }
       ],
       "source_count": 1
-    },
-    {
-      "title": "European Union Leadership and Summits",
-      "summary": "Ursula von der Leyen has stated she will not seek a third term as European Commission chief. Meanwhile, the EU's planned high-level budget summit has encountered a delay.",
-      "article_ids": [
-        "5644d34c25dfb23bb5a3323a",
-        "a5d2e96f1f21eda5a707721f"
-      ],
-      "sources": [
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-eu-2092-rdf",
-          "headline": "Ursula von der Leyen rules out third term as EU chief",
-          "published_at": "2026-12-11T04:01:00Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-big-budget-summit-delay-what-now-antonio-costa-pedro-sanchez-european-council",
-          "headline": "The EU’s big budget summit is delayed. What now?",
-          "published_at": "2026-12-11T02:34:07Z"
-        }
-      ],
-      "source_count": 2
     }
   ],
   "developing": [
-    {
-      "label": "Ukraine · Putin · war · Russia",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 9,
-      "latest_at": "2026-12-11T03:57:03Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
-          "headline": "Live: French FM calls on China to help avoid Ukraine war escalation",
-          "published_at": "2026-12-11T03:57:03Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/255107/ukraines-anti-corruption-watchdogs-call-on-brussels-to-help-guard-their-independence",
-          "headline": "Ukraine’s anti-corruption watchdogs call on Brussels to help guard their independence",
-          "published_at": "2026-12-10T18:24:09Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-          "headline": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
-          "published_at": "2026-12-10T11:47:06Z"
-        }
-      ]
-    },
     {
       "label": "Israel · Eisenkot · Netanyahu · minister",
       "origin": "convergence",
@@ -218,31 +200,10 @@
       ]
     },
     {
-      "label": "PM · confidence · French · budget",
+      "label": "bill · funding · government · shutdown",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 6,
-      "latest_at": "2026-12-11T10:06:49Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament",
-          "headline": "French PM likely to survive confidence votes, then ram budget through parliament",
-          "published_at": "2026-12-11T10:06:49Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate",
-          "headline": "Crunch EU budget talks delayed to January, after Spain’s outgoing PM Sánchez says he can’t ‘legally’ negotiate",
-          "published_at": "2026-12-10T13:41:33Z"
-        }
-      ]
-    },
-    {
-      "label": "government · shutdown · US · avoid",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
+      "item_count": 2,
       "latest_at": "2026-12-11T10:14:05Z",
       "sources": [
         {
@@ -258,9 +219,59 @@
           "published_at": "2026-12-10T12:14:04Z"
         }
       ]
+    },
+    {
+      "label": "annual · Putin",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-10T21:37:53Z",
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+          "headline": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+          "published_at": "2026-12-10T21:37:53Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/5-takeaways-from-vladimir-putin-direct-line-annual-tv-show",
+          "headline": "5 takeaways from Putin’s annual TV show",
+          "published_at": "2026-12-10T19:40:29Z"
+        }
+      ]
+    },
+    {
+      "label": "athletes · banning · blocking · Bulgaria",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-10T13:37:54Z",
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/255129/france-and-denmark-clash-on-banning-russian-tourists-from-eu-as-bulgaria-replaces-slovakia-in-blocking-sanctions-on-russian-sports-teams",
+          "headline": "France and Denmark clash on banning Russian tourists from EU, as Bulgaria replaces Slovakia in blocking sanctions on Russian athletes",
+          "published_at": "2026-12-10T13:37:54Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "d34eb4da9cff4548bbcf9ae9",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T11:28:38Z",
+      "collected_at": "2026-12-11T11:31:04Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
     {
       "id": "38568974b06262a53172d5e7",
       "source_id": "euobserver",
@@ -2376,20 +2387,6 @@
       ]
     },
     {
-      "id": "377201333c96d0372493be1d",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Le Pen’s party to spare French government over budget — for now",
-      "url": "https://www.politico.eu/article/marine-le-pen-party-to-spare-french-government-over-budget-for-now",
-      "published_at": "2026-12-10T10:59:16Z",
-      "collected_at": "2026-12-10T11:01:17Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
       "id": "f73c7363ac6f8c14e2e3a216",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2516,34 +2513,6 @@
       ]
     },
     {
-      "id": "89a5bc28d681edb345ff1800",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Support for Ukraine in war with Russia falls to 55% in Poland",
-      "url": "https://notesfrompoland.com/2026/12/10/support-for-ukraine-in-war-with-russia-falls-to-55-in-poland",
-      "published_at": "2026-12-10T10:32:47Z",
-      "collected_at": "2026-12-10T11:01:17Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "624c68d742752ce83052ef55",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Listen: The EU wants to counter third countries’ coercion. But can it?",
-      "url": "https://euobserver.com/255046/listen-the-eu-wants-to-counter-third-countries-coercion-but-can-it",
-      "published_at": "2026-12-10T10:24:36Z",
-      "collected_at": "2026-12-10T11:01:17Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "0e99f6eacd128bc767cf5739",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2555,20 +2524,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "e00179ff8213ecf288b8d437",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "AI heralds 'new age' in warfare, Macron tells France's top military brass",
-      "url": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
-      "published_at": "2026-12-10T09:22:48Z",
-      "collected_at": "2026-12-10T11:01:17Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -2625,6 +2580,20 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "adf8fed37904b99b8a41fda2",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Two days to cross 1,120 miles of desert: The clock that measures butterfly aging is also a window into their migrations",
+      "url": "https://english.elpais.com/climate/2026-12-09/two-days-to-cross-1120-miles-of-desert-the-clock-that-measures-butterfly-aging-is-also-a-window-into-their-migrations.html",
+      "published_at": "2026-12-09T11:11:25Z",
+      "collected_at": "2026-12-11T11:31:04Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -2779,6 +2748,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "d5e758764c9cdef8d5951ba2",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Plot twist: How Europeans can rewrite the Lukoil saga’s ending",
+      "url": "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending",
+      "published_at": "2026-12-03T10:03:49Z",
+      "collected_at": "2026-12-11T11:31:04Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     }
   ]
