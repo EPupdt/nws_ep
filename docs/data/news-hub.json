@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-11T15:01:22Z",
-  "last_successful_collection_at": "2026-12-11T15:01:22Z",
+  "generated_at": "2026-12-11T15:31:05Z",
+  "last_successful_collection_at": "2026-12-11T15:31:05Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-11T15:01:22Z",
-      "duration_ms": 357
+      "at": "2026-12-11T15:31:05Z",
+      "duration_ms": 280
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-11T15:01:22Z",
-      "duration_ms": 152
+      "at": "2026-12-11T15:31:05Z",
+      "duration_ms": 205
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-11T15:01:22Z",
-      "duration_ms": 55
+      "at": "2026-12-11T15:31:05Z",
+      "duration_ms": 158
     },
     {
       "id": "euractiv",
@@ -33,53 +33,75 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-11T15:01:22Z",
-      "duration_ms": 116
+      "at": "2026-12-11T15:31:05Z",
+      "duration_ms": 4628
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-11T15:01:22Z",
-      "duration_ms": 1267
+      "at": "2026-12-11T15:31:05Z",
+      "duration_ms": 964
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-11T15:01:22Z",
-      "duration_ms": 144
+      "at": "2026-12-11T15:31:05Z",
+      "duration_ms": 272
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-11T15:01:22Z",
-      "duration_ms": 118
+      "at": "2026-12-11T15:31:05Z",
+      "duration_ms": 270
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-11T15:01:22Z",
-      "duration_ms": 228
+      "at": "2026-12-11T15:31:05Z",
+      "duration_ms": 570
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-11T15:01:22Z",
-      "duration_ms": 353
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-11T15:31:05Z",
+      "duration_ms": 191
     }
   ],
   "europe_now": [
     {
-      "title": "Security Incident in Ukraine",
-      "summary": "A car bomb explosion in central Kyiv has resulted in multiple fatalities among senior military figures. Emergency services and authorities are responding to the targeted attack.",
+      "title": "French Prime Minister Survives Confidence Votes",
+      "summary": "The French government successfully withstood no-confidence motions in parliament as the far-right declined to unseat the administration. Prime Minister Lecornu navigated the challenges to advance the 2027 budget plans.",
+      "article_ids": [
+        "bc06f32eec2a86a806936f62",
+        "009fa1613946e9f56acedc94"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
+          "headline": "🔴 French PM survives no-confidence motions over social security budget plans",
+          "published_at": "2026-12-11T11:04:34Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261211-french-pm-survives-no-confidence-votes-as-far-right-declines-to-topple-govt",
+          "headline": "French PM survives no-confidence votes as far right declines to topple govt",
+          "published_at": "2026-12-11T12:39:15Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Car Bomb Attack in Kyiv",
+      "summary": "A targeted vehicle explosion in central Kyiv resulted in multiple fatalities, including senior Ukrainian military figures. Security incidents continue to impact urban infrastructure and high-ranking personnel within Ukraine.",
       "article_ids": [
         "d6cf2066b773f228ae7bb0aa",
-        "ca25f040978c6e82a3322ade",
-        "d34eb4da9cff4548bbcf9ae9"
+        "ca25f040978c6e82a3322ade"
       ],
       "sources": [
         {
@@ -96,52 +118,12 @@
         }
       ],
       "source_count": 1
-    },
-    {
-      "title": "French Government Survives Confidence Votes",
-      "summary": "The French prime minister successfully navigated no-confidence motions in parliament regarding social security and budget plans. The survival allows the administration to proceed with its legislative agenda.",
-      "article_ids": [
-        "009fa1613946e9f56acedc94",
-        "bc06f32eec2a86a806936f62",
-        "89489d76c906367d5403844f"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261211-french-pm-survives-no-confidence-votes-as-far-right-declines-to-topple-govt",
-          "headline": "French PM survives no-confidence votes as far right declines to topple govt",
-          "published_at": "2026-12-11T12:39:15Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
-          "headline": "🔴 French PM survives no-confidence motions over social security budget plans",
-          "published_at": "2026-12-11T11:04:34Z"
-        }
-      ],
-      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "Spyware Allegations in Greece",
-      "summary": "The founder of Intellexa has stated that the Greek government purchased and utilized illicit surveillance technology. This disclosure brings renewed scrutiny to domestic intelligence operations and governance.",
-      "article_ids": [
-        "2166031b536c659635024e6a"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/intellexa-founder-greece-government-bought-used-illegal-spyware",
-          "headline": "Spyware merchant says Greek government bought and used illegal spyware",
-          "published_at": "2026-12-11T14:54:23Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "New Restrictions in Poland",
-      "summary": "Polish authorities have implemented a ban on nighttime retail alcohol sales alongside restrictions on all forms of advertising. The regulatory changes aim to address public health concerns across the country.",
+      "title": "Polish Regulatory Changes",
+      "summary": "Poland has instituted new restrictions banning nighttime alcohol sales in retail shops alongside a complete prohibition on alcohol advertising. The policy changes mark a significant shift in national retail and public health regulations.",
       "article_ids": [
         "7e0ebdb50a65cdd871317322"
       ],
@@ -151,6 +133,22 @@
           "url": "https://notesfrompoland.com/2026/12/11/poland-bans-nighttime-alcohol-sales-in-shops-and-all-forms-of-alcohol-advertising",
           "headline": "Poland bans nighttime alcohol sales in shops and all forms of alcohol advertising",
           "published_at": "2026-12-11T14:20:52Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Spyware Allegations in Greece",
+      "summary": "A spyware merchant publicly stated that the Greek government purchased and utilized illegal surveillance tools. The claims bring renewed scrutiny to institutional oversight and digital privacy standards in the region.",
+      "article_ids": [
+        "2166031b536c659635024e6a"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/intellexa-founder-greece-government-bought-used-illegal-spyware",
+          "headline": "Spyware merchant says Greek government bought and used illegal spyware",
+          "published_at": "2026-12-11T14:54:23Z"
         }
       ],
       "source_count": 1
@@ -244,6 +242,34 @@
   ],
   "radar": [
     {
+      "id": "4ee02328dd11851cd2003a60",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Same-sex marriage in France becomes legal in Japan for first time",
+      "url": "https://www.france24.com/en/tv-shows/access-asia/20261211-same-sex-marriage-in-france-becomes-legal-in-japan-for-first-time",
+      "published_at": "2026-12-11T15:18:17Z",
+      "collected_at": "2026-12-11T15:31:05Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "282e8a3525920cd3c2842494",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "US death penalty: Could botched executions and falling support mark a turning point?",
+      "url": "https://www.france24.com/en/tv-shows/revisited/20261211-us-death-penalty-could-botched-executions-and-falling-support-mark-a-turning-point",
+      "published_at": "2026-12-11T15:16:25Z",
+      "collected_at": "2026-12-11T15:31:05Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
       "id": "2166031b536c659635024e6a",
       "source_id": "politico_europe",
       "source_name": "POLITICO Europe",
@@ -293,6 +319,20 @@
       "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
       "published_at": "2026-12-11T14:27:28Z",
       "collected_at": "2026-12-11T15:01:22Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "7039ffd164b59af051556ae2",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Iran declares another public holiday as authorities fight energy shortages",
+      "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
+      "published_at": "2026-12-11T14:27:28Z",
+      "collected_at": "2026-12-11T15:31:05Z",
       "topics": [
         "politics",
         "security",
@@ -395,6 +435,20 @@
         "institutions",
         "policy",
         "rights"
+      ]
+    },
+    {
+      "id": "73456c77f5deffd9a6ad278f",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Polish ultraconservative group responds to Guardian report on its anti-LGBT “witch-hunt” in Africa",
+      "url": "https://notesfrompoland.com/2026/12/11/polish-ultraconservative-group-responds-to-guardian-report-on-its-anti-lgbt-witch-hunt-in-africa",
+      "published_at": "2026-12-11T13:02:15Z",
+      "collected_at": "2026-12-11T15:31:05Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
       ]
     },
     {
@@ -804,6 +858,20 @@
       ]
     },
     {
+      "id": "e5fb90ca121eb8ce3b0d2bc3",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Listen: Grenades or dialogue, how do police handle protests across Europe?",
+      "url": "https://euobserver.com/255304/listen-grenades-or-dialogue-or-how-do-police-handle-protests-across-europe",
+      "published_at": "2026-12-11T08:37:56Z",
+      "collected_at": "2026-12-11T15:31:05Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
       "id": "176ebcafc5416491a110a5a0",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1119,6 +1187,20 @@
       "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
       "published_at": "2026-12-11T03:57:03Z",
       "collected_at": "2026-12-11T14:31:03Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "fcc44aed5925e572c9efc8b0",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Live: Zelensky slams 'savage' Russian strike on city bus that killed at least 20",
+      "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+      "published_at": "2026-12-11T03:57:03Z",
+      "collected_at": "2026-12-11T15:31:05Z",
       "topics": [
         "politics",
         "security",
@@ -2204,6 +2286,20 @@
       ]
     },
     {
+      "id": "632c9ab8c9dc668cc57251a9",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
+      "url": "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-09T15:04:00Z",
+      "collected_at": "2026-12-11T15:31:05Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
       "id": "d81b3bbd6dfd2e4d8d87691a",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -2663,109 +2759,6 @@
         "analysis",
         "foreign_policy",
         "security"
-      ]
-    },
-    {
-      "id": "4166491ea3b998612713e1d2",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Alarms, notifications, virtual assistants: How do constant distractions affect our brains?",
-      "url": "https://english.elpais.com/science-tech/2026-12-03/alarms-notifications-virtual-assistants-how-do-constant-distractions-affect-our-brains.html",
-      "published_at": "2026-12-03T12:44:42Z",
-      "collected_at": "2026-12-11T14:31:03Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "d5e758764c9cdef8d5951ba2",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Plot twist: How Europeans can rewrite the Lukoil saga’s ending",
-      "url": "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending",
-      "published_at": "2026-12-03T10:03:49Z",
-      "collected_at": "2026-12-11T11:31:04Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
-      "id": "c0d3911d5f6dc69a26c8c66d",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 5b: The path to Ukraine’s membership of the EU: conversation with Ambassador-designate Kachka",
-      "url": "https://www.bruegel.org/node/12486",
-      "published_at": "2026-08-19T09:43:45Z",
-      "collected_at": "2026-12-11T15:01:22Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "5a3e3db96cb218692abd7084",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 2a: Can the EU's better regulation agenda deliver competitiveness?",
-      "url": "https://www.bruegel.org/node/12451",
-      "published_at": "2026-07-23T09:23:23Z",
-      "collected_at": "2026-12-11T15:01:22Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "d1b8e11cb3441dfa0a9ba6df",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Lunch",
-      "url": "https://www.bruegel.org/node/12382",
-      "published_at": "2026-07-03T09:24:08Z",
-      "collected_at": "2026-12-11T15:01:22Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "b885317f8b1de2f3d05260d3",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 1b: Global monetary issues",
-      "url": "https://www.bruegel.org/node/12381",
-      "published_at": "2026-07-03T09:23:49Z",
-      "collected_at": "2026-12-11T15:01:22Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "76143c5a3c61bc287c36d006",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 2b: What would make the European Economy secure in 2030?",
-      "url": "https://www.bruegel.org/node/12380",
-      "published_at": "2026-07-03T09:22:32Z",
-      "collected_at": "2026-12-11T15:01:22Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
       ]
     }
   ]
