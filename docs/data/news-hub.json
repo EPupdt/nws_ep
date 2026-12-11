@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-11T13:31:04Z",
-  "last_successful_collection_at": "2026-12-11T13:31:04Z",
+  "generated_at": "2026-12-11T14:01:14Z",
+  "last_successful_collection_at": "2026-12-11T14:01:14Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-11T13:31:04Z",
-      "duration_ms": 559
+      "at": "2026-12-11T14:01:14Z",
+      "duration_ms": 582
     },
     {
       "id": "bbc_europe",
       "status": "ok",
-      "count": "23",
-      "at": "2026-12-11T13:31:04Z",
-      "duration_ms": 195
+      "count": "24",
+      "at": "2026-12-11T14:01:14Z",
+      "duration_ms": 109
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-11T13:31:04Z",
-      "duration_ms": 147
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-11T14:01:14Z",
+      "duration_ms": 98
     },
     {
       "id": "euractiv",
@@ -33,43 +33,43 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-11T13:31:04Z",
-      "duration_ms": 186
+      "at": "2026-12-11T14:01:14Z",
+      "duration_ms": 166
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-11T13:31:04Z",
-      "duration_ms": 1231
+      "at": "2026-12-11T14:01:14Z",
+      "duration_ms": 1102
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "57",
-      "at": "2026-12-11T13:31:04Z",
-      "duration_ms": 1417
+      "at": "2026-12-11T14:01:14Z",
+      "duration_ms": 514
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-11T13:31:04Z",
-      "duration_ms": 225
+      "at": "2026-12-11T14:01:14Z",
+      "duration_ms": 183
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-11T13:31:04Z",
-      "duration_ms": 248
+      "at": "2026-12-11T14:01:14Z",
+      "duration_ms": 303
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-11T13:31:04Z",
-      "duration_ms": 99
+      "at": "2026-12-11T14:01:14Z",
+      "duration_ms": 78
     }
   ],
   "europe_now": [
@@ -171,33 +171,6 @@
   ],
   "developing": [
     {
-      "label": "Ukraine · war · Putin · annual",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 6,
-      "latest_at": "2026-12-11T03:57:03Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
-          "headline": "Live: French FM calls on China to help avoid Ukraine war escalation",
-          "published_at": "2026-12-11T03:57:03Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/255138/ukraine-sarcastically-thanks-russia-for-fake-war-map-but-is-putin-planning-to-use-it-as-basis-for-peace-talks-ukraine-battlefield-update-day-1750",
-          "headline": "Ukraine sarcastically thanks Russia for fake war map, but is Putin planning to use it as basis for peace talks? (Ukraine Battlefield update, Day 1,750)",
-          "published_at": "2026-12-10T13:49:08Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-          "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-          "published_at": "2026-12-10T13:44:50Z"
-        }
-      ]
-    },
-    {
       "label": "Eisenkot · Israel · minister · Netanyahu",
       "origin": "convergence",
       "source_count": 2,
@@ -240,28 +213,91 @@
       ]
     },
     {
-      "label": "budget · EU · delayed",
+      "label": "bill · US",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-11T02:34:07Z",
+      "item_count": 2,
+      "latest_at": "2026-12-11T11:33:38Z",
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/255441/us-chip-restrictions-on-asml-europes-most-valuable-company-stall-after-republican-revolt-on-defence-bill",
+          "headline": "US chip restrictions on ASML, Europe’s most valuable company, stall after Republican revolt on defence bill",
+          "published_at": "2026-12-11T11:33:38Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-11/senate-to-vote-on-funding-bill-to-avert-us-government-shutdown-hours-before-deadline.html",
+          "headline": "Senate to vote on funding bill to avert US government shutdown hours before deadline",
+          "published_at": "2026-12-11T10:14:05Z"
+        }
+      ]
+    },
+    {
+      "label": "lawmakers · US",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-11T10:02:20Z",
       "sources": [
         {
           "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-big-budget-summit-delay-what-now-antonio-costa-pedro-sanchez-european-council",
-          "headline": "The EU’s big budget summit is delayed. What now?",
-          "published_at": "2026-12-11T02:34:07Z"
+          "url": "https://www.politico.eu/article/us-lawmakers-push-back-against-proposed-eu-tech-tax",
+          "headline": "US lawmakers push back against proposed EU tech tax",
+          "published_at": "2026-12-11T10:02:20Z"
         },
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate",
-          "headline": "Crunch EU budget talks delayed to January, after Spain’s outgoing PM Sánchez says he can’t ‘legally’ negotiate",
-          "published_at": "2026-12-10T13:41:33Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker",
+          "headline": "Nvidia case a 'counterintelligence catastrophe': US lawmaker",
+          "published_at": "2026-12-10T22:34:44Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "73e1b3948d635c8f04c48c8e",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Justin Timberlake starts telling his side of the story: From why he split with Britney Spears to his take on the Janet Jackson Super Bowl scandal",
+      "url": "https://english.elpais.com/people/2026-12-11/justin-timberlake-starts-telling-his-side-of-the-story-from-why-he-split-with-britney-spears-to-his-take-on-the-janet-jackson-super-bowl-scandal.html",
+      "published_at": "2026-12-11T13:44:00Z",
+      "collected_at": "2026-12-11T14:01:14Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "d6cf2066b773f228ae7bb0aa",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T13:33:39Z",
+      "collected_at": "2026-12-11T14:01:14Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "18a5bf9ab41ad6b4303db01c",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Tisza sets out to draft a new constitution as Fidesz smears enemies as ‘informants’ (Day 213 of the Tisza government)",
+      "url": "https://euobserver.com/255373/tisza-sets-out-to-draft-a-new-constitution-as-fidesz-smears-enemies-as-informants-day-213-of-the-tisza-government",
+      "published_at": "2026-12-11T13:29:09Z",
+      "collected_at": "2026-12-11T14:01:14Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "3006e3fd6cb42290b5fda167",
       "source_id": "france24",
@@ -326,6 +362,20 @@
       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-11T12:37:28Z",
       "collected_at": "2026-12-11T13:01:16Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "fff27c7373626ea1a15fd955",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T12:20:40Z",
+      "collected_at": "2026-12-11T14:01:14Z",
       "topics": [
         "breaking",
         "politics",
@@ -2209,62 +2259,6 @@
       ]
     },
     {
-      "id": "795c8dfd064ca243214c173a",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
-      "url": "https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing",
-      "published_at": "2026-12-10T13:19:08Z",
-      "collected_at": "2026-12-10T13:31:06Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "b8f71ad45526d3b9b3924095",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Macron calls for massive AI military investments to prepare for ‘new age of war’",
-      "url": "https://www.politico.eu/article/france-emmanuel-macron-calls-for-massive-ai-military-investments-to-prepare-for-new-age-of-war",
-      "published_at": "2026-12-10T13:15:28Z",
-      "collected_at": "2026-12-10T13:31:06Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "fd6d5227c8f1e8aae203547e",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "China uses automotive industry techniques to manufacture 15-minute military drones",
-      "url": "https://english.elpais.com/international/2026-12-10/china-uses-automotive-industry-techniques-to-manufacture-15-minute-military-drones.html",
-      "published_at": "2026-12-10T13:01:44Z",
-      "collected_at": "2026-12-10T13:31:06Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "77223d84ee94b680db2ef63c",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Israel: Netanyahu calls on supporters to ‘fight’ as potential ouster nears",
-      "url": "https://www.france24.com/en/video/20261210-israel-netanyahu-calls-on-supporters-to-fight-as-potential-ouster-nears",
-      "published_at": "2026-12-10T12:54:27Z",
-      "collected_at": "2026-12-10T13:31:06Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "979ee5948e3d75c7ccf65419",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2304,20 +2298,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "0d04bfa1a6dbdeeb8562bdd6",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "How Russia's war against Ukraine is changing life in Kaliningrad",
-      "url": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-10T05:46:00Z",
-      "collected_at": "2026-12-10T13:31:06Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     },
     {
