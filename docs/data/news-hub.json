@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-11T14:01:14Z",
-  "last_successful_collection_at": "2026-12-11T14:01:14Z",
+  "generated_at": "2026-12-11T14:31:03Z",
+  "last_successful_collection_at": "2026-12-11T14:31:03Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-11T14:01:14Z",
-      "duration_ms": 582
+      "at": "2026-12-11T14:31:03Z",
+      "duration_ms": 262
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-11T14:01:14Z",
-      "duration_ms": 109
+      "at": "2026-12-11T14:31:03Z",
+      "duration_ms": 114
     },
     {
       "id": "france24",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-11T14:01:14Z",
-      "duration_ms": 98
+      "status": "ok",
+      "count": "24",
+      "at": "2026-12-11T14:31:03Z",
+      "duration_ms": 143
     },
     {
       "id": "euractiv",
@@ -33,52 +33,78 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-11T14:01:14Z",
-      "duration_ms": 166
+      "at": "2026-12-11T14:31:03Z",
+      "duration_ms": 145
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-11T14:01:14Z",
-      "duration_ms": 1102
+      "at": "2026-12-11T14:31:03Z",
+      "duration_ms": 808
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "57",
-      "at": "2026-12-11T14:01:14Z",
-      "duration_ms": 514
+      "at": "2026-12-11T14:31:03Z",
+      "duration_ms": 137
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-11T14:01:14Z",
-      "duration_ms": 183
+      "at": "2026-12-11T14:31:03Z",
+      "duration_ms": 152
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-11T14:01:14Z",
-      "duration_ms": 303
+      "at": "2026-12-11T14:31:03Z",
+      "duration_ms": 3579
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-11T14:01:14Z",
-      "duration_ms": 78
+      "at": "2026-12-11T14:31:03Z",
+      "duration_ms": 234
     }
   ],
   "europe_now": [
     {
-      "title": "French Government Survives No-Confidence Votes",
-      "summary": "Prime Minister Sébastien Lecornu survived multiple no-confidence motions in parliament as the far-right declined to topple the government during budget debates.",
+      "title": "Car Bomb Kills Senior Military Figures in Kyiv",
+      "summary": "A targeted car bomb explosion in the center of Kyiv resulted in the deaths of multiple senior Ukrainian military personnel. Emergency response teams arrived at the scene following the blast, which caused significant disruption in the capital.",
+      "article_ids": [
+        "d6cf2066b773f228ae7bb0aa",
+        "ca25f040978c6e82a3322ade",
+        "fff27c7373626ea1a15fd955",
+        "d34eb4da9cff4548bbcf9ae9"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "headline": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+          "published_at": "2026-12-11T13:33:39Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "headline": "Car bomb kills Ukrainian general in centre of Kyiv",
+          "published_at": "2026-12-11T12:37:28Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "French Prime Minister Survives Confidence Votes",
+      "summary": "The French government avoided collapse after the prime minister successfully survived multiple no-confidence motions in parliament. Lawmakers voted on the measures amidst ongoing efforts to advance the upcoming social security and national budget plans.",
       "article_ids": [
         "009fa1613946e9f56acedc94",
         "bc06f32eec2a86a806936f62",
+        "cc0d66aae4a5eb94394267cf",
         "022733723ec6ee108e7318b1"
       ],
       "sources": [
@@ -96,35 +122,35 @@
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "Targeted Attack in Kyiv Kills Ukrainian General",
-      "summary": "A car bomb explosion in central Kyiv resulted in multiple fatalities, including a high-ranking Ukrainian general, in what authorities identified as a targeted attack.",
+      "title": "Ukraine Security Incident",
+      "summary": "An explosion caused by a car bomb in central Kyiv resulted in fatalities among senior military figures. The incident highlights ongoing security vulnerabilities within the Ukrainian capital.",
       "article_ids": [
-        "ca25f040978c6e82a3322ade",
-        "d34eb4da9cff4548bbcf9ae9"
+        "d6cf2066b773f228ae7bb0aa",
+        "ca25f040978c6e82a3322ade"
       ],
       "sources": [
         {
           "publisher": "BBC News Europe",
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "headline": "Car bomb kills Ukrainian general in centre of Kyiv",
-          "published_at": "2026-12-11T12:37:28Z"
+          "headline": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+          "published_at": "2026-12-11T13:33:39Z"
         },
         {
           "publisher": "BBC News Europe",
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "headline": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
-          "published_at": "2026-12-11T11:28:38Z"
+          "headline": "Car bomb kills Ukrainian general in centre of Kyiv",
+          "published_at": "2026-12-11T12:37:28Z"
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "French Political Developments",
-      "summary": "French Prime Minister Sébastien Lecornu successfully navigated parliamentary no-confidence votes regarding social security and budgetary legislation. The government maintained its position after opposition efforts failed to gather enough support to force early elections or stall the fiscal plans.",
+      "title": "French Political Stability",
+      "summary": "The French prime minister successfully navigated parliamentary opposition by defeating multiple no-confidence votes. These political challenges arose as the administration pushed forward with its contested legislative budget agenda.",
       "article_ids": [
         "009fa1613946e9f56acedc94",
         "bc06f32eec2a86a806936f62"
@@ -146,27 +172,27 @@
       "source_count": 1
     },
     {
-      "title": "Security Incidents in Ukraine",
-      "summary": "A fatal car bomb explosion struck central Kyiv, resulting in the death of a Ukrainian general and multiple other individuals. Meanwhile, separate missile strikes continued to impact urban infrastructure and transport networks across the country.",
+      "title": "EU Trade and Regulatory Policy",
+      "summary": "European Union member states are approaching an agreement intended to prevent post-Brexit electric vehicle tariffs. Simultaneously, discussions continue regarding external technological regulations and trade rules.",
       "article_ids": [
-        "ca25f040978c6e82a3322ade",
-        "fc133f1f1f3ba295d7188c48"
+        "06073cae8afde2aa42e5e1d1",
+        "ad405602fb9bee467d01b54b"
       ],
       "sources": [
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "headline": "Car bomb kills Ukrainian general in centre of Kyiv",
-          "published_at": "2026-12-11T12:37:28Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-countries-close-in-on-deal-to-dodge-brexit-ev-tariffs",
+          "headline": "EU countries close in on deal to dodge Brexit EV tariffs",
+          "published_at": "2026-12-11T14:10:13Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged",
-          "headline": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
-          "published_at": "2026-12-11T08:00:03Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/us-lawmakers-push-back-against-proposed-eu-tech-tax",
+          "headline": "US lawmakers push back against proposed EU tech tax",
+          "published_at": "2026-12-11T10:02:20Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
   "developing": [
@@ -234,28 +260,70 @@
       ]
     },
     {
-      "label": "lawmakers · US",
+      "label": "EU · rules",
       "origin": "convergence",
       "source_count": 2,
       "item_count": 2,
-      "latest_at": "2026-12-11T10:02:20Z",
+      "latest_at": "2026-12-11T05:32:00Z",
       "sources": [
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/us-lawmakers-push-back-against-proposed-eu-tech-tax",
-          "headline": "US lawmakers push back against proposed EU tech tax",
-          "published_at": "2026-12-11T10:02:20Z"
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/254241/investigation-new-files-reveal-irish-lobbying-success-in-getting-eu-to-rethink-farm-methane-rules-in-livestock-plan",
+          "headline": "[Investigation] New files reveal Irish lobbying success in getting EU to rethink farm methane rules in livestock plan",
+          "published_at": "2026-12-11T05:32:00Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker",
-          "headline": "Nvidia case a 'counterintelligence catastrophe': US lawmaker",
-          "published_at": "2026-12-10T22:34:44Z"
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Ursula von der Leyen rules out third term as EU chief",
+          "published_at": "2026-12-11T04:01:00Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "06073cae8afde2aa42e5e1d1",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "EU countries close in on deal to dodge Brexit EV tariffs",
+      "url": "https://www.politico.eu/article/eu-countries-close-in-on-deal-to-dodge-brexit-ev-tariffs",
+      "published_at": "2026-12-11T14:10:13Z",
+      "collected_at": "2026-12-11T14:31:03Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "dc72341a6be2e3d8b1d03450",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Polish conservative think tank hits back at Guardian report on “anti-LGBT witch-hunt” in Africa",
+      "url": "https://notesfrompoland.com/2026/12/11/polish-conservative-think-tank-hits-back-at-guardian-report-on-anti-lgbt-witch-hunt-in-africa",
+      "published_at": "2026-12-11T14:06:01Z",
+      "collected_at": "2026-12-11T14:31:03Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "bf88d991dca73166ab38ae2d",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Egypt's quiet sexual revolution",
+      "url": "https://www.france24.com/en/tv-shows/the-51/20261211-egypt-s-quiet-sexual-revolution",
+      "published_at": "2026-12-11T14:03:18Z",
+      "collected_at": "2026-12-11T14:31:03Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "73e1b3948d635c8f04c48c8e",
       "source_id": "el_pais_english",
@@ -992,6 +1060,20 @@
       "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
       "published_at": "2026-12-11T03:57:03Z",
       "collected_at": "2026-12-11T10:30:58Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "b2fb270aac8b06c0951a64c1",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Live: Car explosion in central Kyiv kills four including brigadier general",
+      "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+      "published_at": "2026-12-11T03:57:03Z",
+      "collected_at": "2026-12-11T14:31:03Z",
       "topics": [
         "politics",
         "security",
@@ -2091,34 +2173,6 @@
       ]
     },
     {
-      "id": "f595d647192edfb40c607517",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Spanish police suspect Morocco government role in Ceuta border surge",
-      "url": "https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge",
-      "published_at": "2026-12-10T13:52:17Z",
-      "collected_at": "2026-12-10T14:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "527283dfc5ff691cf5578fbe",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Ukraine sarcastically thanks Russia for fake war map, but is Putin planning to use it as basis for peace talks? (Ukraine Battlefield update, Day 1,750)",
-      "url": "https://euobserver.com/255138/ukraine-sarcastically-thanks-russia-for-fake-war-map-but-is-putin-planning-to-use-it-as-basis-for-peace-talks-ukraine-battlefield-update-day-1750",
-      "published_at": "2026-12-10T13:49:08Z",
-      "collected_at": "2026-12-10T14:01:18Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "85e65a78cb7173f32476280a",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -2143,118 +2197,6 @@
       "topics": [
         "breaking",
         "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "cbacfe397dad9727a7a7a633",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Crunch EU budget talks delayed to January, after Spain’s outgoing PM Sánchez says he can’t ‘legally’ negotiate",
-      "url": "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate",
-      "published_at": "2026-12-10T13:41:33Z",
-      "collected_at": "2026-12-10T14:01:18Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "569857ba71d2a9a55a80ce21",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "France and Denmark clash on banning Russian tourists from EU, as Bulgaria replaces Slovakia in blocking sanctions on Russian athletes",
-      "url": "https://euobserver.com/255129/france-and-denmark-clash-on-banning-russian-tourists-from-eu-as-bulgaria-replaces-slovakia-in-blocking-sanctions-on-russian-sports-teams",
-      "published_at": "2026-12-10T13:37:54Z",
-      "collected_at": "2026-12-10T14:01:18Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "e341a176799f4bd10bca211b",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Israel: Who's who in Gadi Eisenkot's proposed government",
-      "url": "https://www.france24.com/en/middle-east/20261210-israel-who-s-who-in-gadi-eisenkot-s-proposed-government",
-      "published_at": "2026-12-10T13:30:43Z",
-      "collected_at": "2026-12-10T14:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "58e5fee9205713e58691c5f9",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "UN Security Council steps up search for Guterres's successor",
-      "url": "https://www.france24.com/en/video/20261210-un-security-council-steps-up-search-for-guterres-s-successor",
-      "published_at": "2026-12-10T13:27:02Z",
-      "collected_at": "2026-12-10T14:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "64cb5527694594db19f0c1d5",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "France's Ginette Kolinka, among last Auschwitz survivors, dies at 101",
-      "url": "https://www.france24.com/en/video/20261210-france-s-ginette-kolinka-among-last-auschwitz-survivors-dies-at-101",
-      "published_at": "2026-12-10T13:25:51Z",
-      "collected_at": "2026-12-10T14:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "2247fb709a4524275fd9e3c8",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "French restaurants: Why are they closing?",
-      "url": "https://www.france24.com/en/tv-shows/france-in-focus/20261210-french-restaurants-why-are-they-closing",
-      "published_at": "2026-12-10T13:24:49Z",
-      "collected_at": "2026-12-10T14:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "e3f707306e86627b2ad8ccec",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Diverse faces from left to right in Eisenkot coalition government",
-      "url": "https://www.france24.com/en/video/20261210-diverse-faces-from-left-to-right-in-eisenkot-coalition-government",
-      "published_at": "2026-12-10T13:22:01Z",
-      "collected_at": "2026-12-10T14:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "ac8b020909b92db3f94ecb60",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Eisenkot on course to become Israel PM, ousting Netanyahu",
-      "url": "https://www.france24.com/en/video/20261210-eisenkot-on-course-to-become-israel-pm-ousting-netanyahu",
-      "published_at": "2026-12-10T13:20:35Z",
-      "collected_at": "2026-12-10T14:01:18Z",
-      "topics": [
-        "politics",
-        "security",
         "society"
       ]
     },
@@ -2553,6 +2495,20 @@
       ]
     },
     {
+      "id": "549fdbfb885b96f6112470f1",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "In Rio de Janeiro, one of the world’s best schools shines bright amid the crossfire between narcos and the police",
+      "url": "https://english.elpais.com/education/2026-12-08/in-rio-de-janeiro-one-of-the-worlds-best-schools-shines-bright-amid-the-crossfire-between-narcos-and-the-police.html",
+      "published_at": "2026-12-08T12:22:00Z",
+      "collected_at": "2026-12-11T14:31:03Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "6c28d7c9a9392a16ac661154",
       "source_id": "notes_from_poland",
       "source_name": "Notes from Poland",
@@ -2644,6 +2600,48 @@
       "url": "https://english.elpais.com/international/2026-12-05/italy-continues-the-search-for-borsellinos-red-notebook-a-guide-to-the-labyrinth-of-mafia-mysteries.html",
       "published_at": "2026-12-05T04:00:00Z",
       "collected_at": "2026-12-11T13:01:16Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "2d1bc789d66da34b7ce75ddd",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The secret of ‘Wolbachia,’ the bacteria that turns male insects into females",
+      "url": "https://english.elpais.com/science-tech/2026-12-05/the-secret-of-wolbachia-the-bacteria-that-turns-male-insects-into-females.html",
+      "published_at": "2026-12-05T04:00:00Z",
+      "collected_at": "2026-12-11T14:31:03Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "d3a832d347fbaee739c4d027",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Mercosur shakes after Brazil announces it will negotiate unilaterally with other countries",
+      "url": "https://english.elpais.com/economy-and-business/2026-12-04/mercosur-shakes-after-brazil-announces-it-will-negotiate-unilaterally-with-other-countries.html",
+      "published_at": "2026-12-04T20:03:12Z",
+      "collected_at": "2026-12-11T14:31:03Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "4166491ea3b998612713e1d2",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Alarms, notifications, virtual assistants: How do constant distractions affect our brains?",
+      "url": "https://english.elpais.com/science-tech/2026-12-03/alarms-notifications-virtual-assistants-how-do-constant-distractions-affect-our-brains.html",
+      "published_at": "2026-12-03T12:44:42Z",
+      "collected_at": "2026-12-11T14:31:03Z",
       "topics": [
         "politics",
         "society",
