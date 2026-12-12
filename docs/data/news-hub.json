@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-12T09:01:25Z",
-  "last_successful_collection_at": "2026-12-12T09:01:25Z",
+  "generated_at": "2026-12-12T09:31:13Z",
+  "last_successful_collection_at": "2026-12-12T09:31:13Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-12T09:01:25Z",
-      "duration_ms": 3657
+      "at": "2026-12-12T09:31:13Z",
+      "duration_ms": 96
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-12T09:01:25Z",
-      "duration_ms": 232
+      "at": "2026-12-12T09:31:13Z",
+      "duration_ms": 205
     },
     {
       "id": "france24",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-12T09:01:25Z",
-      "duration_ms": 107
+      "status": "ok",
+      "count": "24",
+      "at": "2026-12-12T09:31:13Z",
+      "duration_ms": 163
     },
     {
       "id": "euractiv",
@@ -33,50 +33,52 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-12T09:01:25Z",
-      "duration_ms": 142
+      "at": "2026-12-12T09:31:13Z",
+      "duration_ms": 242
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-12T09:01:25Z",
-      "duration_ms": 1105
+      "at": "2026-12-12T09:31:13Z",
+      "duration_ms": 1268
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-12T09:01:25Z",
-      "duration_ms": 216
+      "at": "2026-12-12T09:31:13Z",
+      "duration_ms": 156
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-12T09:01:25Z",
-      "duration_ms": 269
+      "at": "2026-12-12T09:31:13Z",
+      "duration_ms": 384
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-12T09:01:25Z",
-      "duration_ms": 435
+      "at": "2026-12-12T09:31:13Z",
+      "duration_ms": 293
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-12T09:01:25Z",
-      "duration_ms": 70
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-12T09:31:13Z",
+      "duration_ms": 756
     }
   ],
   "europe_now": [
     {
-      "title": "Fatal Explosion at Serbian Explosives Plant",
-      "summary": "An explosion at an explosives plant in Serbia caused deaths and injured hundreds of people. The incident also led to evacuations in the surrounding area.",
+      "title": "Industrial Explosion in Serbia",
+      "summary": "A massive explosion at an explosives factory in Serbia has resulted in fatalities and hundreds of injuries, triggering widespread evacuations.",
       "article_ids": [
+        "e6ea360e384109db8789542f",
+        "10e57e23094957ea8dbe18cd",
         "8e224a04af76748ab030978f",
         "a607ebd72c60b806a2431945"
       ],
@@ -84,80 +86,68 @@
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-          "headline": "Massive blast at Serbian explosives factory injures many, forces evacuations",
-          "published_at": "2026-12-12T07:26:13Z"
+          "headline": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+          "published_at": "2026-12-12T08:50:08Z"
         },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-          "headline": "Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+          "headline": "Massive blast at Serbian explosives factory injures many, forces evacuations",
           "published_at": "2026-12-12T07:26:13Z"
         }
       ],
       "source_count": 1
     },
     {
-      "title": "Deadly Strikes and Kyiv Car Bombing in Ukraine",
-      "summary": "Recent strikes across Ukraine left 29 people dead, including casualties from a Russian attack on buses in Zaporizhzhia and a vehicle explosion in central Kyiv that killed four people, among them a Ukrainian general. Ukrainian President Volodymyr Zelensky condemned the bus attack as diplomatic discussions emerged regarding potential holiday ceasefires.",
+      "title": "EU Adopts New Sanctions Package",
+      "summary": "The European Union has formally agreed to its 22nd package of sanctions against Russia, with targeted measures focusing on shipping and athletes.",
       "article_ids": [
-        "6bd4622e1f56be431849146e",
-        "21b76efbbcfadc78eab12128",
-        "268047fe00be4bda84cfc352",
-        "18049c7b593fdd4e74e23507",
-        "79fb973b42682260fcfa2ae6"
+        "6823b22bc9e96a68888583f6"
       ],
       "sources": [
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "published_at": "2026-12-11T21:09:39Z"
-        },
-        {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
-          "headline": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
-          "published_at": "2026-12-11T16:56:22Z"
+          "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
+          "headline": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+          "published_at": "2026-12-12T09:25:36Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "Fatal Explosion at Serbian Explosives Plant",
-      "summary": "An explosion at an explosives plant in Serbia caused deaths and injured hundreds of people. The incident also led to evacuations in the surrounding area.",
+      "title": "Catalan Separatist Return",
+      "summary": "Catalan separatist leader Carles Puigdemont has returned to Spain following nearly a decade spent in exile. His arrival coincides with shifting political dynamics in Madrid.",
       "article_ids": [
-        "8e224a04af76748ab030978f",
-        "a607ebd72c60b806a2431945"
+        "029f53c428975a909c20c447",
+        "c59f24b7013d853220f8e950"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-          "headline": "Massive blast at Serbian explosives factory injures many, forces evacuations",
-          "published_at": "2026-12-12T07:26:13Z"
+          "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+          "headline": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+          "published_at": "2026-12-12T09:27:35Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-          "headline": "Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
-          "published_at": "2026-12-12T07:26:13Z"
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+          "published_at": "2026-12-12T09:13:00Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
-      "title": "Deadly Strikes and Holiday Ceasefire Talks in Ukraine",
-      "summary": "Recent strikes across Ukraine left 29 people dead, including casualties from an attack on buses in Zaporizhzhia and a vehicle explosion in central Kyiv that killed four people, among them a Ukrainian general. Ukrainian President Volodymyr Zelensky condemned the bus attack and suggested proposed holiday truces could help advance peace negotiations, as Donald Trump and Vladimir Putin discussed a Christmas halt in fighting.",
+      "title": "Ukraine Conflict and Ceasefire Talks",
+      "summary": "Recent deadly attacks across Ukraine have resulted in dozens of casualties, including senior military figures and civilians. Meanwhile, discussions regarding potential holiday ceasefires continue as leaders weigh diplomatic opportunities.",
       "article_ids": [
+        "c5d064677dc7fd16bab29ee8",
+        "a9d3a86e787b4a0012164ada",
         "6bd4622e1f56be431849146e",
         "21b76efbbcfadc78eab12128",
-        "ff04258b9e14e9cfd1e19c5e",
-        "268047fe00be4bda84cfc352",
-        "a9d3a86e787b4a0012164ada",
-        "18049c7b593fdd4e74e23507",
-        "79fb973b42682260fcfa2ae6"
+        "ff04258b9e14e9cfd1e19c5e"
       ],
       "sources": [
         {
@@ -167,23 +157,29 @@
           "published_at": "2026-12-11T21:09:39Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
-          "headline": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
-          "published_at": "2026-12-11T16:56:22Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "headline": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
+          "published_at": "2026-12-11T18:47:24Z"
         }
       ],
-      "source_count": 2
-    },
+      "source_count": 1
+    }
+  ],
+  "developing": [
     {
-      "title": "Delayed European Union Budget Negotiations",
-      "summary": "Delays in resolving a European Union budget dispute have left backing for Ukraine uncertain as member states attempt to secure an agreement. Meanwhile, responsibility for the challenging European Union budget file is being handed over from Sánchez to Feijóo.",
-      "article_ids": [
-        "deab02eb76355b2e77607200",
-        "e052703bd87f529fe7e0a63e",
-        "1d5c0e5415354768a59e9a39"
-      ],
+      "label": "budget · EU",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 3,
+      "latest_at": "2026-12-12T03:00:00Z",
       "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/sanchez-passes-poisoned-eu-budget-chalice-to-feijoo",
+          "headline": "Sánchez passes poisoned EU budget chalice to Feijóo",
+          "published_at": "2026-12-12T03:00:00Z"
+        },
         {
           "publisher": "Deutsche Welle",
           "url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-eu-2092-rdf",
@@ -191,56 +187,13 @@
           "published_at": "2026-12-11T16:56:00Z"
         },
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/sanchez-passes-poisoned-eu-budget-chalice-to-feijoo",
-          "headline": "Sánchez passes poisoned EU budget chalice to Feijóo",
-          "published_at": "2026-12-12T03:00:00Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal",
+          "headline": "A moment of truth for the EU budget: Countries scramble to reach a deal",
+          "published_at": "2026-12-11T16:45:14Z"
         }
-      ],
-      "source_count": 2
+      ]
     },
-    {
-      "title": "Nationalist Momentum and French Election Warnings",
-      "summary": "Political advances by nationalist groups in Germany and Spain have boosted Marine Le Pen and the National Rally party in France ahead of elections that former Italian Prime Minister Enrico Letta warned could severely impact the European Union. Separately, former diplomats are divided over Le Pen's pledge to avoid speaking English.",
-      "article_ids": [
-        "9a620686f39efdfc82a42655",
-        "26d15861224bd85298562d03",
-        "5feaea6e812ec7b0fdb87152"
-      ],
-      "sources": [
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-eu-2092-rdf",
-          "headline": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
-          "published_at": "2026-12-12T08:17:00Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/former-diplomats-split-over-le-pens-vow-to-shun-english",
-          "headline": "Le Pen doesn’t want to speak English. Will she have a choice?",
-          "published_at": "2026-12-12T03:00:00Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "Decade of European Migration and Rights Policies",
-      "summary": "British writer Nathan Akehurst has published a book tracing a decade-long tightening of European policies on migration and human rights. The publication examines ten years of stricter measures affecting both areas across Europe.",
-      "article_ids": [
-        "80d3d1fc19d47480eb5deacb"
-      ],
-      "sources": [
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/255276/british-author-nathan-akehurst-on-how-his-new-book-traces-europes-10-year-crackdown-on-migration-and-human-rights",
-          "headline": "British author Nathan Akehurst on how his new book traces Europe’s 10-year crackdown on migration and human rights",
-          "published_at": "2026-12-12T08:50:00Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "developing": [
     {
       "label": "bill · US · avert · funding",
       "origin": "convergence",
@@ -309,24 +262,121 @@
           "published_at": "2026-12-11T16:41:39Z"
         }
       ]
-    },
-    {
-      "label": "anti · buying · casualties · civilian",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-11T11:34:52Z",
-      "sources": [
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/255261/eu-money-buying-anti-tank-mines-not-covered-by-ottawa-convention-risking-huge-civilian-casualties-in-ukraine-and-elsewhere",
-          "headline": "[Investigation] EU money buying anti-tank mines not covered by Ottawa convention, risking huge civilian casualties in Ukraine and elsewhere",
-          "published_at": "2026-12-11T11:34:52Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "029f53c428975a909c20c447",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+      "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+      "published_at": "2026-12-12T09:27:35Z",
+      "collected_at": "2026-12-12T09:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "6823b22bc9e96a68888583f6",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+      "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
+      "published_at": "2026-12-12T09:25:36Z",
+      "collected_at": "2026-12-12T09:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "ba21888ec357e7202a96e803",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "EU ‘politics got in the way’, as talks on CO2-emissions reform collapse",
+      "url": "https://euobserver.com/259011/eu-politics-got-in-the-way-as-talks-on-co2-emissions-reform-collapse",
+      "published_at": "2026-12-12T09:23:46Z",
+      "collected_at": "2026-12-12T09:31:13Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "c55ee675bcdf4d98373b5020",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Narendra Modi to meet Carney on Saturday",
+      "url": "https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday",
+      "published_at": "2026-12-12T09:23:15Z",
+      "collected_at": "2026-12-12T09:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "c5d064677dc7fd16bab29ee8",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Putin agrees to holiday ceasefire",
+      "url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
+      "published_at": "2026-12-12T09:21:34Z",
+      "collected_at": "2026-12-12T09:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "418f7d045b85eaaa9e1a2fc3",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Gadi Eisenkot moves to rein in settlers",
+      "url": "https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers",
+      "published_at": "2026-12-12T09:18:46Z",
+      "collected_at": "2026-12-12T09:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "c59f24b7013d853220f8e950",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+      "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-12T09:13:00Z",
+      "collected_at": "2026-12-12T09:31:13Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "e6ea360e384109db8789542f",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+      "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+      "published_at": "2026-12-12T08:50:08Z",
+      "collected_at": "2026-12-12T09:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "80d3d1fc19d47480eb5deacb",
       "source_id": "euobserver",
@@ -339,6 +389,20 @@
         "institutions",
         "policy",
         "rights"
+      ]
+    },
+    {
+      "id": "10e57e23094957ea8dbe18cd",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+      "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+      "published_at": "2026-12-12T08:36:07Z",
+      "collected_at": "2026-12-12T09:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -633,6 +697,20 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "d42b554319377893737db760",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "France’s Mélenchon still eyes quick NATO exit despite deal with Greens",
+      "url": "https://www.politico.eu/article/natos-withdrawal-remains-melenchons-priority-despite-his-alliance-with-the-greens",
+      "published_at": "2026-12-11T21:08:28Z",
+      "collected_at": "2026-12-12T09:31:13Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
       ]
     },
     {
