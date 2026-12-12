@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-12T12:01:08Z",
-  "last_successful_collection_at": "2026-12-12T12:01:08Z",
+  "generated_at": "2026-12-12T12:31:08Z",
+  "last_successful_collection_at": "2026-12-12T12:31:08Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-12T12:01:08Z",
-      "duration_ms": 428
+      "at": "2026-12-12T12:31:08Z",
+      "duration_ms": 262
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-12T12:01:08Z",
-      "duration_ms": 122
+      "at": "2026-12-12T12:31:08Z",
+      "duration_ms": 174
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-12T12:01:08Z",
-      "duration_ms": 172
+      "at": "2026-12-12T12:31:08Z",
+      "duration_ms": 98
     },
     {
       "id": "euractiv",
@@ -33,52 +33,53 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-12T12:01:08Z",
-      "duration_ms": 45
+      "at": "2026-12-12T12:31:08Z",
+      "duration_ms": 95
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-12T12:01:08Z",
-      "duration_ms": 811
+      "at": "2026-12-12T12:31:08Z",
+      "duration_ms": 1255
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-12T12:01:08Z",
-      "duration_ms": 156
+      "at": "2026-12-12T12:31:08Z",
+      "duration_ms": 151
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-12T12:01:08Z",
-      "duration_ms": 121
+      "at": "2026-12-12T12:31:08Z",
+      "duration_ms": 125
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-12T12:01:08Z",
-      "duration_ms": 242
+      "at": "2026-12-12T12:31:08Z",
+      "duration_ms": 247
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-12T12:01:08Z",
-      "duration_ms": 193
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-12T12:31:08Z",
+      "duration_ms": 294
     }
   ],
   "europe_now": [
     {
       "title": "Explosion at Serbian Explosives Factory",
-      "summary": "A massive blast occurred at an explosives facility in Serbia, resulting in fatalities and hundreds of injuries. The incident prompted emergency responses and evacuations in the area.",
+      "summary": "A massive blast occurred at an explosives facility in Serbia, causing fatalities and injuring hundreds of people while triggering emergency evacuations.",
       "article_ids": [
         "51ba5545c1992eb04c989b7c",
-        "e6ea360e384109db8789542f"
+        "e6ea360e384109db8789542f",
+        "8e224a04af76748ab030978f"
       ],
       "sources": [
         {
@@ -97,8 +98,44 @@
       "source_count": 2
     },
     {
+      "title": "Belgian Government Resignation",
+      "summary": "Belgian Prime Minister Bart De Wever announced plans to hand over his government's resignation amid ongoing political and budget pressures.",
+      "article_ids": [
+        "d174dec31864649b4c67e0fb"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget",
+          "headline": "Belgian PM De Wever to hand his government’s resignation",
+          "published_at": "2026-12-12T11:32:43Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Ukraine Conflict and Ceasefire Developments",
+      "summary": "Russian strikes killed dozens of people across Ukraine as officials discussed potential holiday ceasefires. President Zelenskyy noted that the proposed pauses could offer an opportunity to negotiate lasting peace.",
+      "article_ids": [
+        "6bd4622e1f56be431849146e",
+        "a9d3a86e787b4a0012164ada",
+        "c5d064677dc7fd16bab29ee8"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "published_at": "2026-12-11T21:09:39Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
       "title": "Return of Catalan Separatist Leader",
-      "summary": "Catalan separatist leader Carles Puigdemont returned to Spain following a prolonged period in self-imposed exile. His arrival coincides with shifting political dynamics within Madrid.",
+      "summary": "Catalan separatist leader Carles Puigdemont returned to Spain following nearly a decade in self-imposed exile. His arrival comes amid shifting political dynamics within the country.",
       "article_ids": [
         "d93c3a3b396ffdaa67cca7bb",
         "029f53c428975a909c20c447",
@@ -121,68 +158,7 @@
       "source_count": 2
     }
   ],
-  "top_stories": [
-    {
-      "title": "EU Sanctions Against Russia",
-      "summary": "The European Union has agreed upon its 22nd package of sanctions directed against Russia. The newly adopted measures specifically target Russian shipping and athletes.",
-      "article_ids": [
-        "6823b22bc9e96a68888583f6"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
-          "headline": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
-          "published_at": "2026-12-12T09:25:36Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Belgian Government Resignation",
-      "summary": "Belgian Prime Minister Bart De Wever announced his intention to submit his government's resignation. The political development follows ongoing budget challenges in the country.",
-      "article_ids": [
-        "d174dec31864649b4c67e0fb"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget",
-          "headline": "Belgian PM De Wever to hand his government’s resignation",
-          "published_at": "2026-12-12T11:32:43Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
   "developing": [
-    {
-      "label": "Ukraine · Russian · kill · strike",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 5,
-      "latest_at": "2026-12-11T21:09:39Z",
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "published_at": "2026-12-11T21:09:39Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
-          "headline": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
-          "published_at": "2026-12-11T16:56:22Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/255432/russian-glide-bombs-dropped-by-su-34-jets-are-becoming-more-accurate-and-systematic-ukraine-battlefield-update-day-1751",
-          "headline": "Russian ‘glide bombs’ dropped by Su-34 jets are becoming more accurate and systematic (Ukraine Battlefield update, Day 1,751)",
-          "published_at": "2026-12-11T15:28:57Z"
-        }
-      ]
-    },
     {
       "label": "budget · EU",
       "origin": "convergence",
@@ -211,10 +187,10 @@
       ]
     },
     {
-      "label": "Kyiv · bomb · Ukrainian · attack",
+      "label": "Kyiv · Ukrainian · bomb · centre",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 5,
+      "item_count": 4,
       "latest_at": "2026-12-11T16:43:48Z",
       "sources": [
         {
@@ -232,23 +208,38 @@
       ]
     },
     {
-      "label": "ceasefire · Putin",
+      "label": "athletes · EU · sanctions",
       "origin": "convergence",
       "source_count": 2,
       "item_count": 2,
-      "latest_at": "2026-12-12T09:21:34Z",
+      "latest_at": "2026-12-12T09:25:36Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
-          "headline": "Putin agrees to holiday ceasefire",
-          "published_at": "2026-12-12T09:21:34Z"
+          "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
+          "headline": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+          "published_at": "2026-12-12T09:25:36Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "headline": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-          "published_at": "2026-12-11T18:47:24Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto",
+          "headline": "EU approves new sanctions on Russian athletes, ex-fighters, crypto",
+          "published_at": "2026-12-11T16:17:30Z"
+        }
+      ]
+    },
+    {
+      "label": "buses · insane · kill · Russian",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-11T16:56:22Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+          "headline": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+          "published_at": "2026-12-11T16:56:22Z"
         }
       ]
     }
@@ -280,6 +271,20 @@
         "institutions",
         "politics",
         "policy"
+      ]
+    },
+    {
+      "id": "71d391967d506bcdd3a5375b",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "AfricaTech Prize: a new era for African innovation",
+      "url": "https://www.france24.com/en/africa/20261212-africatech-prize-a-new-era-for-african-innovation",
+      "published_at": "2026-12-12T11:42:45Z",
+      "collected_at": "2026-12-12T12:31:08Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -1697,20 +1702,6 @@
       ]
     },
     {
-      "id": "00bf7878fc2c2fab7a8bebeb",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "EU money buying anti-tank mines not covered by Ottawa convention, risking huge civilian casualties in Ukraine and elsewhere",
-      "url": "https://euobserver.com/255261/eu-money-buying-anti-tank-mines-not-covered-by-ottawa-convention-risking-huge-civilian-casualties-in-ukraine-and-elsewhere",
-      "published_at": "2026-12-11T11:34:52Z",
-      "collected_at": "2026-12-11T12:01:23Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "39cc5e87df07014feccd618f",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1736,48 +1727,6 @@
         "institutions",
         "policy",
         "rights"
-      ]
-    },
-    {
-      "id": "4e2df33e45611209bf377aa3",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "US chip restrictions on ASML, Europe’s most valuable company, stall after Republican revolt on defence bill",
-      "url": "https://euobserver.com/255441/us-chip-restrictions-on-asml-europes-most-valuable-company-stall-after-republican-revolt-on-defence-bill",
-      "published_at": "2026-12-11T11:33:38Z",
-      "collected_at": "2026-12-11T12:01:23Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "a55ffd0c2c3b1c04aa391a26",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "A new generation takes the reins of the EZLN in Mexico",
-      "url": "https://english.elpais.com/international/2026-12-11/a-new-generation-takes-the-reins-of-the-ezln-in-mexico.html",
-      "published_at": "2026-12-11T11:32:44Z",
-      "collected_at": "2026-12-11T12:01:23Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "bc06f32eec2a86a806936f62",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "🔴 French PM survives no-confidence motions over social security budget plans",
-      "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
-      "published_at": "2026-12-11T11:04:34Z",
-      "collected_at": "2026-12-11T12:01:23Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -1823,20 +1772,6 @@
       ]
     },
     {
-      "id": "022733723ec6ee108e7318b1",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "French PM Lecornu survives two no-confidence motions in parliament",
-      "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
-      "published_at": "2026-12-11T07:15:02Z",
-      "collected_at": "2026-12-11T12:01:23Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "b2fb270aac8b06c0951a64c1",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1858,20 +1793,6 @@
       "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
       "published_at": "2026-12-11T03:57:03Z",
       "collected_at": "2026-12-11T15:31:05Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "3a4bd1858cfa909ce12ca4b7",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Nkrumah’s leadership of Ghana’s freedom struggle: 'Important source of fuel' for Martin Luther King",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise",
-      "published_at": "2026-12-10T22:35:10Z",
-      "collected_at": "2026-12-11T12:01:23Z",
       "topics": [
         "politics",
         "security",
@@ -1907,6 +1828,76 @@
       ]
     },
     {
+      "id": "03f24a88ea9193a0aa635706",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "ICE says he was deported to Vietnam, but nobody knows where he is: ‘Did they take him somewhere else?’",
+      "url": "https://english.elpais.com/usa/2026-12-10/ice-says-he-was-deported-to-vietnam-but-nobody-knows-where-he-is-did-they-take-him-somewhere-else.html",
+      "published_at": "2026-12-10T12:22:21Z",
+      "collected_at": "2026-12-12T12:31:08Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "f0c6a5bb9f32ef757a400ce9",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Where does the AfD go next?",
+      "url": "https://ecfr.eu/article/where-does-the-afd-go-next",
+      "published_at": "2026-12-10T12:03:58Z",
+      "collected_at": "2026-12-12T12:31:08Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "ab90e374eb97e783f7d7dc21",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "How Beijing drowned out Tusk’s “voice of Europe”",
+      "url": "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe",
+      "published_at": "2026-12-10T11:40:12Z",
+      "collected_at": "2026-12-12T12:31:08Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "39406786933ac63b62971b67",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "ICE’s new tactic, arresting people outside local jails, meets with pushback",
+      "url": "https://english.elpais.com/usa/2026-12-10/ices-new-tactic-arresting-people-outside-local-jails-meets-with-pushback.html",
+      "published_at": "2026-12-10T11:31:24Z",
+      "collected_at": "2026-12-12T12:31:08Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "d99cf31861302345eec14c46",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Warmest November on record is setting the stage for 2026 to end on a milestone note",
+      "url": "https://english.elpais.com/climate/2026-12-10/warmest-november-on-record-is-setting-the-stage-for-2026-to-end-on-a-milestone-note.html",
+      "published_at": "2026-12-10T11:26:20Z",
+      "collected_at": "2026-12-12T12:31:08Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "0f320989e4c3d9c30faac683",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1932,6 +1923,20 @@
         "analysis",
         "foreign_policy",
         "security"
+      ]
+    },
+    {
+      "id": "18928ab3560ce773485e87a9",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Kaliningrad, the Russian stronghold at the heart of Putin’s plot against Europe",
+      "url": "https://english.elpais.com/international/2026-12-10/kaliningrad-the-russian-stronghold-at-the-heart-of-putins-plot-against-europe.html",
+      "published_at": "2026-12-10T10:39:38Z",
+      "collected_at": "2026-12-12T12:31:08Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -2336,6 +2341,20 @@
       "collected_at": "2026-12-12T08:31:04Z",
       "topics": [
         "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "892e556484a45c9536a0f033",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Polish man who thought he was spying for Russia but was actually reporting to undercover agent convicted",
+      "url": "https://notesfrompoland.com/2026/12/08/polish-man-who-thought-he-was-spying-for-russia-but-was-actually-reporting-to-undercover-agent-convicted",
+      "published_at": "2026-12-08T11:49:12Z",
+      "collected_at": "2026-12-12T12:31:08Z",
+      "topics": [
+        "central_europe",
         "politics",
         "society"
       ]
