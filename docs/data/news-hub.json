@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-12T16:31:03Z",
-  "last_successful_collection_at": "2026-12-12T16:31:03Z",
+  "generated_at": "2026-12-12T17:01:19Z",
+  "last_successful_collection_at": "2026-12-12T17:01:19Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-12T16:31:03Z",
-      "duration_ms": 2608
+      "at": "2026-12-12T17:01:19Z",
+      "duration_ms": 417
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "27",
-      "at": "2026-12-12T16:31:03Z",
-      "duration_ms": 295
+      "at": "2026-12-12T17:01:19Z",
+      "duration_ms": 341
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-12T16:31:03Z",
-      "duration_ms": 127
+      "at": "2026-12-12T17:01:19Z",
+      "duration_ms": 86
     },
     {
       "id": "euractiv",
@@ -33,82 +33,75 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-12T16:31:03Z",
-      "duration_ms": 152
+      "at": "2026-12-12T17:01:19Z",
+      "duration_ms": 90
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-12T16:31:03Z",
-      "duration_ms": 1113
+      "at": "2026-12-12T17:01:19Z",
+      "duration_ms": 1378
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-12T16:31:03Z",
-      "duration_ms": 250
+      "at": "2026-12-12T17:01:19Z",
+      "duration_ms": 181
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-12T16:31:03Z",
-      "duration_ms": 176
+      "at": "2026-12-12T17:01:19Z",
+      "duration_ms": 112
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-12T16:31:03Z",
-      "duration_ms": 432
+      "at": "2026-12-12T17:01:19Z",
+      "duration_ms": 239
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-12T16:31:03Z",
-      "duration_ms": 91
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-12T17:01:19Z",
+      "duration_ms": 303
     }
   ],
   "europe_now": [
     {
       "title": "Explosion at Serbian Factory",
-      "summary": "A massive blast at an explosives factory in Serbia has resulted in fatalities and hundreds of injuries.",
+      "summary": "A massive blast occurred at an explosives facility in Serbia, resulting in fatalities and hundreds of injuries. Emergency responses and evacuations were initiated following the severe incident.",
       "article_ids": [
-        "308ee2c0e64dc43301b46725",
         "cbf6d2d97ae8b292852e4b8f",
         "b9f5a772bacd8bd741ac1fb7",
-        "13c52d36b4e7b6e7ed1ff9b4",
         "51ba5545c1992eb04c989b7c",
-        "b972c8a243c2b7ef6dbe8a04",
         "31edad338cd4036765147644",
-        "e6ea360e384109db8789542f",
-        "10e57e23094957ea8dbe18cd",
-        "8e224a04af76748ab030978f",
-        "a607ebd72c60b806a2431945",
-        "45a79fcfca0ed5f5679569ff"
+        "e6ea360e384109db8789542f"
       ],
       "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-          "headline": "Serbia explosion survivor describes waking to screams as blasts rocked homes",
-          "published_at": "2026-12-12T15:35:50Z"
-        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions",
           "headline": "Several killed in Serbia explosions",
           "published_at": "2026-12-12T15:28:31Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra",
+          "headline": "Hundreds injured in blast at explosives factory in Serbia",
+          "published_at": "2026-12-12T10:48:55Z"
         }
       ],
       "source_count": 2
     },
     {
       "title": "Belgian Government Resignation",
-      "summary": "The Belgian government has collapsed and the prime minister has resigned following failed budget negotiations.",
+      "summary": "The Belgian government collapsed and the prime minister submitted his resignation after budget negotiations failed. The political stalemate fractured the ruling coalition.",
       "article_ids": [
         "1ef6b3f68d160e9e82b054b6",
         "d174dec31864649b4c67e0fb",
@@ -133,15 +126,38 @@
   ],
   "top_stories": [
     {
+      "title": "Serbian Factory Explosion",
+      "summary": "Multiple people were killed and hundreds injured following a massive explosion at a Serbian explosives factory. The severe blast prompted extensive emergency operations and evacuations in the area.",
+      "article_ids": [
+        "cbf6d2d97ae8b292852e4b8f",
+        "b9f5a772bacd8bd741ac1fb7",
+        "31edad338cd4036765147644",
+        "e6ea360e384109db8789542f"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people",
+          "headline": "Deadly blast hits Serbian factory, injuring hundreds of people",
+          "published_at": "2026-12-12T14:28:02Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra",
+          "headline": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
+          "published_at": "2026-12-12T10:48:55Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
       "title": "Catalan Separatist Return",
-      "summary": "The former Catalan president has returned to Spain from exile and renewed calls for independence. This development coincides with shifting political dynamics in Madrid.",
+      "summary": "The former Catalan president returned to Spain from exile and renewed calls for independence. His arrival coincided with shifting political dynamics in Madrid.",
       "article_ids": [
         "2b1002887b281b5a496b5fa4",
         "d93c3a3b396ffdaa67cca7bb",
         "facbf45821f02eb120f247b4",
-        "66a5714f721bf2227cd04a01",
-        "029f53c428975a909c20c447",
-        "c59f24b7013d853220f8e950"
+        "029f53c428975a909c20c447"
       ],
       "sources": [
         {
@@ -160,92 +176,31 @@
       "source_count": 2
     },
     {
-      "title": "European Union Sanctions Against Russia",
-      "summary": "The European Union has agreed on its 22nd sanctions package targeting Russia. The measures specifically focus on athletes and shipping.",
+      "title": "Belgian Government Collapse",
+      "summary": "The Belgian government collapsed after budget talks failed among coalition partners. Consequently, the prime minister moved to hand over his resignation.",
       "article_ids": [
-        "6823b22bc9e96a68888583f6"
+        "1ef6b3f68d160e9e82b054b6",
+        "d174dec31864649b4c67e0fb",
+        "40dea9cb7d5e7022f5751404"
       ],
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
-          "headline": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
-          "published_at": "2026-12-12T09:25:36Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget",
+          "headline": "Belgian PM De Wever to hand his government’s resignation",
+          "published_at": "2026-12-12T11:32:43Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget",
+          "headline": "Belgian PM De Wever resigns as budget stalemate fractures coalition",
+          "published_at": "2026-12-12T11:32:43Z"
         }
       ],
       "source_count": 1
     }
   ],
   "developing": [
-    {
-      "label": "budget · EU",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 3,
-      "latest_at": "2026-12-12T03:00:00Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/sanchez-passes-poisoned-eu-budget-chalice-to-feijoo",
-          "headline": "Sánchez passes poisoned EU budget chalice to Feijóo",
-          "published_at": "2026-12-12T03:00:00Z"
-        },
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-eu-2092-rdf",
-          "headline": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
-          "published_at": "2026-12-11T16:56:00Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal",
-          "headline": "A moment of truth for the EU budget: Countries scramble to reach a deal",
-          "published_at": "2026-12-11T16:45:14Z"
-        }
-      ]
-    },
-    {
-      "label": "blast · factory · Serbian · explosives",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 8,
-      "latest_at": "2026-12-12T14:28:02Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people",
-          "headline": "Deadly blast hits Serbian factory, injuring hundreds of people",
-          "published_at": "2026-12-12T14:28:02Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra",
-          "headline": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
-          "published_at": "2026-12-12T10:48:55Z"
-        }
-      ]
-    },
-    {
-      "label": "kill · Ukraine · attacks · insane",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-11T21:09:39Z",
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "published_at": "2026-12-11T21:09:39Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
-          "headline": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
-          "published_at": "2026-12-11T16:56:22Z"
-        }
-      ]
-    },
     {
       "label": "ceasefire · Putin",
       "origin": "convergence",
@@ -266,9 +221,68 @@
           "published_at": "2026-12-11T18:47:24Z"
         }
       ]
+    },
+    {
+      "label": "blasts · describe · explosion · homes",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-12T16:46:40Z",
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "published_at": "2026-12-12T16:46:40Z"
+        }
+      ]
+    },
+    {
+      "label": "blast · causes · explosives · factory",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-12T08:50:08Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+          "headline": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+          "published_at": "2026-12-12T08:50:08Z"
+        }
+      ]
+    },
+    {
+      "label": "22nd · agrees · athletes · EU",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-12T09:25:36Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
+          "headline": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+          "published_at": "2026-12-12T09:25:36Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "d921dddcbc026d88822c195a",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T16:46:40Z",
+      "collected_at": "2026-12-12T17:01:19Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
     {
       "id": "308ee2c0e64dc43301b46725",
       "source_id": "bbc_europe",
@@ -319,6 +333,20 @@
       "url": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike",
       "published_at": "2026-12-12T15:01:57Z",
       "collected_at": "2026-12-12T15:31:08Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "1ff21687e1cd32c41d271355",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+      "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+      "published_at": "2026-12-12T14:45:27Z",
+      "collected_at": "2026-12-12T17:01:19Z",
       "topics": [
         "politics",
         "security",
@@ -767,6 +795,20 @@
       "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
       "published_at": "2026-12-12T07:26:13Z",
       "collected_at": "2026-12-12T13:31:11Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "048749e72dbc340c29756184",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Massive blast at Serbian explosives factory kills at least 11, injuring over 1,700",
+      "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+      "published_at": "2026-12-12T07:26:13Z",
+      "collected_at": "2026-12-12T17:01:19Z",
       "topics": [
         "politics",
         "security",
@@ -1334,34 +1376,6 @@
       ]
     },
     {
-      "id": "18049c7b593fdd4e74e23507",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T16:43:48Z",
-      "collected_at": "2026-12-11T17:01:15Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "79fb973b42682260fcfa2ae6",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Ukrainian general among 4 dead in central Kyiv car blast",
-      "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast",
-      "published_at": "2026-12-11T16:41:39Z",
-      "collected_at": "2026-12-11T17:01:15Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
       "id": "ba72d9974d7ddd2be0d3de24",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1376,62 +1390,6 @@
       ]
     },
     {
-      "id": "83f53f7afc43679cfee3ec83",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "EU approves new sanctions on Russian athletes, ex-fighters, crypto",
-      "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto",
-      "published_at": "2026-12-11T16:17:30Z",
-      "collected_at": "2026-12-11T16:31:09Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "4019730718bbd20cad551dc8",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Shock treatment: What Europeans should tell Xi in Miami",
-      "url": "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami",
-      "published_at": "2026-12-11T16:05:54Z",
-      "collected_at": "2026-12-11T16:31:09Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
-      "id": "b8f47e772998f31bf0910eaa",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Journey to the heart of sound: How the world’s best loudspeaker is made in southern England",
-      "url": "https://english.elpais.com/eps/2026-12-11/journey-to-the-heart-of-sound-how-the-worlds-best-loudspeaker-is-made-in-southern-england.html",
-      "published_at": "2026-12-11T16:05:15Z",
-      "collected_at": "2026-12-11T17:01:15Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "5552d78a99d395672cb11e79",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "How Baby Julieta received the smallest lungs in the world",
-      "url": "https://english.elpais.com/science-tech/2026-12-11/how-baby-julieta-received-the-smallest-lungs-in-the-world.html",
-      "published_at": "2026-12-11T15:29:46Z",
-      "collected_at": "2026-12-11T17:01:15Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "031f46531ebc31ffca09f5ac",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1443,20 +1401,6 @@
         "politics",
         "security",
         "society"
-      ]
-    },
-    {
-      "id": "a107ee3f61fe44a6042bffa7",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "[Investigation] EU money is buying anti-tank mines not covered by Ottawa convention, risking huge civilian casualties in Ukraine and elsewhere",
-      "url": "https://euobserver.com/255261/eu-money-buying-anti-tank-mines-not-covered-by-ottawa-convention-risking-huge-civilian-casualties-in-ukraine-and-elsewhere",
-      "published_at": "2026-12-11T11:34:52Z",
-      "collected_at": "2026-12-11T17:01:15Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
       ]
     },
     {
@@ -1957,34 +1901,6 @@
       "url": "https://english.elpais.com/international/2026-12-09/el-chapos-shadow-hangs-over-kate-del-castillo-11-years-after-their-encounter.html",
       "published_at": "2026-12-09T16:43:08Z",
       "collected_at": "2026-12-11T17:31:08Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "f8c22bc32e163305f4e99c55",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "From a hobby for boomers to a form of therapy for Gen Z: why young people love birdwatching",
-      "url": "https://english.elpais.com/climate/2026-12-09/from-a-hobby-for-boomers-to-a-form-of-therapy-for-gen-z-why-young-people-love-birdwatching.html",
-      "published_at": "2026-12-09T16:00:42Z",
-      "collected_at": "2026-12-11T16:31:09Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "df09e1bc95ad1f4cd7144cce",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "One year on from Australia’s social media ban for under-16s: ‘Our daughter told us how easy it was to lie about her age’",
-      "url": "https://english.elpais.com/international/2026-12-09/one-year-on-from-australias-social-media-ban-for-under-16s-our-daughter-told-us-how-easy-it-was-to-lie-about-her-age.html",
-      "published_at": "2026-12-09T15:26:13Z",
-      "collected_at": "2026-12-11T16:31:09Z",
       "topics": [
         "politics",
         "society",
