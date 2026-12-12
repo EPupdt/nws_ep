@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-12T05:31:01Z",
-  "last_successful_collection_at": "2026-12-12T05:31:01Z",
+  "generated_at": "2026-12-12T06:01:09Z",
+  "last_successful_collection_at": "2026-12-12T06:01:09Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-12T05:31:01Z",
-      "duration_ms": 253
+      "at": "2026-12-12T06:01:09Z",
+      "duration_ms": 54
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-12T05:31:01Z",
-      "duration_ms": 401
+      "at": "2026-12-12T06:01:09Z",
+      "duration_ms": 56
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-12T05:31:01Z",
-      "duration_ms": 210
+      "at": "2026-12-12T06:01:09Z",
+      "duration_ms": 46
     },
     {
       "id": "euractiv",
@@ -33,52 +33,53 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-12T05:31:01Z",
-      "duration_ms": 122
+      "at": "2026-12-12T06:01:09Z",
+      "duration_ms": 57
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-12T05:31:01Z",
-      "duration_ms": 1006
+      "at": "2026-12-12T06:01:09Z",
+      "duration_ms": 799
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-12T05:31:01Z",
-      "duration_ms": 247
+      "at": "2026-12-12T06:01:09Z",
+      "duration_ms": 95
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-12T05:31:01Z",
-      "duration_ms": 162
+      "at": "2026-12-12T06:01:09Z",
+      "duration_ms": 93
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-12T05:31:01Z",
-      "duration_ms": 283
+      "at": "2026-12-12T06:01:09Z",
+      "duration_ms": 205
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-12T05:31:01Z",
-      "duration_ms": 108
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-12T06:01:09Z",
+      "duration_ms": 394
     }
   ],
   "europe_now": [
     {
       "title": "Deadly Attacks and Explosions in Ukraine",
-      "summary": "Recent strikes and a car bomb attack in Ukraine have resulted in dozens of deaths, including senior military figures. President Zelenskyy has condemned the strikes while international leaders discuss potential holiday ceasefires.",
+      "summary": "Recent strikes and a car bomb blast in Kyiv resulted in numerous casualties, including senior Ukrainian military figures. President Zelensky strongly condemned the attacks as the region faces ongoing security threats.",
       "article_ids": [
         "6bd4622e1f56be431849146e",
-        "79fb973b42682260fcfa2ae6"
+        "79fb973b42682260fcfa2ae6",
+        "268047fe00be4bda84cfc352"
       ],
       "sources": [
         {
@@ -86,16 +87,71 @@
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
           "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
           "published_at": "2026-12-11T21:09:39Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast",
+          "headline": "Ukrainian general among 4 dead in central Kyiv car blast",
+          "published_at": "2026-12-11T16:41:39Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "title": "EU Approves New Sanctions Package",
-      "summary": "The European Union has approved a new set of sanctions targeting Russian athletes, former fighters, and cryptocurrency. Meanwhile, member states are working to resolve delays regarding the upcoming EU budget and support for Ukraine.",
+      "summary": "The European Union has officially approved a new set of restrictive measures targeting Russian athletes, former fighters, and cryptocurrency channels. Meanwhile, member states are actively working to resolve budget delays that impact ongoing support for Ukraine.",
       "article_ids": [
-        "83f53f7afc43679cfee3ec83",
-        "deab02eb76355b2e77607200"
+        "deab02eb76355b2e77607200",
+        "83f53f7afc43679cfee3ec83"
+      ],
+      "sources": [
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-eu-2092-rdf",
+          "headline": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+          "published_at": "2026-12-11T16:56:00Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto",
+          "headline": "EU approves new sanctions on Russian athletes, ex-fighters, crypto",
+          "published_at": "2026-12-11T16:17:30Z"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Escalating Conflict in Ukraine",
+      "summary": "A series of deadly attacks across Ukraine, including a strike on a bus and a car blast in central Kyiv, killed dozens of people. The deceased casualties include high-ranking military officials and individuals targeted in heavy bombardments.",
+      "article_ids": [
+        "6bd4622e1f56be431849146e",
+        "79fb973b42682260fcfa2ae6",
+        "21b76efbbcfadc78eab12128"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "published_at": "2026-12-11T21:09:39Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast",
+          "headline": "Ukrainian general among 4 dead in central Kyiv car blast",
+          "published_at": "2026-12-11T16:41:39Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "European Union Policy and Sanctions",
+      "summary": "European authorities have approved fresh sanctions focused on Russian athletes, former combatants, and digital assets. Concurrently, deliberations over delayed budgetary frameworks continue to influence regional stability and support measures.",
+      "article_ids": [
+        "deab02eb76355b2e77607200",
+        "83f53f7afc43679cfee3ec83"
       ],
       "sources": [
         {
@@ -103,43 +159,36 @@
           "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto",
           "headline": "EU approves new sanctions on Russian athletes, ex-fighters, crypto",
           "published_at": "2026-12-11T16:17:30Z"
-        },
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-eu-2092-rdf",
-          "headline": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
-          "published_at": "2026-12-11T16:56:00Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
-  "top_stories": [],
   "developing": [
     {
-      "label": "Kyiv · bomb · attack · Ukrainian",
+      "label": "bill · US · avert · funding",
       "origin": "convergence",
       "source_count": 3,
-      "item_count": 7,
-      "latest_at": "2026-12-11T16:43:48Z",
+      "item_count": 3,
+      "latest_at": "2026-12-12T02:07:26Z",
       "sources": [
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-          "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-          "published_at": "2026-12-11T16:43:48Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast",
-          "headline": "Ukrainian general among 4 dead in central Kyiv car blast",
-          "published_at": "2026-12-11T16:41:39Z"
-        },
-        {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged",
-          "headline": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
-          "published_at": "2026-12-11T08:00:03Z"
+          "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
+          "headline": "US Senate passes stopgap funding bill to avert Christmas shutdown",
+          "published_at": "2026-12-12T02:07:26Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/255441/us-chip-restrictions-on-asml-europes-most-valuable-company-stall-after-republican-revolt-on-defence-bill",
+          "headline": "US chip restrictions on ASML, Europe’s most valuable company, stall after Republican revolt on defence bill",
+          "published_at": "2026-12-11T11:33:38Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-11/senate-to-vote-on-funding-bill-to-avert-us-government-shutdown-hours-before-deadline.html",
+          "headline": "Senate to vote on funding bill to avert US government shutdown hours before deadline",
+          "published_at": "2026-12-11T10:14:05Z"
         }
       ]
     },
@@ -186,23 +235,17 @@
       ]
     },
     {
-      "label": "bill · US",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-11T11:33:38Z",
+      "label": "anti · buying · casualties · civilian",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-11T11:34:52Z",
       "sources": [
         {
           "publisher": "EUobserver",
-          "url": "https://euobserver.com/255441/us-chip-restrictions-on-asml-europes-most-valuable-company-stall-after-republican-revolt-on-defence-bill",
-          "headline": "US chip restrictions on ASML, Europe’s most valuable company, stall after Republican revolt on defence bill",
-          "published_at": "2026-12-11T11:33:38Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/usa/2026-12-11/senate-to-vote-on-funding-bill-to-avert-us-government-shutdown-hours-before-deadline.html",
-          "headline": "Senate to vote on funding bill to avert US government shutdown hours before deadline",
-          "published_at": "2026-12-11T10:14:05Z"
+          "url": "https://euobserver.com/255261/eu-money-buying-anti-tank-mines-not-covered-by-ottawa-convention-risking-huge-civilian-casualties-in-ukraine-and-elsewhere",
+          "headline": "[Investigation] EU money buying anti-tank mines not covered by Ottawa convention, risking huge civilian casualties in Ukraine and elsewhere",
+          "published_at": "2026-12-11T11:34:52Z"
         }
       ]
     }
@@ -346,6 +389,20 @@
         "institutions",
         "politics",
         "policy"
+      ]
+    },
+    {
+      "id": "28a2be71fe7d87272076e2e5",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "US Senate passes stopgap funding bill to avert Christmas shutdown",
+      "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
+      "published_at": "2026-12-12T02:07:26Z",
+      "collected_at": "2026-12-12T06:01:09Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -1816,20 +1873,6 @@
         "institutions",
         "policy",
         "rights"
-      ]
-    },
-    {
-      "id": "13e4e91a06904bea6a49871a",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "2027 : ce que le recours aux médias traditionnels dit des candidats",
-      "url": "https://www.politico.eu/article/2027-ce-que-le-recours-aux-medias-traditionnels-dit-des-candidats",
-      "published_at": "2026-12-11T05:00:00Z",
-      "collected_at": "2026-12-11T05:31:05Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
       ]
     },
     {
