@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-12T10:01:07Z",
-  "last_successful_collection_at": "2026-12-12T10:01:07Z",
+  "generated_at": "2026-12-12T10:31:11Z",
+  "last_successful_collection_at": "2026-12-12T10:31:11Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-12T10:01:07Z",
-      "duration_ms": 422
+      "at": "2026-12-12T10:31:11Z",
+      "duration_ms": 231
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-12T10:01:07Z",
-      "duration_ms": 193
+      "at": "2026-12-12T10:31:11Z",
+      "duration_ms": 223
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-12T10:01:07Z",
-      "duration_ms": 181
+      "at": "2026-12-12T10:31:11Z",
+      "duration_ms": 112
     },
     {
       "id": "euractiv",
@@ -33,49 +33,74 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-12T10:01:07Z",
-      "duration_ms": 269
+      "at": "2026-12-12T10:31:11Z",
+      "duration_ms": 87
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-12T10:01:07Z",
-      "duration_ms": 803
+      "at": "2026-12-12T10:31:11Z",
+      "duration_ms": 1287
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-12T10:01:07Z",
-      "duration_ms": 140
+      "at": "2026-12-12T10:31:11Z",
+      "duration_ms": 145
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-12T10:01:07Z",
-      "duration_ms": 97
+      "at": "2026-12-12T10:31:11Z",
+      "duration_ms": 127
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-12T10:01:07Z",
-      "duration_ms": 203
+      "at": "2026-12-12T10:31:11Z",
+      "duration_ms": 277
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-12T10:01:07Z",
-      "duration_ms": 209
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-12T10:31:11Z",
+      "duration_ms": 806
     }
   ],
   "europe_now": [
     {
-      "title": "EU Sanctions Package Against Russia",
-      "summary": "The European Union has formally agreed to implement its 22nd package of sanctions against Russia, with specific measures directed at the shipping sector and individual athletes.",
+      "title": "Industrial Explosion in Serbia",
+      "summary": "A massive blast at an explosives factory in Serbia has resulted in fatalities and numerous injuries, triggering widespread evacuations.",
+      "article_ids": [
+        "e6ea360e384109db8789542f",
+        "10e57e23094957ea8dbe18cd",
+        "8e224a04af76748ab030978f",
+        "a607ebd72c60b806a2431945"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+          "headline": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+          "published_at": "2026-12-12T08:50:08Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+          "headline": "Massive blast at Serbian explosives factory injures many, forces evacuations",
+          "published_at": "2026-12-12T07:26:13Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "New EU Sanctions on Russia",
+      "summary": "The European Union has formally agreed to implement its 22nd package of sanctions against Russia, placing specific targets on shipping and athletes.",
       "article_ids": [
         "6823b22bc9e96a68888583f6"
       ],
@@ -88,38 +113,23 @@
         }
       ],
       "source_count": 1
-    },
-    {
-      "title": "Industrial Explosion in Serbia",
-      "summary": "A massive industrial blast occurred at an explosives manufacturing facility in Serbia, resulting in multiple fatalities and numerous injuries while prompting widespread emergency evacuations.",
-      "article_ids": [
-        "e6ea360e384109db8789542f"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-          "headline": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
-          "published_at": "2026-12-12T08:50:08Z"
-        }
-      ],
-      "source_count": 1
     }
   ],
   "top_stories": [
     {
       "title": "Catalan Separatist Return",
-      "summary": "Catalan separatist leader Carles Puigdemont has arrived back in Spain following nearly a decade spent residing in self-imposed exile. His return coincides with shifting political dynamics and power structures within Madrid.",
+      "summary": "Catalan separatist leader Carles Puigdemont has returned to Spain following nearly a decade of self-imposed exile. His arrival coincides with shifting political dynamics in Madrid.",
       "article_ids": [
+        "d93c3a3b396ffdaa67cca7bb",
         "029f53c428975a909c20c447",
         "c59f24b7013d853220f8e950"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
-          "headline": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
-          "published_at": "2026-12-12T09:27:35Z"
+          "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+          "headline": "Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile",
+          "published_at": "2026-12-12T09:48:44Z"
         },
         {
           "publisher": "Deutsche Welle",
@@ -131,11 +141,14 @@
       "source_count": 2
     },
     {
-      "title": "Ukraine Conflict and Ceasefire Discussions",
-      "summary": "Recent deadly strikes across Ukraine have resulted in dozens of civilian and military casualties, drawing sharp international condemnation. Meanwhile, discussions regarding a potential holiday ceasefire are underway as leaders evaluate opportunities to secure lasting peace.",
+      "title": "Escalating Conflict and Ceasefire Talks in Ukraine",
+      "summary": "Lethal strikes across Ukraine have claimed numerous lives, prompting discussions regarding a potential holiday ceasefire. Ukrainian leadership views the proposed pause as a possible avenue toward lasting peace negotiations.",
       "article_ids": [
+        "c5d064677dc7fd16bab29ee8",
+        "a9d3a86e787b4a0012164ada",
         "6bd4622e1f56be431849146e",
-        "a9d3a86e787b4a0012164ada"
+        "21b76efbbcfadc78eab12128",
+        "ff04258b9e14e9cfd1e19c5e"
       ],
       "sources": [
         {
@@ -143,6 +156,12 @@
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
           "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
           "published_at": "2026-12-11T21:09:39Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "headline": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
+          "published_at": "2026-12-11T18:47:24Z"
         }
       ],
       "source_count": 1
@@ -177,54 +196,6 @@
       ]
     },
     {
-      "label": "bill · US · avert · funding",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 3,
-      "latest_at": "2026-12-12T02:07:26Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
-          "headline": "US Senate passes stopgap funding bill to avert Christmas shutdown",
-          "published_at": "2026-12-12T02:07:26Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/255441/us-chip-restrictions-on-asml-europes-most-valuable-company-stall-after-republican-revolt-on-defence-bill",
-          "headline": "US chip restrictions on ASML, Europe’s most valuable company, stall after Republican revolt on defence bill",
-          "published_at": "2026-12-11T11:33:38Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/usa/2026-12-11/senate-to-vote-on-funding-bill-to-avert-us-government-shutdown-hours-before-deadline.html",
-          "headline": "Senate to vote on funding bill to avert US government shutdown hours before deadline",
-          "published_at": "2026-12-11T10:14:05Z"
-        }
-      ]
-    },
-    {
-      "label": "French · PM · confidence · survives",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 6,
-      "latest_at": "2026-12-11T17:22:50Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-french-elections-a-sort-of-armageddon-for-the-eu-italy-s-former-pm-enrico-letta",
-          "headline": "French elections 'a sort of Armageddon' for the EU: Italy's former PM Enrico Letta",
-          "published_at": "2026-12-11T17:22:50Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/255320/libya-is-red-line-meloni-warns-zelensky-as-italy-leads-eus-bid-for-influence-in-north-africa",
-          "headline": "Libya is ‘red line’ Meloni warns Zelensky as Italy leads EU’s bid for influence in north Africa",
-          "published_at": "2026-12-11T10:28:17Z"
-        }
-      ]
-    },
-    {
       "label": "Kyiv · bomb · Ukrainian · attack",
       "origin": "convergence",
       "source_count": 2,
@@ -242,6 +213,42 @@
           "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast",
           "headline": "Ukrainian general among 4 dead in central Kyiv car blast",
           "published_at": "2026-12-11T16:41:39Z"
+        }
+      ]
+    },
+    {
+      "label": "bill · US",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-12T02:07:26Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
+          "headline": "US Senate passes stopgap funding bill to avert Christmas shutdown",
+          "published_at": "2026-12-12T02:07:26Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/255441/us-chip-restrictions-on-asml-europes-most-valuable-company-stall-after-republican-revolt-on-defence-bill",
+          "headline": "US chip restrictions on ASML, Europe’s most valuable company, stall after Republican revolt on defence bill",
+          "published_at": "2026-12-11T11:33:38Z"
+        }
+      ]
+    },
+    {
+      "label": "buses · insane · kill · Russian",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-11T16:56:22Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+          "headline": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+          "published_at": "2026-12-11T16:56:22Z"
         }
       ]
     }
@@ -1788,76 +1795,6 @@
       ]
     },
     {
-      "id": "7a1c0c731c85b6c9d5b684d3",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Senate to vote on funding bill to avert US government shutdown hours before deadline",
-      "url": "https://english.elpais.com/usa/2026-12-11/senate-to-vote-on-funding-bill-to-avert-us-government-shutdown-hours-before-deadline.html",
-      "published_at": "2026-12-11T10:14:05Z",
-      "collected_at": "2026-12-11T10:30:58Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "7d994163f7e645d840ca268e",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Huge medieval church unearthed in Sudan after centuries",
-      "url": "https://www.france24.com/en/video/20261211-huge-medieval-church-unearthed-in-sudan-after-centuries",
-      "published_at": "2026-12-11T10:08:52Z",
-      "collected_at": "2026-12-11T10:30:58Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "89489d76c906367d5403844f",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "French PM likely to survive confidence votes, then ram budget through parliament",
-      "url": "https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament",
-      "published_at": "2026-12-11T10:06:49Z",
-      "collected_at": "2026-12-11T10:30:58Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "cc0d66aae4a5eb94394267cf",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "French PM Lecornu set to survive no-confidence votes with far right support",
-      "url": "https://www.france24.com/en/video/20261211-french-pm-lecornu-set-to-survive-no-confidence-votes-with-far-right-support",
-      "published_at": "2026-12-11T10:05:58Z",
-      "collected_at": "2026-12-11T10:30:58Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "0d9f65b51f773d95e6abcb04",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu",
-      "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
-      "published_at": "2026-12-11T10:04:47Z",
-      "collected_at": "2026-12-11T10:30:58Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "ad405602fb9bee467d01b54b",
       "source_id": "politico_europe",
       "source_name": "POLITICO Europe",
@@ -1872,20 +1809,6 @@
       ]
     },
     {
-      "id": "48fbefc2e5f4d8e839a5b48b",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Bye Bye Bibi: Gadi Eisenkot becomes Israel's new prime minister",
-      "url": "https://www.france24.com/en/tv-shows/press-review/20261211-bye-bye-bibi-gadi-eisenkot-becomes-israel-s-new-prime-minister",
-      "published_at": "2026-12-11T09:58:54Z",
-      "collected_at": "2026-12-11T10:30:58Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "2163037f988574a3c03ef8ac",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -1893,20 +1816,6 @@
       "url": "https://english.elpais.com/opinion/2026-12-11/no-rest-for-the-rich-when-elites-boast-about-endless-workdays.html",
       "published_at": "2026-12-11T09:36:27Z",
       "collected_at": "2026-12-11T11:01:17Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "0744def77f5cf74bb9516a33",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Gadi Eisenkot, a pragmatic general tasked with putting Israel back on course",
-      "url": "https://english.elpais.com/international/2026-12-11/gadi-eisenkot-a-pragmatic-general-tasked-with-putting-israel-back-on-course.html",
-      "published_at": "2026-12-11T08:59:55Z",
-      "collected_at": "2026-12-11T10:30:58Z",
       "topics": [
         "politics",
         "society",
@@ -1925,20 +1834,6 @@
         "institutions",
         "policy",
         "rights"
-      ]
-    },
-    {
-      "id": "196362a2d1afdd90cb108c9c",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk",
-      "url": "https://www.france24.com/en/asia-pacific/20261211-taliban-ban-on-afghan-women-polio-vaccine-workers-poses-serious-health-risk",
-      "published_at": "2026-12-11T08:19:28Z",
-      "collected_at": "2026-12-11T10:01:15Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -1977,20 +1872,6 @@
       "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
       "published_at": "2026-12-11T07:15:02Z",
       "collected_at": "2026-12-11T12:01:23Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "f6c090ab51a766490c70004b",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Live: Car explosion in central Kyiv kills 4, Russia strikes several Ukrainian regions",
-      "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
-      "published_at": "2026-12-11T03:57:03Z",
-      "collected_at": "2026-12-11T10:30:58Z",
       "topics": [
         "politics",
         "security",
@@ -2362,20 +2243,6 @@
       ]
     },
     {
-      "id": "c0f1f5674bc16720d3ddb468",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Poland moves to introduce fast-track residence permits for migrants from developed countries",
-      "url": "https://notesfrompoland.com/2026/12/09/poland-moves-to-introduce-fast-track-residence-permits-for-migrants-from-developed-countries",
-      "published_at": "2026-12-09T09:20:20Z",
-      "collected_at": "2026-12-11T10:01:15Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "45b686020767c8b15d89eb79",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -2453,6 +2320,20 @@
       "url": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-eu-2092-rdf",
       "published_at": "2026-12-06T06:10:00Z",
       "collected_at": "2026-12-12T06:31:09Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "fedf547ac650142939635feb",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Faced with overcrowded prisons, Europe is releasing inmates early",
+      "url": "https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-04T09:09:00Z",
+      "collected_at": "2026-12-12T10:31:11Z",
       "topics": [
         "politics",
         "society",
