@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-12T09:31:13Z",
-  "last_successful_collection_at": "2026-12-12T09:31:13Z",
+  "generated_at": "2026-12-12T10:01:07Z",
+  "last_successful_collection_at": "2026-12-12T10:01:07Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-12T09:31:13Z",
-      "duration_ms": 96
+      "at": "2026-12-12T10:01:07Z",
+      "duration_ms": 422
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-12T09:31:13Z",
-      "duration_ms": 205
+      "at": "2026-12-12T10:01:07Z",
+      "duration_ms": 193
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-12T09:31:13Z",
-      "duration_ms": 163
+      "at": "2026-12-12T10:01:07Z",
+      "duration_ms": 181
     },
     {
       "id": "euractiv",
@@ -33,74 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-12T09:31:13Z",
-      "duration_ms": 242
+      "at": "2026-12-12T10:01:07Z",
+      "duration_ms": 269
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-12T09:31:13Z",
-      "duration_ms": 1268
+      "at": "2026-12-12T10:01:07Z",
+      "duration_ms": 803
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-12T09:31:13Z",
-      "duration_ms": 156
+      "at": "2026-12-12T10:01:07Z",
+      "duration_ms": 140
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-12T09:31:13Z",
-      "duration_ms": 384
+      "at": "2026-12-12T10:01:07Z",
+      "duration_ms": 97
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-12T09:31:13Z",
-      "duration_ms": 293
+      "at": "2026-12-12T10:01:07Z",
+      "duration_ms": 203
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-12T09:31:13Z",
-      "duration_ms": 756
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-12T10:01:07Z",
+      "duration_ms": 209
     }
   ],
   "europe_now": [
     {
-      "title": "Industrial Explosion in Serbia",
-      "summary": "A massive explosion at an explosives factory in Serbia has resulted in fatalities and hundreds of injuries, triggering widespread evacuations.",
-      "article_ids": [
-        "e6ea360e384109db8789542f",
-        "10e57e23094957ea8dbe18cd",
-        "8e224a04af76748ab030978f",
-        "a607ebd72c60b806a2431945"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-          "headline": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
-          "published_at": "2026-12-12T08:50:08Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-          "headline": "Massive blast at Serbian explosives factory injures many, forces evacuations",
-          "published_at": "2026-12-12T07:26:13Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "EU Adopts New Sanctions Package",
-      "summary": "The European Union has formally agreed to its 22nd package of sanctions against Russia, with targeted measures focusing on shipping and athletes.",
+      "title": "EU Sanctions Package Against Russia",
+      "summary": "The European Union has formally agreed to implement its 22nd package of sanctions against Russia, with specific measures directed at the shipping sector and individual athletes.",
       "article_ids": [
         "6823b22bc9e96a68888583f6"
       ],
@@ -113,12 +88,28 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Industrial Explosion in Serbia",
+      "summary": "A massive industrial blast occurred at an explosives manufacturing facility in Serbia, resulting in multiple fatalities and numerous injuries while prompting widespread emergency evacuations.",
+      "article_ids": [
+        "e6ea360e384109db8789542f"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+          "headline": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
+          "published_at": "2026-12-12T08:50:08Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "top_stories": [
     {
       "title": "Catalan Separatist Return",
-      "summary": "Catalan separatist leader Carles Puigdemont has returned to Spain following nearly a decade spent in exile. His arrival coincides with shifting political dynamics in Madrid.",
+      "summary": "Catalan separatist leader Carles Puigdemont has arrived back in Spain following nearly a decade spent residing in self-imposed exile. His return coincides with shifting political dynamics and power structures within Madrid.",
       "article_ids": [
         "029f53c428975a909c20c447",
         "c59f24b7013d853220f8e950"
@@ -140,14 +131,11 @@
       "source_count": 2
     },
     {
-      "title": "Ukraine Conflict and Ceasefire Talks",
-      "summary": "Recent deadly attacks across Ukraine have resulted in dozens of casualties, including senior military figures and civilians. Meanwhile, discussions regarding potential holiday ceasefires continue as leaders weigh diplomatic opportunities.",
+      "title": "Ukraine Conflict and Ceasefire Discussions",
+      "summary": "Recent deadly strikes across Ukraine have resulted in dozens of civilian and military casualties, drawing sharp international condemnation. Meanwhile, discussions regarding a potential holiday ceasefire are underway as leaders evaluate opportunities to secure lasting peace.",
       "article_ids": [
-        "c5d064677dc7fd16bab29ee8",
-        "a9d3a86e787b4a0012164ada",
         "6bd4622e1f56be431849146e",
-        "21b76efbbcfadc78eab12128",
-        "ff04258b9e14e9cfd1e19c5e"
+        "a9d3a86e787b4a0012164ada"
       ],
       "sources": [
         {
@@ -155,12 +143,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
           "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
           "published_at": "2026-12-11T21:09:39Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "headline": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
-          "published_at": "2026-12-11T18:47:24Z"
         }
       ],
       "source_count": 1
@@ -265,6 +247,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "d93c3a3b396ffdaa67cca7bb",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile",
+      "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+      "published_at": "2026-12-12T09:48:44Z",
+      "collected_at": "2026-12-12T10:01:07Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "029f53c428975a909c20c447",
       "source_id": "france24",
@@ -2069,6 +2065,20 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "ea784aec85d5f16572d4342f",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "EU reaches key agreement on digital euro",
+      "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-10T09:40:00Z",
+      "collected_at": "2026-12-12T10:01:07Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
       ]
     },
     {
