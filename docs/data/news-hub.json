@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-13T07:01:23Z",
-  "last_successful_collection_at": "2026-12-13T07:01:23Z",
+  "generated_at": "2026-12-13T07:31:05Z",
+  "last_successful_collection_at": "2026-12-13T07:31:05Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-13T07:01:23Z",
-      "duration_ms": 81
+      "at": "2026-12-13T07:31:05Z",
+      "duration_ms": 101
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "29",
-      "at": "2026-12-13T07:01:23Z",
-      "duration_ms": 128
+      "at": "2026-12-13T07:31:05Z",
+      "duration_ms": 316
     },
     {
       "id": "france24",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-13T07:01:23Z",
-      "duration_ms": 3051
+      "status": "ok",
+      "count": "24",
+      "at": "2026-12-13T07:31:05Z",
+      "duration_ms": 119
     },
     {
       "id": "euractiv",
@@ -33,43 +33,43 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-13T07:01:23Z",
-      "duration_ms": 73
+      "at": "2026-12-13T07:31:05Z",
+      "duration_ms": 109
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-13T07:01:23Z",
-      "duration_ms": 1264
+      "at": "2026-12-13T07:31:05Z",
+      "duration_ms": 1315
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-13T07:01:23Z",
-      "duration_ms": 157
+      "at": "2026-12-13T07:31:05Z",
+      "duration_ms": 155
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-13T07:01:23Z",
-      "duration_ms": 129
+      "at": "2026-12-13T07:31:05Z",
+      "duration_ms": 118
     },
     {
       "id": "ecfr",
-      "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-13T07:01:23Z",
-      "duration_ms": 93
+      "status": "ok",
+      "count": "25",
+      "at": "2026-12-13T07:31:05Z",
+      "duration_ms": 254
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-13T07:01:23Z",
-      "duration_ms": 735
+      "at": "2026-12-13T07:31:05Z",
+      "duration_ms": 226
     }
   ],
   "europe_now": [
@@ -167,7 +167,7 @@
       "label": "blast · Serbian · factory · explosives",
       "origin": "convergence",
       "source_count": 3,
-      "item_count": 11,
+      "item_count": 7,
       "latest_at": "2026-12-12T17:59:21Z",
       "sources": [
         {
@@ -1106,20 +1106,6 @@
       ]
     },
     {
-      "id": "8e224a04af76748ab030978f",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Massive blast at Serbian explosives factory injures many, forces evacuations",
-      "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-      "published_at": "2026-12-12T07:26:13Z",
-      "collected_at": "2026-12-12T07:31:03Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "a607ebd72c60b806a2431945",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1761,48 +1747,6 @@
         "politics",
         "society",
         "security"
-      ]
-    },
-    {
-      "id": "9a3a5273eb3a83d9c4a99c72",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Highest civilian deaths in Ukraine since 2022, UN says",
-      "url": "https://www.bbc.co.uk/news/videos/cm8943j18lw7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09T19:35:58Z",
-      "collected_at": "2026-12-12T07:31:03Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "549a11641578446f665bc3a4",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09T19:25:51Z",
-      "collected_at": "2026-12-12T07:31:03Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "d5ec222e6d7a7f68603a7417",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09T16:47:57Z",
-      "collected_at": "2026-12-12T07:31:03Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
       ]
     },
     {
