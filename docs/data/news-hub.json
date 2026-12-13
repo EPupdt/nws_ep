@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-13T06:01:15Z",
-  "last_successful_collection_at": "2026-12-13T06:01:15Z",
+  "generated_at": "2026-12-13T06:31:01Z",
+  "last_successful_collection_at": "2026-12-13T06:31:01Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-13T06:01:15Z",
-      "duration_ms": 266
+      "at": "2026-12-13T06:31:01Z",
+      "duration_ms": 515
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "29",
-      "at": "2026-12-13T06:01:15Z",
-      "duration_ms": 220
+      "at": "2026-12-13T06:31:01Z",
+      "duration_ms": 78
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-13T06:01:15Z",
-      "duration_ms": 87
+      "at": "2026-12-13T06:31:01Z",
+      "duration_ms": 105
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-13T06:01:15Z",
-      "duration_ms": 74
+      "at": "2026-12-13T06:31:01Z",
+      "duration_ms": 76
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-13T06:01:15Z",
-      "duration_ms": 1269
+      "at": "2026-12-13T06:31:01Z",
+      "duration_ms": 789
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-13T06:01:15Z",
-      "duration_ms": 164
+      "at": "2026-12-13T06:31:01Z",
+      "duration_ms": 183
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-13T06:01:15Z",
-      "duration_ms": 123
+      "at": "2026-12-13T06:31:01Z",
+      "duration_ms": 141
     },
     {
       "id": "ecfr",
-      "status": "ok",
-      "count": "25",
-      "at": "2026-12-13T06:01:15Z",
-      "duration_ms": 255
+      "status": "error",
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-13T06:31:01Z",
+      "duration_ms": 74
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-13T06:01:15Z",
-      "duration_ms": 651
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-13T06:31:01Z",
+      "duration_ms": 44
     }
   ],
   "europe_now": [
     {
       "title": "Deadly Serbian Factory Explosion",
-      "summary": "A massive blast at an explosives factory in Serbia has resulted in multiple fatalities and hundreds of injuries, prompting national mourning.",
+      "summary": "Following a major explosion at an explosives factory in Serbia, authorities have declared three days of national mourning. The disaster resulted in multiple fatalities and hundreds of injuries.",
       "article_ids": [
         "42a7e56edb0057d18e182acf",
         "fadb22cff933e6b9bf2a1a10"
@@ -98,17 +98,17 @@
     },
     {
       "title": "Belgian Government Resignation",
-      "summary": "The Belgian government collapsed after the prime minister submitted his resignation following failed budget negotiations.",
+      "summary": "The Belgian prime minister submitted the government's resignation to the king following the failure of crucial budget negotiations. The political crisis has left the coalition fractured.",
       "article_ids": [
         "98333d973f684d1d290412f4",
-        "06e74c33898b404d6c4924c0"
+        "40dea9cb7d5e7022f5751404"
       ],
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
-          "headline": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
-          "published_at": "2026-12-12T17:38:00Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget",
+          "headline": "Belgian PM De Wever resigns as budget stalemate fractures coalition",
+          "published_at": "2026-12-12T11:32:43Z"
         }
       ],
       "source_count": 1
@@ -116,8 +116,8 @@
   ],
   "top_stories": [
     {
-      "title": "Serbia Factory Disaster",
-      "summary": "An explosion at a Serbian explosives plant caused widespread devastation and numerous casualties. The country has initiated three days of national mourning following the incident.",
+      "title": "Serbian Industrial Disaster",
+      "summary": "A powerful explosion occurred at an industrial explosives plant in Serbia. The disaster resulted in significant casualties and widespread damage in the surrounding area.",
       "article_ids": [
         "42a7e56edb0057d18e182acf",
         "fadb22cff933e6b9bf2a1a10"
@@ -139,11 +139,11 @@
       "source_count": 2
     },
     {
-      "title": "Belgian Political Crisis",
-      "summary": "Belgium's prime minister tendered his government's resignation after budget talks fractured the ruling coalition. The king subsequently accepted the resignation.",
+      "title": "Political Crisis in Belgium",
+      "summary": "Belgium's government collapsed after budget talks broke down among coalition partners. Consequently, the prime minister tendered his resignation to the monarch.",
       "article_ids": [
         "98333d973f684d1d290412f4",
-        "06e74c33898b404d6c4924c0"
+        "40dea9cb7d5e7022f5751404"
       ],
       "sources": [
         {
@@ -151,38 +151,9 @@
           "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
           "headline": "Belgium's prime minister resigns after failed budget negotiations",
           "published_at": "2026-12-12T19:03:04Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
-          "headline": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
-          "published_at": "2026-12-12T17:38:00Z"
         }
       ],
-      "source_count": 2
-    },
-    {
-      "title": "Catalan Separatist Return",
-      "summary": "The former Catalan president returned to Spain from exile. Following his return, he renewed calls for independence.",
-      "article_ids": [
-        "2b1002887b281b5a496b5fa4",
-        "a871bb896f32becf249eff73"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-          "headline": "Ex-Catalan president renews independence call after returning to Spain from exile",
-          "published_at": "2026-12-12T13:56:31Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist",
-          "headline": "The Return of the Catalan Separatist",
-          "published_at": "2026-12-12T19:23:21Z"
-        }
-      ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
   "developing": [
@@ -214,6 +185,33 @@
       ]
     },
     {
+      "label": "Catalan · Spain · Puigdemont · separatist",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 4,
+      "latest_at": "2026-12-12T13:56:31Z",
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "headline": "Ex-Catalan president renews independence call after returning to Spain from exile",
+          "published_at": "2026-12-12T13:56:31Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+          "headline": "Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile",
+          "published_at": "2026-12-12T09:48:44Z"
+        },
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+          "published_at": "2026-12-12T09:13:00Z"
+        }
+      ]
+    },
+    {
       "label": "blasts · describe · explosion · homes",
       "origin": "radar",
       "source_count": 1,
@@ -240,21 +238,6 @@
           "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
           "headline": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
           "published_at": "2026-12-12T20:45:50Z"
-        }
-      ]
-    },
-    {
-      "label": "Belgium · budget · collapses · fail",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-12T15:04:37Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
-          "headline": "Belgium government collapses, PM resigns after budget talks fail",
-          "published_at": "2026-12-12T15:04:37Z"
         }
       ]
     }
@@ -450,6 +433,20 @@
       "url": "https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority",
       "published_at": "2026-12-12T21:24:15Z",
       "collected_at": "2026-12-13T04:31:11Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "f4292bf74ec270087da0dacd",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
+      "url": "https://www.france24.com/en/middle-east/20261212-israelis-hold-rival-rallies-for-and-against-eisenkot-police-clashes-erupt",
+      "published_at": "2026-12-12T21:03:26Z",
+      "collected_at": "2026-12-13T06:31:01Z",
       "topics": [
         "politics",
         "security",
