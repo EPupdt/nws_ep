@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-13T05:01:06Z",
-  "last_successful_collection_at": "2026-12-13T05:01:06Z",
+  "generated_at": "2026-12-13T05:31:08Z",
+  "last_successful_collection_at": "2026-12-13T05:31:08Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-13T05:01:06Z",
-      "duration_ms": 494
+      "at": "2026-12-13T05:31:08Z",
+      "duration_ms": 1816
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "29",
-      "at": "2026-12-13T05:01:06Z",
-      "duration_ms": 279
+      "at": "2026-12-13T05:31:08Z",
+      "duration_ms": 46
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-13T05:01:06Z",
-      "duration_ms": 165
+      "at": "2026-12-13T05:31:08Z",
+      "duration_ms": 152
     },
     {
       "id": "euractiv",
@@ -33,60 +33,77 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-13T05:01:06Z",
-      "duration_ms": 138
+      "at": "2026-12-13T05:31:08Z",
+      "duration_ms": 324
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-13T05:01:06Z",
-      "duration_ms": 985
+      "at": "2026-12-13T05:31:08Z",
+      "duration_ms": 792
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-13T05:01:06Z",
-      "duration_ms": 188
+      "at": "2026-12-13T05:31:08Z",
+      "duration_ms": 129
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-13T05:01:06Z",
-      "duration_ms": 179
+      "at": "2026-12-13T05:31:08Z",
+      "duration_ms": 140
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-13T05:01:06Z",
-      "duration_ms": 239
+      "at": "2026-12-13T05:31:08Z",
+      "duration_ms": 268
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-13T05:01:06Z",
-      "duration_ms": 101
+      "at": "2026-12-13T05:31:08Z",
+      "duration_ms": 196
     }
   ],
   "europe_now": [
     {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "summary": "Belgium's prime minister resigned following the failure of budget negotiations. The king accepted the resignation after the government collapsed.",
+      "title": "Deadly Serbian Factory Explosion",
+      "summary": "An explosion at an explosives factory in Serbia has resulted in multiple fatalities and hundreds of injuries.",
+      "article_ids": [
+        "fadb22cff933e6b9bf2a1a10",
+        "51ba5545c1992eb04c989b7c"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "published_at": "2026-12-12T18:15:40Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra",
+          "headline": "Hundreds injured in blast at explosives factory in Serbia",
+          "published_at": "2026-12-12T10:48:55Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Belgian Government Collapse",
+      "summary": "The Belgian government collapsed after the prime minister resigned following failed budget negotiations.",
       "article_ids": [
         "98333d973f684d1d290412f4",
         "06e74c33898b404d6c4924c0"
       ],
       "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-          "headline": "Belgium's prime minister resigns after failed budget negotiations",
-          "published_at": "2026-12-12T19:03:04Z"
-        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
@@ -94,13 +111,36 @@
           "published_at": "2026-12-12T17:38:00Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "summary": "Belgium's prime minister resigned following the failure of budget negotiations. The king accepted the resignation after the government collapsed.",
+      "title": "Explosion at Serbian Factory",
+      "summary": "A massive blast occurred at an explosives facility in Serbia. The incident caused significant casualties and widespread damage.",
+      "article_ids": [
+        "fadb22cff933e6b9bf2a1a10",
+        "31edad338cd4036765147644"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "published_at": "2026-12-12T18:15:40Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra",
+          "headline": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
+          "published_at": "2026-12-12T10:48:55Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Resignation of Belgian Prime Minister",
+      "summary": "Belgium's prime minister stepped down from office following unsuccessful budget talks. The king subsequently accepted the government's resignation.",
       "article_ids": [
         "98333d973f684d1d290412f4",
         "06e74c33898b404d6c4924c0"
@@ -122,18 +162,18 @@
       "source_count": 2
     },
     {
-      "title": "Catalan separatist leader returns to Spain",
-      "summary": "Catalan separatist leader Puigdemont arrived in Spain after a period of self-imposed exile. He renewed the independence call after returning to Spain.",
+      "title": "Return of Catalan Separatist Leader",
+      "summary": "A prominent Catalan separatist leader returned to Spain following a period of self-imposed exile. Upon arrival, the leader renewed calls for regional independence.",
       "article_ids": [
-        "d93c3a3b396ffdaa67cca7bb",
+        "2b1002887b281b5a496b5fa4",
         "facbf45821f02eb120f247b4"
       ],
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
-          "headline": "Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile",
-          "published_at": "2026-12-12T09:48:44Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "headline": "Ex-Catalan president renews independence call after returning to Spain from exile",
+          "published_at": "2026-12-12T13:56:31Z"
         },
         {
           "publisher": "France 24 English",
@@ -142,7 +182,7 @@
           "published_at": "2026-12-12T09:48:44Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     }
   ],
   "developing": [
@@ -170,33 +210,6 @@
           "url": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people",
           "headline": "Deadly blast hits Serbian factory, injuring hundreds of people",
           "published_at": "2026-12-12T14:28:02Z"
-        }
-      ]
-    },
-    {
-      "label": "factory · Serbia · Blast · explosives",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 5,
-      "latest_at": "2026-12-12T19:24:39Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/spotlight/20261212-accident-or-sabotage-serbia-s-factory-disaster",
-          "headline": "Accident or Sabotage? Serbia’s factory disaster",
-          "published_at": "2026-12-12T19:24:39Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-          "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-          "published_at": "2026-12-12T18:15:40Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra",
-          "headline": "Hundreds injured in blast at explosives factory in Serbia",
-          "published_at": "2026-12-12T10:48:55Z"
         }
       ]
     },
@@ -233,6 +246,21 @@
           "url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
           "headline": "Belgium government collapses, PM resigns after budget talks fail",
           "published_at": "2026-12-12T15:04:37Z"
+        }
+      ]
+    },
+    {
+      "label": "claims · escalating · Moscow · Putin",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-12T20:45:50Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
+          "headline": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+          "published_at": "2026-12-12T20:45:50Z"
         }
       ]
     }
@@ -2112,6 +2140,34 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "bc6a5ac2125391b57f99bf12",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Russia: What really happened at the nuclear research center blast?",
+      "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-04T23:59:00Z",
+      "collected_at": "2026-12-13T05:31:08Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "79357727a7b8a5d8906d3d30",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+      "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-04T20:03:00Z",
+      "collected_at": "2026-12-13T05:31:08Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
       ]
     },
     {
