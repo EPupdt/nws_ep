@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-13T20:01:12Z",
-  "last_successful_collection_at": "2026-12-13T20:01:12Z",
+  "generated_at": "2026-12-13T20:30:57Z",
+  "last_successful_collection_at": "2026-12-13T20:30:57Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-13T20:01:12Z",
-      "duration_ms": 95
+      "at": "2026-12-13T20:30:57Z",
+      "duration_ms": 468
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "31",
-      "at": "2026-12-13T20:01:12Z",
-      "duration_ms": 61
+      "at": "2026-12-13T20:30:57Z",
+      "duration_ms": 211
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-13T20:01:12Z",
-      "duration_ms": 59
+      "at": "2026-12-13T20:30:57Z",
+      "duration_ms": 140
     },
     {
       "id": "euractiv",
@@ -33,73 +33,73 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-13T20:01:12Z",
-      "duration_ms": 66
+      "at": "2026-12-13T20:30:57Z",
+      "duration_ms": 126
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-13T20:01:12Z",
-      "duration_ms": 685
+      "at": "2026-12-13T20:30:57Z",
+      "duration_ms": 1131
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-13T20:01:12Z",
-      "duration_ms": 101
+      "at": "2026-12-13T20:30:57Z",
+      "duration_ms": 266
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-13T20:01:12Z",
-      "duration_ms": 85
+      "at": "2026-12-13T20:30:57Z",
+      "duration_ms": 184
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-13T20:01:12Z",
-      "duration_ms": 238
+      "at": "2026-12-13T20:30:57Z",
+      "duration_ms": 228
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-13T20:01:12Z",
-      "duration_ms": 161
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-13T20:30:57Z",
+      "duration_ms": 89
     }
   ],
   "europe_now": [
     {
-      "title": "Deadly Serbian Factory Explosion",
-      "summary": "Serbia has declared three days of national mourning following a fatal explosion at a strategic explosives facility that left numerous casualties. Emergency responses and investigations continue as the death toll from the industrial disaster climbs.",
+      "title": "Serbia Factory Explosion Death Toll Rises",
+      "summary": "The death toll following a major explosion at a strategic defense explosives facility in Serbia has risen to 14, with thousands remaining displaced. Emergency responders and investigators continue to search the site as the cause of the disaster remains under investigation.",
       "article_ids": [
+        "9e4c79d155badd5380e6031c",
         "545ed94b5914bc3a24258195",
-        "f82e3034f3ede11573810941",
-        "ee556c5907880b9d7375246e"
+        "942af542eefaf01a233d6fb0"
       ],
       "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "published_at": "2026-12-13T20:14:46Z"
+        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
           "headline": "Serbia: Death toll from factory blast rises to 13",
           "published_at": "2026-12-13T13:43:09Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-          "headline": "What we know about the deadly Serbia factory blast",
-          "published_at": "2026-12-13T06:34:05Z"
         }
       ],
       "source_count": 2
     },
     {
-      "title": "French Presidential Campaign Developments",
-      "summary": "Right-wing mayor David Lisnard has launched his presidential campaign with a major rally, criticizing current political figures and European governance. Meanwhile, other political factions in France form new alliances and address upcoming electoral strategies.",
+      "title": "French Presidential Campaign Launches",
+      "summary": "Right-wing mayor David Lisnard held his first major campaign rally in France, criticizing high taxes, bureaucratic regulations, and European Commission policies. Meanwhile, political maneuvering intensifies as Green party members approve an alliance with the far-left ahead of the 2027 presidential election.",
       "article_ids": [
         "026fe6f73bd35ea2d3945086",
         "a311bc6b2fb251ecad9a0c20",
@@ -124,64 +124,87 @@
   ],
   "top_stories": [
     {
-      "title": "Serbian Industrial Disaster",
-      "summary": "Serbia entered a period of national mourning following a destructive explosion at a key defense manufacturing facility. The blast caused significant casualties and drew widespread international attention to industrial safety standards.",
+      "title": "French Political Realignment and Election Campaigns",
+      "summary": "French political figures are actively positioning themselves for the upcoming presidential contest through major rallies and strategic party alliances. Candidates are intensely debating domestic taxation, European Union governance, and potential electoral interference.",
       "article_ids": [
-        "545ed94b5914bc3a24258195",
-        "f82e3034f3ede11573810941"
+        "026fe6f73bd35ea2d3945086",
+        "95b1b707870438b311a8ddb5",
+        "a19f2786b81963c5a7b477eb"
       ],
       "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
-          "headline": "Serbia: Death toll from factory blast rises to 13",
-          "published_at": "2026-12-13T13:43:09Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
-          "headline": "Serbia begins three days of national mourning after deadly explosives plant blast",
-          "published_at": "2026-12-13T06:36:24Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Security and Conflict Pressures in Ukraine",
-      "summary": "Communities in Ukrainian-held regions continue to face severe hardships as ongoing military engagements persist. Local industrial hubs endure critical operational strains under persistent wartime conditions.",
-      "article_ids": [
-        "cf53aea9638d58240bdc63c6"
-      ],
-      "sources": [
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-eu-2092-rdf",
-          "headline": "Ukrainian steel town in dire straits as Russia's war grinds on",
-          "published_at": "2026-12-13T06:48:00Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "developing": [
-    {
-      "label": "French · Greens · Mélenchon",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-13T14:03:30Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/deal-greens-path-victory-france-election-jean-luc-melenchon",
-          "headline": "Deal with Greens clears possible ‘path to victory’ in French election, says Mélenchon",
-          "published_at": "2026-12-13T14:03:30Z"
-        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon",
           "headline": "French Green Party members approve alliance with far-left Mélenchon",
           "published_at": "2026-12-13T10:44:32Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "European Diplomatic Engagement with Israel",
+      "summary": "European leadership has expressed readiness to reset diplomatic relations with Israel's newly established government administration. At the same time, discussions center on addressing ongoing humanitarian suffering and regional security dynamics in the Middle East.",
+      "article_ids": [
+        "53ee435b6c7d5e574e47009e",
+        "adff19609168f9a912bfdc4d"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government",
+          "headline": "Von der Leyen: Europe ‘ready to reset’ with Israel’s new government",
+          "published_at": "2026-12-13T17:46:47Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
+          "headline": "New Israel FM vows to address Palestinian suffering and restore diplomatic relations",
+          "published_at": "2026-12-13T12:47:26Z"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "developing": [
+    {
+      "label": "Serbia · blast · deadly · explosives",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 4,
+      "latest_at": "2026-12-13T06:41:12Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/prva-iskra-explosives-factory-plays-strategic-role-in-serbia-s-defence-industry",
+          "headline": "Prva Iskra explosives factory plays strategic role in Serbia's defence industry",
+          "published_at": "2026-12-13T06:41:12Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+          "headline": "What we know about the deadly Serbia factory blast",
+          "published_at": "2026-12-13T06:34:05Z"
+        }
+      ]
+    },
+    {
+      "label": "G20 · Putin",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-13T20:01:00Z",
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20",
+          "headline": "Burnham says he will try to confront Putin over video call at G20",
+          "published_at": "2026-12-13T20:01:00Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky",
+          "headline": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky",
+          "published_at": "2026-12-13T01:31:30Z"
         }
       ]
     },
@@ -207,37 +230,64 @@
       ]
     },
     {
-      "label": "channel · commissioner · disinformation · election",
+      "label": "clears · Deal · election · French",
       "origin": "radar",
       "source_count": 1,
       "item_count": 1,
-      "latest_at": "2026-12-13T09:00:00Z",
+      "latest_at": "2026-12-13T14:03:30Z",
       "sources": [
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/255060/russia-may-channel-disinformation-through-us-big-tech-to-sway-frances-presidential-election-warns-ex-eu-commissioner",
-          "headline": "Russia may channel disinformation through US Big Tech to sway France’s presidential election, warns ex-EU commissioner",
-          "published_at": "2026-12-13T09:00:00Z"
-        }
-      ]
-    },
-    {
-      "label": "blast · cause · remains · rises",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-13T10:38:08Z",
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-          "headline": "Smoke rises from site of Serbia blast as cause remains unclear",
-          "published_at": "2026-12-13T10:38:08Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/deal-greens-path-victory-france-election-jean-luc-melenchon",
+          "headline": "Deal with Greens clears possible ‘path to victory’ in French election, says Mélenchon",
+          "published_at": "2026-12-13T14:03:30Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "9e4c79d155badd5380e6031c",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-13T20:14:46Z",
+      "collected_at": "2026-12-13T20:30:57Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "80d531cf4d030daea99cf076",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Burnham says he will try to confront Putin over video call at G20",
+      "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20",
+      "published_at": "2026-12-13T20:01:00Z",
+      "collected_at": "2026-12-13T20:30:57Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "9a961c4eaec757bda8946750",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Silence after the disaster: Looking for clues",
+      "url": "https://www.france24.com/en/tv-shows/spotlight/20261213-silence-after-the-disaster-looking-for-clues",
+      "published_at": "2026-12-13T19:16:49Z",
+      "collected_at": "2026-12-13T20:30:57Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "4e4765f07b284fba980f6d33",
       "source_id": "euobserver",
@@ -330,6 +380,20 @@
       "url": "https://www.france24.com/en/replay-david-lisnard-launches-presidential-campaign",
       "published_at": "2026-12-13T17:06:34Z",
       "collected_at": "2026-12-13T19:31:06Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "ec472e0cada4278c853356b4",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Ten-year-old girl, Holocaust survivors: the Bondi Beach victims",
+      "url": "https://www.france24.com/en/live-news/20261213-ten-year-old-girl-holocaust-survivors-the-bondi-beach-victims",
+      "published_at": "2026-12-13T16:05:24Z",
+      "collected_at": "2026-12-13T20:30:57Z",
       "topics": [
         "politics",
         "security",
@@ -1552,20 +1616,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "d63054a150e63fed701593aa",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Rows about politics with the family over Christmas dinner – is it worth it?",
-      "url": "https://euobserver.com/255130/the-most-frustrating-time-of-the-year-a-letter-to-all-those-skipping-political-engagement-this-christmas",
-      "published_at": "2026-12-10T19:00:00Z",
-      "collected_at": "2026-12-12T20:01:14Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
       ]
     },
     {
