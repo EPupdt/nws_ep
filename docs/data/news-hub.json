@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-13T06:31:01Z",
-  "last_successful_collection_at": "2026-12-13T06:31:01Z",
+  "generated_at": "2026-12-13T07:01:23Z",
+  "last_successful_collection_at": "2026-12-13T07:01:23Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-13T06:31:01Z",
-      "duration_ms": 515
+      "at": "2026-12-13T07:01:23Z",
+      "duration_ms": 81
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "29",
-      "at": "2026-12-13T06:31:01Z",
-      "duration_ms": 78
+      "at": "2026-12-13T07:01:23Z",
+      "duration_ms": 128
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-13T06:31:01Z",
-      "duration_ms": 105
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-13T07:01:23Z",
+      "duration_ms": 3051
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-13T06:31:01Z",
-      "duration_ms": 76
+      "at": "2026-12-13T07:01:23Z",
+      "duration_ms": 73
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-13T06:31:01Z",
-      "duration_ms": 789
+      "at": "2026-12-13T07:01:23Z",
+      "duration_ms": 1264
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "58",
-      "at": "2026-12-13T06:31:01Z",
-      "duration_ms": 183
+      "at": "2026-12-13T07:01:23Z",
+      "duration_ms": 157
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-13T06:31:01Z",
-      "duration_ms": 141
+      "at": "2026-12-13T07:01:23Z",
+      "duration_ms": 129
     },
     {
       "id": "ecfr",
       "status": "error",
       "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-13T06:31:01Z",
-      "duration_ms": 74
+      "at": "2026-12-13T07:01:23Z",
+      "duration_ms": 93
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-13T06:31:01Z",
-      "duration_ms": 44
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-13T07:01:23Z",
+      "duration_ms": 735
     }
   ],
   "europe_now": [
     {
-      "title": "Deadly Serbian Factory Explosion",
-      "summary": "Following a major explosion at an explosives factory in Serbia, authorities have declared three days of national mourning. The disaster resulted in multiple fatalities and hundreds of injuries.",
+      "title": "Serbian Factory Explosion",
+      "summary": "A major explosion at an explosives plant in Serbia has resulted in multiple fatalities and left hundreds of people injured. Serbia has subsequently declared three days of national mourning following the disaster.",
       "article_ids": [
         "42a7e56edb0057d18e182acf",
         "fadb22cff933e6b9bf2a1a10"
@@ -98,17 +98,17 @@
     },
     {
       "title": "Belgian Government Resignation",
-      "summary": "The Belgian prime minister submitted the government's resignation to the king following the failure of crucial budget negotiations. The political crisis has left the coalition fractured.",
+      "summary": "The Belgian government collapsed after the prime minister submitted his resignation following failed budget negotiations. The king formally accepted the resignation as the coalition fractured over the fiscal stalemate.",
       "article_ids": [
         "98333d973f684d1d290412f4",
-        "40dea9cb7d5e7022f5751404"
+        "06e74c33898b404d6c4924c0"
       ],
       "sources": [
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget",
-          "headline": "Belgian PM De Wever resigns as budget stalemate fractures coalition",
-          "published_at": "2026-12-12T11:32:43Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
+          "headline": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
+          "published_at": "2026-12-12T17:38:00Z"
         }
       ],
       "source_count": 1
@@ -116,34 +116,11 @@
   ],
   "top_stories": [
     {
-      "title": "Serbian Industrial Disaster",
-      "summary": "A powerful explosion occurred at an industrial explosives plant in Serbia. The disaster resulted in significant casualties and widespread damage in the surrounding area.",
-      "article_ids": [
-        "42a7e56edb0057d18e182acf",
-        "fadb22cff933e6b9bf2a1a10"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
-          "headline": "Serbia begins three days of national mourning after deadly explosives plant blast",
-          "published_at": "2026-12-13T01:39:28Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-          "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-          "published_at": "2026-12-12T18:15:40Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
       "title": "Political Crisis in Belgium",
-      "summary": "Belgium's government collapsed after budget talks broke down among coalition partners. Consequently, the prime minister tendered his resignation to the monarch.",
+      "summary": "Belgium's government collapsed after budget talks failed, leading the prime minister to resign. The king accepted the resignation, creating a new political crisis for the nation.",
       "article_ids": [
         "98333d973f684d1d290412f4",
-        "40dea9cb7d5e7022f5751404"
+        "06e74c33898b404d6c4924c0"
       ],
       "sources": [
         {
@@ -151,9 +128,38 @@
           "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
           "headline": "Belgium's prime minister resigns after failed budget negotiations",
           "published_at": "2026-12-12T19:03:04Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
+          "headline": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
+          "published_at": "2026-12-12T17:38:00Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
+    },
+    {
+      "title": "Return of Catalan Separatist Leader",
+      "summary": "The former Catalan president has returned to Spain from exile. Following his arrival, he renewed his calls for independence.",
+      "article_ids": [
+        "2b1002887b281b5a496b5fa4",
+        "a871bb896f32becf249eff73"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "headline": "Ex-Catalan president renews independence call after returning to Spain from exile",
+          "published_at": "2026-12-12T13:56:31Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist",
+          "headline": "The Return of the Catalan Separatist",
+          "published_at": "2026-12-12T19:23:21Z"
+        }
+      ],
+      "source_count": 2
     }
   ],
   "developing": [
@@ -181,33 +187,6 @@
           "url": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people",
           "headline": "Deadly blast hits Serbian factory, injuring hundreds of people",
           "published_at": "2026-12-12T14:28:02Z"
-        }
-      ]
-    },
-    {
-      "label": "Catalan · Spain · Puigdemont · separatist",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 4,
-      "latest_at": "2026-12-12T13:56:31Z",
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-          "headline": "Ex-Catalan president renews independence call after returning to Spain from exile",
-          "published_at": "2026-12-12T13:56:31Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
-          "headline": "Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile",
-          "published_at": "2026-12-12T09:48:44Z"
-        },
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-eu-2092-rdf",
-          "headline": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
-          "published_at": "2026-12-12T09:13:00Z"
         }
       ]
     },
@@ -240,9 +219,38 @@
           "published_at": "2026-12-12T20:45:50Z"
         }
       ]
+    },
+    {
+      "label": "Belgium · budget · collapses · fail",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-12T15:04:37Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
+          "headline": "Belgium government collapses, PM resigns after budget talks fail",
+          "published_at": "2026-12-12T15:04:37Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "cf53aea9638d58240bdc63c6",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
+      "url": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-13T06:48:00Z",
+      "collected_at": "2026-12-13T07:01:23Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
     {
       "id": "80633666c5b72cd52e38b7c6",
       "source_id": "politico_europe",
@@ -1154,34 +1162,6 @@
       ]
     },
     {
-      "id": "31869073c4f24e35bbfbc4a1",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
-      "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
-      "published_at": "2026-12-12T06:28:50Z",
-      "collected_at": "2026-12-12T07:01:13Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "26d15861224bd85298562d03",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Le Pen doesn’t want to speak English. Will she have a choice?",
-      "url": "https://www.politico.eu/article/former-diplomats-split-over-le-pens-vow-to-shun-english",
-      "published_at": "2026-12-12T03:00:00Z",
-      "collected_at": "2026-12-12T06:31:09Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
       "id": "8941a2332d1258a0cc2d6816",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1224,20 +1204,6 @@
       ]
     },
     {
-      "id": "ef0b4f946c394bb7aca5ec17",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "2027 Women's World Cup: France to face Iceland, Jamaica and Cameroon in group stage",
-      "url": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
-      "published_at": "2026-12-11T18:48:29Z",
-      "collected_at": "2026-12-12T07:01:13Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "27c7b74c37a5e8dd76551f51",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1266,6 +1232,20 @@
       ]
     },
     {
+      "id": "84c95495fcd4775779aae736",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+      "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T21:37:53Z",
+      "collected_at": "2026-12-13T07:01:23Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "aeb22bd283265b95685e0f55",
       "source_id": "notes_from_poland",
       "source_name": "Notes from Poland",
@@ -1291,6 +1271,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "0119a05ae827c5f76dd4073f",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "What Russians wanted to know from Putin at his press conference",
+      "url": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T20:06:57Z",
+      "collected_at": "2026-12-13T07:01:23Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
@@ -2085,20 +2079,6 @@
       "url": "https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-eu-2092-rdf",
       "published_at": "2026-12-06T16:03:00Z",
       "collected_at": "2026-12-12T17:31:06Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
-      "id": "f18aa678498ce2a5197294f0",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Germany is desperately seeking its fighter jet of the future",
-      "url": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-06T06:10:00Z",
-      "collected_at": "2026-12-12T06:31:09Z",
       "topics": [
         "politics",
         "society",
