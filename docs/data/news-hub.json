@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-14T12:01:19Z",
-  "last_successful_collection_at": "2026-12-14T12:01:19Z",
+  "generated_at": "2026-12-14T12:31:13Z",
+  "last_successful_collection_at": "2026-12-14T12:31:13Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-14T12:01:19Z",
-      "duration_ms": 178
+      "at": "2026-12-14T12:31:13Z",
+      "duration_ms": 308
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "30",
-      "at": "2026-12-14T12:01:19Z",
-      "duration_ms": 202
+      "at": "2026-12-14T12:31:13Z",
+      "duration_ms": 188
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-14T12:01:19Z",
-      "duration_ms": 90
+      "at": "2026-12-14T12:31:13Z",
+      "duration_ms": 39
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-14T12:01:19Z",
-      "duration_ms": 106
+      "at": "2026-12-14T12:31:13Z",
+      "duration_ms": 62
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-14T12:01:19Z",
-      "duration_ms": 818
+      "at": "2026-12-14T12:31:13Z",
+      "duration_ms": 699
     },
     {
       "id": "el_pais_english",
       "status": "ok",
-      "count": "59",
-      "at": "2026-12-14T12:01:19Z",
-      "duration_ms": 154
+      "count": "61",
+      "at": "2026-12-14T12:31:13Z",
+      "duration_ms": 96
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-14T12:01:19Z",
-      "duration_ms": 152
+      "at": "2026-12-14T12:31:13Z",
+      "duration_ms": 131
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-14T12:01:19Z",
-      "duration_ms": 299
+      "at": "2026-12-14T12:31:13Z",
+      "duration_ms": 217
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-14T12:01:19Z",
-      "duration_ms": 33
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-14T12:31:13Z",
+      "duration_ms": 363
     }
   ],
   "europe_now": [
     {
-      "title": "UK Concludes Russian Intelligence Conducted Cyberattack on Energy Sector",
-      "summary": "Britain has formally stated that Russian intelligence was behind a June cyberattack targeting the UK energy sector. While the UK government detailed these conclusions, the Kremlin dismissed the allegations as entirely groundless.",
+      "title": "UK Concludes Russian Cyberattack on Energy Sector",
+      "summary": "British authorities have officially accused Russian intelligence of conducting a cyberattack against the UK energy sector in June. While the Kremlin has dismissed the allegations as groundless, the development marks a significant escalation in security tensions between London and Moscow.",
       "article_ids": [
         "1c2d0b95cbcdee2f7e2340a1",
         "ba6bfc1857b4eb41aa9bafeb",
@@ -98,13 +98,19 @@
       "source_count": 2
     },
     {
-      "title": "French Prime Minister Faces Confidence Votes Amid Budget Pressures",
-      "summary": "The French prime minister is confronting multiple new no-confidence votes as the administration struggles to force its contested budget through parliament. Political realigned campaigns and new media strategies are also shaping the broader French political landscape.",
+      "title": "French Prime Minister Faces Confidence Votes Over Budget",
+      "summary": "The French government is confronting renewed political pressure as the prime minister faces a raft of confidence votes. The votes come amidst ongoing struggles to force the national budget through parliament.",
       "article_ids": [
-        "713b3dcdce35dc35c072dd5c",
-        "110112"
+        "486acb02d4ff6e5d3250fedb",
+        "713b3dcdce35dc35c072dd5c"
       ],
       "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261214-french-pm-faces-new-confidence-votes-in-budget-battle",
+          "headline": "French PM faces new confidence votes in budget battle",
+          "published_at": "2026-12-14T11:25:06Z"
+        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/france/20261214-french-pm-faces-raft-of-new-no-confidence-votes-as-he-desperately-tries-to-force-through-budget",
@@ -117,40 +123,47 @@
   ],
   "top_stories": [
     {
-      "title": "European Diplomatic Preparations and G20 Engagements",
-      "summary": "European leaders are making final diplomatic preparations ahead of the upcoming G20 summit in Miami. Discussions focus on coordinated stances regarding Russia, international trade, and high-level engagements.",
+      "title": "Cybersecurity and Intelligence",
+      "summary": "British officials have concluded that Russian intelligence was behind a cyberattack targeting the UK energy sector. The Kremlin has responded by characterizing these accusations as groundless.",
       "article_ids": [
-        "f76540a039dbab2e3baa31e8",
-        "75d4ea5a59b7276f88578263"
+        "1c2d0b95cbcdee2f7e2340a1",
+        "ba6bfc1857b4eb41aa9bafeb"
       ],
       "sources": [
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-should-be-at-g20-summit-in-miami-kallas-says",
-          "headline": "Zelenskyy should be at G20 summit in Miami, says Kallas",
-          "published_at": "2026-12-14T10:05:36Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
+          "headline": "UK accuses Russia of June cyberattack on British energy sector",
+          "published_at": "2026-12-14T08:05:14Z"
         },
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/259044/this-week-eu-leaders-to-shun-russias-lavrov-at-g20-in-miami-and-eat-dinner-with-indias-modi-in-brussels-following-budget-fiasco",
-          "headline": "This WEEK: EU leaders to shun Russia’s Lavrov at G20 in Miami and eat dinner with India’s Modi in Brussels, following budget fiasco",
-          "published_at": "2026-12-14T05:00:00Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
+          "headline": "UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations 'groundless'",
+          "published_at": "2026-12-14T08:05:14Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
-      "title": "Italian Objections Stall EU Carbon Market Accord",
-      "summary": "Italy has successfully stalled ongoing negotiations regarding key reforms to the European Union's emissions trading system. The sudden shift has created new legislative hurdles for EU climate policy integration.",
+      "title": "French Domestic Politics",
+      "summary": "The French prime minister is facing multiple no-confidence votes in parliament. These legislative challenges arise as the government attempts to force its contested budget through the assembly.",
       "article_ids": [
-        "2cd8546d23609ac9d4654af9"
+        "486acb02d4ff6e5d3250fedb",
+        "713b3dcdce35dc35c072dd5c"
       ],
       "sources": [
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/wie-meloni-die-verhandlungen-ueber-die-ets-reform-kippte",
-          "headline": "Wie Meloni die Verhandlungen über die ETS-Reform kippte",
-          "published_at": "2026-12-14T10:45:12Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261214-french-pm-faces-new-confidence-votes-in-budget-battle",
+          "headline": "French PM faces new confidence votes in budget battle",
+          "published_at": "2026-12-14T11:25:06Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261214-french-pm-faces-raft-of-new-no-confidence-votes-as-he-desperately-tries-to-force-through-budget",
+          "headline": "French PM faces raft of new no-confidence votes as he desperately tries to force through budget",
+          "published_at": "2026-12-14T09:25:26Z"
         }
       ],
       "source_count": 1
@@ -158,29 +171,35 @@
   ],
   "developing": [
     {
-      "label": "G20 · Putin · Burnham · call",
+      "label": "G20 · Trump · Florida · leaders",
       "origin": "convergence",
-      "source_count": 3,
-      "item_count": 5,
-      "latest_at": "2026-12-14T09:15:49Z",
+      "source_count": 4,
+      "item_count": 10,
+      "latest_at": "2026-12-14T11:34:03Z",
       "sources": [
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-          "headline": "Burnham says he will call out Putin if he joins G20 via video",
-          "published_at": "2026-12-14T09:15:49Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261214-trump-gathers-world-leaders-in-florida-for-g20-summit-zelensky-not-invited",
+          "headline": "Trump gathers world leaders in Florida for G20 summit, Zelensky not invited",
+          "published_at": "2026-12-14T11:34:03Z"
         },
         {
           "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/podcast/politics-at-sam-and-annes/trump-putin-and-burnham-todays-g20-flashpoints",
-          "headline": "Trump, Putin and Burnham: Today’s G20 flashpoints",
-          "published_at": "2026-12-14T08:48:06Z"
+          "url": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-should-be-at-g20-summit-in-miami-kallas-says",
+          "headline": "Zelenskyy should be at G20 summit in Miami, says Kallas",
+          "published_at": "2026-12-14T10:05:36Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
-          "headline": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
-          "published_at": "2026-12-14T00:20:38Z"
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-14/a-weakened-trump-seeks-to-flex-his-muscles-on-the-world-stage-at-florida-g20-summit.html",
+          "headline": "A weakened Trump seeks to flex his muscles on the world stage at Florida G20 summit",
+          "published_at": "2026-12-14T08:40:23Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/259044/this-week-eu-leaders-to-shun-russias-lavrov-at-g20-in-miami-and-eat-dinner-with-indias-modi-in-brussels-following-budget-fiasco",
+          "headline": "This WEEK: EU leaders to shun Russia’s Lavrov at G20 in Miami and eat dinner with India’s Modi in Brussels, following budget fiasco",
+          "published_at": "2026-12-14T05:00:00Z"
         }
       ]
     },
@@ -212,27 +231,6 @@
       ]
     },
     {
-      "label": "Israel · failures · government · approves",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 6,
-      "latest_at": "2026-12-14T11:21:53Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry",
-          "headline": "Israel's new government approves long-awaited October 7 inquiry",
-          "published_at": "2026-12-14T11:21:53Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government",
-          "headline": "Von der Leyen: Europe ‘ready to reset’ with Israel’s new government",
-          "published_at": "2026-12-13T17:46:47Z"
-        }
-      ]
-    },
-    {
       "label": "Lisnard · campaign · presidential · France",
       "origin": "convergence",
       "source_count": 2,
@@ -252,9 +250,72 @@
           "published_at": "2026-12-13T17:08:39Z"
         }
       ]
+    },
+    {
+      "label": "Burnham · call · G20 · Putin",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-12-14T09:15:49Z",
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+          "headline": "Burnham says he will call out Putin if he joins G20 via video",
+          "published_at": "2026-12-14T09:15:49Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20",
+          "headline": "Burnham says he will try to confront Putin over video call at G20",
+          "published_at": "2026-12-13T20:01:00Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "efa769a86893e667d8b5453a",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The man who opened the grave of Christopher Columbus: Not a single piece of data published in 23 years and accusations of selling hot air",
+      "url": "https://english.elpais.com/science-tech/2026-12-14/the-man-who-opened-the-grave-of-christopher-columbus-not-a-single-piece-of-data-published-in-23-years-and-accusations-of-selling-hot-air.html",
+      "published_at": "2026-12-14T12:12:20Z",
+      "collected_at": "2026-12-14T12:31:13Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "5170cb883f31e7e40a8c7ec5",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Dommaraju Gukesh, world chess runner-up: ‘I need something outside chess that makes me feel human’",
+      "url": "https://english.elpais.com/sports/2026-12-14/dommaraju-gukesh-world-chess-runner-up-i-need-something-outside-chess-that-makes-me-feel-human.html",
+      "published_at": "2026-12-14T12:07:36Z",
+      "collected_at": "2026-12-14T12:31:13Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "d12c8d8d2516ec53157d2bb8",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Actors and influencers in China see their faces stolen for AI content",
+      "url": "https://www.france24.com/en/tv-shows/focus/20261214-actors-and-influencers-in-china-see-their-faces-stolen-for-ai-content",
+      "published_at": "2026-12-14T12:03:00Z",
+      "collected_at": "2026-12-14T12:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "22f3f053b877377d3e597966",
       "source_id": "notes_from_poland",
@@ -281,6 +342,76 @@
         "institutions",
         "policy",
         "rights"
+      ]
+    },
+    {
+      "id": "9a4fadc4c8a8f348a9e44346",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Javokhir Sindarov, world chess champion: ‘I want to be like Carlsen, enjoying chess and life’",
+      "url": "https://english.elpais.com/sports/2026-12-14/javokhir-sindarov-world-chess-champion-i-want-to-be-like-carlsen-enjoying-chess-and-life.html",
+      "published_at": "2026-12-14T11:38:44Z",
+      "collected_at": "2026-12-14T12:31:13Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "ea6421f62757cfb290c2b653",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Earthquake kills at least 62, injures 129 in China's freezing northwest",
+      "url": "https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest",
+      "published_at": "2026-12-14T11:35:44Z",
+      "collected_at": "2026-12-14T12:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "8aee7af3c4d1aaccee498699",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Trump gathers world leaders in Florida for G20 summit, Zelensky not invited",
+      "url": "https://www.france24.com/en/video/20261214-trump-gathers-world-leaders-in-florida-for-g20-summit-zelensky-not-invited",
+      "published_at": "2026-12-14T11:34:03Z",
+      "collected_at": "2026-12-14T12:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "c5fa9bd66368dcbea647be0f",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Eisenkot announces Israel inquiry into Oct 7 security failures",
+      "url": "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures",
+      "published_at": "2026-12-14T11:27:56Z",
+      "collected_at": "2026-12-14T12:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "486acb02d4ff6e5d3250fedb",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "French PM faces new confidence votes in budget battle",
+      "url": "https://www.france24.com/en/video/20261214-french-pm-faces-new-confidence-votes-in-budget-battle",
+      "published_at": "2026-12-14T11:25:06Z",
+      "collected_at": "2026-12-14T12:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -1810,34 +1941,6 @@
       ]
     },
     {
-      "id": "4e2df33e45611209bf377aa3",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "US chip restrictions on ASML, Europe’s most valuable company, stall after Republican revolt on defence bill",
-      "url": "https://euobserver.com/255441/us-chip-restrictions-on-asml-europes-most-valuable-company-stall-after-republican-revolt-on-defence-bill",
-      "published_at": "2026-12-11T11:33:38Z",
-      "collected_at": "2026-12-13T12:31:08Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "a55ffd0c2c3b1c04aa391a26",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "A new generation takes the reins of the EZLN in Mexico",
-      "url": "https://english.elpais.com/international/2026-12-11/a-new-generation-takes-the-reins-of-the-ezln-in-mexico.html",
-      "published_at": "2026-12-11T11:32:44Z",
-      "collected_at": "2026-12-13T12:31:08Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "009de7534d6d4d9c35341608",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1877,6 +1980,62 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "03f24a88ea9193a0aa635706",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "ICE says he was deported to Vietnam, but nobody knows where he is: ‘Did they take him somewhere else?’",
+      "url": "https://english.elpais.com/usa/2026-12-10/ice-says-he-was-deported-to-vietnam-but-nobody-knows-where-he-is-did-they-take-him-somewhere-else.html",
+      "published_at": "2026-12-10T12:22:21Z",
+      "collected_at": "2026-12-14T12:31:13Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "f0c6a5bb9f32ef757a400ce9",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Where does the AfD go next?",
+      "url": "https://ecfr.eu/article/where-does-the-afd-go-next",
+      "published_at": "2026-12-10T12:03:58Z",
+      "collected_at": "2026-12-14T12:31:13Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "ab90e374eb97e783f7d7dc21",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "How Beijing drowned out Tusk’s “voice of Europe”",
+      "url": "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe",
+      "published_at": "2026-12-10T11:40:12Z",
+      "collected_at": "2026-12-14T12:31:13Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "39406786933ac63b62971b67",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "ICE’s new tactic, arresting people outside local jails, meets with pushback",
+      "url": "https://english.elpais.com/usa/2026-12-10/ices-new-tactic-arresting-people-outside-local-jails-meets-with-pushback.html",
+      "published_at": "2026-12-10T11:31:24Z",
+      "collected_at": "2026-12-14T12:31:13Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -2356,20 +2515,6 @@
       ]
     },
     {
-      "id": "71a28c24097e8f86e351429d",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-06T17:18:09Z",
-      "collected_at": "2026-12-13T12:31:08Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "f18aa678498ce2a5197294f0",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -2650,125 +2795,6 @@
         "economy",
         "energy",
         "climate"
-      ]
-    },
-    {
-      "id": "b885317f8b1de2f3d05260d3",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 1b: Global monetary issues",
-      "url": "https://www.bruegel.org/node/12381",
-      "published_at": "2026-07-03T09:23:49Z",
-      "collected_at": "2026-12-13T19:31:06Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "76143c5a3c61bc287c36d006",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 2b: What would make the European Economy secure in 2030?",
-      "url": "https://www.bruegel.org/node/12380",
-      "published_at": "2026-07-03T09:22:32Z",
-      "collected_at": "2026-12-13T19:31:06Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "f36c6e1eec887d0c4440b1c9",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Coffee break",
-      "url": "https://www.bruegel.org/node/12379",
-      "published_at": "2026-07-03T09:21:33Z",
-      "collected_at": "2026-12-13T19:31:06Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "f146d1b8cdec80f00d59f44d",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 1a: Europe's digital sovereignty: lessons from China's AI quest",
-      "url": "https://www.bruegel.org/node/12377",
-      "published_at": "2026-07-03T09:19:55Z",
-      "collected_at": "2026-12-13T19:31:06Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "304866c5e5cd96591c8a1e23",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 6b: Can Europe become more “Schumpeterian” and how?",
-      "url": "https://www.bruegel.org/node/12376",
-      "published_at": "2026-07-03T09:15:28Z",
-      "collected_at": "2026-12-13T19:31:06Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "8bb700b596ea76b272ba29a5",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?",
-      "url": "https://www.bruegel.org/node/12375",
-      "published_at": "2026-07-03T09:14:28Z",
-      "collected_at": "2026-12-13T19:31:06Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "dce1e7db92428df69e8c043c",
-      "source_id": "bruegel",
-      "source_name": "Bruegel",
-      "title": "Coffee break",
-      "url": "https://www.bruegel.org/node/12374",
-      "published_at": "2026-07-03T09:13:11Z",
-      "collected_at": "2026-12-13T19:31:06Z",
-      "topics": [
-        "analysis",
-        "economy",
-        "energy",
-        "climate"
-      ]
-    },
-    {
-      "id": "9e0a227b9159734c55b28e7c",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "EL PAÍS offers free Spanish lessons with Gymglish",
-      "url": "https://english.elpais.com/economy-and-business/2021-11-15/el-pais-offers-free-spanish-lessons-with-gymglish.html",
-      "published_at": "2021-11-15T14:10:11Z",
-      "collected_at": "2026-12-13T18:31:10Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     }
   ]
