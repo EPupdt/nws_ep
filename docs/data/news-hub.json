@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-14T14:31:16Z",
-  "last_successful_collection_at": "2026-12-14T14:31:16Z",
+  "generated_at": "2026-12-14T15:01:28Z",
+  "last_successful_collection_at": "2026-12-14T15:01:28Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-14T14:31:16Z",
-      "duration_ms": 683
+      "at": "2026-12-14T15:01:28Z",
+      "duration_ms": 249
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "30",
-      "at": "2026-12-14T14:31:16Z",
-      "duration_ms": 846
+      "at": "2026-12-14T15:01:28Z",
+      "duration_ms": 94
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-14T14:31:16Z",
-      "duration_ms": 107
+      "at": "2026-12-14T15:01:28Z",
+      "duration_ms": 102
     },
     {
       "id": "euractiv",
@@ -33,49 +33,72 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-14T14:31:16Z",
-      "duration_ms": 185
+      "at": "2026-12-14T15:01:28Z",
+      "duration_ms": 149
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-14T14:31:16Z",
-      "duration_ms": 1073
+      "at": "2026-12-14T15:01:28Z",
+      "duration_ms": 1216
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-14T14:31:16Z",
-      "duration_ms": 318
+      "at": "2026-12-14T15:01:28Z",
+      "duration_ms": 209
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-14T14:31:16Z",
-      "duration_ms": 250
+      "at": "2026-12-14T15:01:28Z",
+      "duration_ms": 186
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-14T14:31:16Z",
-      "duration_ms": 437
+      "at": "2026-12-14T15:01:28Z",
+      "duration_ms": 359
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-14T14:31:16Z",
-      "duration_ms": 122
+      "at": "2026-12-14T15:01:28Z",
+      "duration_ms": 43
     }
   ],
   "europe_now": [
     {
-      "title": "French Prime Minister Survives Confidence Votes",
-      "summary": "The French prime minister has successfully survived dual no-confidence votes following legislative friction over the proposed national budget plan.",
+      "title": "EU and UK Sanctions Over Hybrid Attacks",
+      "summary": "The European Union and the United Kingdom have jointly implemented new sanctions against Russia in response to ongoing hybrid attacks. Additionally, the EU enacted punitive measures targeting an Iranian cyber unit following attacks on European supermarket freezers.",
+      "article_ids": [
+        "92620926ca59ca8741240754",
+        "25dc4bce0255d14b8c13a47e"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks",
+          "headline": "EU, UK sanction Russia over hybrid attacks",
+          "published_at": "2026-12-14T13:03:31Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
+          "headline": "🔴 EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
+          "published_at": "2026-12-14T12:36:44Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "French Government Budget Battles",
+      "summary": "The French Prime Minister has successfully survived dual no-confidence votes in the National Assembly while attempting to force through a contentious budget plan. Political tensions remain high as lawmakers navigate ongoing legislative pressures regarding fiscal policy.",
       "article_ids": [
         "b60e1f4f710c620809261d62"
       ],
@@ -88,14 +111,23 @@
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "European Union Imposes Sanctions on Iranian Cyber Unit",
-      "summary": "The European Union has enacted sanctions targeting an Iranian cyber unit in response to coordinated attacks directed against supermarket freezers across member states.",
+      "title": "Geopolitical Sanctions and Security Responses",
+      "summary": "European authorities have imposed targeted sanctions against Russia in direct response to escalating hybrid threats across the continent. Simultaneously, the European Union penalized an Iranian cyber unit linked to disruptive attacks on supermarket infrastructure.",
       "article_ids": [
+        "92620926ca59ca8741240754",
         "25dc4bce0255d14b8c13a47e"
       ],
       "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks",
+          "headline": "EU, UK sanction Russia over hybrid attacks",
+          "published_at": "2026-12-14T13:03:31Z"
+        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
@@ -103,13 +135,11 @@
           "published_at": "2026-12-14T12:36:44Z"
         }
       ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
+      "source_count": 2
+    },
     {
-      "title": "French Budget Political Battles",
-      "summary": "The French prime minister faced multiple no-confidence votes while attempting to force a controversial budget plan through parliament. Despite strong opposition from rival political factions, the administration managed to survive the legislative challenges.",
+      "title": "French Legislative and Budgetary Pressures",
+      "summary": "The French Prime Minister has faced severe political hurdles while attempting to secure parliamentary approval for a major budget package. Despite confronting multiple no-confidence votes, the government managed to survive the legislative challenges for now.",
       "article_ids": [
         "b60e1f4f710c620809261d62",
         "713b3dcdce35dc35c072dd5c"
@@ -126,23 +156,6 @@
           "url": "https://www.france24.com/en/france/20261214-french-pm-faces-raft-of-new-no-confidence-votes-as-he-desperately-tries-to-force-through-budget",
           "headline": "French PM faces raft of new no-confidence votes as he desperately tries to force through budget",
           "published_at": "2026-12-14T09:25:26Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Sanctions and International Relations",
-      "summary": "The European Union and the United Kingdom have announced new sanctions against Russia in response to ongoing hybrid attacks. Meanwhile, European officials continue preparations and debates concerning upcoming international engagements and diplomatic summits.",
-      "article_ids": [
-        "92620926ca59ca8741240754",
-        "a439df3edf1f48645b41f3ee"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks",
-          "headline": "EU, UK sanction Russia over hybrid attacks",
-          "published_at": "2026-12-14T13:03:31Z"
         }
       ],
       "source_count": 1
@@ -179,27 +192,6 @@
           "url": "https://euobserver.com/259044/this-week-eu-leaders-to-shun-russias-lavrov-at-g20-in-miami-and-eat-dinner-with-indias-modi-in-brussels-following-budget-fiasco",
           "headline": "This WEEK: EU leaders to shun Russia’s Lavrov at G20 in Miami and eat dinner with India’s Modi in Brussels, following budget fiasco",
           "published_at": "2026-12-14T05:00:00Z"
-        }
-      ]
-    },
-    {
-      "label": "Lisnard · campaign · presidential · France",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 5,
-      "latest_at": "2026-12-13T18:43:49Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/france-david-lisnard-takes-aim-at-macron-heirs-and-eu-first-major-campaign-rally",
-          "headline": "France’s Lisnard takes aim at Macron’s heirs — and the EU — in first major campaign rally",
-          "published_at": "2026-12-13T18:43:49Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/lisnard-slams-france-s-high-taxes-and-blasts-bureaucratic-madness",
-          "headline": "Lisnard slams France's high taxes and blasts \"bureaucratic madness\"",
-          "published_at": "2026-12-13T17:08:39Z"
         }
       ]
     },
@@ -244,9 +236,58 @@
           "published_at": "2026-12-13T20:01:00Z"
         }
       ]
+    },
+    {
+      "label": "cyberattack · energy · sector · UK",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-12-14T08:05:14Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
+          "headline": "UK accuses Russia of June cyberattack on British energy sector",
+          "published_at": "2026-12-14T08:05:14Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/britain-concludes-russian-intelligence-conducted-cyberattack-on-uk-energy-sector",
+          "headline": "Britain says Russian intelligence conducted cyberattack on UK energy sector",
+          "published_at": "2026-12-14T07:01:00Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "10bda179e7dcb5652a2a17a6",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Russian car bomb in Kyiv kills highest-ranking Ukrainian officer in 10 years, while Moscow is also recruiting children for assassinations (Ukraine Battlefield update, Day 1,754)",
+      "url": "https://euobserver.com/259243/russian-car-bomb-in-kyiv-kills-highest-ranking-ukrainian-officer-in-10-years-while-moscow-is-also-recruiting-children-for-assassinations-ukraine-battlefield-update-day-1754",
+      "published_at": "2026-12-14T14:48:44Z",
+      "collected_at": "2026-12-14T15:01:28Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "4cfae785f768481952f0f65d",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "David Lisnard: The 2027 French presidential hopeful rising in the polls",
+      "url": "https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls",
+      "published_at": "2026-12-14T14:34:18Z",
+      "collected_at": "2026-12-14T15:01:28Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "983b20d4484a9ea6fee4e47c",
       "source_id": "notes_from_poland",
@@ -1466,20 +1507,6 @@
       ]
     },
     {
-      "id": "75df2cb07059df6f923beff5",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "🔴 Watch live: French presidential hopeful Lisnard kicks off first major campaign rally",
-      "url": "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally",
-      "published_at": "2026-12-13T14:46:39Z",
-      "collected_at": "2026-12-13T15:01:09Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "3c991fe2453e405a653d5b7e",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1490,20 +1517,6 @@
       "topics": [
         "breaking",
         "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "c7b8537a3581cc3774003fdf",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Watch live: French right-wing presidential hopeful Lisnard kicks off key campaign rally",
-      "url": "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally",
-      "published_at": "2026-12-13T07:26:01Z",
-      "collected_at": "2026-12-13T15:01:09Z",
-      "topics": [
-        "politics",
-        "security",
         "society"
       ]
     },
@@ -1547,20 +1560,6 @@
         "politics",
         "society",
         "security"
-      ]
-    },
-    {
-      "id": "d8bb83b991fce8c30d821937",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "France seeks to give cancan dance a leg up with recognition in cultural heritage list",
-      "url": "https://www.france24.com/en/culture/20261213-france-seeks-to-give-cancan-dance-a-leg-up-with-recognition-in-cultural-heritage-list",
-      "published_at": "2026-12-13T06:39:26Z",
-      "collected_at": "2026-12-13T15:01:09Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
