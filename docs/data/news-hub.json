@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-14T20:31:12Z",
-  "last_successful_collection_at": "2026-12-14T20:31:12Z",
+  "generated_at": "2026-12-14T21:01:20Z",
+  "last_successful_collection_at": "2026-12-14T21:01:20Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-14T20:31:12Z",
-      "duration_ms": 864
+      "at": "2026-12-14T21:01:20Z",
+      "duration_ms": 699
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "33",
-      "at": "2026-12-14T20:31:12Z",
-      "duration_ms": 508
+      "at": "2026-12-14T21:01:20Z",
+      "duration_ms": 297
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-14T20:31:12Z",
-      "duration_ms": 71
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-14T21:01:20Z",
+      "duration_ms": 180
     },
     {
       "id": "euractiv",
@@ -33,126 +33,103 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-14T20:31:12Z",
-      "duration_ms": 95
+      "at": "2026-12-14T21:01:20Z",
+      "duration_ms": 205
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-14T20:31:12Z",
-      "duration_ms": 1254
+      "at": "2026-12-14T21:01:20Z",
+      "duration_ms": 1103
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-14T20:31:12Z",
-      "duration_ms": 196
+      "at": "2026-12-14T21:01:20Z",
+      "duration_ms": 342
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-14T20:31:12Z",
-      "duration_ms": 154
+      "at": "2026-12-14T21:01:20Z",
+      "duration_ms": 290
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-14T20:31:12Z",
-      "duration_ms": 273
+      "at": "2026-12-14T21:01:20Z",
+      "duration_ms": 435
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-14T20:31:12Z",
-      "duration_ms": 638
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-14T21:01:20Z",
+      "duration_ms": 167
     }
   ],
   "europe_now": [
     {
-      "title": "Industrial disaster in Serbia disrupts supply chains",
-      "summary": "Residents in Barić are returning to homes damaged by factory explosions that have impacted regional defence manufacturing. Investigations continue into the cause of the disaster amid ongoing security concerns.",
+      "title": "Russian Leader Addresses G20",
+      "summary": "During the G20 summit, Russian statements regarding the ongoing conflict in Ukraine drew international attention and discussion among leaders. European officials engaged with broader diplomatic and security challenges during the gathering.",
       "article_ids": [
-        "4f41db9ae3de74404d65868d",
-        "951f6731d3e3e17761aced83"
+        "2028719745abef4db65d7fa9",
+        "f1c780babf2d9e50a1ecff3a"
       ],
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions",
-          "headline": "Serbia: Barić residents return to homes devastated by factory explosions",
-          "published_at": "2026-12-14T15:01:51Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "G20 Summit Diplomacy",
-      "summary": "Global leaders have gathered for the G20 summit hosted in Miami, featuring remote addresses and discussions concerning international trade and security. Discussions at the summit touch upon ongoing conflicts and geopolitical diplomatic engagements.",
-      "article_ids": [
-        "7735446561580034bae7bc10",
-        "076c7c5eee6b43c9da7e512a"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261214-world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
-          "headline": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
-          "published_at": "2026-12-14T14:53:17Z"
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-14/putin-argues-before-world-leaders-at-g20-that-the-war-in-ukraine-is-not-an-illegal-invasion.html",
+          "headline": "Putin argues before world leaders at G20 that the war in Ukraine is not an ‘illegal invasion’",
+          "published_at": "2026-12-14T20:29:50Z"
         },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
-          "headline": "Live: Trump says G20 will discuss war, trade and peace in opening remarks",
-          "published_at": "2026-12-14T16:21:06Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "French Political Developments",
-      "summary": "France faces intense legislative and budgetary pressures as political figures navigate upcoming presidential races and parliamentary votes. Various political groups continue to position themselves amid ongoing administrative challenges.",
-      "article_ids": [
-        "4cfae785f768481952f0f65d",
-        "b91acba2f626ddec3a53e4e9"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls",
-          "headline": "David Lisnard: The 2027 French presidential hopeful rising in the polls",
-          "published_at": "2026-12-14T14:34:18Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally",
-          "headline": "Rising French right-wing hopeful rallies 15,000 supporters at Lyon rally",
-          "published_at": "2026-12-14T15:05:35Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "developing": [
-    {
-      "label": "G20 · Putin · Russian · Ukraine",
-      "origin": "convergence",
-      "source_count": 5,
-      "item_count": 12,
-      "latest_at": "2026-12-14T20:07:37Z",
-      "sources": [
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
           "headline": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
           "published_at": "2026-12-14T20:07:37Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Serbian Industrial Explosion Impact",
+      "summary": "Residents in Barić returned to areas impacted by recent factory explosions as investigations and recovery efforts continued. The industrial disaster also caused disruptions within broader European and regional supply networks.",
+      "article_ids": [
+        "2cb54cb879dc480a06a13816",
+        "4f41db9ae3de74404d65868d",
+        "951f6731d3e3e17761aced83"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+          "headline": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+          "published_at": "2026-12-14T17:55:28Z"
         },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/259233/explosion-at-serbian-factory-disrupts-european-and-ukrainian-defence-industry",
+          "headline": "Explosion at Serbian factory disrupts European and Ukrainian defence industry",
+          "published_at": "2026-12-14T16:40:20Z"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "G20 Summit and International Diplomacy",
+      "summary": "World leaders gathered for a summit hosted by the United States to address major international issues. Discussions centered on trade balances, regional conflicts, and diplomatic relations among global powers.",
+      "article_ids": [
+        "66bb1943299c9b93b910dfc0",
+        "e92a630edc4794599d7eac48"
+      ],
+      "sources": [
         {
           "publisher": "EL PAÍS English",
           "url": "https://english.elpais.com/international/2026-12-14/trump-opens-g20-summit-with-nods-to-xi-and-putin.html",
@@ -160,19 +137,16 @@
           "published_at": "2026-12-14T17:34:56Z"
         },
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/259243/russian-car-bomb-in-kyiv-kills-highest-ranking-ukrainian-officer-in-10-years-while-moscow-is-also-recruiting-children-for-assassinations-ukraine-battlefield-update-day-1754",
-          "headline": "Russian car bomb in Kyiv kills highest-ranking Ukrainian officer in 10 years, while Moscow is also recruiting children for assassinations (Ukraine Battlefield update, Day 1,754)",
-          "published_at": "2026-12-14T14:48:44Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-          "headline": "Burnham says he will call out Putin if he joins G20 via video",
-          "published_at": "2026-12-14T09:15:49Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials",
+          "headline": "Xi arrives in Miami for G20 meeting, discusses trade imbalance with top EU officials",
+          "published_at": "2026-12-14T14:48:55Z"
         }
-      ]
-    },
+      ],
+      "source_count": 2
+    }
+  ],
+  "developing": [
     {
       "label": "EU · sanctions · attacks · cyber",
       "origin": "convergence",
@@ -201,61 +175,84 @@
       ]
     },
     {
-      "label": "G20 · EU · Miami · leaders",
+      "label": "cyberattack · energy · sector · UK",
       "origin": "convergence",
-      "source_count": 3,
-      "item_count": 4,
-      "latest_at": "2026-12-14T14:48:55Z",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-12-14T08:05:14Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials",
-          "headline": "Xi arrives in Miami for G20 meeting, discusses trade imbalance with top EU officials",
-          "published_at": "2026-12-14T14:48:55Z"
+          "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
+          "headline": "UK accuses Russia of June cyberattack on British energy sector",
+          "published_at": "2026-12-14T08:05:14Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/britain-concludes-russian-intelligence-conducted-cyberattack-on-uk-energy-sector",
+          "headline": "Britain says Russian intelligence conducted cyberattack on UK energy sector",
+          "published_at": "2026-12-14T07:01:00Z"
+        }
+      ]
+    },
+    {
+      "label": "G20 · Summit",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-14T18:39:13Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo",
+          "headline": "G20 Summit: Russian FM absent from family photo",
+          "published_at": "2026-12-14T18:39:13Z"
         },
         {
           "publisher": "POLITICO Europe",
           "url": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-should-be-at-g20-summit-in-miami-kallas-says",
           "headline": "Zelenskyy should be at G20 summit in Miami, says Kallas",
           "published_at": "2026-12-14T10:05:36Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/259044/this-week-eu-leaders-to-shun-russias-lavrov-at-g20-in-miami-and-eat-dinner-with-indias-modi-in-brussels-following-budget-fiasco",
-          "headline": "This WEEK: EU leaders to shun Russia’s Lavrov at G20 in Miami and eat dinner with India’s Modi in Brussels, following budget fiasco",
-          "published_at": "2026-12-14T05:00:00Z"
         }
       ]
     },
     {
-      "label": "Serbian · deadly · Explosion · factory",
+      "label": "AI · China",
       "origin": "convergence",
-      "source_count": 3,
-      "item_count": 3,
-      "latest_at": "2026-12-14T17:55:28Z",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-14T17:00:05Z",
       "sources": [
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-          "headline": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-          "published_at": "2026-12-14T17:55:28Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/259233/explosion-at-serbian-factory-disrupts-european-and-ukrainian-defence-industry",
-          "headline": "Explosion at Serbian factory disrupts European and Ukrainian defence industry",
-          "published_at": "2026-12-14T16:40:20Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/burnham-hopeful-he-can-get-us-and-china-to-accept-global-ai-agenda",
+          "headline": "Burnham hopeful he can get US and China to accept global AI agenda",
+          "published_at": "2026-12-14T17:00:05Z"
         },
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/press-review/20261214-suspicions-of-russian-sabotage-what-caused-the-deadly-serbian-factory-blast",
-          "headline": "Suspicions of Russian sabotage: What caused the deadly Serbian factory blast?",
-          "published_at": "2026-12-14T11:05:10Z"
+          "url": "https://www.france24.com/en/tv-shows/focus/20261214-actors-and-influencers-in-china-see-their-faces-stolen-for-ai-content",
+          "headline": "Actors and influencers in China see their faces stolen for AI content",
+          "published_at": "2026-12-14T12:03:00Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "2028719745abef4db65d7fa9",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Putin argues before world leaders at G20 that the war in Ukraine is not an ‘illegal invasion’",
+      "url": "https://english.elpais.com/international/2026-12-14/putin-argues-before-world-leaders-at-g20-that-the-war-in-ukraine-is-not-an-illegal-invasion.html",
+      "published_at": "2026-12-14T20:29:50Z",
+      "collected_at": "2026-12-14T21:01:20Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "8731f9127d09f07035c33d14",
       "source_id": "france24",
@@ -2760,20 +2757,6 @@
         "analysis",
         "foreign_policy",
         "security"
-      ]
-    },
-    {
-      "id": "c452b7345a857871d72dcf96",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "NASA opens a window on the great enigmas of the universe: first images from the ‘Nancy Grace Roman’ telescope",
-      "url": "https://english.elpais.com/science-tech/2026-12-08/nasa-opens-a-window-on-the-great-enigmas-of-the-universe-first-images-from-the-nancy-grace-roman-telescope.html",
-      "published_at": "2026-12-08T09:02:47Z",
-      "collected_at": "2026-12-14T12:01:19Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     }
   ]
