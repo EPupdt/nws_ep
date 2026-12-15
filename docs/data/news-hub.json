@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-15T06:31:13Z",
-  "last_successful_collection_at": "2026-12-15T06:31:13Z",
+  "generated_at": "2026-12-15T07:01:20Z",
+  "last_successful_collection_at": "2026-12-15T07:01:20Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-15T06:31:13Z",
-      "duration_ms": 192
+      "at": "2026-12-15T07:01:20Z",
+      "duration_ms": 3157
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "34",
-      "at": "2026-12-15T06:31:13Z",
-      "duration_ms": 268
+      "at": "2026-12-15T07:01:20Z",
+      "duration_ms": 342
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-15T06:31:13Z",
-      "duration_ms": 81
+      "at": "2026-12-15T07:01:20Z",
+      "duration_ms": 215
     },
     {
       "id": "euractiv",
@@ -33,75 +33,72 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-15T06:31:13Z",
-      "duration_ms": 76
+      "at": "2026-12-15T07:01:20Z",
+      "duration_ms": 122
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-15T06:31:13Z",
-      "duration_ms": 1263
+      "at": "2026-12-15T07:01:20Z",
+      "duration_ms": 1185
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-15T06:31:13Z",
-      "duration_ms": 163
+      "at": "2026-12-15T07:01:20Z",
+      "duration_ms": 199
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-15T06:31:13Z",
-      "duration_ms": 109
+      "at": "2026-12-15T07:01:20Z",
+      "duration_ms": 154
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-15T06:31:13Z",
-      "duration_ms": 241
+      "at": "2026-12-15T07:01:20Z",
+      "duration_ms": 397
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-15T06:31:13Z",
-      "duration_ms": 287
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-15T07:01:20Z",
+      "duration_ms": 54
     }
   ],
   "europe_now": [
     {
-      "title": "European Leaders Address Russia at G20",
-      "summary": "European officials engaged with Russian leadership during the G20 summit regarding the ongoing conflict in Ukraine, while Moscow disputed the characterization of its military actions. The discussions highlighted persistent diplomatic friction between European nations and Russia on the international stage.",
+      "title": "G20 Summit and European Diplomacy",
+      "summary": "European leaders confronted Vladimir Putin at the G20 summit regarding the ongoing war in Ukraine, while Putin argued that the conflict does not constitute an illegal invasion. Separately, leaders at the summit discussed artificial intelligence risks and international diplomacy efforts.",
       "article_ids": [
-        "3a0bf814ef60dac792b452e5",
         "32dfeb36ee313461038e536f",
         "2028719745abef4db65d7fa9"
       ],
       "sources": [
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/europe-vladimir-putin-g20-summit",
-          "headline": "Europe finally spoke to Putin at the G20 — he just wasn’t listening",
-          "published_at": "2026-12-15T03:00:00Z"
-        },
-        {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
           "headline": "European leaders confront Putin over Ukraine war at G20 summit",
           "published_at": "2026-12-15T00:55:58Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-14/putin-argues-before-world-leaders-at-g20-that-the-war-in-ukraine-is-not-an-illegal-invasion.html",
+          "headline": "Putin argues before world leaders at G20 that the war in Ukraine is not an ‘illegal invasion’",
+          "published_at": "2026-12-14T20:29:50Z"
         }
       ],
       "source_count": 2
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "Serbian Industrial Explosion Aftermath",
-      "summary": "An industrial explosion at a factory in Serbia has created significant disruptions across the regional defence supply chain. Authorities continue investigation efforts amid public speculation and a lack of definitive official answers.",
+      "title": "Serbian Factory Explosion Aftermath",
+      "summary": "Rumours and questions continue to circulate in the absence of official answers regarding a deadly explosion at a Serbian industrial facility. The incident has caused disruptions within both the European and Ukrainian defence industries.",
       "article_ids": [
         "2cb54cb879dc480a06a13816",
         "4f41db9ae3de74404d65868d"
@@ -121,14 +118,32 @@
         }
       ],
       "source_count": 2
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Banknote Redesign",
+      "summary": "The European Central Bank has revealed the first major redesign of euro banknotes. The new design process notably featured birds rather than traditional cultural icons.",
+      "article_ids": [
+        "fa50c2c6cf691c49818f0fb1",
+        "03d18637d93c13b4578fd040"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/pretty-fly-birds-beat-cultural-icons-new-euro-banknotes-ecb",
+          "headline": "Pretty fly: Birds beat cultural icons for new euro banknotes",
+          "published_at": "2026-12-14T18:15:14Z"
+        }
+      ],
+      "source_count": 1
     },
     {
-      "title": "French Political Shifts and Debates",
-      "summary": "Political alignments within France are shifting as candidates position themselves ahead of upcoming presidential elections. Discussions center heavily on managing national debt levels and addressing broad economic pressures.",
+      "title": "French Political Developments",
+      "summary": "French presidential candidates are facing scrutiny over their proposed debt-reduction plans and campaign strategies. Meanwhile, political shifts continue as parties position themselves ahead of upcoming elections.",
       "article_ids": [
         "246be25a3e4c3646d0cdf2a8",
-        "057668ac07836fc4207ca3c2",
-        "026a34e7743eb2d8f787da76"
+        "057668ac07836fc4207ca3c2"
       ],
       "sources": [
         {
@@ -152,7 +167,7 @@
       "label": "G20 · Trump · Putin · Live",
       "origin": "convergence",
       "source_count": 3,
-      "item_count": 12,
+      "item_count": 13,
       "latest_at": "2026-12-15T05:05:00Z",
       "sources": [
         {
@@ -162,16 +177,16 @@
           "published_at": "2026-12-15T05:05:00Z"
         },
         {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner",
+          "headline": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
+          "published_at": "2026-12-15T04:09:29Z"
+        },
+        {
           "publisher": "EL PAÍS English",
           "url": "https://english.elpais.com/international/2026-12-14/trump-opens-g20-summit-with-nods-to-xi-and-putin.html",
           "headline": "Trump opens G20 Summit with nods to Xi and Putin",
           "published_at": "2026-12-14T17:34:56Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
-          "headline": "🔴 Live: 'Russia is ready to work with Ukraine, US and Europe,' Putin says at G20",
-          "published_at": "2026-12-14T17:00:49Z"
         }
       ]
     },
@@ -203,27 +218,6 @@
       ]
     },
     {
-      "label": "cyberattack · energy · sector · UK",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-14T08:05:14Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
-          "headline": "UK accuses Russia of June cyberattack on British energy sector",
-          "published_at": "2026-12-14T08:05:14Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/britain-concludes-russian-intelligence-conducted-cyberattack-on-uk-energy-sector",
-          "headline": "Britain says Russian intelligence conducted cyberattack on UK energy sector",
-          "published_at": "2026-12-14T07:01:00Z"
-        }
-      ]
-    },
-    {
       "label": "AI · China",
       "origin": "convergence",
       "source_count": 2,
@@ -241,6 +235,27 @@
           "url": "https://www.france24.com/en/tv-shows/focus/20261214-actors-and-influencers-in-china-see-their-faces-stolen-for-ai-content",
           "headline": "Actors and influencers in China see their faces stolen for AI content",
           "published_at": "2026-12-14T12:03:00Z"
+        }
+      ]
+    },
+    {
+      "label": "candidate · UN",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-14T16:28:31Z",
+      "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-14/lana-nusseibeh-trumps-candidate-for-the-un-tainted-by-the-war-in-sudan.html",
+          "headline": "Lana Nusseibeh, Trump’s candidate for the UN, tainted by the war in Sudan",
+          "published_at": "2026-12-14T16:28:31Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/burnham-digs-in-against-uae-candidate-un-secretary-general-g20-summit",
+          "headline": "Burnham digs in against UAE candidate for UN secretary general",
+          "published_at": "2026-12-14T14:00:38Z"
         }
       ]
     }
@@ -286,6 +301,20 @@
         "institutions",
         "politics",
         "policy"
+      ]
+    },
+    {
+      "id": "eaa3ac4695c43f77103cd48a",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
+      "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner",
+      "published_at": "2026-12-15T04:09:29Z",
+      "collected_at": "2026-12-15T07:01:20Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -1952,34 +1981,6 @@
         "institutions",
         "politics",
         "policy"
-      ]
-    },
-    {
-      "id": "4308fd99ce982056b6efc55d",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "🔴 More than 60 people dead in 5.4 magnitude earthquake in northwestern China",
-      "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
-      "published_at": "2026-12-14T06:15:21Z",
-      "collected_at": "2026-12-14T07:01:19Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "07390d37dd31bf516c6fde1c",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Live: Iran has targeted US drone communication centre in Kuwait, Guards say",
-      "url": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
-      "published_at": "2026-12-14T06:10:48Z",
-      "collected_at": "2026-12-14T07:01:19Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
