@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-15T11:30:56Z",
-  "last_successful_collection_at": "2026-12-15T11:30:56Z",
+  "generated_at": "2026-12-15T12:01:22Z",
+  "last_successful_collection_at": "2026-12-15T12:01:22Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-15T11:30:56Z",
-      "duration_ms": 501
+      "at": "2026-12-15T12:01:22Z",
+      "duration_ms": 378
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-15T11:30:56Z",
-      "duration_ms": 353
+      "at": "2026-12-15T12:01:22Z",
+      "duration_ms": 325
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-15T11:30:56Z",
-      "duration_ms": 162
+      "at": "2026-12-15T12:01:22Z",
+      "duration_ms": 89
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-15T11:30:56Z",
-      "duration_ms": 133
+      "at": "2026-12-15T12:01:22Z",
+      "duration_ms": 153
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-15T11:30:56Z",
-      "duration_ms": 985
+      "at": "2026-12-15T12:01:22Z",
+      "duration_ms": 1012
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-15T11:30:56Z",
-      "duration_ms": 196
+      "at": "2026-12-15T12:01:22Z",
+      "duration_ms": 252
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-15T11:30:56Z",
-      "duration_ms": 130
+      "at": "2026-12-15T12:01:22Z",
+      "duration_ms": 147
     },
     {
       "id": "ecfr",
-      "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-15T11:30:56Z",
-      "duration_ms": 239
+      "status": "ok",
+      "count": "25",
+      "at": "2026-12-15T12:01:22Z",
+      "duration_ms": 316
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-15T11:30:56Z",
-      "duration_ms": 196
+      "at": "2026-12-15T12:01:22Z",
+      "duration_ms": 197
     }
   ],
   "europe_now": [
     {
-      "title": "Serbian Plant Explosion Impacts European TNT Supply",
-      "summary": "An explosion at an explosives factory in Serbia has raised serious concerns regarding Europe's already constrained TNT supplies. The industrial incident directly impacts regional security capabilities and manufacturing dependencies across the continent.",
+      "title": "Serbian Factory Blast Impacts European TNT Supplies",
+      "summary": "An explosion at a Serbian explosives manufacturing plant has created severe supply concerns across Europe. The incident directly threatens already constrained regional availability of essential TNT materials.",
       "article_ids": [
         "1b7950085a83b76f06f8ccd2"
       ],
@@ -88,12 +88,15 @@
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "G20 Summit Confrontations and Security Debates",
-      "summary": "European leaders actively confronted Russian representatives at the G20 summit regarding the ongoing conflict in Ukraine. Discussions at the international gathering also centered heavily on emerging artificial intelligence risks and broader geopolitical tensions.",
+      "title": "G20 Summit Diplomatic Confrontations",
+      "summary": "European leaders engaged in tense discussions with Russian representatives during the ongoing G20 summit proceedings. Debates centered primarily on accountability regarding the ongoing conflict in Ukraine.",
       "article_ids": [
-        "32dfeb36ee313461038e536f"
+        "32dfeb36ee313461038e536f",
+        "2028719745abef4db65d7fa9"
       ],
       "sources": [
         {
@@ -101,16 +104,44 @@
           "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
           "headline": "European leaders confront Putin over Ukraine war at G20 summit",
           "published_at": "2026-12-15T00:55:58Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-14/putin-argues-before-world-leaders-at-g20-that-the-war-in-ukraine-is-not-an-illegal-invasion.html",
+          "headline": "Putin argues before world leaders at G20 that the war in Ukraine is not an ‘illegal invasion’",
+          "published_at": "2026-12-14T20:29:50Z"
         }
       ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
+      "source_count": 2
+    },
     {
-      "title": "EU Mineral Trafficking Sanctions",
-      "summary": "The European Union has imposed official sanctions against a top Rwandan mining executive. These measures target individuals involved in mineral trafficking originating from the Democratic Republic of Congo.",
+      "title": "French Presidential Electoral Dynamics",
+      "summary": "Political landscapes in France are experiencing significant shifts as unexpected candidates gain momentum in early polling. Campaign teams are currently struggling to manage the rapid expansion of their public support.",
       "article_ids": [
+        "246be25a3e4c3646d0cdf2a8",
+        "74cf123707ffb6c92dc907b3"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/david-lisnard-campaign-struggles-manage-rapid-growth",
+          "headline": "Lisnard’s French election surge swamps his tiny campaign team",
+          "published_at": "2026-12-15T03:00:00Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/tv-shows/the-debate/20261214-david-who-french-milei-lisnard-surges-in-presidential-race",
+          "headline": "David who? 'French Milei' Lisnard surges in presidential race",
+          "published_at": "2026-12-14T19:55:41Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Sanctions Imposed Over Mineral Trafficking",
+      "summary": "European authorities have implemented targeted restrictive measures against a prominent mining executive. The punitive actions address ongoing illegal mineral trafficking operations connected to the Democratic Republic of Congo.",
+      "article_ids": [
+        "016f3fb7a5ad0d8c734dc7a3",
         "15e1b019c39e04e86a326011"
       ],
       "sources": [
@@ -159,10 +190,10 @@
       ]
     },
     {
-      "label": "G20 · Summit · Trump · leaders",
+      "label": "G20 · Summit · Putin · Trump",
       "origin": "convergence",
       "source_count": 3,
-      "item_count": 6,
+      "item_count": 5,
       "latest_at": "2026-12-15T09:23:40Z",
       "sources": [
         {
@@ -1804,34 +1835,6 @@
       ]
     },
     {
-      "id": "22f3f053b877377d3e597966",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Bats, goose and pot-bellied pig among creatures rescued by Polish city’s new Animal Patrol",
-      "url": "https://notesfrompoland.com/2026/12/14/bats-goose-and-pot-bellied-pig-among-creatures-rescued-by-polish-citys-new-animal-patrol",
-      "published_at": "2026-12-14T11:49:55Z",
-      "collected_at": "2026-12-14T12:01:19Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "44321a072836e0f218078a2f",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "I joined Porto’s housing protest because I feared losing my home. That night, I feared the police",
-      "url": "https://euobserver.com/255579/i-joined-portos-housing-protest-because-i-feared-losing-my-home-that-night-i-feared-the-police",
-      "published_at": "2026-12-14T11:49:47Z",
-      "collected_at": "2026-12-14T12:01:19Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "9a4fadc4c8a8f348a9e44346",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -1902,76 +1905,6 @@
       ]
     },
     {
-      "id": "e7d7921273f85a99d6f80fdf",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Thousands dress as Santa Claus for charity runs around the world",
-      "url": "https://www.france24.com/en/video/20261214-thousands-dress-as-santa-claus-for-charity-runs-around-the-world",
-      "published_at": "2026-12-14T11:23:40Z",
-      "collected_at": "2026-12-14T11:31:07Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "a187b5e17fb6122e8562eca4",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Israel's new government approves long-awaited October 7 inquiry",
-      "url": "https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry",
-      "published_at": "2026-12-14T11:21:53Z",
-      "collected_at": "2026-12-14T11:31:07Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "10be1f015e153644b2fc30e2",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Iran says oil tankers hit naval mines in Strait of Hormuz",
-      "url": "https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz",
-      "published_at": "2026-12-14T11:18:37Z",
-      "collected_at": "2026-12-14T11:31:07Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "436338a3ad511c7e9f595a1b",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Belgium seeks to ease fears it will hinder EU budget after government collapse",
-      "url": "https://www.politico.eu/article/belgium-seeks-ease-fears-hinder-eu-budget-government-collapse",
-      "published_at": "2026-12-14T11:16:51Z",
-      "collected_at": "2026-12-14T11:31:07Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "0a9eca63e39151e90c82378c",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Stress test: Kaliningrad. Myths, mess and menace surround Russia’s westernmost exclave",
-      "url": "https://euobserver.com/259140/stress-test-kaliningrad-myths-mess-and-menace-surround-russias-westernmost-exclave",
-      "published_at": "2026-12-14T11:07:23Z",
-      "collected_at": "2026-12-14T11:31:07Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "64a6e5bdf6878c52a87c3b53",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1983,34 +1916,6 @@
         "institutions",
         "policy",
         "rights"
-      ]
-    },
-    {
-      "id": "459cb002ba167f1291a5c6a5",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Suspicions of Russian sabotage: What caused the deadly Serbian factory blast?",
-      "url": "https://www.france24.com/en/tv-shows/press-review/20261214-suspicions-of-russian-sabotage-what-caused-the-deadly-serbian-factory-blast",
-      "published_at": "2026-12-14T11:05:10Z",
-      "collected_at": "2026-12-14T11:31:07Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "58980cbaeab6854dd8250b5f",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "AI and quantum computing: Is the encryption protecting our digital lives under threat?",
-      "url": "https://www.france24.com/en/tv-shows/business/20261214-ai-and-quantum-computing-is-the-encryption-protecting-our-digital-lives-under-threat",
-      "published_at": "2026-12-14T10:57:14Z",
-      "collected_at": "2026-12-14T11:31:07Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -2224,20 +2129,6 @@
       ]
     },
     {
-      "id": "fa74ec24483cb2f63e20102b",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Design chosen for Berlin memorial to Polish WWII victims",
-      "url": "https://notesfrompoland.com/2026/12/12/design-chosen-for-berlin-memorial-to-polish-wwii-victims",
-      "published_at": "2026-12-12T11:57:32Z",
-      "collected_at": "2026-12-14T12:01:19Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "01524ecfebf20353747fed48",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2249,20 +2140,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "bf56a939a7bb26c95233ecd6",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "[Interview] Transnistria heads to the polls, but ‘I’m banned from entering,’ says Moldovan journalist in exile Evghenii Ceban",
-      "url": "https://euobserver.com/254286/interview-transnistria-heads-to-the-polls-but-im-banned-from-entering-says-moldovan-journalist-in-exile-evghenii-ceban",
-      "published_at": "2026-12-12T10:30:00Z",
-      "collected_at": "2026-12-14T11:31:07Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
       ]
     },
     {
@@ -2665,6 +2542,20 @@
       "url": "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine",
       "published_at": "2026-12-04T15:01:31Z",
       "collected_at": "2026-12-15T10:31:07Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "d5e758764c9cdef8d5951ba2",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Plot twist: How Europeans can rewrite the Lukoil saga’s ending",
+      "url": "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending",
+      "published_at": "2026-12-03T10:03:49Z",
+      "collected_at": "2026-12-15T12:01:22Z",
       "topics": [
         "analysis",
         "foreign_policy",
