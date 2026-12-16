@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-16T09:01:17Z",
-  "last_successful_collection_at": "2026-12-16T09:01:17Z",
+  "generated_at": "2026-12-16T09:31:08Z",
+  "last_successful_collection_at": "2026-12-16T09:31:08Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-16T09:01:17Z",
-      "duration_ms": 39
+      "at": "2026-12-16T09:31:08Z",
+      "duration_ms": 622
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-16T09:01:17Z",
-      "duration_ms": 23
+      "at": "2026-12-16T09:31:08Z",
+      "duration_ms": 290
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-16T09:01:17Z",
-      "duration_ms": 41
+      "at": "2026-12-16T09:31:08Z",
+      "duration_ms": 176
     },
     {
       "id": "euractiv",
@@ -33,75 +33,55 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-16T09:01:17Z",
-      "duration_ms": 73
+      "at": "2026-12-16T09:31:08Z",
+      "duration_ms": 10277
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-16T09:01:17Z",
-      "duration_ms": 681
+      "at": "2026-12-16T09:31:08Z",
+      "duration_ms": 899
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-16T09:01:17Z",
-      "duration_ms": 95
+      "at": "2026-12-16T09:31:08Z",
+      "duration_ms": 176
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-16T09:01:17Z",
-      "duration_ms": 85
+      "at": "2026-12-16T09:31:08Z",
+      "duration_ms": 145
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-16T09:01:17Z",
-      "duration_ms": 207
+      "at": "2026-12-16T09:31:08Z",
+      "duration_ms": 518
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-16T09:01:17Z",
-      "duration_ms": 174
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-16T09:31:08Z",
+      "duration_ms": 50
     }
   ],
-  "europe_now": [
+  "europe_now": [],
+  "top_stories": [
     {
-      "title": "EU Lawmakers Condemn US Legislation",
-      "summary": "European Union lawmakers have strongly criticized the United States MATCH Act, condemning what they describe as double standards and coercion in the legislation. The parliamentary reaction underscores ongoing trade and legislative tensions between Brussels and Washington.",
-      "article_ids": [
-        "fbfc2d39bd938bef720de437",
-        "39d3fc49656af4faaa9a4868"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act",
-          "headline": "EU lawmakers condemn ‘double standards’, ‘coercion’ in US MATCH Act",
-          "published_at": "2026-12-16T06:07:56Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act",
-          "headline": "EU lawmakers condemn ‘double standards,’ ‘coercion’ in US MATCH Act",
-          "published_at": "2026-12-16T06:07:56Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "G20 Adopts Declaration Amid Divisions Over Ukraine",
-      "summary": "The G20 summit concluded with the adoption of a declaration that omitted any mention of Ukraine for the first time since the full-scale conflict began. The final text was approved without Brazil's backing, reflecting deep international rifts among member nations.",
+      "title": "Diplomatic Tensions and Declaration at G20 Summit",
+      "summary": "Leaders concluded the summit by adopting the Doral Declaration, which omitted any mention of Ukraine and lacked endorsement from Brazil. Meanwhile, international discussions highlighted sharp disagreements among allies regarding conflict resolution and regulatory frameworks for artificial intelligence.",
       "article_ids": [
         "4604093f2b2982a4e25b74d2",
-        "8ace1cac14fce20cf6081470"
+        "8ace1cac14fce20cf6081470",
+        "6903f426a24c5c6f941c5096",
+        "031d43119a3e9ba8812360c6"
       ],
       "sources": [
         {
@@ -118,15 +98,13 @@
         }
       ],
       "source_count": 2
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "Russia-Ukraine Conflict and Leadership Statements",
-      "summary": "Volodymyr Zelenskyy stated he would be ready to step down if Vladimir Putin brings an end to the war in Ukraine. Meanwhile, a recent Russian missile attack resulted in multiple fatalities as diplomatic friction persisted at the international level.",
+      "title": "Statements on War Resolution and Diplomatic Engagements in Ukraine",
+      "summary": "Ukrainian President Volodymyr Zelenskyy indicated a willingness to resign from his position if Russia brings an end to the armed conflict. Concurrently, high-level American envoys traveled to Belarus during an ongoing multi-day exchange of prisoners between the warring sides.",
       "article_ids": [
         "c4ecbf27c205db780f4e302d",
-        "67658d443a3cce09bf85ce53",
+        "c763dce91e0ff4dba71a38fc",
         "b659cc579108f06f96b7bd78"
       ],
       "sources": [
@@ -139,31 +117,32 @@
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-          "headline": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+          "headline": "Live: US envoys Witkoff, Kushner arrive in Belarus for second day of prisoner swap",
           "published_at": "2026-12-15T23:02:39Z"
         }
       ],
       "source_count": 2
     },
     {
-      "title": "European Union Concludes Long-Running Sanctions Procedure for Hungary",
-      "summary": "European lawmakers have officially voted to end the long-running sanctions procedure against Hungary after nearly a decade. Despite concluding the procedure, officials continue to demand essential reforms from the Hungarian leadership.",
+      "title": "European Lawmakers Challenge Proposed United States Trade Legislation",
+      "summary": "Members of the European Parliament raised objections to the MATCH Act currently pending in the United States Congress, labeling the measures coercive. Congressional action on the proposal has faced procedural slowing amid strong international criticism regarding transatlantic trade dynamics.",
       "article_ids": [
-        "c8fececd163bca12ee3cca58",
-        "460ccf182a3031c5a47adcf9"
+        "98c906184fd1bc93ccc2e1f5",
+        "fbfc2d39bd938bef720de437",
+        "39d3fc49656af4faaa9a4868"
       ],
       "sources": [
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/259676/meps-end-hungarys-eu-sanctions-procedure-after-nearly-a-decade-but-demand-key-reforms-from-magyar",
-          "headline": "MEPs end Hungary’s EU sanctions procedure after nearly a decade, but demand key reforms from Magyar",
-          "published_at": "2026-12-15T17:27:54Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/us-kongress-bremst-match-act",
+          "headline": "US-Kongress bremst MATCH Act",
+          "published_at": "2026-12-16T09:21:11Z"
         },
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/259676/meps-end-hungarys-eu-sanctions-procedure-after-nearly-a-decade-but-demand-key-reforms-from-magyar",
-          "headline": "MEPs vote to end Hungary’s EU sanctions procedure after nearly a decade, but demand key reforms from Magyar",
-          "published_at": "2026-12-15T17:27:54Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act",
+          "headline": "EU lawmakers condemn ‘double standards’, ‘coercion’ in US MATCH Act",
+          "published_at": "2026-12-16T06:07:56Z"
         }
       ],
       "source_count": 1
@@ -194,6 +173,27 @@
           "url": "https://english.elpais.com/international/2026-12-15/ukraine-and-russia-carry-out-largest-pow-exchange-of-the-war.html",
           "headline": "Ukraine and Russia carry out largest POW exchange of the war",
           "published_at": "2026-12-15T12:56:54Z"
+        }
+      ]
+    },
+    {
+      "label": "EU · sanctions · Hungary · Magyar",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 5,
+      "latest_at": "2026-12-15T17:27:54Z",
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/259676/meps-end-hungarys-eu-sanctions-procedure-after-nearly-a-decade-but-demand-key-reforms-from-magyar",
+          "headline": "MEPs end Hungary’s EU sanctions procedure after nearly a decade, but demand key reforms from Magyar",
+          "published_at": "2026-12-15T17:27:54Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions",
+          "headline": "ICC urges EU to act 'now' and protect it from looming US sanctions",
+          "published_at": "2026-12-15T12:49:28Z"
         }
       ]
     },
@@ -238,30 +238,23 @@
           "published_at": "2026-12-15T18:52:31Z"
         }
       ]
-    },
-    {
-      "label": "deal · India",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-16T05:05:00Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/what-europe-wins-from-its-big-india-deal",
-          "headline": "What Europe wins from its big India deal",
-          "published_at": "2026-12-16T05:05:00Z"
-        },
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-eu-2092-rdf",
-          "headline": "India-EU trade deal: The real test begins for Indian firms",
-          "published_at": "2026-12-15T13:22:00Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "98c906184fd1bc93ccc2e1f5",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "US-Kongress bremst MATCH Act",
+      "url": "https://www.politico.eu/article/us-kongress-bremst-match-act",
+      "published_at": "2026-12-16T09:21:11Z",
+      "collected_at": "2026-12-16T09:31:08Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
     {
       "id": "6345951b6dc17facd3133f13",
       "source_id": "euobserver",
@@ -662,6 +655,20 @@
       "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
       "published_at": "2026-12-15T23:02:39Z",
       "collected_at": "2026-12-16T04:31:08Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "c763dce91e0ff4dba71a38fc",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Live: US envoys Witkoff, Kushner arrive in Belarus for second day of prisoner swap",
+      "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+      "published_at": "2026-12-15T23:02:39Z",
+      "collected_at": "2026-12-16T09:31:08Z",
       "topics": [
         "politics",
         "security",
@@ -1943,20 +1950,6 @@
       ]
     },
     {
-      "id": "15e1b019c39e04e86a326011",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking",
-      "url": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking",
-      "published_at": "2026-12-14T21:19:27Z",
-      "collected_at": "2026-12-15T09:01:21Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "9e4c79d155badd5380e6031c",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2024,20 +2017,6 @@
         "politics",
         "society",
         "security"
-      ]
-    },
-    {
-      "id": "01524ecfebf20353747fed48",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-12T11:33:13Z",
-      "collected_at": "2026-12-15T09:01:21Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
       ]
     },
     {
