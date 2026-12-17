@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-17T05:31:14Z",
-  "last_successful_collection_at": "2026-12-17T05:31:14Z",
+  "generated_at": "2026-12-17T06:01:28Z",
+  "last_successful_collection_at": "2026-12-17T06:01:28Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-17T05:31:14Z",
-      "duration_ms": 118
+      "at": "2026-12-17T06:01:28Z",
+      "duration_ms": 129
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "27",
-      "at": "2026-12-17T05:31:14Z",
-      "duration_ms": 154
+      "at": "2026-12-17T06:01:28Z",
+      "duration_ms": 260
     },
     {
       "id": "france24",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-17T05:31:14Z",
-      "duration_ms": 58
+      "status": "ok",
+      "count": "24",
+      "at": "2026-12-17T06:01:28Z",
+      "duration_ms": 134
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-17T05:31:14Z",
-      "duration_ms": 84
+      "at": "2026-12-17T06:01:28Z",
+      "duration_ms": 101
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-17T05:31:14Z",
-      "duration_ms": 1194
+      "at": "2026-12-17T06:01:28Z",
+      "duration_ms": 1201
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "62",
-      "at": "2026-12-17T05:31:14Z",
-      "duration_ms": 170
+      "at": "2026-12-17T06:01:28Z",
+      "duration_ms": 160
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-17T05:31:14Z",
-      "duration_ms": 172
+      "at": "2026-12-17T06:01:28Z",
+      "duration_ms": 141
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-17T05:31:14Z",
-      "duration_ms": 240
+      "at": "2026-12-17T06:01:28Z",
+      "duration_ms": 219
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-17T05:31:14Z",
-      "duration_ms": 303
+      "status": "error",
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-17T06:01:28Z",
+      "duration_ms": 213
     }
   ],
   "europe_now": [
     {
-      "title": "Latvian security guard jailed for espionage",
-      "summary": "A security guard in Latvia has received a prison sentence after being convicted of spying for Russia. The case underscores ongoing security concerns regarding intelligence operations and hybrid threats within European border nations.",
+      "title": "Latvian security guard convicted of espionage",
+      "summary": "A security guard in Latvia has been sentenced to prison for spying on behalf of Russia. The case underscores ongoing security concerns regarding intelligence threats within European nations.",
       "article_ids": [
         "cf255c291cbaf5f30c07483b"
       ],
@@ -90,8 +90,8 @@
       "source_count": 1
     },
     {
-      "title": "French court prepares for Le Pen appeal ruling",
-      "summary": "A French court has set the procedural stage for an upcoming ruling on an embezzlement appeal involving Marine Le Pen. The judicial decision carries significant weight as it coincides with preparations for the country's upcoming presidential election.",
+      "title": "French court prepares for Marine Le Pen appeal ruling",
+      "summary": "A French court has set the stage for a crucial ruling regarding Marine Le Pen's embezzlement appeal ahead of the presidential election. The legal challenge carries significant political implications for her campaign.",
       "article_ids": [
         "142f39a26030d70ba91831f2"
       ],
@@ -108,44 +108,27 @@
   ],
   "top_stories": [
     {
-      "title": "EU and India finalize trade agreement",
-      "summary": "European Union and Indian leadership have officially signed a major new international trade partnership. The agreement was concluded during discussions that also addressed ongoing geopolitical developments involving Ukraine.",
+      "title": "European Union and India finalize major trade agreement",
+      "summary": "The European Union and India have officially signed a significant trade partnership agreement. Leaders discussed both the trade pact and ongoing support for Ukraine during recent summit meetings.",
       "article_ids": [
-        "ecba7b82e7280367e03dd478",
-        "8d520ac52abc1458fef18e23"
+        "8d520ac52abc1458fef18e23",
+        "ecba7b82e7280367e03dd478"
       ],
       "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions",
-          "headline": "EU leaders talk India and Ukraine as they swerve tough budget questions",
-          "published_at": "2026-12-16T22:08:16Z"
-        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
           "headline": "EU, India sign 'mother of all trade deals'",
           "published_at": "2026-12-16T21:56:57Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions",
+          "headline": "EU leaders talk India and Ukraine as they swerve tough budget questions",
+          "published_at": "2026-12-16T22:08:16Z"
         }
       ],
       "source_count": 2
-    },
-    {
-      "title": "European concerns over hybrid warfare and democracy",
-      "summary": "European officials and media representatives have raised alarms regarding increasing disinformation campaigns and external interference targeting democratic processes. Discussions center on reinforcing digital sovereignty and protecting independent journalism against growing authoritarian pressures.",
-      "article_ids": [
-        "ce272a2e844255580db27128",
-        "e3c2f502be62ed033e3f20e6"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261216-there-is-no-democracy-without-free-independent-verified-and-balanced-information",
-          "headline": "\"There is no democracy without free, independent, verified and balanced information\"",
-          "published_at": "2026-12-16T17:19:41Z"
-        }
-      ],
-      "source_count": 1
     }
   ],
   "developing": [
@@ -219,28 +202,56 @@
       ]
     },
     {
-      "label": "Trump · G20 · Macron · Zelensky",
+      "label": "Kallas · Bank · EU · Israel",
       "origin": "convergence",
       "source_count": 2,
       "item_count": 3,
-      "latest_at": "2026-12-16T20:34:51Z",
+      "latest_at": "2026-12-16T17:44:03Z",
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20",
-          "headline": "Did Trump really say he has 'no respect' for Emmanuel Macron at the G20?",
-          "published_at": "2026-12-16T20:34:51Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/kaja-kallas-israel-reset",
+          "headline": "Kaja Kallas’ Israel reset",
+          "published_at": "2026-12-16T17:44:03Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-          "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "published_at": "2026-12-16T05:53:15Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261216-a-reset-of-israeli-eu-relations-as-kallas-visits-west-bank",
+          "headline": "A reset of Israeli-EU relations as Kallas visits West Bank?",
+          "published_at": "2026-12-16T14:09:51Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "bc629b0b75ad58ed56408be7",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
+      "published_at": "2026-12-17T05:45:15Z",
+      "collected_at": "2026-12-17T06:01:28Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "a00c7aa6a2b9f350890ebdb6",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Venezuela’s Maduro and wife seek dismissal of US charges on immunity grounds",
+      "url": "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds",
+      "published_at": "2026-12-17T05:21:21Z",
+      "collected_at": "2026-12-17T06:01:28Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "7f6dfa67c5ebbf27b5abd42f",
       "source_id": "politico_europe",
@@ -2731,20 +2742,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "5644d34c25dfb23bb5a3323a",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Ursula von der Leyen rules out third term as EU chief",
-      "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-11T04:01:00Z",
-      "collected_at": "2026-12-17T05:31:14Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     }
   ]
