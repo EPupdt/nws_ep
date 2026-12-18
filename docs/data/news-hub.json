@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-18T14:01:44Z",
-  "last_successful_collection_at": "2026-12-18T14:01:44Z",
+  "generated_at": "2026-12-18T14:31:13Z",
+  "last_successful_collection_at": "2026-12-18T14:31:13Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-18T14:01:44Z",
-      "duration_ms": 573
+      "at": "2026-12-18T14:31:13Z",
+      "duration_ms": 659
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-18T14:01:44Z",
-      "duration_ms": 324
+      "at": "2026-12-18T14:31:13Z",
+      "duration_ms": 371
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-18T14:01:44Z",
-      "duration_ms": 191
+      "at": "2026-12-18T14:31:13Z",
+      "duration_ms": 157
     },
     {
       "id": "euractiv",
@@ -33,53 +33,60 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-18T14:01:44Z",
-      "duration_ms": 270
+      "at": "2026-12-18T14:31:13Z",
+      "duration_ms": 179
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-18T14:01:44Z",
-      "duration_ms": 913
+      "at": "2026-12-18T14:31:13Z",
+      "duration_ms": 1288
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-18T14:01:44Z",
-      "duration_ms": 282
+      "at": "2026-12-18T14:31:13Z",
+      "duration_ms": 251
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-18T14:01:44Z",
-      "duration_ms": 155
+      "at": "2026-12-18T14:31:13Z",
+      "duration_ms": 165
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-18T14:01:44Z",
-      "duration_ms": 228
+      "at": "2026-12-18T14:31:13Z",
+      "duration_ms": 287
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-18T14:01:44Z",
-      "duration_ms": 90
+      "at": "2026-12-18T14:31:13Z",
+      "duration_ms": 119
     }
   ],
   "europe_now": [
     {
-      "title": "Crimean Bridge Targeted",
-      "summary": "Russian authorities reported a new strike on the Crimean Bridge, resulting in traffic disruptions.",
+      "title": "Crimean Bridge Damaged in Fresh Drone Attack",
+      "summary": "Russian authorities reported a new strike by numerous drones on the Crimean Bridge, resulting in visible damage to its second arch.",
       "article_ids": [
+        "5c7fe4a419e981cd391d5e82",
         "27dbcdc19cdccff1d75e8d7e"
       ],
       "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/260741/crimean-bridges-second-arch-visibly-damaged-after-fresh-attack-by-up-to-300-drones-ukraine-battlefield-update-day-1758",
+          "headline": "Crimean Bridge’s second arch visibly damaged after fresh attack by up to 300 drones (Ukraine Battlefield update, Day 1,758)",
+          "published_at": "2026-12-18T14:11:09Z"
+        },
         {
           "publisher": "POLITICO Europe",
           "url": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic",
@@ -87,11 +94,29 @@
           "published_at": "2026-12-18T08:50:33Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
-      "title": "German States Advance AfD Review",
-      "summary": "German state representatives approved steps toward assessing a potential prohibition of the far-right Alternative for Germany party.",
+      "title": "Migrant Shipwreck Off Italian Coast",
+      "summary": "At least 14 migrants died after their dinghy collided with rocks near an Italian island.",
+      "article_ids": [
+        "45e4f7e0f6194c58d9613507"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "headline": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+          "published_at": "2026-12-18T11:57:00Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "German States Assess Potential AfD Ban",
+      "summary": "German state authorities have approved a step toward a possible prohibition of the far-right Alternative for Germany party. This decision backs the creation of a commission to evaluate the ongoing political and legal debate surrounding the party.",
       "article_ids": [
         "bf099833c6f72c8aed073348",
         "34ede296bbafcd5f76daccc3"
@@ -111,12 +136,10 @@
         }
       ],
       "source_count": 2
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "Ukraine and Moldova EU Progress",
-      "summary": "Ukraine and Moldova achieved a significant milestone in their respective European Union accession processes. Officials described the joint advancement as a shared success.",
+      "title": "EU Accession Milestones for Eastern Partners",
+      "summary": "Ukraine and Moldova have reached a notable milestone in their respective EU accession bids. Officials have characterized the development as a shared success in ongoing European integration efforts.",
       "article_ids": [
         "f550a2688de27c47df10699a"
       ],
@@ -129,52 +152,9 @@
         }
       ],
       "source_count": 1
-    },
-    {
-      "title": "Polish Energy Infrastructure Cyberattacks",
-      "summary": "State-controlled energy firms Orlen and Tauron in Poland were subjected to recent cyberattacks. Security incidents across critical infrastructure sectors continue to draw domestic concern.",
-      "article_ids": [
-        "acba49c07edc61ab711cf661"
-      ],
-      "sources": [
-        {
-          "publisher": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks",
-          "headline": "Polish state energy firms Orlen and Tauron hit by cyberattacks",
-          "published_at": "2026-12-18T09:41:29Z"
-        }
-      ],
-      "source_count": 1
     }
   ],
   "developing": [
-    {
-      "label": "Trump · Zelensky · EU · side",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 4,
-      "latest_at": "2026-12-18T01:12:50Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
-          "headline": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
-          "published_at": "2026-12-18T01:12:50Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/260526/eu-embraces-zelensky-with-gift-on-membership-talks-after-trump-took-putins-side-at-g20-in-miami",
-          "headline": "EU embraces Zelensky with gift on membership talks, after Trump ‘took Putin’s side’ at G20 in Miami",
-          "published_at": "2026-12-17T16:54:55Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-          "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-          "published_at": "2026-12-17T14:55:05Z"
-        }
-      ]
-    },
     {
       "label": "EU · rights · fraud · party",
       "origin": "convergence",
@@ -199,6 +179,33 @@
           "url": "https://english.elpais.com/spain/2026-12-17/police-descend-on-spanish-far-right-party-voxs-headquarters-in-eu-fraud-probe.html",
           "headline": "Police descend on Spanish far-right party Vox’s headquarters in EU fraud probe",
           "published_at": "2026-12-17T14:47:30Z"
+        }
+      ]
+    },
+    {
+      "label": "Trump · Zelensky · EU · side",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 3,
+      "latest_at": "2026-12-18T01:12:50Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
+          "headline": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
+          "published_at": "2026-12-18T01:12:50Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/260526/eu-embraces-zelensky-with-gift-on-membership-talks-after-trump-took-putins-side-at-g20-in-miami",
+          "headline": "EU embraces Zelensky with gift on membership talks, after Trump ‘took Putin’s side’ at G20 in Miami",
+          "published_at": "2026-12-17T16:54:55Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+          "published_at": "2026-12-17T14:55:05Z"
         }
       ]
     },
@@ -246,6 +253,34 @@
     }
   ],
   "radar": [
+    {
+      "id": "0d7c03bce3c1f9054902d3a7",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "EUobserver’s 2027 expansion brings more reporting from central and eastern Europe – in five more languages",
+      "url": "https://euobserver.com/259955/euobservers-2027-expansion-brings-more-reporting-from-central-and-eastern-europe-in-five-more-languages",
+      "published_at": "2026-12-18T14:14:45Z",
+      "collected_at": "2026-12-18T14:31:13Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "5c7fe4a419e981cd391d5e82",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Crimean Bridge’s second arch visibly damaged after fresh attack by up to 300 drones (Ukraine Battlefield update, Day 1,758)",
+      "url": "https://euobserver.com/260741/crimean-bridges-second-arch-visibly-damaged-after-fresh-attack-by-up-to-300-drones-ukraine-battlefield-update-day-1758",
+      "published_at": "2026-12-18T14:11:09Z",
+      "collected_at": "2026-12-18T14:31:13Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "f550a2688de27c47df10699a",
       "source_id": "france24",
@@ -380,6 +415,20 @@
       "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T12:22:42Z",
       "collected_at": "2026-12-18T12:31:08Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "45e4f7e0f6194c58d9613507",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T11:57:00Z",
+      "collected_at": "2026-12-18T14:31:13Z",
       "topics": [
         "breaking",
         "politics",
@@ -1829,20 +1878,6 @@
       ]
     },
     {
-      "id": "385a3d53b66be2ecdce006a2",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "European Space Agency dreams of sending Europeans into orbit on their own rockets",
-      "url": "https://www.politico.eu/article/european-space-agency-esa-orbit-rockets",
-      "published_at": "2026-12-17T14:21:18Z",
-      "collected_at": "2026-12-17T14:31:09Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
       "id": "05683631de825c45aa6566da",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1868,20 +1903,6 @@
         "politics",
         "security",
         "society"
-      ]
-    },
-    {
-      "id": "665f2a2a5349729b92e5028d",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Bruxelles inflige à TikTok une amende record de 1,9 milliard d’euros",
-      "url": "https://www.politico.eu/article/bruxelles-inflige-a-tiktok-une-amende-record-de-19-milliard-deuros",
-      "published_at": "2026-12-17T14:11:48Z",
-      "collected_at": "2026-12-17T14:31:09Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
       ]
     },
     {
@@ -1924,6 +1945,20 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "d7dae1fde3ac1bb2e0d237b0",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Netflix, Amazon and YouTube battle to dominate the next wave of entertainment with more influencers and sports",
+      "url": "https://english.elpais.com/economy-and-business/2026-12-16/netflix-amazon-and-youtube-battle-to-dominate-the-next-wave-of-entertainment-with-more-influencers-and-sports.html",
+      "published_at": "2026-12-16T14:06:39Z",
+      "collected_at": "2026-12-18T14:31:13Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -2175,48 +2210,6 @@
       "topics": [
         "analysis",
         "foreign_policy",
-        "security"
-      ]
-    },
-    {
-      "id": "2fd1333ec5272e7a8467fc87",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Will tougher EU trade rules change Southeast Asia?",
-      "url": "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-15T14:35:00Z",
-      "collected_at": "2026-12-17T14:31:09Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
-      "id": "01a9a03f450cd17ef506137e",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Serbia deals with aftermath of Baric disaster in a power vacuum",
-      "url": "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-15T13:59:00Z",
-      "collected_at": "2026-12-17T14:31:09Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
-      "id": "6893e852f9b7b47ac69ab7cb",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "India-EU trade deal: The real test begins for Indian firms",
-      "url": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-15T13:22:00Z",
-      "collected_at": "2026-12-17T14:31:09Z",
-      "topics": [
-        "politics",
-        "society",
         "security"
       ]
     },
