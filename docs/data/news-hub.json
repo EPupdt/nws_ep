@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-19T14:31:11Z",
-  "last_successful_collection_at": "2026-12-19T14:31:11Z",
+  "generated_at": "2026-12-19T15:01:13Z",
+  "last_successful_collection_at": "2026-12-19T15:01:13Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-19T14:31:11Z",
-      "duration_ms": 284
+      "at": "2026-12-19T15:01:13Z",
+      "duration_ms": 356
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-19T14:31:11Z",
-      "duration_ms": 146
+      "at": "2026-12-19T15:01:13Z",
+      "duration_ms": 82
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-19T14:31:11Z",
-      "duration_ms": 58
+      "at": "2026-12-19T15:01:13Z",
+      "duration_ms": 1302
     },
     {
       "id": "euractiv",
@@ -33,68 +33,76 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-19T14:31:11Z",
-      "duration_ms": 101
+      "at": "2026-12-19T15:01:13Z",
+      "duration_ms": 269
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-19T14:31:11Z",
-      "duration_ms": 1229
+      "at": "2026-12-19T15:01:13Z",
+      "duration_ms": 950
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-19T14:31:11Z",
-      "duration_ms": 157
+      "at": "2026-12-19T15:01:13Z",
+      "duration_ms": 205
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-19T14:31:11Z",
-      "duration_ms": 88
+      "at": "2026-12-19T15:01:13Z",
+      "duration_ms": 133
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-19T14:31:11Z",
-      "duration_ms": 185
+      "at": "2026-12-19T15:01:13Z",
+      "duration_ms": 353
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-19T14:31:11Z",
-      "duration_ms": 272
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-19T15:01:13Z",
+      "duration_ms": 100
     }
   ],
   "europe_now": [
     {
-      "title": "Maritime security incident off Romania",
-      "summary": "Commercial vessels have been struck by drones near Romania's Black Sea coast, drawing strong condemnation from the European Union leadership. The incident highlights escalating security risks to maritime navigation within European regional waters.",
+      "title": "Black Sea Maritime Incident",
+      "summary": "Romania and EU leadership have raised alarms after three cargo vessels were reportedly struck by drones off the Romanian coast in the Black Sea.",
       "article_ids": [
+        "e5f8ec0e0f26c8db97782c3b",
         "c64af8d8cafd8737ae7d73bf",
         "5784cdc50e2bbd7354856c28"
       ],
       "sources": [
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania",
-          "headline": "Three ships hit by drones off Romania’s Black Sea coast",
-          "published_at": "2026-12-19T10:05:15Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "published_at": "2026-12-19T14:58:49Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+          "headline": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+          "published_at": "2026-12-19T13:42:54Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
-      "title": "Nationwide demonstrations and security deployment in France",
-      "summary": "French authorities have deployed tens of thousands of police officers across the country amid escalating protests concerning the cost of living and recent legislative actions. Parliament successfully passed the budget after no-confidence measures failed to pass.",
+      "title": "National Protests and Budget in France",
+      "summary": "The French parliament successfully passed its 2027 budget following the defeat of multiple no-confidence motions. Concurrently, authorities have mobilized tens of thousands of security personnel across major cities to manage nationwide cost-of-living demonstrations.",
       "article_ids": [
         "bd8cf44a8cde431f5faaea3a",
+        "cb16207a6b1e54ba6ee69ab4",
         "871827a47febce2c049aeca3"
       ],
       "sources": [
@@ -106,9 +114,9 @@
         },
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
-          "headline": "French parliament passes 2027 budget as no-confidence measures fail",
-          "published_at": "2026-12-19T11:42:40Z"
+          "url": "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence",
+          "headline": "French protests: 70,000 officers deployed amid fears of violence",
+          "published_at": "2026-12-19T11:44:13Z"
         }
       ],
       "source_count": 1
@@ -116,8 +124,8 @@
   ],
   "top_stories": [
     {
-      "title": "Regional security challenges in Eastern Europe",
-      "summary": "Estonia continues to confront severe security pressures involving military escalation alongside hybrid threats of espionage and sabotage. Meanwhile, regional actors contend with ongoing strategic infrastructure vulnerabilities linked to the broader conflict.",
+      "title": "Regional Security Challenges in the Baltic",
+      "summary": "Estonia continues to address mounting security pressures stemming from military escalations and complex hybrid strategies near its borders. Observers note that these developments highlight broader strategic concerns across the wider European region.",
       "article_ids": [
         "904a4369a7a5dfd5ffb200ef"
       ],
@@ -132,36 +140,12 @@
       "source_count": 1
     },
     {
-      "title": "Political and social tensions in France",
-      "summary": "The French parliament formally adopted the upcoming budget following the failure of opposing political motions. Concurrently, major cities have implemented strict security measures and heavy police deployments to manage widespread public demonstrations.",
+      "title": "Coping Strategies Amid Conflict in Ukraine",
+      "summary": "Civilians and fighters within Ukraine are navigating ongoing hostilities through unique social outlets and international support networks. Reports highlight how communities maintain resilience despite persistent security threats and operational challenges.",
       "article_ids": [
-        "bc41a11368647da3e8a80cf2",
-        "871827a47febce2c049aeca3"
+        "25bb8fac7c88b33686335252",
+        "11a4fd91bd33adbc0c48b45a"
       ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
-          "headline": "Fresh nationwide protests in France, thousands of police officers deployed",
-          "published_at": "2026-12-19T13:47:07Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
-          "headline": "French parliament passes 2027 budget as no-confidence measures fail",
-          "published_at": "2026-12-19T11:42:40Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "developing": [
-    {
-      "label": "Ukraine · Russia · War · Asians",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 6,
-      "latest_at": "2026-12-19T11:10:31Z",
       "sources": [
         {
           "publisher": "France 24 English",
@@ -170,13 +154,16 @@
           "published_at": "2026-12-19T11:10:31Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "published_at": "2026-12-18T14:44:23Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+          "headline": "'You have to keep dancing': In Ukraine, raving in the face of war",
+          "published_at": "2026-12-19T08:33:13Z"
         }
-      ]
-    },
+      ],
+      "source_count": 1
+    }
+  ],
+  "developing": [
     {
       "label": "Luigi · Mangione · sentenced · CEO",
       "origin": "convergence",
@@ -214,22 +201,51 @@
       ]
     },
     {
-      "label": "attacks · chief · commercial · condemns",
+      "label": "2027 · budget · confidence · French",
       "origin": "radar",
       "source_count": 1,
       "item_count": 1,
-      "latest_at": "2026-12-19T13:42:54Z",
+      "latest_at": "2026-12-18T20:50:07Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
-          "headline": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
-          "published_at": "2026-12-19T13:42:54Z"
+          "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+          "headline": "French government passes 2027 budget after surviving all no-confidence votes",
+          "published_at": "2026-12-18T20:50:07Z"
+        }
+      ]
+    },
+    {
+      "label": "AI · boss · dark · EU",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-18T17:42:50Z",
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning",
+          "headline": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+          "published_at": "2026-12-18T17:42:50Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "e5f8ec0e0f26c8db97782c3b",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T14:58:49Z",
+      "collected_at": "2026-12-19T15:01:13Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
     {
       "id": "9cf5edfea8409dfe6e9ee6f3",
       "source_id": "france24",
@@ -336,6 +352,20 @@
       "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
       "published_at": "2026-12-19T13:03:35Z",
       "collected_at": "2026-12-19T14:31:11Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "47bb2b0cf59774fa5c5c0bc6",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+      "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+      "published_at": "2026-12-19T13:03:35Z",
+      "collected_at": "2026-12-19T15:01:13Z",
       "topics": [
         "politics",
         "security",
@@ -1309,34 +1339,6 @@
       ]
     },
     {
-      "id": "0d7c03bce3c1f9054902d3a7",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "EUobserver’s 2027 expansion brings more reporting from central and eastern Europe – in five more languages",
-      "url": "https://euobserver.com/259955/euobservers-2027-expansion-brings-more-reporting-from-central-and-eastern-europe-in-five-more-languages",
-      "published_at": "2026-12-18T14:14:45Z",
-      "collected_at": "2026-12-18T14:31:13Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "5c7fe4a419e981cd391d5e82",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Crimean Bridge’s second arch visibly damaged after fresh attack by up to 300 drones (Ukraine Battlefield update, Day 1,758)",
-      "url": "https://euobserver.com/260741/crimean-bridges-second-arch-visibly-damaged-after-fresh-attack-by-up-to-300-drones-ukraine-battlefield-update-day-1758",
-      "published_at": "2026-12-18T14:11:09Z",
-      "collected_at": "2026-12-18T14:31:13Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "0d83f69eb3efa2ff96275069",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1362,20 +1364,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "45e4f7e0f6194c58d9613507",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T11:57:00Z",
-      "collected_at": "2026-12-18T14:31:13Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
       ]
     },
     {
@@ -1782,20 +1770,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "d7dae1fde3ac1bb2e0d237b0",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Netflix, Amazon and YouTube battle to dominate the next wave of entertainment with more influencers and sports",
-      "url": "https://english.elpais.com/economy-and-business/2026-12-16/netflix-amazon-and-youtube-battle-to-dominate-the-next-wave-of-entertainment-with-more-influencers-and-sports.html",
-      "published_at": "2026-12-16T14:06:39Z",
-      "collected_at": "2026-12-18T14:31:13Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     },
     {
