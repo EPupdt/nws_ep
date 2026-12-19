@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-19T07:01:35Z",
-  "last_successful_collection_at": "2026-12-19T07:01:35Z",
+  "generated_at": "2026-12-19T07:31:13Z",
+  "last_successful_collection_at": "2026-12-19T07:31:13Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-19T07:01:35Z",
-      "duration_ms": 95
+      "at": "2026-12-19T07:31:13Z",
+      "duration_ms": 63
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-19T07:01:35Z",
-      "duration_ms": 508
+      "at": "2026-12-19T07:31:13Z",
+      "duration_ms": 295
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-19T07:01:35Z",
-      "duration_ms": 88
+      "at": "2026-12-19T07:31:13Z",
+      "duration_ms": 78
     },
     {
       "id": "euractiv",
@@ -33,52 +33,51 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-19T07:01:35Z",
-      "duration_ms": 130
+      "at": "2026-12-19T07:31:13Z",
+      "duration_ms": 135
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-19T07:01:35Z",
-      "duration_ms": 1320
+      "at": "2026-12-19T07:31:13Z",
+      "duration_ms": 873
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-19T07:01:35Z",
-      "duration_ms": 152
+      "at": "2026-12-19T07:31:13Z",
+      "duration_ms": 202
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-19T07:01:35Z",
-      "duration_ms": 119
+      "at": "2026-12-19T07:31:13Z",
+      "duration_ms": 160
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-19T07:01:35Z",
-      "duration_ms": 217
+      "at": "2026-12-19T07:31:13Z",
+      "duration_ms": 235
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-19T07:01:35Z",
-      "duration_ms": 670
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-19T07:31:13Z",
+      "duration_ms": 70
     }
   ],
   "europe_now": [
     {
       "title": "Migrant Shipwreck Off Italian Coast",
-      "summary": "At least 15 migrants lost their lives after a dinghy struck rocks near an Italian island.",
+      "summary": "At least 15 migrants lost their lives after their dinghy struck rocks off an Italian island. Rescue operations addressed the fatal incident involving vulnerable travelers attempting the crossing.",
       "article_ids": [
-        "9a2701988b29638429758080",
-        "7f05d4980c25843a2784eb3a"
+        "9a2701988b29638429758080"
       ],
       "sources": [
         {
@@ -91,8 +90,26 @@
       "source_count": 1
     },
     {
+      "title": "German Parliament Advances AfD Review",
+      "summary": "The upper house of the German parliament approved the formation of a working group to study the legal possibility of banning the far-right Alternative for Germany party. This step initiates a formal assessment process regarding the potential ban.",
+      "article_ids": [
+        "58d260a66a2393077dff62d0"
+      ],
+      "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-18/upper-house-of-german-parliament-approves-working-group-to-study-the-possibility-of-banning-afd.html",
+          "headline": "Upper House of German parliament approves working group to study the possibility of banning AfD",
+          "published_at": "2026-12-18T14:35:07Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
       "title": "French Budget Approval",
-      "summary": "The French government successfully passed its 2027 budget after surviving multiple no-confidence votes.",
+      "summary": "The French government successfully passed its 2027 budget after surviving all no-confidence votes in parliament. Observers noted that despite the legislative clearance, the specter of a financial crisis remains.",
       "article_ids": [
         "30a23ea6a13242ba3c781d2f",
         "123ed4cad78a9c1610e008c2"
@@ -106,43 +123,52 @@
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "German AfD Ban Assessment",
-      "summary": "The upper house of the German parliament approved a working group to study the possibility of banning the AfD party. German authorities continue advancing official steps toward a potential ban.",
+      "title": "Security Challenges in Estonia",
+      "summary": "Estonia is confronting a growing threat from Russia across multiple fronts. Officials point to a combination of military escalation and hybrid strategies involving sabotage and espionage.",
       "article_ids": [
-        "58d260a66a2393077dff62d0"
+        "904a4369a7a5dfd5ffb200ef"
       ],
       "sources": [
         {
           "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-18/upper-house-of-german-parliament-approves-working-group-to-study-the-possibility-of-banning-afd.html",
-          "headline": "Upper House of German parliament approves working group to study the possibility of banning AfD",
-          "published_at": "2026-12-18T14:35:07Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Attack on Crimean Bridge",
-      "summary": "Ukrainian forces launched a strike against the strategic bridge connecting Russia to Crimea. Russian authorities confirmed the occurrence of the attack on the infrastructure.",
-      "article_ids": [
-        "23a99fb6d987c34074300916"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "published_at": "2026-12-18T14:44:23Z"
+          "url": "https://english.elpais.com/international/2026-12-19/estonia-faces-a-growing-russian-threat-on-two-fronts-military-escalation-and-a-hybrid-strategy-of-sabotage-and-espionage.html",
+          "headline": "Estonia faces a growing Russian threat on two fronts: Military escalation and a hybrid strategy of sabotage and espionage",
+          "published_at": "2026-12-19T04:00:00Z"
         }
       ],
       "source_count": 1
     }
   ],
   "developing": [
+    {
+      "label": "Bridge · Ukraine · Crimean · Russian",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 3,
+      "latest_at": "2026-12-18T14:11:09Z",
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/260741/crimean-bridges-second-arch-visibly-damaged-after-fresh-attack-by-up-to-300-drones-ukraine-battlefield-update-day-1758",
+          "headline": "Crimean Bridge’s second arch visibly damaged after fresh attack by up to 300 drones (Ukraine Battlefield update, Day 1,758)",
+          "published_at": "2026-12-18T14:11:09Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic",
+          "headline": "Ukraine strikes Crimean Bridge again, Russian authorities say",
+          "published_at": "2026-12-18T08:50:33Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "published_at": "2026-12-18T08:07:32Z"
+        }
+      ]
+    },
     {
       "label": "Mangione · CEO · killing · Luigi",
       "origin": "convergence",
@@ -186,43 +212,42 @@
       ]
     },
     {
-      "label": "Christmas · cost",
+      "label": "Russia · Ukraine",
       "origin": "convergence",
       "source_count": 2,
       "item_count": 2,
-      "latest_at": "2026-12-18T11:11:27Z",
+      "latest_at": "2026-12-18T16:10:16Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261218-france-braces-for-fresh-cost-of-living-protests-last-weekend-before-christmas",
-          "headline": "France braces for fresh cost-of-living protests last weekend ​before ‌Christmas",
-          "published_at": "2026-12-18T11:11:27Z"
+          "url": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
+          "headline": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
+          "published_at": "2026-12-18T16:10:16Z"
         },
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/259270/the-true-cost-of-your-christmas-tree",
-          "headline": "The true cost of your Christmas tree",
-          "published_at": "2026-12-18T10:17:33Z"
-        }
-      ]
-    },
-    {
-      "label": "assess · commission · German · possible",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 2,
-      "latest_at": "2026-12-18T14:01:45Z",
-      "sources": [
-        {
           "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-          "headline": "German states back commission to assess possible ban on far-right AfD",
-          "published_at": "2026-12-18T14:01:45Z"
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "published_at": "2026-12-18T14:44:23Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "cb828736b88ce65edb4ebfbc",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
+      "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+      "published_at": "2026-12-19T07:29:50Z",
+      "collected_at": "2026-12-19T07:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "831d95943cf3a7b74f013357",
       "source_id": "france24",
@@ -1610,6 +1635,34 @@
       ]
     },
     {
+      "id": "f272b28f0070ee702b179bdc",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "With the Quality Jobs Act, Christmas has come early for big business",
+      "url": "https://euobserver.com/259851/with-the-quality-jobs-act-christmas-has-come-early-for-big-business",
+      "published_at": "2026-12-17T10:00:00Z",
+      "collected_at": "2026-12-19T07:31:13Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "76646df4eaac471faab0ae43",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "[Interview] Former Nato official accuses Trump administration of ‘attacking Europe’ and backing Russia, urging to shoot down missiles over Ukraine",
+      "url": "https://euobserver.com/259802/interview-former-nato-official-accuses-trump-administration-of-attacking-europe-and-backing-russia-urges-countries-to-shoot-down-missiles-over-ukraine",
+      "published_at": "2026-12-17T07:12:00Z",
+      "collected_at": "2026-12-19T07:31:13Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
       "id": "2c901b1ce694de830584f9c4",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1617,6 +1670,20 @@
       "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T06:22:05Z",
       "collected_at": "2026-12-19T07:01:35Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "ce25d91375884ff98f905d34",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:30:57Z",
+      "collected_at": "2026-12-19T07:31:13Z",
       "topics": [
         "breaking",
         "politics",
@@ -1649,6 +1716,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "1d305f996e22186b56ac38e2",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Russia accused of using AI to lure foreigners into Ukraine war",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jx0x48pejo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T18:09:42Z",
+      "collected_at": "2026-12-19T07:31:13Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
@@ -1981,6 +2062,20 @@
       "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-eu-2092-rdf",
       "published_at": "2026-12-13T19:29:00Z",
       "collected_at": "2026-12-18T10:31:15Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "cf53aea9638d58240bdc63c6",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
+      "url": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-13T06:48:00Z",
+      "collected_at": "2026-12-19T07:31:13Z",
       "topics": [
         "politics",
         "society",
