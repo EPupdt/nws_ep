@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-19T16:01:11Z",
-  "last_successful_collection_at": "2026-12-19T16:01:11Z",
+  "generated_at": "2026-12-19T16:31:11Z",
+  "last_successful_collection_at": "2026-12-19T16:31:11Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-19T16:01:11Z",
-      "duration_ms": 2854
+      "at": "2026-12-19T16:31:11Z",
+      "duration_ms": 2766
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-19T16:01:11Z",
-      "duration_ms": 138
+      "at": "2026-12-19T16:31:11Z",
+      "duration_ms": 141
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-19T16:01:11Z",
-      "duration_ms": 268
+      "at": "2026-12-19T16:31:11Z",
+      "duration_ms": 121
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-19T16:01:11Z",
-      "duration_ms": 136
+      "at": "2026-12-19T16:31:11Z",
+      "duration_ms": 170
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-19T16:01:11Z",
-      "duration_ms": 967
+      "at": "2026-12-19T16:31:11Z",
+      "duration_ms": 1119
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-19T16:01:11Z",
-      "duration_ms": 250
+      "at": "2026-12-19T16:31:11Z",
+      "duration_ms": 1456
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-19T16:01:11Z",
-      "duration_ms": 142
+      "at": "2026-12-19T16:31:11Z",
+      "duration_ms": 171
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-19T16:01:11Z",
-      "duration_ms": 227
+      "at": "2026-12-19T16:31:11Z",
+      "duration_ms": 343
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-19T16:01:11Z",
-      "duration_ms": 141
+      "at": "2026-12-19T16:31:11Z",
+      "duration_ms": 70
     }
   ],
   "europe_now": [
     {
-      "title": "Black Sea Maritime Incident",
-      "summary": "Romania has accused Russia of launching drone attacks against three cargo ships operating within the NATO country's territorial waters. European Union leadership has strongly condemned these maritime strikes.",
+      "title": "Black Sea Maritime Security Incident",
+      "summary": "Romania has accused Russia of targeting three cargo ships in its territorial waters via drone strikes. European Union leadership has strongly condemned these attacks on commercial vessels.",
       "article_ids": [
         "e5f8ec0e0f26c8db97782c3b",
         "c64af8d8cafd8737ae7d73bf",
@@ -98,11 +98,61 @@
       "source_count": 2
     },
     {
-      "title": "French Budget and Protests",
-      "summary": "The French parliament successfully passed the 2027 budget after no-confidence measures failed to pass. Concurrently, authorities have deployed tens of thousands of police officers nationwide amid ongoing cost-of-living protests.",
+      "title": "Civil Unrest and Budget Legislation in France",
+      "summary": "The French parliament successfully passed its 2027 budget after surviving no-confidence measures. Meanwhile, authorities have deployed thousands of police officers nationwide amid heightened fears of violent protests.",
       "article_ids": [
         "bd8cf44a8cde431f5faaea3a",
         "bc41a11368647da3e8a80cf2",
+        "cb16207a6b1e54ba6ee69ab4",
+        "871827a47febce2c049aeca3"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
+          "headline": "France deploys police and imposes restrictions ahead of cost of living protests",
+          "published_at": "2026-12-19T14:08:11Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
+          "headline": "Fresh nationwide protests in France, thousands of police officers deployed",
+          "published_at": "2026-12-19T13:47:07Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Black Sea Drone Attacks",
+      "summary": "Three cargo ships were struck by drones off the coast of Romania within a NATO country's waters. The European Union chief condemned the aggressive actions against commercial shipping.",
+      "article_ids": [
+        "e5f8ec0e0f26c8db97782c3b",
+        "c64af8d8cafd8737ae7d73bf",
+        "5784cdc50e2bbd7354856c28"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "published_at": "2026-12-19T14:58:49Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania",
+          "headline": "Three ships hit by drones off Romania’s Black Sea coast",
+          "published_at": "2026-12-19T10:05:15Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "French Budget and Security Mobilization",
+      "summary": "The French parliament enacted the 2027 budget following the defeat of no-confidence motions. Authorities mobilized tens of thousands of security personnel across the country to handle widespread demonstrations.",
+      "article_ids": [
+        "bd8cf44a8cde431f5faaea3a",
         "cb16207a6b1e54ba6ee69ab4",
         "871827a47febce2c049aeca3"
       ],
@@ -113,48 +163,6 @@
           "headline": "French protests: 70,000 officers deployed amid fears of violence",
           "published_at": "2026-12-19T11:44:13Z"
         },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
-          "headline": "French parliament passes 2027 budget as no-confidence measures fail",
-          "published_at": "2026-12-19T11:42:40Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Maritime Security in the Black Sea",
-      "summary": "Romania has accused Russia of targeting three cargo ships in a NATO member's waters with drone attacks. EU officials have publicly denounced these hostile actions against commercial vessels.",
-      "article_ids": [
-        "e5f8ec0e0f26c8db97782c3b",
-        "c64af8d8cafd8737ae7d73bf"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "published_at": "2026-12-19T14:58:49Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
-          "headline": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
-          "published_at": "2026-12-19T13:42:54Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "French Legislative and Civil Unrest",
-      "summary": "The French parliament adopted the upcoming budget following the defeat of parliamentary no-confidence motions. Meanwhile, security forces have heavily deployed across cities to manage widespread cost-of-living demonstrations.",
-      "article_ids": [
-        "bd8cf44a8cde431f5faaea3a",
-        "871827a47febce2c049aeca3"
-      ],
-      "sources": [
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
@@ -188,52 +196,66 @@
       ]
     },
     {
-      "label": "France · protests · amid · fears",
+      "label": "amid · Christmas · faces · France",
       "origin": "radar",
       "source_count": 1,
-      "item_count": 7,
-      "latest_at": "2026-12-19T14:08:11Z",
+      "item_count": 1,
+      "latest_at": "2026-12-19T10:18:49Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
-          "headline": "France deploys police and imposes restrictions ahead of cost of living protests",
-          "published_at": "2026-12-19T14:08:11Z"
+          "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+          "headline": "France faces a new day of protests amid Christmas shopping rush",
+          "published_at": "2026-12-19T10:18:49Z"
         }
       ]
     },
     {
-      "label": "escalation · espionage · Estonia · faces",
+      "label": "attacks · chief · commercial · condemns",
       "origin": "radar",
       "source_count": 1,
       "item_count": 1,
-      "latest_at": "2026-12-19T04:00:00Z",
+      "latest_at": "2026-12-19T13:42:54Z",
       "sources": [
         {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-19/estonia-faces-a-growing-russian-threat-on-two-fronts-military-escalation-and-a-hybrid-strategy-of-sabotage-and-espionage.html",
-          "headline": "Estonia faces a growing Russian threat on two fronts: Military escalation and a hybrid strategy of sabotage and espionage",
-          "published_at": "2026-12-19T04:00:00Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+          "headline": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+          "published_at": "2026-12-19T13:42:54Z"
         }
       ]
     },
     {
-      "label": "2027 · budget · confidence · French",
+      "label": "bomb · general · identified · killed",
       "origin": "radar",
       "source_count": 1,
       "item_count": 1,
-      "latest_at": "2026-12-18T20:50:07Z",
+      "latest_at": "2026-12-19T15:59:59Z",
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
-          "headline": "French government passes 2027 budget after surviving all no-confidence votes",
-          "published_at": "2026-12-18T20:50:07Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "published_at": "2026-12-19T15:59:59Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "76c967e738d762f0d0ccfb3c",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T15:59:59Z",
+      "collected_at": "2026-12-19T16:31:11Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
     {
       "id": "d88d9525863111b41c37cd43",
       "source_id": "euobserver",
@@ -1103,20 +1125,6 @@
       ]
     },
     {
-      "id": "6a3af799720704ff99e7e0e3",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-      "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-      "published_at": "2026-12-18T15:55:31Z",
-      "collected_at": "2026-12-18T16:01:24Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "312cd29023572d4f460b2a26",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -1128,118 +1136,6 @@
         "analysis",
         "foreign_policy",
         "security"
-      ]
-    },
-    {
-      "id": "ca8bab925543841a634c0f74",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing",
-      "url": "https://www.france24.com/en/video/20261218-water-crisis-in-namibia-dwindling-dams-and-el-nino-push-toward-stricter-rationing",
-      "published_at": "2026-12-18T15:50:58Z",
-      "collected_at": "2026-12-18T16:01:24Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "919aac21ecee565d12f7823b",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
-      "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
-      "published_at": "2026-12-18T15:48:57Z",
-      "collected_at": "2026-12-18T16:01:24Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "7f05d4980c25843a2784eb3a",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "15 women and children drown as migrant boat hits rocks off Lampedusa",
-      "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa",
-      "published_at": "2026-12-18T15:45:57Z",
-      "collected_at": "2026-12-18T16:01:24Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "3f43113fa677883c106ce168",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
-      "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
-      "published_at": "2026-12-18T15:42:49Z",
-      "collected_at": "2026-12-18T16:01:24Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "64a13e9bdd7e9551e093c95e",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "G7 urges 'de-escalation' after reported troop build-up on Ethiopia-Sudan border",
-      "url": "https://www.france24.com/en/video/20261218-g7-urges-de-escalation-after-reported-troop-build-up-on-ethiopia-sudan-border",
-      "published_at": "2026-12-18T15:42:44Z",
-      "collected_at": "2026-12-18T16:01:24Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "e84c8c6fcb4d667af4893335",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "The news stories we loved in 2026",
-      "url": "https://www.france24.com/en/tv-shows/scoop/20261218-the-news-stories-we-loved-in-2026",
-      "published_at": "2026-12-18T15:42:00Z",
-      "collected_at": "2026-12-18T16:01:24Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "7a74b80341b9f9b40021ccaf",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Mauritius pushes for Chagos Islands deal early in new year",
-      "url": "https://www.politico.eu/article/mauritius-push-chagos-islands-deal-2027",
-      "published_at": "2026-12-18T15:35:12Z",
-      "collected_at": "2026-12-18T16:01:24Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "b2b1833286d3325b5e6d2dc2",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "At least 16 women and children drown in migrant shipwreck off Lampedusa",
-      "url": "https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa",
-      "published_at": "2026-12-18T11:35:33Z",
-      "collected_at": "2026-12-18T16:01:24Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -1296,6 +1192,20 @@
         "politics",
         "society",
         "security"
+      ]
+    },
+    {
+      "id": "8f3394d189ceb2a105593d1a",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Police descend on Spanish far-right party Vox’s headquarters in EU fraud probe",
+      "url": "https://english.elpais.com/spain/2026-12-17/police-descend-on-spanish-far-right-party-voxs-headquarters-in-eu-fraud-probe.html",
+      "published_at": "2026-12-17T14:47:30Z",
+      "collected_at": "2026-12-19T16:31:11Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -1663,20 +1573,6 @@
       ]
     },
     {
-      "id": "fe6d64e6359fb701aff8f1e0",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Poland signs deal with Taiwan’s Foxconn to develop Polish-made electric vehicles",
-      "url": "https://notesfrompoland.com/2026/12/16/poland-signs-deal-with-taiwans-foxconn-to-develop-polish-made-electric-vehicles",
-      "published_at": "2026-12-16T15:50:10Z",
-      "collected_at": "2026-12-18T16:01:24Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "0a7bbbf692c977cfd9adc0c3",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2010,6 +1906,20 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "d81b3bbd6dfd2e4d8d87691a",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Mind the gap: How the EU can stop accession treaties becoming waiting rooms",
+      "url": "https://ecfr.eu/article/mind-the-gap-how-the-eu-can-stop-accession-treaties-becoming-waiting-rooms",
+      "published_at": "2026-12-09T13:52:47Z",
+      "collected_at": "2026-12-19T16:31:11Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     },
     {
