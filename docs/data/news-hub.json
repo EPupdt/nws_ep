@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-19T08:31:29Z",
-  "last_successful_collection_at": "2026-12-19T08:31:29Z",
+  "generated_at": "2026-12-19T09:01:21Z",
+  "last_successful_collection_at": "2026-12-19T09:01:21Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-19T08:31:29Z",
-      "duration_ms": 300
+      "at": "2026-12-19T09:01:21Z",
+      "duration_ms": 317
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-19T08:31:29Z",
-      "duration_ms": 223
+      "at": "2026-12-19T09:01:21Z",
+      "duration_ms": 268
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-19T08:31:29Z",
-      "duration_ms": 172
+      "at": "2026-12-19T09:01:21Z",
+      "duration_ms": 59
     },
     {
       "id": "euractiv",
@@ -33,67 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-19T08:31:29Z",
-      "duration_ms": 93
+      "at": "2026-12-19T09:01:21Z",
+      "duration_ms": 130
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-19T08:31:29Z",
-      "duration_ms": 1244
+      "at": "2026-12-19T09:01:21Z",
+      "duration_ms": 1274
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-19T08:31:29Z",
-      "duration_ms": 156
+      "at": "2026-12-19T09:01:21Z",
+      "duration_ms": 218
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-19T08:31:29Z",
-      "duration_ms": 156
+      "at": "2026-12-19T09:01:21Z",
+      "duration_ms": 169
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-19T08:31:29Z",
-      "duration_ms": 167
+      "at": "2026-12-19T09:01:21Z",
+      "duration_ms": 343
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-19T08:31:29Z",
-      "duration_ms": 592
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-19T09:01:21Z",
+      "duration_ms": 158
     }
   ],
   "europe_now": [
     {
-      "title": "Migrant Shipwreck Off Italian Coast",
-      "summary": "At least 15 individuals lost their lives after a dinghy carrying migrants collided with rocks near an Italian island.",
-      "article_ids": [
-        "9a2701988b29638429758080"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-          "headline": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-          "published_at": "2026-12-18T16:24:32Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "French Budget Developments",
-      "summary": "The French government successfully passed its 2027 budget after surviving multiple no-confidence votes in parliament. However, observers and financial watchdogs note that the specter of a financial crisis still remains.",
+      "title": "French Government Passes 2027 Budget",
+      "summary": "The French government successfully secured the approval of its 2027 budget after surviving multiple no-confidence votes in parliament. Financial analysts and officials note that the specter of ongoing financial and budgetary challenges remains for the country.",
       "article_ids": [
         "30a23ea6a13242ba3c781d2f",
         "123ed4cad78a9c1610e008c2"
@@ -109,17 +91,65 @@
       "source_count": 1
     },
     {
-      "title": "German Assessment of Far-Right AfD",
-      "summary": "The upper house of the German parliament approved a working group to study the legal possibility of banning the AfD party. State authorities have advanced these steps amid ongoing scrutiny of the political group.",
+      "title": "Migrant Boat Incident off Lampedusa",
+      "summary": "At least 15 migrants, including women and children, tragically lost their lives after a dinghy hit rocks near the Italian island of Lampedusa. Emergency services and authorities responded to the maritime disaster off the Mediterranean coast.",
       "article_ids": [
-        "58d260a66a2393077dff62d0"
+        "9a2701988b29638429758080",
+        "7f05d4980c25843a2784eb3a"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "headline": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+          "published_at": "2026-12-18T16:24:32Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa",
+          "headline": "15 women and children drown as migrant boat hits rocks off Lampedusa",
+          "published_at": "2026-12-18T15:45:57Z"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Ukraine Conflict Developments",
+      "summary": "Ukrainian forces launched an attack on the strategic bridge connecting Russia to the Crimean Peninsula. Meanwhile, international observers continue to document the broader geopolitical and humanitarian impacts of the ongoing conflict.",
+      "article_ids": [
+        "23a99fb6d987c34074300916",
+        "c0906a9d411cca083a9c5f5a"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "published_at": "2026-12-18T14:44:23Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+          "headline": "In Ukraine, raving to survive the war",
+          "published_at": "2026-12-19T08:33:13Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Security Pressures in Eastern Europe",
+      "summary": "Estonia is confronting increasing security challenges involving both military escalation and hybrid strategies from Russia. Analysts emphasize the multi-faceted nature of the threats facing the Baltic region.",
+      "article_ids": [
+        "904a4369a7a5dfd5ffb200ef"
       ],
       "sources": [
         {
           "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-18/upper-house-of-german-parliament-approves-working-group-to-study-the-possibility-of-banning-afd.html",
-          "headline": "Upper House of German parliament approves working group to study the possibility of banning AfD",
-          "published_at": "2026-12-18T14:35:07Z"
+          "url": "https://english.elpais.com/international/2026-12-19/estonia-faces-a-growing-russian-threat-on-two-fronts-military-escalation-and-a-hybrid-strategy-of-sabotage-and-espionage.html",
+          "headline": "Estonia faces a growing Russian threat on two fronts: Military escalation and a hybrid strategy of sabotage and espionage",
+          "published_at": "2026-12-19T04:00:00Z"
         }
       ],
       "source_count": 1
@@ -169,49 +199,71 @@
       ]
     },
     {
-      "label": "Russia · Ukraine",
+      "label": "approves · German",
       "origin": "convergence",
       "source_count": 2,
       "item_count": 2,
-      "latest_at": "2026-12-18T16:10:16Z",
+      "latest_at": "2026-12-18T14:35:07Z",
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
-          "headline": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
-          "published_at": "2026-12-18T16:10:16Z"
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-18/upper-house-of-german-parliament-approves-working-group-to-study-the-possibility-of-banning-afd.html",
+          "headline": "Upper House of German parliament approves working group to study the possibility of banning AfD",
+          "published_at": "2026-12-18T14:35:07Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "published_at": "2026-12-18T14:44:23Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate",
+          "headline": "German states approve step toward possible ban of far-right AfD",
+          "published_at": "2026-12-18T12:25:32Z"
         }
       ]
     },
     {
-      "label": "Bridge · Crimean · Ukraine",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-18T14:11:09Z",
+      "label": "FRANCE · Paris · protests",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 3,
+      "latest_at": "2026-12-19T08:32:07Z",
       "sources": [
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/260741/crimean-bridges-second-arch-visibly-damaged-after-fresh-attack-by-up-to-300-drones-ukraine-battlefield-update-day-1758",
-          "headline": "Crimean Bridge’s second arch visibly damaged after fresh attack by up to 300 drones (Ukraine Battlefield update, Day 1,758)",
-          "published_at": "2026-12-18T14:11:09Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic",
-          "headline": "Ukraine strikes Crimean Bridge again, Russian authorities say",
-          "published_at": "2026-12-18T08:50:33Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests",
+          "headline": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+          "published_at": "2026-12-19T08:32:07Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "c0906a9d411cca083a9c5f5a",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "In Ukraine, raving to survive the war",
+      "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+      "published_at": "2026-12-19T08:33:13Z",
+      "collected_at": "2026-12-19T09:01:21Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "01972869a9db4aff49c3c453",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+      "url": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests",
+      "published_at": "2026-12-19T08:32:07Z",
+      "collected_at": "2026-12-19T09:01:21Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "cb828736b88ce65edb4ebfbc",
       "source_id": "france24",
@@ -1550,6 +1602,20 @@
       "url": "https://euobserver.com/259851/with-the-quality-jobs-act-christmas-has-come-early-for-big-business",
       "published_at": "2026-12-17T10:00:00Z",
       "collected_at": "2026-12-19T07:31:13Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "d62e4e38a85cd8b61d8f17ee",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Listen: Can EU-Israel relations turn a new page?",
+      "url": "https://euobserver.com/260265/listen-can-eu-israel-relations-turn-a-new-page",
+      "published_at": "2026-12-17T08:30:29Z",
+      "collected_at": "2026-12-19T09:01:21Z",
       "topics": [
         "institutions",
         "policy",
