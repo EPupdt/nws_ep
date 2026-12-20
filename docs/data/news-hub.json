@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-20T18:01:18Z",
-  "last_successful_collection_at": "2026-12-20T18:01:18Z",
+  "generated_at": "2026-12-20T18:31:14Z",
+  "last_successful_collection_at": "2026-12-20T18:31:14Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-20T18:01:18Z",
-      "duration_ms": 377
+      "at": "2026-12-20T18:31:14Z",
+      "duration_ms": 101
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-20T18:01:18Z",
-      "duration_ms": 310
+      "at": "2026-12-20T18:31:14Z",
+      "duration_ms": 51
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-20T18:01:18Z",
-      "duration_ms": 89
+      "at": "2026-12-20T18:31:14Z",
+      "duration_ms": 68
     },
     {
       "id": "euractiv",
@@ -33,77 +33,61 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-20T18:01:18Z",
-      "duration_ms": 113
+      "at": "2026-12-20T18:31:14Z",
+      "duration_ms": 65
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-20T18:01:18Z",
-      "duration_ms": 825
+      "at": "2026-12-20T18:31:14Z",
+      "duration_ms": 726
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-20T18:01:18Z",
-      "duration_ms": 285
+      "at": "2026-12-20T18:31:14Z",
+      "duration_ms": 110
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-20T18:01:18Z",
-      "duration_ms": 137
+      "at": "2026-12-20T18:31:14Z",
+      "duration_ms": 124
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-20T18:01:18Z",
-      "duration_ms": 238
+      "at": "2026-12-20T18:31:14Z",
+      "duration_ms": 133
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-20T18:01:18Z",
-      "duration_ms": 103
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-20T18:31:14Z",
+      "duration_ms": 304
     }
   ],
   "europe_now": [
     {
-      "title": "Crimean Bridge Attacked",
-      "summary": "Ukraine carried out new strikes on the Crimean Bridge, halting rail traffic ahead of potential end-of-year ceasefires.",
-      "article_ids": [
-        "6333f0b141371d7d890cefd0",
-        "a8f82d8f40cf68fbec6d562c"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "published_at": "2026-12-20T14:42:11Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
-          "headline": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
-          "published_at": "2026-12-20T10:45:35Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "French Terror Plot Foiled",
-      "summary": "French authorities arrested teenagers on terrorism charges regarding a thwarted plot that targeted political figures and media outlets.",
+      "title": "French Authorities Foil Security Plot",
+      "summary": "French law enforcement has arrested teenagers on terrorism charges following a thwarted plot targeting political figures and media outlets.",
       "article_ids": [
         "15024a52f0d81a26db104b9c",
+        "54b205be5ba95e8efe499257",
         "86f00e81c07209da498421da"
       ],
       "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq",
+          "headline": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
+          "published_at": "2026-12-20T14:37:02Z"
+        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
@@ -111,16 +95,15 @@
           "published_at": "2026-12-20T13:44:40Z"
         }
       ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
+      "source_count": 2
+    },
     {
-      "title": "Conflict Escalations in Ukraine",
-      "summary": "Recent Russian strikes in Zaporizhzhia resulted in four deaths and numerous injuries. Meanwhile, Ukrainian attacks on the Crimean Bridge disrupted rail traffic.",
+      "title": "Escalating Strikes and Infrastructure Attacks in Ukraine",
+      "summary": "Recent attacks have halted rail traffic on the Crimean Bridge while separate Russian strikes in Ukrainian cities have caused multiple casualties.",
       "article_ids": [
         "6333f0b141371d7d890cefd0",
-        "dd6644496ca02dc80d43fa51"
+        "dd6644496ca02dc80d43fa51",
+        "a8f82d8f40cf68fbec6d562c"
       ],
       "sources": [
         {
@@ -137,13 +120,15 @@
         }
       ],
       "source_count": 2
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "Security Arrests in France",
-      "summary": "French authorities detained teenagers on terrorism charges after uncovering a plot against political figures and media outlets. The interior minister confirmed the operation aimed to prevent coordinated attacks.",
+      "title": "Security Developments in France",
+      "summary": "French authorities arrested several teenagers on terrorism charges for allegedly planning an attack against political and media targets. The interior minister confirmed that the suspected plot was successfully intercepted by law enforcement.",
       "article_ids": [
         "15024a52f0d81a26db104b9c",
-        "86f00e81c07209da498421da"
+        "54b205be5ba95e8efe499257"
       ],
       "sources": [
         {
@@ -153,10 +138,27 @@
           "published_at": "2026-12-20T15:35:27Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
-          "headline": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
-          "published_at": "2026-12-20T13:44:40Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq",
+          "headline": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
+          "published_at": "2026-12-20T14:37:02Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Conflict Impacts in Ukraine",
+      "summary": "Recent military engagements in the region have targeted major infrastructure, including the Crimean Bridge. Meanwhile, ongoing strikes in urban centers continue to result in civilian casualties and widespread damage.",
+      "article_ids": [
+        "6333f0b141371d7d890cefd0",
+        "dd6644496ca02dc80d43fa51"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "published_at": "2026-12-20T14:42:11Z"
         }
       ],
       "source_count": 1
@@ -209,17 +211,17 @@
       ]
     },
     {
-      "label": "arrested · attack · French · HQ",
+      "label": "ahead · attack · bridge · ceasefires",
       "origin": "radar",
       "source_count": 1,
       "item_count": 1,
-      "latest_at": "2026-12-20T14:37:02Z",
+      "latest_at": "2026-12-20T10:45:35Z",
       "sources": [
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq",
-          "headline": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
-          "published_at": "2026-12-20T14:37:02Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
+          "headline": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
+          "published_at": "2026-12-20T10:45:35Z"
         }
       ]
     }
@@ -1066,34 +1068,6 @@
       ]
     },
     {
-      "id": "47f5275ebb5eafb1347dd0eb",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
-      "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
-      "published_at": "2026-12-19T18:25:32Z",
-      "collected_at": "2026-12-19T18:31:09Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "e0b2348429d64de1dd46643d",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Court orders birth certificate with same-sex parents to be recognised in Poland for first time",
-      "url": "https://notesfrompoland.com/2026/12/19/court-orders-birth-certificate-with-same-sex-parents-to-be-recognised-in-poland-for-first-time",
-      "published_at": "2026-12-19T18:18:31Z",
-      "collected_at": "2026-12-19T18:31:09Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "5fcd728e106f20af81524de0",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1133,6 +1107,34 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "8a1ae4e09ce1ec23391f0cd7",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists",
+      "url": "https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists",
+      "published_at": "2026-12-18T17:39:54Z",
+      "collected_at": "2026-12-20T18:31:14Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "2ceaf94840231a895f910d4b",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+      "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-18T17:33:00Z",
+      "collected_at": "2026-12-20T18:31:14Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
       ]
     },
     {
@@ -1780,13 +1782,13 @@
       ]
     },
     {
-      "id": "8d0ea803fe67be8a816dac2a",
+      "id": "7a718b34e75d027ef99da5ee",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
-      "title": "Silicon Valley’s tech oligarchs are TV’s new obsession: ‘We’ve always loved stories about the rise and fall of lone heroes’",
-      "url": "https://english.elpais.com/culture/2026-12-15/silicon-valleys-tech-oligarchs-are-tvs-new-obsession-weve-always-loved-stories-about-the-rise-and-fall-of-lone-heroes.html",
-      "published_at": "2026-12-15T16:45:56Z",
-      "collected_at": "2026-12-19T18:31:09Z",
+      "title": "The development of mouse embryos outside the uterus until mid-gestation opens up the possibility of doing the same in humans",
+      "url": "https://english.elpais.com/science-tech/2026-12-14/the-development-of-mouse-embryos-outside-the-uterus-until-mid-gestation-opens-up-the-possibility-of-doing-the-same-in-humans.html",
+      "published_at": "2026-12-14T14:07:19Z",
+      "collected_at": "2026-12-20T18:31:14Z",
       "topics": [
         "politics",
         "society",
@@ -1833,6 +1835,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "08fa798f0b75145784c8db59",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "How Germany's strict organ donation rules leave patients waiting",
+      "url": "https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-14T05:25:00Z",
+      "collected_at": "2026-12-20T18:31:14Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
       ]
     },
     {
@@ -1945,20 +1961,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "deab02eb76355b2e77607200",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
-      "url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-11T16:56:00Z",
-      "collected_at": "2026-12-19T18:31:09Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     },
     {
