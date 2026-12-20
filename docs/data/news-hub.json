@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-20T11:01:21Z",
-  "last_successful_collection_at": "2026-12-20T11:01:21Z",
+  "generated_at": "2026-12-20T11:31:12Z",
+  "last_successful_collection_at": "2026-12-20T11:31:12Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-20T11:01:21Z",
-      "duration_ms": 928
+      "at": "2026-12-20T11:31:12Z",
+      "duration_ms": 400
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-20T11:01:21Z",
-      "duration_ms": 188
+      "at": "2026-12-20T11:31:12Z",
+      "duration_ms": 445
     },
     {
       "id": "france24",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-20T11:01:21Z",
-      "duration_ms": 167
+      "status": "ok",
+      "count": "24",
+      "at": "2026-12-20T11:31:12Z",
+      "duration_ms": 63
     },
     {
       "id": "euractiv",
@@ -33,53 +33,60 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-20T11:01:21Z",
-      "duration_ms": 133
+      "at": "2026-12-20T11:31:12Z",
+      "duration_ms": 111
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-20T11:01:21Z",
-      "duration_ms": 1230
+      "at": "2026-12-20T11:31:12Z",
+      "duration_ms": 843
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-20T11:01:21Z",
-      "duration_ms": 223
+      "at": "2026-12-20T11:31:12Z",
+      "duration_ms": 212
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-20T11:01:21Z",
-      "duration_ms": 167
+      "at": "2026-12-20T11:31:12Z",
+      "duration_ms": 156
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-20T11:01:21Z",
-      "duration_ms": 267
+      "at": "2026-12-20T11:31:12Z",
+      "duration_ms": 419
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-20T11:01:21Z",
-      "duration_ms": 81
+      "at": "2026-12-20T11:31:12Z",
+      "duration_ms": 56
     }
   ],
   "europe_now": [
     {
-      "title": "Black Sea Maritime Incidents",
-      "summary": "The Romanian president has publicly blamed Russia for recent drone attacks targeting three ships in the Black Sea. This escalation highlights growing regional security pressures and risks to maritime navigation.",
+      "title": "Russian Strikes and Black Sea Incidents",
+      "summary": "Recent Russian military strikes and drone attacks in Ukraine have resulted in casualties and infrastructure damage. Meanwhile, regional officials have reported drone attacks targeting ships in the Black Sea.",
       "article_ids": [
+        "dd6644496ca02dc80d43fa51",
         "fcc877a686312d89ec041efc"
       ],
       "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city",
+          "headline": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+          "published_at": "2026-12-20T10:21:31Z"
+        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
@@ -87,11 +94,52 @@
           "published_at": "2026-12-20T10:02:02Z"
         }
       ],
+      "source_count": 2
+    },
+    {
+      "title": "Security Investigations and Factory Explosions",
+      "summary": "Investigations are underway in Ukraine following security incidents and attacks involving senior officials. In addition, international reports indicate foreign intelligence involvement in a lethal explosives factory blast in Serbia.",
+      "article_ids": [
+        "b2043588263bf1f7c01b7ced",
+        "76c967e738d762f0d0ccfb3c"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+          "headline": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+          "published_at": "2026-12-20T10:10:31Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "published_at": "2026-12-19T15:59:59Z"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Judicial Milestone in Poland",
+      "summary": "A Polish court has ordered the official recognition of a birth certificate featuring same-sex parents for the first time. This legal decision marks a significant shift in administrative practice within the country.",
+      "article_ids": [
+        "e0b2348429d64de1dd46643d"
+      ],
+      "sources": [
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/19/court-orders-birth-certificate-with-same-sex-parents-to-be-recognised-in-poland-for-first-time",
+          "headline": "Court orders birth certificate with same-sex parents to be recognised in Poland for first time",
+          "published_at": "2026-12-19T18:18:31Z"
+        }
+      ],
       "source_count": 1
     },
     {
-      "title": "Mass Demonstrations and Security Deployments Across France",
-      "summary": "Tens of thousands of people have participated in street demonstrations across France amid a heavy deployment of police and security personnel. The protests involve significant civil unrest and friction over economic and legislative policies.",
+      "title": "Civil Unrest in France",
+      "summary": "Tens of thousands of demonstrators have taken to the streets across France amid high police deployments and security restrictions. The protests highlight ongoing public friction concerning economic conditions and legislative policies.",
       "article_ids": [
         "47f5275ebb5eafb1347dd0eb",
         "6a160b3fdda3b9065cec2ec0"
@@ -113,67 +161,12 @@
       "source_count": 1
     }
   ],
-  "top_stories": [
-    {
-      "title": "Judicial Milestone for Same-Sex Parents in Poland",
-      "summary": "A Polish court has issued an order requiring the recognition of a birth certificate featuring same-sex parents for the first time. This ruling marks a significant legal development regarding family recognition within the country.",
-      "article_ids": [
-        "e0b2348429d64de1dd46643d"
-      ],
-      "sources": [
-        {
-          "publisher": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2026/12/19/court-orders-birth-certificate-with-same-sex-parents-to-be-recognised-in-poland-for-first-time",
-          "headline": "Court orders birth certificate with same-sex parents to be recognised in Poland for first time",
-          "published_at": "2026-12-19T18:18:31Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Security Investigation in Kyiv Following Attack",
-      "summary": "Ukrainian authorities report that they have identified a suspect in connection with a car bombing in Kyiv that resulted in the death of a senior general. Law enforcement agencies are actively pursuing the investigation into the targeted killing.",
-      "article_ids": [
-        "76c967e738d762f0d0ccfb3c"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-          "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "published_at": "2026-12-19T15:59:59Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
   "developing": [
     {
-      "label": "Russian · city · kill · strikes",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-20T10:21:31Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city",
-          "headline": "4 dead and dozens injured following Russian strikes on Ukrainian city",
-          "published_at": "2026-12-20T10:21:31Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
-          "headline": "Russian drones turn Ukrainian city into kill zone",
-          "published_at": "2026-12-20T08:11:49Z"
-        }
-      ]
-    },
-    {
-      "label": "Ukraine · War · drones · Russia",
+      "label": "drones · Russian · Ukraine · War",
       "origin": "radar",
       "source_count": 1,
-      "item_count": 5,
+      "item_count": 3,
       "latest_at": "2026-12-20T10:14:56Z",
       "sources": [
         {
@@ -181,21 +174,6 @@
           "url": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
           "headline": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
           "published_at": "2026-12-20T10:14:56Z"
-        }
-      ]
-    },
-    {
-      "label": "behind · factory · NYT · Russia",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 2,
-      "latest_at": "2026-12-20T10:10:31Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
-          "headline": "US believes Russia was behind Serbia explosives factory blast (NYT)",
-          "published_at": "2026-12-20T10:10:31Z"
         }
       ]
     },
@@ -213,9 +191,81 @@
           "published_at": "2026-12-19T15:17:35Z"
         }
       ]
+    },
+    {
+      "label": "behind · deadly · explosion · factory",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-20T05:19:35Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+          "headline": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+          "published_at": "2026-12-20T05:19:35Z"
+        }
+      ]
+    },
+    {
+      "label": "accuses · attacking · cargo · country",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-19T14:58:49Z",
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "published_at": "2026-12-19T14:58:49Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "9992c17fed92e0799c006036",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
+      "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
+      "published_at": "2026-12-20T11:00:27Z",
+      "collected_at": "2026-12-20T11:31:12Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "15d830f0c16749f1e327f0f0",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "The week in pictures: Trump's golden idol, Ukrainian POWs freed, Christmas in Lahore",
+      "url": "https://www.france24.com/en/americas/20261220-the-week-in-pictures-trump-s-golden-idol-ukrainian-pows-freed-christmas-in-lahore",
+      "published_at": "2026-12-20T10:49:38Z",
+      "collected_at": "2026-12-20T11:31:12Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "596e983903d3dbd1205cbc90",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Hezbollah supporters set for show of force in major Beirut rally",
+      "url": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
+      "published_at": "2026-12-20T10:35:48Z",
+      "collected_at": "2026-12-20T11:31:12Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "be0a7163bbb83c270264f182",
       "source_id": "france24",
@@ -1645,62 +1695,6 @@
       ]
     },
     {
-      "id": "e0bec932fdcb1afd68b6ea53",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Spain’s Jorge Buxadé, far-right Vox’s lead MEP, faces fraud and embezzlement probe over EU funds",
-      "url": "https://euobserver.com/260332/spains-jorge-buxade-far-right-voxs-lead-mep-faces-fraud-and-embezzlement-probe-over-eu-funds",
-      "published_at": "2026-12-17T11:00:08Z",
-      "collected_at": "2026-12-19T11:31:06Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "0e88dd1765cc031c45b6cc77",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Destruction of Serbian explosives factory reignites debate over Putin’s influence in the Balkans",
-      "url": "https://english.elpais.com/international/2026-12-17/destruction-of-serbian-explosives-factory-reignites-debate-over-putins-influence-in-the-balkans.html",
-      "published_at": "2026-12-17T10:33:00Z",
-      "collected_at": "2026-12-19T11:31:06Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "31a5d75cd20fc8ebb7c91980",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Cannibals or something else? The mystery of Neanderthal hunters who stripped flesh and brains from their own kind",
-      "url": "https://english.elpais.com/science-tech/2026-12-17/cannibals-or-something-else-the-mystery-of-neanderthal-hunters-who-stripped-flesh-and-brains-from-their-own-kind.html",
-      "published_at": "2026-12-17T09:09:48Z",
-      "collected_at": "2026-12-19T11:31:06Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "5d57ece95e6ff8f094663033",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "The Trumpist G-20 summit at Mar-a-Lago: the horrifying portrait of an era",
-      "url": "https://english.elpais.com/opinion/2026-12-17/the-trumpist-g-20-summit-at-mar-a-lago-the-horrifying-portrait-of-an-era.html",
-      "published_at": "2026-12-17T07:52:28Z",
-      "collected_at": "2026-12-19T11:31:06Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "d4b927be8372b461e919e496",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1946,20 +1940,6 @@
       "url": "https://english.elpais.com/sports/2026-12-15/ioc-considers-new-olympic-program-padel-parkour-lifesaving-cricket-or-snooker-in-exchange-for-canoeing-sailing-and-race-walking.html",
       "published_at": "2026-12-15T12:55:43Z",
       "collected_at": "2026-12-19T14:01:11Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "7a6cad8e1efad830b88c842d",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Fabian Picardo, chief minister of Gibraltar: ‘There is no room to renegotiate any part of the treaty: not a comma, not a period, not a letter’",
-      "url": "https://english.elpais.com/international/2026-12-15/fabian-picardo-chief-minister-of-gibraltar-there-is-no-room-to-renegotiate-any-part-of-the-treaty-not-a-comma-not-a-period-not-a-letter.html",
-      "published_at": "2026-12-15T11:04:18Z",
-      "collected_at": "2026-12-19T11:31:06Z",
       "topics": [
         "politics",
         "society",
