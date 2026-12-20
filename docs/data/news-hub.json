@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-20T12:31:15Z",
-  "last_successful_collection_at": "2026-12-20T12:31:15Z",
+  "generated_at": "2026-12-20T13:01:16Z",
+  "last_successful_collection_at": "2026-12-20T13:01:16Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-20T12:31:15Z",
-      "duration_ms": 146
+      "at": "2026-12-20T13:01:16Z",
+      "duration_ms": 739
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-20T12:31:15Z",
-      "duration_ms": 144
+      "at": "2026-12-20T13:01:16Z",
+      "duration_ms": 122
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-20T12:31:15Z",
-      "duration_ms": 145
+      "at": "2026-12-20T13:01:16Z",
+      "duration_ms": 128
     },
     {
       "id": "euractiv",
@@ -33,52 +33,51 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-20T12:31:15Z",
-      "duration_ms": 125
+      "at": "2026-12-20T13:01:16Z",
+      "duration_ms": 277
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-20T12:31:15Z",
-      "duration_ms": 970
+      "at": "2026-12-20T13:01:16Z",
+      "duration_ms": 1214
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-20T12:31:15Z",
-      "duration_ms": 278
+      "at": "2026-12-20T13:01:16Z",
+      "duration_ms": 154
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-20T12:31:15Z",
-      "duration_ms": 193
+      "at": "2026-12-20T13:01:16Z",
+      "duration_ms": 140
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-20T12:31:15Z",
-      "duration_ms": 394
+      "at": "2026-12-20T13:01:16Z",
+      "duration_ms": 233
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-20T12:31:15Z",
-      "duration_ms": 74
+      "at": "2026-12-20T13:01:16Z",
+      "duration_ms": 79
     }
   ],
   "europe_now": [
     {
       "title": "Mass Demonstrations Across France",
-      "summary": "Tens of thousands of people rallied across France amid a heavy police presence. The demonstrations involved significant security deployments and public mobilization.",
+      "summary": "Tens of thousands of individuals participated in rallies across France under a heavy police presence. The demonstrations involved broad public participation amid heightened security deployments.",
       "article_ids": [
-        "7fbc5c982fd8f187cc9400ec",
-        "47f5275ebb5eafb1347dd0eb"
+        "7fbc5c982fd8f187cc9400ec"
       ],
       "sources": [
         {
@@ -86,19 +85,32 @@
           "url": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence",
           "headline": "73,000 people rallied across France amid heavy police presence",
           "published_at": "2026-12-20T11:11:09Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
-          "headline": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
-          "published_at": "2026-12-19T18:25:32Z"
         }
       ],
       "source_count": 1
     },
     {
-      "title": "Russian Strikes and Maritime Security Incidents",
-      "summary": "Recent Russian strikes in Ukraine resulted in casualties and widespread infrastructure damage. Additionally, regional leaders attributed drone attacks on commercial vessels in the Black Sea to Russia.",
+      "title": "Black Sea Maritime Security and Strikes",
+      "summary": "The Romanian president blamed Russia for drone attacks targeting three ships in the Black Sea. Concurrently, regional security pressures intensified following military strikes and incidents across Eastern Europe.",
+      "article_ids": [
+        "fcc877a686312d89ec041efc",
+        "dd6644496ca02dc80d43fa51"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+          "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+          "published_at": "2026-12-20T10:02:02Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Security Pressures and Incidents in Eastern Europe",
+      "summary": "Russian strikes on a Ukrainian city resulted in multiple fatalities and numerous injuries. Additionally, the Romanian president attributed drone attacks on three vessels in the Black Sea to Russia.",
       "article_ids": [
         "dd6644496ca02dc80d43fa51",
         "fcc877a686312d89ec041efc"
@@ -118,14 +130,13 @@
         }
       ],
       "source_count": 2
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "Civil Unrest in France",
-      "summary": "Tens of thousands of individuals participated in rallies across France under a heavy police presence. These demonstrations highlight ongoing public mobilization and security measures in the country.",
+      "title": "Public Demonstrations in France",
+      "summary": "Approximately 73,000 people took part in rallies across France. The demonstrations proceeded under a heavy deployment of police personnel.",
       "article_ids": [
-        "7fbc5c982fd8f187cc9400ec"
+        "7fbc5c982fd8f187cc9400ec",
+        "47f5275ebb5eafb1347dd0eb"
       ],
       "sources": [
         {
@@ -133,22 +144,12 @@
           "url": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence",
           "headline": "73,000 people rallied across France amid heavy police presence",
           "published_at": "2026-12-20T11:11:09Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Conflict Escalation in Ukraine",
-      "summary": "Russian military strikes in a Ukrainian city resulted in multiple deaths and dozens of injuries. The ongoing conflict continues to heavily impact civilian areas and regional security.",
-      "article_ids": [
-        "dd6644496ca02dc80d43fa51"
-      ],
-      "sources": [
+        },
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city",
-          "headline": "4 dead and dozens injured following Russian strikes on Ukrainian city",
-          "published_at": "2026-12-20T10:21:31Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+          "headline": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+          "published_at": "2026-12-19T18:25:32Z"
         }
       ],
       "source_count": 1
@@ -505,6 +506,20 @@
       "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
       "published_at": "2026-12-20T08:30:52Z",
       "collected_at": "2026-12-20T12:31:15Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "8d0f124a0090c9d6d66a0f7a",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+      "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+      "published_at": "2026-12-20T08:30:52Z",
+      "collected_at": "2026-12-20T13:01:16Z",
       "topics": [
         "politics",
         "security",
@@ -1086,132 +1101,6 @@
       ]
     },
     {
-      "id": "fd6ff79e212b23b2344730da",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "The beloved Intermarché Christmas advert featuring the vegetarian wolf is back",
-      "url": "https://www.france24.com/en/video/20261219-the-beloved-intermarch%C3%A9-christmas-advert-featuring-the-vegetarian-wolf-is-back",
-      "published_at": "2026-12-19T11:47:12Z",
-      "collected_at": "2026-12-19T12:31:15Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "cb16207a6b1e54ba6ee69ab4",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "French protests: 70,000 officers deployed amid fears of violence",
-      "url": "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence",
-      "published_at": "2026-12-19T11:44:13Z",
-      "collected_at": "2026-12-19T12:31:15Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "871827a47febce2c049aeca3",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "French parliament passes 2027 budget as no-confidence measures fail",
-      "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
-      "published_at": "2026-12-19T11:42:40Z",
-      "collected_at": "2026-12-19T12:31:15Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "25bb8fac7c88b33686335252",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
-      "url": "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine",
-      "published_at": "2026-12-19T11:10:31Z",
-      "collected_at": "2026-12-19T12:31:15Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "6a6f9f74974eec0bc65b61b3",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
-      "url": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines",
-      "published_at": "2026-12-19T11:04:31Z",
-      "collected_at": "2026-12-19T12:31:15Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "ac075471449e85ce07cc0229",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "United Nations Security Council backs phased UNIFIL exit from Lebanon",
-      "url": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon",
-      "published_at": "2026-12-19T10:54:23Z",
-      "collected_at": "2026-12-19T12:31:15Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "2cdd2fef86ef4a1c9f054f23",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Luigi Mangione sentenced to 35 years for the killing of Brian Thompson",
-      "url": "https://www.france24.com/en/luigi-mangione-sentenced-to-35-years-for-the-killing-of-brian-thompson",
-      "published_at": "2026-12-19T10:48:27Z",
-      "collected_at": "2026-12-19T12:31:15Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "35f4d7f454795c22596f9dc6",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Thousands gather as Christmas tree lights up in Byblos Lebanon",
-      "url": "https://www.france24.com/en/thousands-gather-as-christmas-tree-lights-up-in-byblos-lebanon",
-      "published_at": "2026-12-19T10:40:42Z",
-      "collected_at": "2026-12-19T12:31:15Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "5bf477695857d4a44f2cbbf6",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-      "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-      "published_at": "2026-12-19T10:34:01Z",
-      "collected_at": "2026-12-19T12:31:15Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "6ee063d2ee9833612b855eb5",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1755,20 +1644,6 @@
         "institutions",
         "policy",
         "rights"
-      ]
-    },
-    {
-      "id": "fa4c278f14baf6836505a64d",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Polish official who removed cross from public hall acquitted of offending religious feelings by Supreme Court",
-      "url": "https://notesfrompoland.com/2026/12/17/polish-official-who-removed-cross-from-public-hall-acquitted-of-offending-religious-feelings-by-supreme-court",
-      "published_at": "2026-12-17T12:06:49Z",
-      "collected_at": "2026-12-19T12:31:15Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
       ]
     },
     {
