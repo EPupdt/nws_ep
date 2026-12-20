@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-20T15:01:25Z",
-  "last_successful_collection_at": "2026-12-20T15:01:25Z",
+  "generated_at": "2026-12-20T15:31:24Z",
+  "last_successful_collection_at": "2026-12-20T15:31:24Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-20T15:01:25Z",
-      "duration_ms": 581
+      "at": "2026-12-20T15:31:24Z",
+      "duration_ms": 289
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-20T15:01:25Z",
-      "duration_ms": 258
+      "at": "2026-12-20T15:31:24Z",
+      "duration_ms": 279
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-20T15:01:25Z",
-      "duration_ms": 101
+      "at": "2026-12-20T15:31:24Z",
+      "duration_ms": 110
     },
     {
       "id": "euractiv",
@@ -33,90 +33,72 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-20T15:01:25Z",
-      "duration_ms": 279
+      "at": "2026-12-20T15:31:24Z",
+      "duration_ms": 68
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-20T15:01:25Z",
-      "duration_ms": 905
+      "at": "2026-12-20T15:31:24Z",
+      "duration_ms": 1249
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-20T15:01:25Z",
-      "duration_ms": 202
+      "at": "2026-12-20T15:31:24Z",
+      "duration_ms": 166
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-20T15:01:25Z",
-      "duration_ms": 159
+      "at": "2026-12-20T15:31:24Z",
+      "duration_ms": 89
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-20T15:01:25Z",
-      "duration_ms": 381
+      "at": "2026-12-20T15:31:24Z",
+      "duration_ms": 184
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-20T15:01:25Z",
-      "duration_ms": 86
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-20T15:31:24Z",
+      "duration_ms": 620
     }
   ],
   "europe_now": [
     {
-      "title": "Crimean Bridge Traffic Halted Following Strikes",
-      "summary": "Recent military strikes targeting the Crimean Bridge have disrupted and halted rail traffic across the crossing. Ukrainian authorities have reported on the fresh attacks affecting the strategic link.",
-      "article_ids": [
-        "6333f0b141371d7d890cefd0"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "published_at": "2026-12-20T14:42:11Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
       "title": "French Authorities Foil Terror Plot",
-      "summary": "Law enforcement officials in France have arrested teenagers involved in a planned terror attack directed at political figures and media offices. The interior minister confirmed that the security operation successfully dismantled the plot.",
+      "summary": "French interior minister Nuñez reported that authorities foiled a terrorist plot targeting political figures and media outlets, with teenagers arrested in connection to a thwarted attack.",
       "article_ids": [
-        "54b205be5ba95e8efe499257",
-        "86f00e81c07209da498421da"
+        "86f00e81c07209da498421da",
+        "54b205be5ba95e8efe499257"
       ],
       "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq",
-          "headline": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
-          "published_at": "2026-12-20T14:37:02Z"
-        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
           "headline": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
           "published_at": "2026-12-20T13:44:40Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq",
+          "headline": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
+          "published_at": "2026-12-20T14:37:02Z"
         }
       ],
       "source_count": 2
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "Attacks and Infrastructure Strikes in Ukraine",
-      "summary": "Fresh military strikes targeting a Ukrainian city have resulted in multiple fatalities and numerous injuries. Additionally, recent attacks on the Crimean Bridge have successfully disrupted rail traffic.",
+      "title": "Escalating Conflict and Infrastructure Strikes in Ukraine",
+      "summary": "Recent Russian strikes in Ukrainian cities and on the Crimean Bridge have resulted in casualties and disrupted vital rail traffic.",
       "article_ids": [
         "6333f0b141371d7d890cefd0",
         "dd6644496ca02dc80d43fa51"
@@ -136,10 +118,12 @@
         }
       ],
       "source_count": 2
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "Security Operations and Public Rallies in France",
-      "summary": "French authorities successfully intercepted a planned terror plot targeting political figures and media outlets. Concurrently, tens of thousands of people participated in public rallies across the country under heavy police surveillance.",
+      "title": "Security Incidents in France",
+      "summary": "French authorities successfully foiled a terrorist plot targeting media outlets and political figures. Meanwhile, tens of thousands of people rallied across France amid a heavy police presence.",
       "article_ids": [
         "86f00e81c07209da498421da",
         "7fbc5c982fd8f187cc9400ec"
@@ -159,6 +143,30 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Attacks and Strategic Infrastructure in Eastern Europe",
+      "summary": "Fresh strikes attributed to Russia have targeted the Crimean Bridge and Ukrainian cities, causing deaths and halting rail traffic. Additionally, reports indicate US suspicion regarding Russian involvement in a deadly explosives factory blast in Serbia.",
+      "article_ids": [
+        "6333f0b141371d7d890cefd0",
+        "dd6644496ca02dc80d43fa51",
+        "b2043588263bf1f7c01b7ced"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "published_at": "2026-12-20T14:42:11Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city",
+          "headline": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+          "published_at": "2026-12-20T10:21:31Z"
+        }
+      ],
+      "source_count": 2
     }
   ],
   "developing": [
@@ -1485,62 +1493,6 @@
       ]
     },
     {
-      "id": "207f53352d1e375b6129ee16",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Why Trump benefits from the UN deadlock even if his candidate loses",
-      "url": "https://euobserver.com/260502/why-trump-benefits-from-the-un-deadlock-even-if-his-candidate-loses",
-      "published_at": "2026-12-17T15:12:00Z",
-      "collected_at": "2026-12-19T15:31:12Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "16cda844f2e08e71c4bdb6e1",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "British survivor of Kraków terror shooting seeks heroic Polish man who saved his life",
-      "url": "https://notesfrompoland.com/2026/12/17/british-survivor-of-krakow-terror-shooting-seeks-heroic-polish-man-who-saved-his-life",
-      "published_at": "2026-12-17T15:05:32Z",
-      "collected_at": "2026-12-19T15:31:12Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "f4209c03ddb6e24e31ff6313",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T14:55:05Z",
-      "collected_at": "2026-12-19T15:31:12Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "4eca0d8c463d5940726c9677",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "ECB raises interest rates again amid Iran war energy inflation",
-      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-17T14:54:00Z",
-      "collected_at": "2026-12-19T15:31:12Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
       "id": "8f3394d189ceb2a105593d1a",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -1555,34 +1507,6 @@
       ]
     },
     {
-      "id": "0b2d6afb17a9eb25fa7c488e",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Before the phone rings: Why the EU should revive the Serbia-Kosovo dialogue",
-      "url": "https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue",
-      "published_at": "2026-12-17T14:32:53Z",
-      "collected_at": "2026-12-19T15:31:12Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
-      "id": "51816a1aad57c11f348b5a14",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Hugs and hummus: Why Europe’s peacebuilding model is failing Palestinian civil society",
-      "url": "https://ecfr.eu/article/hugs-and-hummus-why-europes-peacebuilding-model-is-failing-palestinian-civil-society",
-      "published_at": "2026-12-17T14:28:09Z",
-      "collected_at": "2026-12-19T15:31:12Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
       "id": "68affc476c0fe2b391d8f641",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1594,6 +1518,20 @@
         "institutions",
         "policy",
         "rights"
+      ]
+    },
+    {
+      "id": "27833ba6e54163467fa7051e",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "When hedging fails: How the Iran war weakened Gulf states’ ties with China",
+      "url": "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china",
+      "published_at": "2026-12-16T14:34:49Z",
+      "collected_at": "2026-12-20T15:31:24Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     },
     {
