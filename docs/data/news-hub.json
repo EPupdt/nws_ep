@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-21T18:01:14Z",
-  "last_successful_collection_at": "2026-12-21T18:01:14Z",
+  "generated_at": "2026-12-21T18:31:17Z",
+  "last_successful_collection_at": "2026-12-21T18:31:17Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-21T18:01:14Z",
-      "duration_ms": 391
+      "at": "2026-12-21T18:31:17Z",
+      "duration_ms": 649
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-21T18:01:14Z",
-      "duration_ms": 294
+      "at": "2026-12-21T18:31:17Z",
+      "duration_ms": 338
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-21T18:01:14Z",
-      "duration_ms": 182
+      "at": "2026-12-21T18:31:17Z",
+      "duration_ms": 156
     },
     {
       "id": "euractiv",
@@ -33,65 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-21T18:01:14Z",
-      "duration_ms": 127
+      "at": "2026-12-21T18:31:17Z",
+      "duration_ms": 135
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-21T18:01:14Z",
-      "duration_ms": 971
+      "at": "2026-12-21T18:31:17Z",
+      "duration_ms": 917
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-21T18:01:14Z",
-      "duration_ms": 245
+      "at": "2026-12-21T18:31:17Z",
+      "duration_ms": 669
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-21T18:01:14Z",
-      "duration_ms": 300
+      "at": "2026-12-21T18:31:17Z",
+      "duration_ms": 219
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-21T18:01:14Z",
-      "duration_ms": 508
+      "at": "2026-12-21T18:31:17Z",
+      "duration_ms": 285
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-21T18:01:14Z",
-      "duration_ms": 159
+      "at": "2026-12-21T18:31:17Z",
+      "duration_ms": 142
     }
   ],
   "europe_now": [
     {
-      "title": "ECB Cyberattack Warning",
-      "summary": "The European Central Bank warned individuals to maintain emergency cash reserves as digital attacks surge across the region. The guidance reflects growing systemic concern over financial infrastructure security.",
-      "article_ids": [
-        "0222a3bc2a3f41dcd3b48d73"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
-          "headline": "ECB warns people to keep emergency cash at home as cyberattacks surge",
-          "published_at": "2026-12-21T17:50:09Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Polish Sabotage Arrests",
-      "summary": "Polish authorities arrested four individuals accused of conducting sabotage operations on behalf of Russia. The security action follows the reported foiling of a planned arson attack targeting a Ukrainian supply store.",
+      "title": "Poland foils Russian sabotage plot",
+      "summary": "Polish authorities have arrested four individuals on allegations of carrying out sabotage operations on behalf of Russia. The actions included foiling a planned arson attack targeting a Ukrainian supply store.",
       "article_ids": [
         "743143c86f0a4debdd7bc094",
         "c4855170158163975d2bacd4"
@@ -111,12 +95,28 @@
         }
       ],
       "source_count": 2
+    },
+    {
+      "title": "Eurostar experiences customer data cyber breach",
+      "summary": "Eurostar confirmed it has been the target of a cyberattack that resulted in impacts on customer data. The incident highlights ongoing digital security vulnerabilities across critical European transport networks.",
+      "article_ids": [
+        "f3d993a65aee6bca3bc627be"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data",
+          "headline": "Eurostar suffers cyberattack affecting customer data",
+          "published_at": "2026-12-21T11:22:02Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "UK and EU Trade Agreement",
-      "summary": "The United Kingdom and the European Union reached an agreement to avoid impending tariffs on electric vehicles. Negotiators successfully averted a potential trade cliff edge for automotive manufacturers.",
+      "title": "UK and EU reach trade agreement",
+      "summary": "The United Kingdom and the European Union have successfully finalized an agreement to avert impending post-Brexit electric vehicle tariffs. This diplomatic measure prevents a significant cliff edge for automotive commerce between the two regions.",
       "article_ids": [
         "01749232b996250cf6331775"
       ],
@@ -131,8 +131,8 @@
       "source_count": 1
     },
     {
-      "title": "European Diplomatic and Security Developments",
-      "summary": "European investigators are providing assistance to Serbia following a deadly explosion linked to possible external interference. Meanwhile, the European Union expressed deep concern over the reports connecting Russia to the incident.",
+      "title": "European concerns over regional explosions",
+      "summary": "European Union officials have expressed deep perturbation regarding emerging reports connecting Russia to a recent deadly explosion in Serbia. European investigators are collaborating with Serbian authorities to establish the exact cause of the incident.",
       "article_ids": [
         "18bc142a8508e5519645a4c3",
         "a346d01e8dcd15c6ee7cfcc3"
@@ -235,6 +235,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "a748316f912d136f3aa69912",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "German carolers won’t sing for new far-right leader",
+      "url": "https://www.politico.eu/article/german-carol-singers-wont-sing-for-new-far-right-leader",
+      "published_at": "2026-12-21T18:18:50Z",
+      "collected_at": "2026-12-21T18:31:17Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
     {
       "id": "0222a3bc2a3f41dcd3b48d73",
       "source_id": "france24",
@@ -1300,20 +1314,6 @@
       ]
     },
     {
-      "id": "686c9069bb296794e9c85515",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-      "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-      "published_at": "2026-12-20T17:53:47Z",
-      "collected_at": "2026-12-20T18:01:18Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "650522d717aecba60af9b4cf",
       "source_id": "politico_europe",
       "source_name": "POLITICO Europe",
@@ -1353,6 +1353,20 @@
         "institutions",
         "politics",
         "policy"
+      ]
+    },
+    {
+      "id": "e0b2348429d64de1dd46643d",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Court orders birth certificate with same-sex parents to be recognised in Poland for first time",
+      "url": "https://notesfrompoland.com/2026/12/19/court-orders-birth-certificate-with-same-sex-parents-to-be-recognised-in-poland-for-first-time",
+      "published_at": "2026-12-19T18:18:31Z",
+      "collected_at": "2026-12-21T18:31:17Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
       ]
     },
     {
@@ -1563,34 +1577,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "8a1ae4e09ce1ec23391f0cd7",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists",
-      "url": "https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists",
-      "published_at": "2026-12-18T17:39:54Z",
-      "collected_at": "2026-12-20T18:31:14Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "2ceaf94840231a895f910d4b",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-      "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-18T17:33:00Z",
-      "collected_at": "2026-12-20T18:31:14Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     },
     {
@@ -2028,6 +2014,20 @@
       ]
     },
     {
+      "id": "8d0ea803fe67be8a816dac2a",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Silicon Valley’s tech oligarchs are TV’s new obsession: ‘We’ve always loved stories about the rise and fall of lone heroes’",
+      "url": "https://english.elpais.com/culture/2026-12-15/silicon-valleys-tech-oligarchs-are-tvs-new-obsession-weve-always-loved-stories-about-the-rise-and-fall-of-lone-heroes.html",
+      "published_at": "2026-12-15T16:45:56Z",
+      "collected_at": "2026-12-21T18:31:17Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "3ac01f0e1a81f2aabcdcd1ee",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2182,20 +2182,6 @@
       ]
     },
     {
-      "id": "7a718b34e75d027ef99da5ee",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "The development of mouse embryos outside the uterus until mid-gestation opens up the possibility of doing the same in humans",
-      "url": "https://english.elpais.com/science-tech/2026-12-14/the-development-of-mouse-embryos-outside-the-uterus-until-mid-gestation-opens-up-the-possibility-of-doing-the-same-in-humans.html",
-      "published_at": "2026-12-14T14:07:19Z",
-      "collected_at": "2026-12-20T18:31:14Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "647d3ebd1b0ca413ac18e0bc",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2207,20 +2193,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "08fa798f0b75145784c8db59",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "How Germany's strict organ donation rules leave patients waiting",
-      "url": "https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-14T05:25:00Z",
-      "collected_at": "2026-12-20T18:31:14Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     },
     {
