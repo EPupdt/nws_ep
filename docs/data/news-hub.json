@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-21T20:01:17Z",
-  "last_successful_collection_at": "2026-12-21T20:01:17Z",
+  "generated_at": "2026-12-21T20:31:29Z",
+  "last_successful_collection_at": "2026-12-21T20:31:29Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-21T20:01:17Z",
-      "duration_ms": 189
+      "at": "2026-12-21T20:31:29Z",
+      "duration_ms": 169
     },
     {
       "id": "bbc_europe",
       "status": "ok",
-      "count": "23",
-      "at": "2026-12-21T20:01:17Z",
-      "duration_ms": 112
+      "count": "26",
+      "at": "2026-12-21T20:31:29Z",
+      "duration_ms": 335
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-21T20:01:17Z",
-      "duration_ms": 113
+      "at": "2026-12-21T20:31:29Z",
+      "duration_ms": 133
     },
     {
       "id": "euractiv",
@@ -33,52 +33,67 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-21T20:01:17Z",
-      "duration_ms": 94
+      "at": "2026-12-21T20:31:29Z",
+      "duration_ms": 80
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-21T20:01:17Z",
-      "duration_ms": 789
+      "at": "2026-12-21T20:31:29Z",
+      "duration_ms": 1252
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-21T20:01:17Z",
-      "duration_ms": 185
+      "at": "2026-12-21T20:31:29Z",
+      "duration_ms": 160
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-21T20:01:17Z",
-      "duration_ms": 189
+      "at": "2026-12-21T20:31:29Z",
+      "duration_ms": 142
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-21T20:01:17Z",
-      "duration_ms": 192
+      "at": "2026-12-21T20:31:29Z",
+      "duration_ms": 176
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-21T20:01:17Z",
-      "duration_ms": 69
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-21T20:31:29Z",
+      "duration_ms": 617
     }
   ],
   "europe_now": [
     {
-      "title": "Eurostar Cybersecurity Incident",
-      "summary": "Eurostar has experienced a cyberattack that compromised customer data. European central banking authorities have subsequently warned citizens regarding emergency cash reserves as broader cyberattacks surge.",
+      "title": "Polish Authorities Arrest Four Over Alleged Sabotage",
+      "summary": "Polish authorities have arrested four individuals on allegations of carrying out sabotage on behalf of Russia. The security actions reflect heightened regional tensions involving critical infrastructure.",
       "article_ids": [
-        "f3d993a65aee6bca3bc627be",
-        "0222a3bc2a3f41dcd3b48d73"
+        "743143c86f0a4debdd7bc094"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
+          "headline": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
+          "published_at": "2026-12-21T12:52:04Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Eurostar Suffers Cybersecurity Breach",
+      "summary": "Eurostar experienced a cyberattack that impacted customer data systems. The incident highlights ongoing digital security vulnerabilities across major European transport networks.",
+      "article_ids": [
+        "f3d993a65aee6bca3bc627be"
       ],
       "sources": [
         {
@@ -89,35 +104,12 @@
         }
       ],
       "source_count": 1
-    },
-    {
-      "title": "Sabotage Arrests in Poland",
-      "summary": "Polish authorities have arrested four individuals on allegations of carrying out sabotage on behalf of Russia. The actions follow foiled plans regarding attacks on supply stores linked to regional support.",
-      "article_ids": [
-        "743143c86f0a4debdd7bc094",
-        "c4855170158163975d2bacd4"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
-          "headline": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
-          "published_at": "2026-12-21T12:52:04Z"
-        },
-        {
-          "publisher": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store",
-          "headline": "Poland says it has foiled planned Russian arson attack on Ukrainian supply store",
-          "published_at": "2026-12-21T10:17:34Z"
-        }
-      ],
-      "source_count": 2
     }
   ],
   "top_stories": [
     {
-      "title": "UK and EU Trade Agreement",
-      "summary": "The United Kingdom and the European Union have successfully struck a deal to avert impending Brexit electric vehicle tariffs. This agreement prevents a sudden tariff cliff edge for automotive trade between the regions.",
+      "title": "UK and EU Reach Trade Agreement",
+      "summary": "The United Kingdom and the European Union have successfully struck a deal regarding post-Brexit trade regulations. This agreement helps avoid impending tariff increases on electric vehicles.",
       "article_ids": [
         "01749232b996250cf6331775"
       ],
@@ -132,27 +124,20 @@
       "source_count": 1
     },
     {
-      "title": "Investigation into Explosions in Serbia",
-      "summary": "European investigators are assisting Serbian authorities in determining the root cause of a deadly explosion. The European Union has expressed deep concern over emerging reports linking Russia to the incident.",
+      "title": "ECB Issues Warning Amid Rising Cyberattacks",
+      "summary": "The European Central Bank has advised individuals to keep emergency cash reserves at home. This guidance comes as financial institutions face a surge in malicious cyberattacks.",
       "article_ids": [
-        "a346d01e8dcd15c6ee7cfcc3",
-        "18bc142a8508e5519645a4c3"
+        "0222a3bc2a3f41dcd3b48d73"
       ],
       "sources": [
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-          "headline": "European investigators to help Serbia establish cause of deadly explosion",
-          "published_at": "2026-12-21T13:08:30Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion",
-          "headline": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
-          "published_at": "2026-12-21T14:36:04Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
+          "headline": "ECB warns people to keep emergency cash at home as cyberattacks surge",
+          "published_at": "2026-12-21T17:50:09Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
   "developing": [
@@ -184,6 +169,48 @@
       ]
     },
     {
+      "label": "Russian · Ukrainians · arson · attack",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-12-21T18:35:49Z",
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "published_at": "2026-12-21T18:35:49Z"
+        },
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store",
+          "headline": "Poland says it has foiled planned Russian arson attack on Ukrainian supply store",
+          "published_at": "2026-12-21T10:17:34Z"
+        }
+      ]
+    },
+    {
+      "label": "EU · explosion · Russia",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-21T14:36:04Z",
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion",
+          "headline": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
+          "published_at": "2026-12-21T14:36:04Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/261016/russias-reported-guilt-for-the-serbia-factory-explosion-is-the-last-warning-before-we-also-see-a-mass-killing-incident-inside-the-eu",
+          "headline": "Russia’s reported guilt for the Serbia factory explosion is the last warning before we also see a mass-killing incident inside the EU",
+          "published_at": "2026-12-20T21:31:14Z"
+        }
+      ]
+    },
+    {
       "label": "French · Investigation · Israeli",
       "origin": "radar",
       "source_count": 1,
@@ -197,39 +224,23 @@
           "published_at": "2026-12-21T09:23:40Z"
         }
       ]
-    },
-    {
-      "label": "EU · explosion · factory · guilt",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-20T21:31:14Z",
-      "sources": [
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/261016/russias-reported-guilt-for-the-serbia-factory-explosion-is-the-last-warning-before-we-also-see-a-mass-killing-incident-inside-the-eu",
-          "headline": "Russia’s reported guilt for the Serbia factory explosion is the last warning before we also see a mass-killing incident inside the EU",
-          "published_at": "2026-12-20T21:31:14Z"
-        }
-      ]
-    },
-    {
-      "label": "business · deal · envoys · Europe",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-21T11:09:45Z",
-      "sources": [
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/261088/trumps-envoys-kushner-and-witkoff-are-treating-ukraine-like-a-business-deal-and-making-another-war-in-europe-more-likely",
-          "headline": "Trump’s envoys Kushner and Witkoff are treating Ukraine like a business deal and making another war in Europe more likely",
-          "published_at": "2026-12-21T11:09:45Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "874c392e84377965d4ae4ef3",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Coming Soon 20261203",
+      "url": "https://www.politico.eu/sponsored-content/coming-soon-20261203",
+      "published_at": "2026-12-21T20:30:00Z",
+      "collected_at": "2026-12-21T20:31:29Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
     {
       "id": "2f74b072f05eec9661a844b4",
       "source_id": "euobserver",
@@ -245,6 +256,20 @@
       ]
     },
     {
+      "id": "6737759a7f1820b141146d84",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T18:58:37Z",
+      "collected_at": "2026-12-21T20:31:29Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "9fadc3692057a5ce19ff7946",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -256,6 +281,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "26a2585ca6bad59665a5b047",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T18:35:49Z",
+      "collected_at": "2026-12-21T20:31:29Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
@@ -284,6 +323,20 @@
         "institutions",
         "politics",
         "policy"
+      ]
+    },
+    {
+      "id": "314e9de3a3406ab154f8d179",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T17:59:27Z",
+      "collected_at": "2026-12-21T20:31:29Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
@@ -1323,20 +1376,6 @@
       ]
     },
     {
-      "id": "093226277a34b6d74af8f179",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
-      "url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
-      "published_at": "2026-12-20T20:05:02Z",
-      "collected_at": "2026-12-20T20:31:04Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "650522d717aecba60af9b4cf",
       "source_id": "politico_europe",
       "source_name": "POLITICO Europe",
@@ -1610,6 +1649,20 @@
       "url": "https://english.elpais.com/science-tech/2026-12-17/science-rules-out-possibility-that-the-star-of-bethlehem-was-an-astronomical-phenomenon-it-is-inconsistent-with-a-natural-celestial-object.html",
       "published_at": "2026-12-18T11:01:06Z",
       "collected_at": "2026-12-21T20:01:17Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "d43325a4300b5b5631e64968",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "AI that turned mathematics upside down, named scientific milestone of the year",
+      "url": "https://english.elpais.com/science-tech/2026-12-17/ai-that-turned-mathematics-upside-down-named-scientific-milestone-of-the-year.html",
+      "published_at": "2026-12-17T19:59:45Z",
+      "collected_at": "2026-12-21T20:31:29Z",
       "topics": [
         "politics",
         "society",
