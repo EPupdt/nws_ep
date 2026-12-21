@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-21T08:01:24Z",
-  "last_successful_collection_at": "2026-12-21T08:01:24Z",
+  "generated_at": "2026-12-21T08:31:25Z",
+  "last_successful_collection_at": "2026-12-21T08:31:25Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-21T08:01:24Z",
-      "duration_ms": 427
+      "at": "2026-12-21T08:31:25Z",
+      "duration_ms": 49
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-21T08:01:24Z",
-      "duration_ms": 294
+      "at": "2026-12-21T08:31:25Z",
+      "duration_ms": 22
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-21T08:01:24Z",
-      "duration_ms": 145
+      "at": "2026-12-21T08:31:25Z",
+      "duration_ms": 50
     },
     {
       "id": "euractiv",
@@ -33,43 +33,43 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-21T08:01:24Z",
-      "duration_ms": 182
+      "at": "2026-12-21T08:31:25Z",
+      "duration_ms": 1739
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-21T08:01:24Z",
-      "duration_ms": 1276
+      "at": "2026-12-21T08:31:25Z",
+      "duration_ms": 722
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-21T08:01:24Z",
-      "duration_ms": 249
+      "at": "2026-12-21T08:31:25Z",
+      "duration_ms": 100
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-21T08:01:24Z",
-      "duration_ms": 173
+      "at": "2026-12-21T08:31:25Z",
+      "duration_ms": 79
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-21T08:01:24Z",
-      "duration_ms": 273
+      "at": "2026-12-21T08:31:25Z",
+      "duration_ms": 164
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-21T08:01:24Z",
-      "duration_ms": 79
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-21T08:31:25Z",
+      "duration_ms": 123
     }
   ],
   "europe_now": [
@@ -189,27 +189,6 @@
       ]
     },
     {
-      "label": "city · Russian · Ukrainian",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-20T10:21:31Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city",
-          "headline": "4 dead and dozens injured following Russian strikes on Ukrainian city",
-          "published_at": "2026-12-20T10:21:31Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
-          "headline": "Russian drones turn Ukrainian city into kill zone",
-          "published_at": "2026-12-20T08:11:49Z"
-        }
-      ]
-    },
-    {
       "label": "army · French · help · Investigation",
       "origin": "radar",
       "source_count": 1,
@@ -225,17 +204,32 @@
       ]
     },
     {
-      "label": "ahead · attack · bridge · ceasefires",
+      "label": "city · dead · dozens · following",
       "origin": "radar",
       "source_count": 1,
       "item_count": 1,
-      "latest_at": "2026-12-20T10:45:35Z",
+      "latest_at": "2026-12-20T10:21:31Z",
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city",
+          "headline": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+          "published_at": "2026-12-20T10:21:31Z"
+        }
+      ]
+    },
+    {
+      "label": "drones · kill · Kramatorsk · Russian",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-20T10:14:56Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
-          "headline": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
-          "published_at": "2026-12-20T10:45:35Z"
+          "url": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
+          "headline": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
+          "published_at": "2026-12-20T10:14:56Z"
         }
       ]
     }
@@ -984,34 +978,6 @@
       ]
     },
     {
-      "id": "bf04e35942e3df0c29a88dfe",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Russian drones turn Ukrainian city into kill zone",
-      "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
-      "published_at": "2026-12-20T08:11:49Z",
-      "collected_at": "2026-12-20T08:31:13Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "ad2e12d7ac84ab6a1d1fb4a4",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Austrian aid group supports Romania's poorest children",
-      "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-20T08:07:00Z",
-      "collected_at": "2026-12-20T08:31:13Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
       "id": "d61fc3a3dc884827c605191b",
       "source_id": "politico_europe",
       "source_name": "POLITICO Europe",
@@ -1362,20 +1328,6 @@
       ]
     },
     {
-      "id": "d1980e6021bd4a75f3c83fd7",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "More EU countries in talks to join UK defense procurement scheme",
-      "url": "https://www.politico.eu/article/more-eu-countries-in-talks-to-join-uk-defense-procurement-scheme",
-      "published_at": "2026-12-18T14:21:06Z",
-      "collected_at": "2026-12-20T08:01:28Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
       "id": "0d7c03bce3c1f9054902d3a7",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1572,20 +1524,6 @@
       ]
     },
     {
-      "id": "35ecd731fc908fe7089459b1",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "European Commission: The enlargement soufflé",
-      "url": "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle",
-      "published_at": "2026-12-18T07:25:08Z",
-      "collected_at": "2026-12-20T08:01:28Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
       "id": "3bc62a52e79c6514465edda8",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -1597,34 +1535,6 @@
         "analysis",
         "foreign_policy",
         "security"
-      ]
-    },
-    {
-      "id": "c6512128570574060c720972",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T00:34:48Z",
-      "collected_at": "2026-12-20T08:01:28Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "e9e41113aaa2a314707119f7",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T22:13:02Z",
-      "collected_at": "2026-12-20T08:01:28Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
       ]
     },
     {
@@ -1877,20 +1787,6 @@
         "politics",
         "society",
         "security"
-      ]
-    },
-    {
-      "id": "031d43119a3e9ba8812360c6",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "url": "https://www.bbc.co.uk/news/videos/c6lyw0z380x8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T02:33:01Z",
-      "collected_at": "2026-12-20T08:31:13Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
       ]
     },
     {
