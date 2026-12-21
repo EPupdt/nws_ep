@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-21T12:01:32Z",
-  "last_successful_collection_at": "2026-12-21T12:01:32Z",
+  "generated_at": "2026-12-21T12:31:13Z",
+  "last_successful_collection_at": "2026-12-21T12:31:13Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-21T12:01:32Z",
-      "duration_ms": 173
+      "at": "2026-12-21T12:31:13Z",
+      "duration_ms": 340
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-21T12:01:32Z",
-      "duration_ms": 26
+      "at": "2026-12-21T12:31:13Z",
+      "duration_ms": 367
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-21T12:01:32Z",
-      "duration_ms": 123
+      "at": "2026-12-21T12:31:13Z",
+      "duration_ms": 48
     },
     {
       "id": "euractiv",
@@ -33,49 +33,83 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-21T12:01:32Z",
-      "duration_ms": 245
+      "at": "2026-12-21T12:31:13Z",
+      "duration_ms": 297
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-21T12:01:32Z",
-      "duration_ms": 682
+      "at": "2026-12-21T12:31:13Z",
+      "duration_ms": 913
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-21T12:01:32Z",
-      "duration_ms": 129
+      "at": "2026-12-21T12:31:13Z",
+      "duration_ms": 181
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-21T12:01:32Z",
-      "duration_ms": 126
+      "at": "2026-12-21T12:31:13Z",
+      "duration_ms": 162
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-21T12:01:32Z",
-      "duration_ms": 355
+      "at": "2026-12-21T12:31:13Z",
+      "duration_ms": 211
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-21T12:01:32Z",
-      "duration_ms": 173
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-21T12:31:13Z",
+      "duration_ms": 56
     }
   ],
   "europe_now": [
     {
-      "title": "Crimean Bridge Strikes",
-      "summary": "Recent attacks on the Crimean Bridge have halted transport and rail traffic in the region, according to Ukrainian reports.",
+      "title": "Poland Foils Planned Russian Arson Attack",
+      "summary": "Polish authorities announced they successfully prevented a planned Russian arson attack targeting a Ukrainian supply store. The security operation highlights ongoing hybrid threats and counter-espionage efforts within Central Europe.",
+      "article_ids": [
+        "c4855170158163975d2bacd4"
+      ],
+      "sources": [
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store",
+          "headline": "Poland says it has foiled planned Russian arson attack on Ukrainian supply store",
+          "published_at": "2026-12-21T10:17:34Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Eurostar Suffers Cyberattack Impacting Customer Data",
+      "summary": "International rail operator Eurostar confirmed experiencing a cyberattack that compromised customer data. The incident raises significant concerns regarding critical transport infrastructure and digital security across Europe.",
+      "article_ids": [
+        "f3d993a65aee6bca3bc627be"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data",
+          "headline": "Eurostar suffers cyberattack affecting customer data",
+          "published_at": "2026-12-21T11:22:02Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Crimean Bridge Strikes Disrupt Transport",
+      "summary": "Ukrainian officials reported that recent missile strikes targeted the Crimean Bridge and successfully halted traffic. The attacks represent ongoing infrastructure disruptions amidst the protracted regional conflict.",
       "article_ids": [
         "aee1ccf5ff4c3a49096a0fa6",
         "9edcaecfd313ed7c1536969c"
@@ -97,58 +131,51 @@
       "source_count": 2
     },
     {
-      "title": "French Terror Plot Foiled",
-      "summary": "French authorities arrested teenagers on terrorism charges over a suspected plot targeting political figures and media outlets.",
+      "title": "French Foreign Minister Enters Gaza",
+      "summary": "France's Foreign Minister Barrot entered Gaza briefly during an official diplomatic mission to the region. This visit marks a notable diplomatic milestone as the first foreign minister to enter the territory since the war began.",
       "article_ids": [
-        "15024a52f0d81a26db104b9c",
-        "86f00e81c07209da498421da"
+        "b36cc03453d9dd616f28bfd8",
+        "3e0b52ffc95aa03d5bfc3a5c"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
-          "headline": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
-          "published_at": "2026-12-20T13:44:40Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Poland Security Operations",
-      "summary": "Polish authorities announced they successfully foiled a planned Russian arson attack targeting a Ukrainian supply store. The intervention highlights ongoing security concerns regarding regional infrastructure threats.",
-      "article_ids": [
-        "c4855170158163975d2bacd4"
-      ],
-      "sources": [
+          "url": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
+          "headline": "France's Barrot first FM to enter Gaza since war",
+          "published_at": "2026-12-21T11:18:34Z"
+        },
         {
-          "publisher": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store",
-          "headline": "Poland says it has foiled planned Russian arson attack on Ukrainian supply store",
-          "published_at": "2026-12-21T10:17:34Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Eurostar Cyber Incident",
-      "summary": "Eurostar confirmed it has suffered a cyberattack that resulted in an impact on customer data. The company is managing the fallout from the security breach affecting passenger information.",
-      "article_ids": [
-        "f3d993a65aee6bca3bc627be"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data",
-          "headline": "Eurostar suffers cyberattack affecting customer data",
-          "published_at": "2026-12-21T11:22:02Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
+          "headline": "France's Barrot says enters Gaza briefly, first foreign minister since war",
+          "published_at": "2026-12-21T09:45:32Z"
         }
       ],
       "source_count": 1
     }
   ],
   "developing": [
+    {
+      "label": "attack · French · figures · Foiled",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-12-20T14:37:02Z",
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq",
+          "headline": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
+          "published_at": "2026-12-20T14:37:02Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+          "headline": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+          "published_at": "2026-12-20T13:44:40Z"
+        }
+      ]
+    },
     {
       "label": "French · Investigation · Israeli",
       "origin": "radar",
@@ -193,24 +220,23 @@
           "published_at": "2026-12-21T09:26:57Z"
         }
       ]
-    },
-    {
-      "label": "arrested · attack · French · HQ",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-20T14:37:02Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq",
-          "headline": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
-          "published_at": "2026-12-20T14:37:02Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "319a016bb580d7d0ae088164",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Ceci Bastida, singer-songwriter and activist: ‘Musicians must use their mic to speak out against injustice’",
+      "url": "https://english.elpais.com/culture/2026-12-21/ceci-bastida-singer-songwriter-and-activist-musicians-must-use-their-mic-to-speak-out-against-injustice.html",
+      "published_at": "2026-12-21T12:15:29Z",
+      "collected_at": "2026-12-21T12:31:13Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "5cc7dab3c8799773154b6739",
       "source_id": "el_pais_english",
@@ -359,6 +385,20 @@
       "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
       "published_at": "2026-12-21T09:50:19Z",
       "collected_at": "2026-12-21T10:01:25Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "3e0b52ffc95aa03d5bfc3a5c",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "France's Barrot says enters Gaza briefly, first foreign minister since war",
+      "url": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
+      "published_at": "2026-12-21T09:45:32Z",
+      "collected_at": "2026-12-21T12:31:13Z",
       "topics": [
         "politics",
         "security",
