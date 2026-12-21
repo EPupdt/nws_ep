@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-21T20:31:29Z",
-  "last_successful_collection_at": "2026-12-21T20:31:29Z",
+  "generated_at": "2026-12-21T21:01:25Z",
+  "last_successful_collection_at": "2026-12-21T21:01:25Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-21T20:31:29Z",
-      "duration_ms": 169
+      "at": "2026-12-21T21:01:25Z",
+      "duration_ms": 633
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "26",
-      "at": "2026-12-21T20:31:29Z",
-      "duration_ms": 335
+      "at": "2026-12-21T21:01:25Z",
+      "duration_ms": 306
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-21T20:31:29Z",
-      "duration_ms": 133
+      "at": "2026-12-21T21:01:25Z",
+      "duration_ms": 147
     },
     {
       "id": "euractiv",
@@ -33,49 +33,65 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-21T20:31:29Z",
-      "duration_ms": 80
+      "at": "2026-12-21T21:01:25Z",
+      "duration_ms": 479
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-21T20:31:29Z",
-      "duration_ms": 1252
+      "at": "2026-12-21T21:01:25Z",
+      "duration_ms": 1057
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-21T20:31:29Z",
-      "duration_ms": 160
+      "at": "2026-12-21T21:01:25Z",
+      "duration_ms": 243
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-21T20:31:29Z",
-      "duration_ms": 142
+      "at": "2026-12-21T21:01:25Z",
+      "duration_ms": 270
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-21T20:31:29Z",
-      "duration_ms": 176
+      "at": "2026-12-21T21:01:25Z",
+      "duration_ms": 325
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-21T20:31:29Z",
-      "duration_ms": 617
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-21T21:01:25Z",
+      "duration_ms": 109
     }
   ],
   "europe_now": [
     {
-      "title": "Polish Authorities Arrest Four Over Alleged Sabotage",
-      "summary": "Polish authorities have arrested four individuals on allegations of carrying out sabotage on behalf of Russia. The security actions reflect heightened regional tensions involving critical infrastructure.",
+      "title": "US Security Demands on Europe",
+      "summary": "United States officials told European leaders they must establish a security agreement with Vladimir Putin or face a withdrawal of security guarantees for Ukraine.",
+      "article_ids": [
+        "0fdd3695b46db77f2765cf1a"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order",
+          "headline": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
+          "published_at": "2026-12-21T21:00:37Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Polish Sabotage Arrests",
+      "summary": "Polish authorities have arrested four individuals on allegations of conducting sabotage operations within the country on behalf of Russia.",
       "article_ids": [
         "743143c86f0a4debdd7bc094"
       ],
@@ -88,28 +104,12 @@
         }
       ],
       "source_count": 1
-    },
-    {
-      "title": "Eurostar Suffers Cybersecurity Breach",
-      "summary": "Eurostar experienced a cyberattack that impacted customer data systems. The incident highlights ongoing digital security vulnerabilities across major European transport networks.",
-      "article_ids": [
-        "f3d993a65aee6bca3bc627be"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data",
-          "headline": "Eurostar suffers cyberattack affecting customer data",
-          "published_at": "2026-12-21T11:22:02Z"
-        }
-      ],
-      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "UK and EU Reach Trade Agreement",
-      "summary": "The United Kingdom and the European Union have successfully struck a deal regarding post-Brexit trade regulations. This agreement helps avoid impending tariff increases on electric vehicles.",
+      "title": "UK and EU Trade Agreement",
+      "summary": "The United Kingdom and the European Union have successfully negotiated and struck a deal to avoid impending post-Brexit tariff penalties on electric vehicles. This agreement aims to prevent a significant cliff edge for automotive trade across the channel.",
       "article_ids": [
         "01749232b996250cf6331775"
       ],
@@ -124,50 +124,23 @@
       "source_count": 1
     },
     {
-      "title": "ECB Issues Warning Amid Rising Cyberattacks",
-      "summary": "The European Central Bank has advised individuals to keep emergency cash reserves at home. This guidance comes as financial institutions face a surge in malicious cyberattacks.",
+      "title": "Eurostar Cybersecurity Breach",
+      "summary": "Eurostar has experienced a targeted cyberattack that successfully compromised and impacted sensitive customer data. The incident has raised significant concerns regarding regional critical infrastructure and data protection.",
       "article_ids": [
-        "0222a3bc2a3f41dcd3b48d73"
+        "f3d993a65aee6bca3bc627be"
       ],
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
-          "headline": "ECB warns people to keep emergency cash at home as cyberattacks surge",
-          "published_at": "2026-12-21T17:50:09Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data",
+          "headline": "Eurostar suffers cyberattack affecting customer data",
+          "published_at": "2026-12-21T11:22:02Z"
         }
       ],
       "source_count": 1
     }
   ],
   "developing": [
-    {
-      "label": "Bridge · Ukraine · Crimean · strikes",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 4,
-      "latest_at": "2026-12-21T17:21:51Z",
-      "sources": [
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/261266/crimean-bridge-unlikely-to-hold-up-much-longer-but-russian-forces-are-cutting-off-ukraines-left-bank-ukraine-battlefield-update-day-1761",
-          "headline": "Crimean Bridge unlikely to hold up much longer, but Russian forces are cutting off Ukraine’s left bank (Ukraine Battlefield update, day 1,761)",
-          "published_at": "2026-12-21T17:21:51Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "headline": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
-          "published_at": "2026-12-21T09:41:29Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
-          "headline": "Ukraine strikes Crimea bridge again",
-          "published_at": "2026-12-21T09:26:57Z"
-        }
-      ]
-    },
     {
       "label": "Russian · Ukrainians · arson · attack",
       "origin": "convergence",
@@ -186,6 +159,27 @@
           "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store",
           "headline": "Poland says it has foiled planned Russian arson attack on Ukrainian supply store",
           "published_at": "2026-12-21T10:17:34Z"
+        }
+      ]
+    },
+    {
+      "label": "Bridge · Ukraine",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-21T17:21:51Z",
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/261266/crimean-bridge-unlikely-to-hold-up-much-longer-but-russian-forces-are-cutting-off-ukraines-left-bank-ukraine-battlefield-update-day-1761",
+          "headline": "Crimean Bridge unlikely to hold up much longer, but Russian forces are cutting off Ukraine’s left bank (Ukraine Battlefield update, day 1,761)",
+          "published_at": "2026-12-21T17:21:51Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
+          "headline": "Ukraine strikes Crimea bridge again",
+          "published_at": "2026-12-21T09:26:57Z"
         }
       ]
     },
@@ -211,22 +205,36 @@
       ]
     },
     {
-      "label": "French · Investigation · Israeli",
+      "label": "business · deal · envoys · Europe",
       "origin": "radar",
       "source_count": 1,
-      "item_count": 2,
-      "latest_at": "2026-12-21T09:23:40Z",
+      "item_count": 1,
+      "latest_at": "2026-12-21T11:09:45Z",
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/french-school-pupils-volunteering-on-israeli-military-bases-investigation-finds",
-          "headline": "French school pupils volunteering on Israeli military bases, investigation finds",
-          "published_at": "2026-12-21T09:23:40Z"
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/261088/trumps-envoys-kushner-and-witkoff-are-treating-ukraine-like-a-business-deal-and-making-another-war-in-europe-more-likely",
+          "headline": "Trump’s envoys Kushner and Witkoff are treating Ukraine like a business deal and making another war in Europe more likely",
+          "published_at": "2026-12-21T11:09:45Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "0fdd3695b46db77f2765cf1a",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
+      "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order",
+      "published_at": "2026-12-21T21:00:37Z",
+      "collected_at": "2026-12-21T21:01:25Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
+      ]
+    },
     {
       "id": "874c392e84377965d4ae4ef3",
       "source_id": "politico_europe",
