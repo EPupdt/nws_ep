@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-21T13:31:14Z",
-  "last_successful_collection_at": "2026-12-21T13:31:14Z",
+  "generated_at": "2026-12-21T14:01:23Z",
+  "last_successful_collection_at": "2026-12-21T14:01:23Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-21T13:31:14Z",
-      "duration_ms": 2527
+      "at": "2026-12-21T14:01:23Z",
+      "duration_ms": 58
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-21T13:31:14Z",
-      "duration_ms": 242
+      "at": "2026-12-21T14:01:23Z",
+      "duration_ms": 231
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-21T13:31:14Z",
-      "duration_ms": 86
+      "at": "2026-12-21T14:01:23Z",
+      "duration_ms": 44
     },
     {
       "id": "euractiv",
@@ -33,43 +33,43 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-21T13:31:14Z",
-      "duration_ms": 60
+      "at": "2026-12-21T14:01:23Z",
+      "duration_ms": 132
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-21T13:31:14Z",
-      "duration_ms": 719
+      "at": "2026-12-21T14:01:23Z",
+      "duration_ms": 1212
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-21T13:31:14Z",
-      "duration_ms": 126
+      "at": "2026-12-21T14:01:23Z",
+      "duration_ms": 173
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-21T13:31:14Z",
-      "duration_ms": 145
+      "at": "2026-12-21T14:01:23Z",
+      "duration_ms": 165
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-21T13:31:14Z",
-      "duration_ms": 173
+      "at": "2026-12-21T14:01:23Z",
+      "duration_ms": 273
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-21T13:31:14Z",
-      "duration_ms": 106
+      "at": "2026-12-21T14:01:23Z",
+      "duration_ms": 39
     }
   ],
   "europe_now": [
@@ -165,27 +165,6 @@
   ],
   "developing": [
     {
-      "label": "attack · French · figures · Foiled",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-20T14:37:02Z",
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq",
-          "headline": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
-          "published_at": "2026-12-20T14:37:02Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
-          "headline": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
-          "published_at": "2026-12-20T13:44:40Z"
-        }
-      ]
-    },
-    {
       "label": "French · Investigation · Israeli",
       "origin": "radar",
       "source_count": 1,
@@ -229,9 +208,80 @@
           "published_at": "2026-12-20T19:04:00Z"
         }
       ]
+    },
+    {
+      "label": "arrested · attack · French · HQ",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-20T14:37:02Z",
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq",
+          "headline": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
+          "published_at": "2026-12-20T14:37:02Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "4b68a7d6e437ae6baea600db",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
+      "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war",
+      "published_at": "2026-12-21T13:47:40Z",
+      "collected_at": "2026-12-21T14:01:23Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "953a724bf7d9a2894b32c392",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Iranian teen becomes symbol of defiance after pitch invasion",
+      "url": "https://www.france24.com/en/iranian-teen-becomes-symbol-of-defiance-after-pitch-invasion",
+      "published_at": "2026-12-21T13:31:00Z",
+      "collected_at": "2026-12-21T14:01:23Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "d32b3ef58530895b9f3d2954",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "French foreign minister Barrot briefly enters Gaza",
+      "url": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
+      "published_at": "2026-12-21T13:29:45Z",
+      "collected_at": "2026-12-21T14:01:23Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "dae50821a24eacce63df0c27",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Santa gets sporty ahead of Christmas",
+      "url": "https://www.france24.com/en/video/20261221-santa-gets-sporty-ahead-of-christmas",
+      "published_at": "2026-12-21T13:28:36Z",
+      "collected_at": "2026-12-21T14:01:23Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "75ee9c8324e045d417800e54",
       "source_id": "politico_europe",
@@ -1521,20 +1571,6 @@
       ]
     },
     {
-      "id": "c91cc8b8360feb027d6e0202",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "I’ll do it tomorrow: Sometimes procrastinating is a rational choice",
-      "url": "https://english.elpais.com/lifestyle/2026-12-18/ill-do-it-tomorrow-sometimes-procrastinating-is-a-rational-choice.html",
-      "published_at": "2026-12-18T12:41:56Z",
-      "collected_at": "2026-12-20T13:31:16Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "bea271571ba8c8edeea36e60",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1544,6 +1580,20 @@
       "collected_at": "2026-12-21T13:31:14Z",
       "topics": [
         "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "a6d6b921ac7502107b9f0575",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Archaeologists uncover 400,000-year-old traces of early humans in Poland",
+      "url": "https://notesfrompoland.com/2026/12/17/archaeologists-uncover-400000-year-old-traces-of-early-humans-in-poland",
+      "published_at": "2026-12-17T13:09:17Z",
+      "collected_at": "2026-12-21T14:01:23Z",
+      "topics": [
+        "central_europe",
         "politics",
         "society"
       ]
@@ -1857,6 +1907,48 @@
       ]
     },
     {
+      "id": "7d5b6d9a51d022d534f8683c",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "International Criminal Court receives EU's Sakharov Prize",
+      "url": "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-15T13:14:00Z",
+      "collected_at": "2026-12-21T14:01:23Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "23e62d5f738f58e9f4c15885",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Eva Armisén, the Spanish artist who paints in Barcelona, is adored in South Korea and exhibits regularly in LA",
+      "url": "https://english.elpais.com/culture/2026-12-15/eva-armisen-the-spanish-artist-who-paints-in-barcelona-is-adored-in-south-korea-and-exhibits-regularly-in-la.html",
+      "published_at": "2026-12-15T12:59:17Z",
+      "collected_at": "2026-12-21T14:01:23Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "52b3f2241afeb6f7fe4f5f02",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "IOC considers new Olympic program: Padel, parkour, lifesaving, cricket, or snooker in exchange for canoeing, sailing, and race walking",
+      "url": "https://english.elpais.com/sports/2026-12-15/ioc-considers-new-olympic-program-padel-parkour-lifesaving-cricket-or-snooker-in-exchange-for-canoeing-sailing-and-race-walking.html",
+      "published_at": "2026-12-15T12:55:43Z",
+      "collected_at": "2026-12-21T14:01:23Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "7a6cad8e1efad830b88c842d",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -1938,20 +2030,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "efa769a86893e667d8b5453a",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "The man who opened the grave of Christopher Columbus: Not a single piece of data published in 23 years and accusations of selling hot air",
-      "url": "https://english.elpais.com/science-tech/2026-12-14/the-man-who-opened-the-grave-of-christopher-columbus-not-a-single-piece-of-data-published-in-23-years-and-accusations-of-selling-hot-air.html",
-      "published_at": "2026-12-14T12:12:20Z",
-      "collected_at": "2026-12-20T13:31:16Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     },
     {
@@ -2053,62 +2131,6 @@
       ]
     },
     {
-      "id": "2bf533ab38ee8ae7d2337b64",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Thomas Nagel, philosopher: ‘Attachment to freedom of expression has declined’",
-      "url": "https://english.elpais.com/culture/2026-12-12/thomas-nagel-philosopher-attachment-to-freedom-of-expression-has-declined.html",
-      "published_at": "2026-12-12T04:00:00Z",
-      "collected_at": "2026-12-20T13:31:16Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "110b5ef487ba557fecf918a3",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Michael Stipe: ‘Losing My Religion’ changed my life. I’ve never looked back, and nothing has ever been the same’",
-      "url": "https://english.elpais.com/culture/2026-12-12/michael-stipe-losing-my-religion-changed-my-life-ive-never-looked-back-and-nothing-has-ever-been-the-same.html",
-      "published_at": "2026-12-12T04:00:00Z",
-      "collected_at": "2026-12-20T13:31:16Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "17fecb9c368cfec22008e2cd",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Michoacán and Mexico’s 20-year war",
-      "url": "https://english.elpais.com/international/2026-12-11/michoacan-and-mexicos-20-year-war.html",
-      "published_at": "2026-12-11T12:15:18Z",
-      "collected_at": "2026-12-20T13:31:16Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "2163037f988574a3c03ef8ac",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "No rest for the rich: When elites boast about endless workdays",
-      "url": "https://english.elpais.com/opinion/2026-12-11/no-rest-for-the-rich-when-elites-boast-about-endless-workdays.html",
-      "published_at": "2026-12-11T09:36:27Z",
-      "collected_at": "2026-12-20T13:31:16Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "6cf1f84276a449ee0d62c20c",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -2116,48 +2138,6 @@
       "url": "https://ecfr.eu/podcasts/episode/the-new-rights-geopolitical-vision",
       "published_at": "2026-12-11T06:00:00Z",
       "collected_at": "2026-12-21T09:01:25Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
-      "id": "03f24a88ea9193a0aa635706",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "ICE says he was deported to Vietnam, but nobody knows where he is: ‘Did they take him somewhere else?’",
-      "url": "https://english.elpais.com/usa/2026-12-10/ice-says-he-was-deported-to-vietnam-but-nobody-knows-where-he-is-did-they-take-him-somewhere-else.html",
-      "published_at": "2026-12-10T12:22:21Z",
-      "collected_at": "2026-12-20T13:31:16Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "f0c6a5bb9f32ef757a400ce9",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Where does the AfD go next?",
-      "url": "https://ecfr.eu/article/where-does-the-afd-go-next",
-      "published_at": "2026-12-10T12:03:58Z",
-      "collected_at": "2026-12-20T13:31:16Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
-      "id": "ab90e374eb97e783f7d7dc21",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "How Beijing drowned out Tusk’s “voice of Europe”",
-      "url": "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe",
-      "published_at": "2026-12-10T11:40:12Z",
-      "collected_at": "2026-12-20T13:31:16Z",
       "topics": [
         "analysis",
         "foreign_policy",
@@ -2186,6 +2166,20 @@
       "url": "https://english.elpais.com/culture/2026-12-06/nirosta-steel-from-uber-driver-to-music-star-at-age-69-i-thought-this-would-happen-to-me-when-i-was-young-but-it-didnt.html",
       "published_at": "2026-12-06T04:00:00Z",
       "collected_at": "2026-12-21T04:31:11Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "73821219774f406b9a60b56f",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Big-name museums hit a ceiling, after decades of global expansion",
+      "url": "https://english.elpais.com/culture/2026-12-05/big-name-museums-hit-a-ceiling-after-decades-of-global-expansion.html",
+      "published_at": "2026-12-05T04:00:00Z",
+      "collected_at": "2026-12-21T14:01:23Z",
       "topics": [
         "politics",
         "society",
