@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-22T08:31:05Z",
-  "last_successful_collection_at": "2026-12-22T08:31:05Z",
+  "generated_at": "2026-12-22T09:01:24Z",
+  "last_successful_collection_at": "2026-12-22T09:01:24Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-22T08:31:05Z",
-      "duration_ms": 601
+      "at": "2026-12-22T09:01:24Z",
+      "duration_ms": 530
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-22T08:31:05Z",
-      "duration_ms": 267
+      "at": "2026-12-22T09:01:24Z",
+      "duration_ms": 358
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-22T08:31:05Z",
-      "duration_ms": 218
+      "at": "2026-12-22T09:01:24Z",
+      "duration_ms": 157
     },
     {
       "id": "euractiv",
@@ -33,49 +33,66 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-22T08:31:05Z",
-      "duration_ms": 141
+      "at": "2026-12-22T09:01:24Z",
+      "duration_ms": 497
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-22T08:31:05Z",
-      "duration_ms": 948
+      "at": "2026-12-22T09:01:24Z",
+      "duration_ms": 1008
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-22T08:31:05Z",
-      "duration_ms": 273
+      "at": "2026-12-22T09:01:24Z",
+      "duration_ms": 164
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-22T08:31:05Z",
-      "duration_ms": 178
+      "at": "2026-12-22T09:01:24Z",
+      "duration_ms": 280
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-22T08:31:05Z",
-      "duration_ms": 194
+      "at": "2026-12-22T09:01:24Z",
+      "duration_ms": 304
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-22T08:31:05Z",
-      "duration_ms": 106
+      "at": "2026-12-22T09:01:24Z",
+      "duration_ms": 144
     }
   ],
-  "europe_now": [
+  "europe_now": [],
+  "top_stories": [
     {
-      "title": "UK and EU Reach Trade Agreement",
-      "summary": "The United Kingdom and the European Union have successfully negotiated an agreement to prevent impending Brexit electric vehicle tariffs. This deal ensures continued economic stability for automotive trade across the region.",
+      "title": "Belgium Government Collapse and Defense Impact",
+      "summary": "Belgium has experienced a government collapse that subsequently disrupted national defense plans. Authorities have officially put a planned acquisition of US fighter jets on hold.",
+      "article_ids": [
+        "afa71110ba1929ee5dd4a60d"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse",
+          "headline": "Belgium puts US fighter jet purchase on ice after government collapse",
+          "published_at": "2026-12-21T16:46:36Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "UK and European Union Trade Agreement",
+      "summary": "The United Kingdom and the European Union have successfully reached a new trade agreement. This arrangement prevents a potential tariff cliff edge concerning electric vehicles.",
       "article_ids": [
         "01749232b996250cf6331775"
       ],
@@ -90,26 +107,8 @@
       "source_count": 1
     },
     {
-      "title": "Belgium Government Collapse and Defense Impact",
-      "summary": "Following the collapse of the Belgian government, authorities have decided to suspend a major procurement project involving United States fighter jets. The political instability directly impacts national defense commitments and purchasing timelines.",
-      "article_ids": [
-        "afa71110ba1929ee5dd4a60d"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse",
-          "headline": "Belgium puts US fighter jet purchase on ice after government collapse",
-          "published_at": "2026-12-21T16:46:36Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "European Security and Cyber Incidents",
-      "summary": "The European Central Bank has advised citizens to maintain emergency cash reserves at home due to an escalating number of cyberattacks. Meanwhile, the Czech government dismissed its top cybersecurity official following a security breach at the interior ministry.",
+      "title": "Cybersecurity Warnings and Official Dismissals",
+      "summary": "The European Central Bank recently issued warnings regarding a surge in cyberattacks and urged citizens to keep emergency cash at home. Meanwhile, the Czech government dismissed its cyber chief following a security breach at the interior ministry.",
       "article_ids": [
         "0222a3bc2a3f41dcd3b48d73",
         "c958e6aed74793fd333e4da1"
@@ -120,23 +119,6 @@
           "url": "https://www.politico.eu/article/czech-government-fires-cyber-chief-following-interior-ministry-hack",
           "headline": "Czech government fires cyber chief following interior ministry hack",
           "published_at": "2026-12-21T16:24:39Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "French Political Developments and International Engagements",
-      "summary": "French political parties on both the hard left and far right have expressed strong objections to being excluded from information regarding an alleged domestic terror plot. Concurrently, French leadership has engaged in diplomatic visits to Middle Eastern counterparts regarding regional peacekeeper deployments.",
-      "article_ids": [
-        "77a7818a9e88d370f5360843",
-        "dc84b5eb7c8aeb586d9f9a5c"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
-          "headline": "French hard left, far right protest at being kept in the dark about alleged terror plot",
-          "published_at": "2026-12-21T21:46:20Z"
         }
       ],
       "source_count": 1
@@ -171,23 +153,23 @@
       ]
     },
     {
-      "label": "interim · Pollard · UN · Catherine",
+      "label": "Pollard · UN · Catherine · Council",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 4,
-      "latest_at": "2026-12-21T22:46:40Z",
+      "item_count": 5,
+      "latest_at": "2026-12-22T08:37:15Z",
       "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
+          "headline": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+          "published_at": "2026-12-22T08:37:15Z"
+        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
           "headline": "Security Council picks top official Pollard as interim UN chief",
           "published_at": "2026-12-21T22:46:40Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-21/un-seeks-solution-to-crisis-with-guyanese-catherine-pollard-serving-as-interim-leader-for-two-months.html",
-          "headline": "UN seeks solution to crisis with Guyanese Catherine Pollard serving as interim leader for two months",
-          "published_at": "2026-12-21T18:41:52Z"
         }
       ]
     },
@@ -235,6 +217,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "056050cc6a39f5c669726c2b",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
+      "published_at": "2026-12-22T08:37:15Z",
+      "collected_at": "2026-12-22T09:01:24Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "4c321501a700b580211dfdd6",
       "source_id": "bbc_europe",
@@ -1580,6 +1576,20 @@
       ]
     },
     {
+      "id": "ad2e12d7ac84ab6a1d1fb4a4",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Austrian aid group supports Romania's poorest children",
+      "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-20T08:07:00Z",
+      "collected_at": "2026-12-22T09:01:24Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
       "id": "5c6347e5e954f295b2eb3919",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2249,6 +2259,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "031d43119a3e9ba8812360c6",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6lyw0z380x8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T02:33:01Z",
+      "collected_at": "2026-12-22T09:01:24Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
