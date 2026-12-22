@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-22T07:31:12Z",
-  "last_successful_collection_at": "2026-12-22T07:31:12Z",
+  "generated_at": "2026-12-22T08:01:26Z",
+  "last_successful_collection_at": "2026-12-22T08:01:26Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-22T07:31:12Z",
-      "duration_ms": 245
+      "at": "2026-12-22T08:01:26Z",
+      "duration_ms": 575
     },
     {
       "id": "bbc_europe",
       "status": "ok",
-      "count": "26",
-      "at": "2026-12-22T07:31:12Z",
-      "duration_ms": 383
+      "count": "23",
+      "at": "2026-12-22T08:01:26Z",
+      "duration_ms": 273
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-22T07:31:12Z",
-      "duration_ms": 107
+      "at": "2026-12-22T08:01:26Z",
+      "duration_ms": 143
     },
     {
       "id": "euractiv",
@@ -33,65 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-22T07:31:12Z",
-      "duration_ms": 125
+      "at": "2026-12-22T08:01:26Z",
+      "duration_ms": 188
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-22T07:31:12Z",
-      "duration_ms": 923
+      "at": "2026-12-22T08:01:26Z",
+      "duration_ms": 1226
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-22T07:31:12Z",
-      "duration_ms": 251
+      "at": "2026-12-22T08:01:26Z",
+      "duration_ms": 1443
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-22T07:31:12Z",
-      "duration_ms": 153
+      "at": "2026-12-22T08:01:26Z",
+      "duration_ms": 187
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-22T07:31:12Z",
-      "duration_ms": 396
+      "at": "2026-12-22T08:01:26Z",
+      "duration_ms": 255
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-22T07:31:12Z",
-      "duration_ms": 130
+      "at": "2026-12-22T08:01:26Z",
+      "duration_ms": 70
     }
   ],
   "europe_now": [
     {
-      "title": "UK and EU Reach Trade Agreement",
-      "summary": "The United Kingdom and the European Union have successfully concluded a new agreement to avert post-Brexit electric vehicle tariffs. This deal addresses critical economic concerns that threatened to disrupt cross-border automotive supply chains.",
-      "article_ids": [
-        "01749232b996250cf6331775"
-      ],
-      "sources": [
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/uk-eu-deal-brexit-ev-tariff",
-          "headline": "UK and EU strike deal to dodge Brexit EV tariff cliff edge",
-          "published_at": "2026-12-21T15:40:07Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "ECB Issues Cyberattack Warning",
-      "summary": "Amid a notable escalation in digital threats targeting financial infrastructure, the European Central Bank has advised individuals to keep emergency cash reserves at home. The warning underscores growing systemic vulnerabilities across the region's banking sector.",
+      "title": "ECB Cyberattacks Warning",
+      "summary": "The European Central Bank issued a warning to the public regarding a surge in cyberattacks and advised keeping emergency cash at home.",
       "article_ids": [
         "0222a3bc2a3f41dcd3b48d73"
       ],
@@ -104,12 +88,28 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Czech Government Cybersecurity Dismissal",
+      "summary": "The Czech government dismissed its cyber chief following a security breach at the interior ministry.",
+      "article_ids": [
+        "c958e6aed74793fd333e4da1"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/czech-government-fires-cyber-chief-following-interior-ministry-hack",
+          "headline": "Czech government fires cyber chief following interior ministry hack",
+          "published_at": "2026-12-21T16:24:39Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "UK-EU Trade and Economic Relations",
-      "summary": "Negotiators from the United Kingdom and the European Union reached an accord to prevent impending electric vehicle tariffs. The arrangement is designed to stabilize trade relations and prevent disruption in the automotive manufacturing sector.",
+      "title": "UK and EU Trade Agreement",
+      "summary": "The United Kingdom and the European Union reached an agreement to avoid post-Brexit electric vehicle tariffs. This deal successfully averts a major tariff cliff edge for automotive trade between the regions.",
       "article_ids": [
         "01749232b996250cf6331775"
       ],
@@ -119,6 +119,22 @@
           "url": "https://www.politico.eu/article/uk-eu-deal-brexit-ev-tariff",
           "headline": "UK and EU strike deal to dodge Brexit EV tariff cliff edge",
           "published_at": "2026-12-21T15:40:07Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Belgium Government Collapse Impact",
+      "summary": "Belgium placed its planned acquisition of United States fighter jets on hold. This suspension follows the recent collapse of the national government.",
+      "article_ids": [
+        "afa71110ba1929ee5dd4a60d"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse",
+          "headline": "Belgium puts US fighter jet purchase on ice after government collapse",
+          "published_at": "2026-12-21T16:46:36Z"
         }
       ],
       "source_count": 1
@@ -218,6 +234,20 @@
   ],
   "radar": [
     {
+      "id": "4c321501a700b580211dfdd6",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Young leaders sought for UK-France scheme",
+      "url": "https://www.bbc.co.uk/news/articles/c9p881g1n1z2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T06:57:19Z",
+      "collected_at": "2026-12-22T08:01:26Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "f79168c433637e56dccebf54",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -271,6 +301,20 @@
         "institutions",
         "politics",
         "policy"
+      ]
+    },
+    {
+      "id": "87c0bf3cb4e93f16917efaac",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight",
+      "url": "https://www.france24.com/en/africa/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight",
+      "published_at": "2026-12-22T03:39:40Z",
+      "collected_at": "2026-12-22T08:01:26Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -676,6 +720,20 @@
       "topics": [
         "politics",
         "security",
+        "society"
+      ]
+    },
+    {
+      "id": "7ca774e1919b1a99b015d608",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T16:47:35Z",
+      "collected_at": "2026-12-22T08:01:26Z",
+      "topics": [
+        "breaking",
+        "politics",
         "society"
       ]
     },
@@ -1226,6 +1284,20 @@
       ]
     },
     {
+      "id": "0d1f53197922a5caad031838",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
+      "url": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T10:11:38Z",
+      "collected_at": "2026-12-22T08:01:26Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "046f649e03c4413def7cdaef",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -1478,48 +1550,6 @@
       ]
     },
     {
-      "id": "c3e2dca3cbf2691d84bb120d",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Mbappé celebrates birthday with 2 goals for Real Madrid as United loses again",
-      "url": "https://www.france24.com/en/sport/20261221-mbapp%C3%A9-celebrates-birthday-with-2-goals-for-real-madrid-as-united-loses-again",
-      "published_at": "2026-12-21T07:56:14Z",
-      "collected_at": "2026-12-21T08:01:24Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "911d564e12e00af0fe86e834",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Jordan executes nine convicted of terrorism offences",
-      "url": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
-      "published_at": "2026-12-21T07:41:45Z",
-      "collected_at": "2026-12-21T08:01:24Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "9881c18ffa450a1affd99a31",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Frankie Valli, Four Seasons crooner with a famous falsetto, dead at 92",
-      "url": "https://www.france24.com/en/culture/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92",
-      "published_at": "2026-12-21T06:07:33Z",
-      "collected_at": "2026-12-21T08:01:24Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "343d38b9a1a39a82835d7833",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1755,20 +1785,6 @@
         "institutions",
         "politics",
         "policy"
-      ]
-    },
-    {
-      "id": "fcb8e72c8ed8fafda07846cf",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
-      "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-19T07:24:00Z",
-      "collected_at": "2026-12-21T08:01:24Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     },
     {
@@ -2136,20 +2152,6 @@
       ]
     },
     {
-      "id": "f272b28f0070ee702b179bdc",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "With the Quality Jobs Act, Christmas has come early for big business",
-      "url": "https://euobserver.com/259851/with-the-quality-jobs-act-christmas-has-come-early-for-big-business",
-      "published_at": "2026-12-17T10:00:00Z",
-      "collected_at": "2026-12-21T07:31:14Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "ee5f1f789f8a0f45a28306df",
       "source_id": "notes_from_poland",
       "source_name": "Notes from Poland",
@@ -2203,48 +2205,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "2c901b1ce694de830584f9c4",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T06:22:05Z",
-      "collected_at": "2026-12-21T07:31:14Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "ce25d91375884ff98f905d34",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T00:30:57Z",
-      "collected_at": "2026-12-21T07:31:14Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "1d305f996e22186b56ac38e2",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Russia accused of using AI to lure foreigners into Ukraine war",
-      "url": "https://www.bbc.co.uk/news/videos/ck0jx0x48pejo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T18:09:42Z",
-      "collected_at": "2026-12-21T07:31:14Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
       ]
     },
     {
@@ -2493,20 +2453,6 @@
       "url": "https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-eu-2092-rdf",
       "published_at": "2026-12-13T07:24:00Z",
       "collected_at": "2026-12-22T06:31:20Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
-      "id": "cf53aea9638d58240bdc63c6",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
-      "url": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-13T06:48:00Z",
-      "collected_at": "2026-12-21T07:31:14Z",
       "topics": [
         "politics",
         "society",
