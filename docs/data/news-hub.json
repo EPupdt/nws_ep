@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-22T17:01:25Z",
-  "last_successful_collection_at": "2026-12-22T17:01:25Z",
+  "generated_at": "2026-12-22T17:31:08Z",
+  "last_successful_collection_at": "2026-12-22T17:31:08Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-22T17:01:25Z",
-      "duration_ms": 229
+      "at": "2026-12-22T17:31:08Z",
+      "duration_ms": 555
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-22T17:01:25Z",
-      "duration_ms": 358
+      "at": "2026-12-22T17:31:08Z",
+      "duration_ms": 184
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-22T17:01:25Z",
-      "duration_ms": 186
+      "at": "2026-12-22T17:31:08Z",
+      "duration_ms": 190
     },
     {
       "id": "euractiv",
@@ -33,49 +33,72 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-22T17:01:25Z",
-      "duration_ms": 202
+      "at": "2026-12-22T17:31:08Z",
+      "duration_ms": 181
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-22T17:01:25Z",
-      "duration_ms": 1075
+      "at": "2026-12-22T17:31:08Z",
+      "duration_ms": 1092
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-22T17:01:25Z",
-      "duration_ms": 714
+      "at": "2026-12-22T17:31:08Z",
+      "duration_ms": 1412
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-22T17:01:25Z",
-      "duration_ms": 203
+      "at": "2026-12-22T17:31:08Z",
+      "duration_ms": 166
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-22T17:01:25Z",
-      "duration_ms": 353
+      "at": "2026-12-22T17:31:08Z",
+      "duration_ms": 244
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-22T17:01:25Z",
-      "duration_ms": 90
+      "at": "2026-12-22T17:31:08Z",
+      "duration_ms": 79
     }
   ],
   "europe_now": [
     {
-      "title": "EU Financial Support for Ukraine",
-      "summary": "Brussels has finalized a substantial financial transfer to support the administration in Kyiv. This assistance aims to bolster the country amid ongoing economic and security challenges.",
+      "title": "Poland President Vetoes Disinformation Bill",
+      "summary": "Polish President Karol Nawrocki has vetoed a government bill aimed at combating Russian disinformation. Citing free speech concerns, the president explicitly invoked George Orwell's dystopian novel 1984 during his decision.",
+      "article_ids": [
+        "bea1118c28c37d0ea551d95f",
+        "6cc01387725a7ea7ae8df17a"
+      ],
+      "sources": [
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech",
+          "headline": "Polish president vetoes bill on Russia sanctions citing threat to free speech",
+          "published_at": "2026-12-22T12:46:51Z"
+        },
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation",
+          "headline": "Poland’s president invokes Orwell’s 1984 to block bill targeting Russian disinformation",
+          "published_at": "2026-12-22T12:56:56Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "EU Concludes Major Financial Support Payout to Ukraine",
+      "summary": "Brussels has successfully completed a substantial financial transfer to support the Ukrainian state. The disbursement forms part of ongoing international efforts to assist the country amid continued military conflict.",
       "article_ids": [
         "21b29d0d12b69060940f628a"
       ],
@@ -88,70 +111,45 @@
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "Transatlantic Trade and Tech Friction",
-      "summary": "European officials have expressed regret over recent legislative measures implemented in the United States regarding semiconductor exports. Brussels warned that these restrictions could negatively impact the economic sovereignty of European nations.",
+      "title": "Transatlantic Trade and Technology Policy Friction",
+      "summary": "The United States Congress has passed legislation that implements tighter export controls on advanced semiconductor technology. In response, European Union officials have strongly criticized the measures and refused to rule out subsequent trade actions.",
       "article_ids": [
-        "fabad601668d3c408f643ce6",
-        "f1d23e9f32fa19fab30426a5",
-        "30df951f66a300bba0ec3ea1"
+        "a1e82d0b0be3fc0bb46c128f",
+        "fabad601668d3c408f643ce6"
       ],
       "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
+          "headline": "Nvidia scandal: US Congress passes bill tightening chip export controls",
+          "published_at": "2026-12-22T15:19:38Z"
+        },
         {
           "publisher": "EUobserver",
           "url": "https://euobserver.com/261402/eu-wont-rule-out-trade-action-over-us-bill-targeting-chip-equipment-sales-to-china",
           "headline": "EU won’t rule out trade action over US bill targeting chip equipment sales to China",
           "published_at": "2026-12-22T14:59:49Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/economy-and-business/2026-12-22/brussels-criticizes-us-tech-law-that-could-restrict-europes-economic-sovereignty.html",
-          "headline": "Brussels criticizes US tech law that could restrict Europe’s economic sovereignty",
-          "published_at": "2026-12-22T11:46:01Z"
-        }
-      ],
-      "source_count": 2
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Conflict and Escalation in Eastern Europe",
-      "summary": "Military forces in Ukraine have successfully targeted a Russian position using a newly developed ballistic missile system. Meanwhile, international authorities continue to monitor intensifying hostilities and infrastructure damage across the region.",
-      "article_ids": [
-        "581ffd5557b578f900f49d12",
-        "31bcb1740022010b70b11d2a",
-        "b7d5ed83e8d7b1b4d85dbc79"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-          "headline": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-          "published_at": "2026-12-22T15:48:05Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "published_at": "2026-12-22T15:18:27Z"
         }
       ],
       "source_count": 2
     },
     {
-      "title": "Polish Presidential Veto",
-      "summary": "The Polish president decided to block a legislative proposal centered on disinformation and sanctions against foreign entities. The head of state cited potential violations of free speech and referenced literary themes during the announcement.",
+      "title": "Conflict and Security Developments in Eastern Europe",
+      "summary": "Ukrainian authorities reported utilizing a domestically produced ballistic missile to successfully strike a target inside Russia. Meanwhile, military forces on both sides have intensified attacks targeting regional infrastructure ahead of an anticipated holiday ceasefire.",
       "article_ids": [
-        "6cc01387725a7ea7ae8df17a",
-        "bea1118c28c37d0ea551d95f"
+        "31bcb1740022010b70b11d2a",
+        "b7d5ed83e8d7b1b4d85dbc79"
       ],
       "sources": [
         {
-          "publisher": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech",
-          "headline": "Polish president vetoes bill on Russia sanctions citing threat to free speech",
-          "published_at": "2026-12-22T12:46:51Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "published_at": "2026-12-22T15:18:27Z"
         }
       ],
       "source_count": 1
@@ -204,7 +202,7 @@
       "label": "Lebanon · Macron · French · visits",
       "origin": "radar",
       "source_count": 1,
-      "item_count": 4,
+      "item_count": 3,
       "latest_at": "2026-12-22T09:25:38Z",
       "sources": [
         {
@@ -258,6 +256,20 @@
         "institutions",
         "politics",
         "policy"
+      ]
+    },
+    {
+      "id": "56b9df3256235dd12ebac73d",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Macron pledges support for Lebanese reconstruction",
+      "url": "https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction",
+      "published_at": "2026-12-22T16:46:12Z",
+      "collected_at": "2026-12-22T17:31:08Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -328,6 +340,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "c838e8906ac1b27a866caf9b",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "French families brace for heated holiday debates as election looms",
+      "url": "https://www.france24.com/en/france/20261222-french-families-brace-for-holiday-debates-as-election-looms",
+      "published_at": "2026-12-22T15:33:33Z",
+      "collected_at": "2026-12-22T17:31:08Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -622,6 +648,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "a3effb59f2a7b9a34d69ee36",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "El Nino to peak in January, then stay strong: UN",
+      "url": "https://www.france24.com/en/live-news/20261222-el-nino-to-peak-in-january-then-stay-strong-un",
+      "published_at": "2026-12-22T11:37:34Z",
+      "collected_at": "2026-12-22T17:31:08Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
