@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-22T09:01:24Z",
-  "last_successful_collection_at": "2026-12-22T09:01:24Z",
+  "generated_at": "2026-12-22T09:31:13Z",
+  "last_successful_collection_at": "2026-12-22T09:31:13Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-22T09:01:24Z",
-      "duration_ms": 530
+      "at": "2026-12-22T09:31:13Z",
+      "duration_ms": 2420
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-22T09:01:24Z",
-      "duration_ms": 358
+      "at": "2026-12-22T09:31:13Z",
+      "duration_ms": 346
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-22T09:01:24Z",
-      "duration_ms": 157
+      "at": "2026-12-22T09:31:13Z",
+      "duration_ms": 152
     },
     {
       "id": "euractiv",
@@ -33,50 +33,49 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-22T09:01:24Z",
-      "duration_ms": 497
+      "at": "2026-12-22T09:31:13Z",
+      "duration_ms": 112
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-22T09:01:24Z",
-      "duration_ms": 1008
+      "at": "2026-12-22T09:31:13Z",
+      "duration_ms": 798
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-22T09:01:24Z",
-      "duration_ms": 164
+      "at": "2026-12-22T09:31:13Z",
+      "duration_ms": 144
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-22T09:01:24Z",
-      "duration_ms": 280
+      "at": "2026-12-22T09:31:13Z",
+      "duration_ms": 136
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-22T09:01:24Z",
-      "duration_ms": 304
+      "at": "2026-12-22T09:31:13Z",
+      "duration_ms": 448
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-22T09:01:24Z",
-      "duration_ms": 144
+      "at": "2026-12-22T09:31:13Z",
+      "duration_ms": 124
     }
   ],
-  "europe_now": [],
-  "top_stories": [
+  "europe_now": [
     {
       "title": "Belgium Government Collapse and Defense Impact",
-      "summary": "Belgium has experienced a government collapse that subsequently disrupted national defense plans. Authorities have officially put a planned acquisition of US fighter jets on hold.",
+      "summary": "Following a government collapse, Belgium has suspended its acquisition of US fighter jets. The political instability has direct consequences for national defense procurement.",
       "article_ids": [
         "afa71110ba1929ee5dd4a60d"
       ],
@@ -91,24 +90,26 @@
       "source_count": 1
     },
     {
-      "title": "UK and European Union Trade Agreement",
-      "summary": "The United Kingdom and the European Union have successfully reached a new trade agreement. This arrangement prevents a potential tariff cliff edge concerning electric vehicles.",
+      "title": "ECB Cyberattack Warning",
+      "summary": "The European Central Bank issued a warning advising citizens to maintain emergency cash reserves at home as cyberattacks surge. The recommendation highlights growing systemic concerns over digital infrastructure vulnerability.",
       "article_ids": [
-        "01749232b996250cf6331775"
+        "0222a3bc2a3f41dcd3b48d73"
       ],
       "sources": [
         {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/uk-eu-deal-brexit-ev-tariff",
-          "headline": "UK and EU strike deal to dodge Brexit EV tariff cliff edge",
-          "published_at": "2026-12-21T15:40:07Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
+          "headline": "ECB warns people to keep emergency cash at home as cyberattacks surge",
+          "published_at": "2026-12-21T17:50:09Z"
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "Cybersecurity Warnings and Official Dismissals",
-      "summary": "The European Central Bank recently issued warnings regarding a surge in cyberattacks and urged citizens to keep emergency cash at home. Meanwhile, the Czech government dismissed its cyber chief following a security breach at the interior ministry.",
+      "title": "European Security and Cyber Incidents",
+      "summary": "The European Central Bank advised the public to keep emergency cash at home amid rising cyberattacks. Meanwhile, the Czech government dismissed its cyber chief following a ministry hack.",
       "article_ids": [
         "0222a3bc2a3f41dcd3b48d73",
         "c958e6aed74793fd333e4da1"
@@ -119,6 +120,22 @@
           "url": "https://www.politico.eu/article/czech-government-fires-cyber-chief-following-interior-ministry-hack",
           "headline": "Czech government fires cyber chief following interior ministry hack",
           "published_at": "2026-12-21T16:24:39Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Belgium Government Collapse",
+      "summary": "Belgium's government has collapsed, leading to immediate administrative fallout. As a result of the political crisis, the country has placed its planned US fighter jet purchase on ice.",
+      "article_ids": [
+        "afa71110ba1929ee5dd4a60d"
+      ],
+      "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse",
+          "headline": "Belgium puts US fighter jet purchase on ice after government collapse",
+          "published_at": "2026-12-21T16:46:36Z"
         }
       ],
       "source_count": 1
@@ -195,28 +212,42 @@
       ]
     },
     {
-      "label": "Bridge · Ukraine",
+      "label": "Greenland · PM",
       "origin": "convergence",
       "source_count": 2,
       "item_count": 2,
-      "latest_at": "2026-12-21T17:21:51Z",
+      "latest_at": "2026-12-21T16:47:35Z",
       "sources": [
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/261266/crimean-bridge-unlikely-to-hold-up-much-longer-but-russian-forces-are-cutting-off-ukraines-left-bank-ukraine-battlefield-update-day-1761",
-          "headline": "Crimean Bridge unlikely to hold up much longer, but Russian forces are cutting off Ukraine’s left bank (Ukraine Battlefield update, day 1,761)",
-          "published_at": "2026-12-21T17:21:51Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+          "headline": "Greenland's PM says plan made in case he was seized by US",
+          "published_at": "2026-12-21T16:47:35Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
-          "headline": "Ukraine strikes Crimea bridge again",
-          "published_at": "2026-12-21T09:26:57Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/greenland-jens-frederik-nielsen-donald-trump-kidnap",
+          "headline": "‘Completely macabre’: Greenland reveals it prepared for Trump to kidnap the PM",
+          "published_at": "2026-12-21T13:23:29Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "69b76b1b839b9a0eb4283e2c",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Another Mexican migrant dies in ICE custody",
+      "url": "https://english.elpais.com/usa/2026-12-22/another-mexican-migrant-dies-in-ice-custody.html",
+      "published_at": "2026-12-22T09:16:12Z",
+      "collected_at": "2026-12-22T09:31:13Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "056050cc6a39f5c669726c2b",
       "source_id": "el_pais_english",
@@ -1492,76 +1523,6 @@
       ]
     },
     {
-      "id": "c0c814ea4786ce93ac68fec0",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Handball: France thrash Germany and win women's Euro for the 2nd time",
-      "url": "https://www.france24.com/en/tv-shows/sports/20261221-handball-france-thrash-germany-and-win-women-s-euro-for-the-2nd-time",
-      "published_at": "2026-12-21T09:02:22Z",
-      "collected_at": "2026-12-21T09:31:02Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "1db64a887f71696806fa0e99",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Bangladesh tightens security ahead of Hasina's possible return, after deadly clashes kill 9",
-      "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9",
-      "published_at": "2026-12-21T08:58:14Z",
-      "collected_at": "2026-12-21T09:01:25Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "dc7b61074ca24984686b51ca",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Bangladesh tightens security ahead of ex-PM Hasina's possible return after deadly clashes",
-      "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9",
-      "published_at": "2026-12-21T08:58:14Z",
-      "collected_at": "2026-12-21T09:31:02Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "7d32cd286555b60e792d3660",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "🔴 Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
-      "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-      "published_at": "2026-12-21T08:49:30Z",
-      "collected_at": "2026-12-21T09:01:25Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "343d38b9a1a39a82835d7833",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
-      "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-      "published_at": "2026-12-21T03:15:25Z",
-      "collected_at": "2026-12-21T09:01:25Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "237b0e15102a1c62e54140b7",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1573,6 +1534,20 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "7aaa9a98ebefa4e52041dcae",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "[Interview] A peek inside the bedroom: film-maker Marie McCourt asked men about sex and violence",
+      "url": "https://euobserver.com/255540/interview-a-peek-inside-the-bedroom-film-maker-marie-mccourt-asked-men-about-sex-and-violence",
+      "published_at": "2026-12-20T08:44:00Z",
+      "collected_at": "2026-12-22T09:31:13Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
       ]
     },
     {
@@ -1835,6 +1810,20 @@
       "url": "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle",
       "published_at": "2026-12-18T07:25:08Z",
       "collected_at": "2026-12-22T08:31:05Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "3bc62a52e79c6514465edda8",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Migration and the new right",
+      "url": "https://ecfr.eu/podcasts/episode/migration-and-the-new-right",
+      "published_at": "2026-12-18T05:55:00Z",
+      "collected_at": "2026-12-22T09:31:13Z",
       "topics": [
         "analysis",
         "foreign_policy",
@@ -2234,20 +2223,6 @@
       ]
     },
     {
-      "id": "d62e4e38a85cd8b61d8f17ee",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Listen: Can EU-Israel relations turn a new page?",
-      "url": "https://euobserver.com/260265/listen-can-eu-israel-relations-turn-a-new-page",
-      "published_at": "2026-12-17T08:30:29Z",
-      "collected_at": "2026-12-21T09:01:25Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "5d57ece95e6ff8f094663033",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2458,20 +2433,6 @@
       ]
     },
     {
-      "id": "647d3ebd1b0ca413ac18e0bc",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Kremlin 'categorically rejects' UK energy grid attack claim",
-      "url": "https://www.bbc.co.uk/news/videos/cmqlqwg7yr3go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-14T12:28:16Z",
-      "collected_at": "2026-12-21T09:01:25Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "ee556c5907880b9d7375246e",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -2497,20 +2458,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "8a1e47fccea136ce37c4fc67",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "HAYI terror group, active in Europe, believed to be linked to Iran",
-      "url": "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-13T07:24:00Z",
-      "collected_at": "2026-12-21T09:01:25Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     },
     {
@@ -2556,17 +2503,17 @@
       ]
     },
     {
-      "id": "6cf1f84276a449ee0d62c20c",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "The new right’s geopolitical vision",
-      "url": "https://ecfr.eu/podcasts/episode/the-new-rights-geopolitical-vision",
-      "published_at": "2026-12-11T06:00:00Z",
-      "collected_at": "2026-12-21T09:01:25Z",
+      "id": "0de8981004d3ac9dfcdfd52b",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "What can Germany's far-right AfD do with its new power in east?",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T16:12:12Z",
+      "collected_at": "2026-12-22T09:31:13Z",
       "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
