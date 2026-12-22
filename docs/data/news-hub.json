@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-22T20:31:24Z",
-  "last_successful_collection_at": "2026-12-22T20:31:24Z",
+  "generated_at": "2026-12-22T21:01:20Z",
+  "last_successful_collection_at": "2026-12-22T21:01:20Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-22T20:31:24Z",
-      "duration_ms": 443
+      "at": "2026-12-22T21:01:20Z",
+      "duration_ms": 832
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-22T20:31:24Z",
-      "duration_ms": 378
+      "at": "2026-12-22T21:01:20Z",
+      "duration_ms": 392
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-22T20:31:24Z",
-      "duration_ms": 67
+      "at": "2026-12-22T21:01:20Z",
+      "duration_ms": 57
     },
     {
       "id": "euractiv",
@@ -33,43 +33,43 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-22T20:31:24Z",
-      "duration_ms": 68
+      "at": "2026-12-22T21:01:20Z",
+      "duration_ms": 102
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-22T20:31:24Z",
-      "duration_ms": 2307
+      "at": "2026-12-22T21:01:20Z",
+      "duration_ms": 1108
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-22T20:31:24Z",
-      "duration_ms": 148
+      "at": "2026-12-22T21:01:20Z",
+      "duration_ms": 1139
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-22T20:31:24Z",
-      "duration_ms": 128
+      "at": "2026-12-22T21:01:20Z",
+      "duration_ms": 173
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-22T20:31:24Z",
-      "duration_ms": 202
+      "at": "2026-12-22T21:01:20Z",
+      "duration_ms": 207
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-22T20:31:24Z",
-      "duration_ms": 648
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-22T21:01:20Z",
+      "duration_ms": 95
     }
   ],
   "europe_now": [
@@ -98,12 +98,18 @@
     },
     {
       "title": "Polish Presidential Veto",
-      "summary": "The Polish president has vetoed a bill regarding Russia sanctions, citing potential threats to free speech and invoking literary references.",
+      "summary": "The Polish president has officially vetoed a proposed bill targeting Russian disinformation and sanctions, citing potential risks to free speech.",
       "article_ids": [
         "6cc01387725a7ea7ae8df17a",
         "bea1118c28c37d0ea551d95f"
       ],
       "sources": [
+        {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation",
+          "headline": "Poland’s president invokes Orwell’s 1984 to block bill targeting Russian disinformation",
+          "published_at": "2026-12-22T12:56:56Z"
+        },
         {
           "publisher": "Notes from Poland",
           "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech",
@@ -111,41 +117,15 @@
           "published_at": "2026-12-22T12:46:51Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     }
   ],
   "top_stories": [
     {
-      "title": "Transatlantic Trade and Technology Friction",
-      "summary": "European officials and Brussels have expressed strong concerns regarding recent United States legislative measures and export restrictions targeting semiconductor equipment sales to China. Observers note that the European Union and the Netherlands risk being caught off guard by the broader economic and sovereignty ramifications of these new rules.",
-      "article_ids": [
-        "d9b30671a2c4216ffbbf4c0f",
-        "6deb627927f2c655afe29ecb",
-        "fabad601668d3c408f643ce6",
-        "f1d23e9f32fa19fab30426a5"
-      ],
-      "sources": [
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/261402/eu-wont-rule-out-trade-action-over-us-bill-targeting-chip-equipment-sales-to-china",
-          "headline": "EU won’t rule out trade action over US bill targeting chip equipment sales to China",
-          "published_at": "2026-12-22T14:59:49Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/economy-and-business/2026-12-22/brussels-criticizes-us-tech-law-that-could-restrict-europes-economic-sovereignty.html",
-          "headline": "Brussels criticizes US tech law that could restrict Europe’s economic sovereignty",
-          "published_at": "2026-12-22T11:46:01Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
       "title": "Ukraine Conflict and Financial Support",
-      "summary": "Ukraine has utilized a homegrown ballistic missile to strike its first Russian target as hostilities and infrastructure attacks continue ahead of potential ceasefires. Meanwhile, Brussels has finalized a major financial assistance payout totaling 45 billion euros to support the country.",
+      "summary": "Brussels has successfully completed a substantial financial payout of forty-five billion euros to support the cash-strapped Ukrainian government. Concurrently, Ukrainian leadership reported utilizing a newly developed homegrown ballistic missile to strike a target inside Russia.",
       "article_ids": [
         "21b29d0d12b69060940f628a",
-        "31bcb1740022010b70b11d2a",
         "b7d5ed83e8d7b1b4d85dbc79"
       ],
       "sources": [
@@ -156,16 +136,43 @@
           "published_at": "2026-12-22T13:03:41Z"
         },
         {
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says",
+          "headline": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
+          "published_at": "2026-12-22T12:52:38Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "developing": [
+    {
+      "label": "Russia · Ukraine · ceasefire · Christmas",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 3,
+      "latest_at": "2026-12-22T20:38:00Z",
+      "sources": [
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+          "published_at": "2026-12-22T20:38:00Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
+          "headline": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
+          "published_at": "2026-12-22T15:48:05Z"
+        },
+        {
           "publisher": "BBC News Europe",
           "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
           "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
           "published_at": "2026-12-22T15:18:27Z"
         }
-      ],
-      "source_count": 2
-    }
-  ],
-  "developing": [
+      ]
+    },
     {
       "label": "chip · US · EU · export",
       "origin": "convergence",
@@ -194,6 +201,27 @@
       ]
     },
     {
+      "label": "US · China · chip · bill",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 6,
+      "latest_at": "2026-12-22T19:25:05Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
+          "headline": "How the Nvidia scandal rattled the US in the AI race with China",
+          "published_at": "2026-12-22T19:25:05Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/261402/eu-wont-rule-out-trade-action-over-us-bill-targeting-chip-equipment-sales-to-china",
+          "headline": "EU won’t rule out trade action over US bill targeting chip equipment sales to China",
+          "published_at": "2026-12-22T14:59:49Z"
+        }
+      ]
+    },
+    {
       "label": "Council · Security · UN · interim",
       "origin": "convergence",
       "source_count": 2,
@@ -213,51 +241,37 @@
           "published_at": "2026-12-22T08:37:15Z"
         }
       ]
-    },
-    {
-      "label": "death · Maradona · prison · given",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2026-12-22T16:56:14Z",
-      "sources": [
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-22/diego-maradonas-medical-team-sentenced-to-up-to-10-years-in-prison-over-his-death.html",
-          "headline": "Diego Maradona’s medical team sentenced to up to 10 years in prison over his death",
-          "published_at": "2026-12-22T16:56:14Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
-          "headline": "🔴 Members of Maradona's medical team given prison terms of up to 10 years over football icon's death",
-          "published_at": "2026-12-22T15:46:01Z"
-        }
-      ]
-    },
-    {
-      "label": "ballistic · missile · Ukraine",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-22T20:04:03Z",
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-          "headline": "What we know about Ukraine's new ballistic missile",
-          "published_at": "2026-12-22T20:04:03Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says",
-          "headline": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
-          "published_at": "2026-12-22T12:52:38Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "b8768eb36ce8d21d69f6906e",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-22T20:38:00Z",
+      "collected_at": "2026-12-22T21:01:20Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "64464045ee844992c60d7dd2",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Christmas comes early for Spain's El Gordo lottery winners",
+      "url": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-22T20:34:00Z",
+      "collected_at": "2026-12-22T21:01:20Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
     {
       "id": "f8927589d0baceb89f331dc7",
       "source_id": "el_pais_english",
@@ -1505,62 +1519,6 @@
       ]
     },
     {
-      "id": "874c392e84377965d4ae4ef3",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Coming Soon 20261203",
-      "url": "https://www.politico.eu/sponsored-content/coming-soon-20261203",
-      "published_at": "2026-12-21T20:30:00Z",
-      "collected_at": "2026-12-21T20:31:29Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "6737759a7f1820b141146d84",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T18:58:37Z",
-      "collected_at": "2026-12-21T20:31:29Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "26a2585ca6bad59665a5b047",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T18:35:49Z",
-      "collected_at": "2026-12-21T20:31:29Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "314e9de3a3406ab154f8d179",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T17:59:27Z",
-      "collected_at": "2026-12-21T20:31:29Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "b9ac519546641d7bfac4b373",
       "source_id": "politico_europe",
       "source_name": "POLITICO Europe",
@@ -2188,20 +2146,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "d43325a4300b5b5631e64968",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "AI that turned mathematics upside down, named scientific milestone of the year",
-      "url": "https://english.elpais.com/science-tech/2026-12-17/ai-that-turned-mathematics-upside-down-named-scientific-milestone-of-the-year.html",
-      "published_at": "2026-12-17T19:59:45Z",
-      "collected_at": "2026-12-21T20:31:29Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     },
     {
