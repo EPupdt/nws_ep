@@ -315,7 +315,8 @@
     "aa474f6ada751c421cc88ec6": "2026-12-22T18:01:25Z",
     "473107b2e94c0a3a1439afba": "2026-12-22T18:01:25Z",
     "4d8023fb69f722e1bd05922f": "2026-12-22T18:01:25Z",
-    "312cd29023572d4f460b2a26": "2026-12-22T18:01:25Z"
+    "312cd29023572d4f460b2a26": "2026-12-22T18:01:25Z",
+    "01cdeb57ae9c881fd34eee4d": "2026-12-22T18:31:14Z"
   },
   "radar": [
     {
@@ -330,6 +331,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "01cdeb57ae9c881fd34eee4d",
+      "source_id": "politico_europe",
+      "source_name": "POLITICO Europe",
+      "title": "Cybersécurité : les autorités alertent sur un Noël à risque",
+      "url": "https://www.politico.eu/article/cybersecurite-les-autorites-alertent-sur-un-noel-a-risque",
+      "published_at": "2026-12-22T17:27:04Z",
+      "collected_at": "2026-12-22T18:31:14Z",
+      "topics": [
+        "institutions",
+        "politics",
+        "policy"
       ]
     },
     {
@@ -2533,14 +2548,6 @@
   ],
   "recent_topics": [
     {
-      "at": "2026-12-21T13:01:36Z",
-      "title": "Eurostar Cyber Incident"
-    },
-    {
-      "at": "2026-12-21T13:31:14Z",
-      "title": "French Foreign Minister visits Gaza"
-    },
-    {
       "at": "2026-12-21T13:31:14Z",
       "title": "Eurostar experiences cyber breach"
     },
@@ -2851,14 +2858,22 @@
     {
       "at": "2026-12-22T18:01:25Z",
       "title": "Escalating security situation and conflict in Ukraine"
+    },
+    {
+      "at": "2026-12-22T18:31:14Z",
+      "title": "Transatlantic Chip Restrictions"
+    },
+    {
+      "at": "2026-12-22T18:31:14Z",
+      "title": "Polish Presidential Veto"
     }
   ],
   "alerts": [],
   "last_selection": {
     "europe_now": [
       {
-        "title": "Brussels completes multi-billion euro payout to Ukraine",
-        "summary": "The European Union has completed a financial transfer of 45 billion euros to support the Ukrainian government. The funds are aimed at assisting the cash-strapped nation amid ongoing conflict.",
+        "title": "EU Payout to Ukraine",
+        "summary": "Brussels has completed a major financial payout amounting to 45 billion euros to support cash-strapped Ukraine.",
         "article_ids": [
           "21b29d0d12b69060940f628a"
         ],
@@ -2871,14 +2886,46 @@
           }
         ],
         "source_count": 1
+      }
+    ],
+    "top_stories": [
+      {
+        "title": "Transatlantic Chip Restrictions",
+        "summary": "The United States Congress has passed legislation tightening chip export controls. In response, European officials have criticized the measures and stated that trade actions remain under consideration.",
+        "article_ids": [
+          "a1e82d0b0be3fc0bb46c128f",
+          "fabad601668d3c408f643ce6"
+        ],
+        "sources": [
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
+            "headline": "Nvidia scandal: US Congress passes bill tightening chip export controls",
+            "published_at": "2026-12-22T15:19:38Z"
+          },
+          {
+            "publisher": "EUobserver",
+            "url": "https://euobserver.com/261402/eu-wont-rule-out-trade-action-over-us-bill-targeting-chip-equipment-sales-to-china",
+            "headline": "EU won’t rule out trade action over US bill targeting chip equipment sales to China",
+            "published_at": "2026-12-22T14:59:49Z"
+          }
+        ],
+        "source_count": 2
       },
       {
-        "title": "Polish president vetoes legislation targeting Russian disinformation",
-        "summary": "Poland's president has officially blocked a legislative bill designed to implement sanctions and address Russian disinformation. The decision was made based on concerns that the proposed measures would threaten free speech.",
+        "title": "Polish Presidential Veto",
+        "summary": "The Polish president has vetoed a legislative bill targeting Russian disinformation and sanctions. The president justified the decision by citing concerns over threats to free speech and invoking literary references.",
         "article_ids": [
+          "6cc01387725a7ea7ae8df17a",
           "bea1118c28c37d0ea551d95f"
         ],
         "sources": [
+          {
+            "publisher": "POLITICO Europe",
+            "url": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation",
+            "headline": "Poland’s president invokes Orwell’s 1984 to block bill targeting Russian disinformation",
+            "published_at": "2026-12-22T12:56:56Z"
+          },
           {
             "publisher": "Notes from Poland",
             "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech",
@@ -2886,59 +2933,11 @@
             "published_at": "2026-12-22T12:46:51Z"
           }
         ],
-        "source_count": 1
-      }
-    ],
-    "top_stories": [
-      {
-        "title": "Transatlantic friction over chip export regulations",
-        "summary": "The United States House approved new legislation to tighten export controls on semiconductor chips. In response, European Union officials stated they would not rule out potential trade action regarding the restrictions.",
-        "article_ids": [
-          "fabad601668d3c408f643ce6",
-          "662066bd8ec950ca1eaa68ef"
-        ],
-        "sources": [
-          {
-            "publisher": "EUobserver",
-            "url": "https://euobserver.com/261402/eu-wont-rule-out-trade-action-over-us-bill-targeting-chip-equipment-sales-to-china",
-            "headline": "EU won’t rule out trade action over US bill targeting chip equipment sales to China",
-            "published_at": "2026-12-22T14:59:49Z"
-          },
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
-            "headline": "US House approves chip export controls",
-            "published_at": "2026-12-22T11:27:20Z"
-          }
-        ],
-        "source_count": 2
-      },
-      {
-        "title": "Escalating security situation and conflict in Ukraine",
-        "summary": "Russian forces recently conducted strikes targeting infrastructure and historical ships in Ukraine. Meanwhile, Ukrainian authorities reported executing their first strike using a domestically developed ballistic missile.",
-        "article_ids": [
-          "581ffd5557b578f900f49d12",
-          "b7d5ed83e8d7b1b4d85dbc79"
-        ],
-        "sources": [
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-            "headline": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-            "published_at": "2026-12-22T15:48:05Z"
-          },
-          {
-            "publisher": "POLITICO Europe",
-            "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says",
-            "headline": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
-            "published_at": "2026-12-22T12:52:38Z"
-          }
-        ],
         "source_count": 2
       }
     ]
   },
-  "last_collection_at": "2026-12-22T18:01:25Z",
+  "last_collection_at": "2026-12-22T18:31:14Z",
   "llm_quota_cooldowns": {
     "gemini:gemini-4-hydrogen": "2026-12-23T08:00:00Z",
     "gemini:gemini-3.8-flash": "2026-12-23T08:00:00Z"
