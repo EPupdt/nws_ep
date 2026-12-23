@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-23T12:01:18Z",
-  "last_successful_collection_at": "2026-12-23T12:01:18Z",
+  "generated_at": "2026-12-23T12:31:12Z",
+  "last_successful_collection_at": "2026-12-23T12:31:12Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-23T12:01:18Z",
-      "duration_ms": 382
+      "at": "2026-12-23T12:31:12Z",
+      "duration_ms": 151
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-23T12:01:18Z",
-      "duration_ms": 228
+      "at": "2026-12-23T12:31:12Z",
+      "duration_ms": 462
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-23T12:01:18Z",
-      "duration_ms": 121
+      "at": "2026-12-23T12:31:12Z",
+      "duration_ms": 160
     },
     {
       "id": "euractiv",
@@ -33,53 +33,53 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-23T12:01:18Z",
-      "duration_ms": 86
+      "at": "2026-12-23T12:31:12Z",
+      "duration_ms": 40
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-23T12:01:18Z",
-      "duration_ms": 977
+      "at": "2026-12-23T12:31:12Z",
+      "duration_ms": 780
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-23T12:01:18Z",
-      "duration_ms": 242
+      "at": "2026-12-23T12:31:12Z",
+      "duration_ms": 146
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-23T12:01:18Z",
-      "duration_ms": 144
+      "at": "2026-12-23T12:31:12Z",
+      "duration_ms": 131
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-23T12:01:18Z",
-      "duration_ms": 191
+      "at": "2026-12-23T12:31:12Z",
+      "duration_ms": 365
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-23T12:01:18Z",
-      "duration_ms": 107
+      "at": "2026-12-23T12:31:12Z",
+      "duration_ms": 39
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Missile Strikes Hit Ukraine Ahead of Ceasefire",
-      "summary": "Waves of Russian missile strikes hit multiple Ukrainian locations, resulting in fatalities just hours before a planned holiday ceasefire. Ukrainian leadership strongly condemned the late barrage.",
+      "title": "Russian Strikes Precede Truce",
+      "summary": "Russian missile strikes killed at least 10 people in Ukraine just hours before a planned holiday ceasefire. Ukrainian leadership strongly condemned the late barrage.",
       "article_ids": [
         "eee9407c3cdb72017623fa6b",
         "cae54008ed691534ca532e29",
-        "4dbb6f35872d36ed6ac2704d"
+        "a637116ca115292fa67c5623"
       ],
       "sources": [
         {
@@ -98,8 +98,8 @@
       "source_count": 2
     },
     {
-      "title": "Serbia Student Movement Agrees on Prime Minister Nominee",
-      "summary": "Serbia's student movement has successfully agreed on a candidate for prime minister following the ousting of Vučić two months prior. The political transition marks a significant update in the country's leadership.",
+      "title": "Serbia Leadership Transition",
+      "summary": "Serbia's student movement has agreed on a choice for prime minister two months after ousting Vučić. The political transition marks a significant update for the region.",
       "article_ids": [
         "8dcd0cb9e4b94a75f8af726c",
         "346d06261f96eb6569e5813c"
@@ -123,10 +123,34 @@
   ],
   "top_stories": [
     {
-      "title": "China Considers Export Restrictions Amid Chip Curbs",
-      "summary": "China is weighing a rare earth export ban in direct response to United States chip restrictions. The move follows warnings issued to European nations regarding alignment on the matter.",
+      "title": "Ukraine Conflict Developments",
+      "summary": "Russian strikes targeted multiple locations in Ukraine ahead of an anticipated holiday truce. Meanwhile, volunteers continue to evacuate residents from active conflict zones.",
       "article_ids": [
-        "9f0258f00e939e2f4ad43c7d"
+        "b22c4bbbdbeb159c0db65c1f",
+        "eee9407c3cdb72017623fa6b"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
+          "headline": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
+          "published_at": "2026-12-23T12:03:51Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+          "headline": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+          "published_at": "2026-12-23T09:39:50Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Global Trade and Security Pressures",
+      "summary": "China is considering rare earth export restrictions in response to ongoing United States chip curbs. European institutions remain watchful as trade and technology friction escalates.",
+      "article_ids": [
+        "9f0258f00e939e2f4ad43c7d",
+        "cc520b9966a80ea02281453f"
       ],
       "sources": [
         {
@@ -134,22 +158,12 @@
           "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in",
           "headline": "China considers rare earth export ban in response to US chip curbs, after warning Europe not to join in",
           "published_at": "2026-12-23T11:08:34Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Polish Region Introduces Dating Vouchers",
-      "summary": "A local Polish region is launching a funding initiative for dating vouchers to encourage singles to connect. The measure aims to address ongoing demographic challenges in the area.",
-      "article_ids": [
-        "86782c1f66cdf704c554fc4c"
-      ],
-      "sources": [
+        },
         {
-          "publisher": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2026/12/23/polish-region-to-fund-dating-vouchers-for-bringing-singles-together-amid-demographic-crisis",
-          "headline": "Polish region to fund “dating vouchers” for bringing singles together amid demographic crisis",
-          "published_at": "2026-12-23T11:01:01Z"
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/260726/what-might-2027-bring-china-spooks-eu-into-economic-nationalism",
+          "headline": "[What might 2027 bring?] China spooks EU into economic nationalism",
+          "published_at": "2026-12-23T10:12:00Z"
         }
       ],
       "source_count": 1
@@ -187,20 +201,20 @@
       "label": "Clint · Eastwood · dies · Hollywood",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 6,
-      "latest_at": "2026-12-23T10:28:56Z",
+      "item_count": 7,
+      "latest_at": "2026-12-23T12:01:08Z",
       "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261223-clint-eastwood-oscar-winning-director-and-actor-dies-at-96",
+          "headline": "Clint Eastwood: Oscar-winning director and actor dies at 96",
+          "published_at": "2026-12-23T12:01:08Z"
+        },
         {
           "publisher": "EL PAÍS English",
           "url": "https://english.elpais.com/culture/2026-12-23/clint-eastwoods-love-for-and-indebtedness-to-mexico.html",
           "headline": "Clint Eastwood’s love for (and indebtedness to) Mexico",
           "published_at": "2026-12-23T10:28:56Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
-          "headline": "Clint Eastwood: From Hollywood to politics",
-          "published_at": "2026-12-23T09:36:50Z"
         }
       ]
     },
@@ -248,6 +262,34 @@
     }
   ],
   "radar": [
+    {
+      "id": "b22c4bbbdbeb159c0db65c1f",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
+      "url": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
+      "published_at": "2026-12-23T12:03:51Z",
+      "collected_at": "2026-12-23T12:31:12Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "f2b4643dd73704a096c6fcf6",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Clint Eastwood: Oscar-winning director and actor dies at 96",
+      "url": "https://www.france24.com/en/video/20261223-clint-eastwood-oscar-winning-director-and-actor-dies-at-96",
+      "published_at": "2026-12-23T12:01:08Z",
+      "collected_at": "2026-12-23T12:31:12Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "307c9bb814d192eabffefb01",
       "source_id": "el_pais_english",
@@ -1397,48 +1439,6 @@
       ]
     },
     {
-      "id": "538bc4c34983b40fa67bbdb4",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Greenland leader unveils he drafted a contingency plan in case Trump captured him like Maduro",
-      "url": "https://english.elpais.com/international/2026-12-22/greenland-leader-unveils-he-drafted-a-contingency-plan-in-case-trump-captured-him-like-maduro.html",
-      "published_at": "2026-12-22T12:16:33Z",
-      "collected_at": "2026-12-22T12:31:05Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "c16d735ceca4667a5bf70706",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Preventing the preventable: Tackling Catheter-Associated UTIs",
-      "url": "https://www.politico.eu/sponsored-content/preventing-the-preventable-tackling-catheter-associated-utis",
-      "published_at": "2026-12-22T11:52:29Z",
-      "collected_at": "2026-12-22T12:01:20Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "f1d23e9f32fa19fab30426a5",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Brussels criticizes US tech law that could restrict Europe’s economic sovereignty",
-      "url": "https://english.elpais.com/economy-and-business/2026-12-22/brussels-criticizes-us-tech-law-that-could-restrict-europes-economic-sovereignty.html",
-      "published_at": "2026-12-22T11:46:01Z",
-      "collected_at": "2026-12-22T12:01:20Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "a3effb59f2a7b9a34d69ee36",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1464,62 +1464,6 @@
         "politics",
         "security",
         "society"
-      ]
-    },
-    {
-      "id": "0414fd08d6104c91293f9fe4",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Ecuador: Town buried in mud after flash flood",
-      "url": "https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood",
-      "published_at": "2026-12-22T11:29:10Z",
-      "collected_at": "2026-12-22T12:01:20Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "72a2c244080e900d37d9ef4e",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "The world's weirdest race: Run until only one remains",
-      "url": "https://www.france24.com/en/the-world-s-weirdest-race-run-until-only-one-remains",
-      "published_at": "2026-12-22T11:28:10Z",
-      "collected_at": "2026-12-22T12:01:20Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "662066bd8ec950ca1eaa68ef",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "US House approves chip export controls",
-      "url": "https://www.france24.com/en/us-house-approves-chip-export-controls",
-      "published_at": "2026-12-22T11:27:20Z",
-      "collected_at": "2026-12-22T12:01:20Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "f4ec482c09daae09ee33200d",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "How male misogyny regained online dominance with the help of algorithms",
-      "url": "https://euobserver.com/260155/how-male-misogyny-regained-online-dominance-with-the-help-of-algorithms",
-      "published_at": "2026-12-22T11:11:00Z",
-      "collected_at": "2026-12-22T12:01:20Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
       ]
     },
     {
@@ -1936,48 +1880,6 @@
       "url": "https://english.elpais.com/culture/2026-12-18/chinamaxxing-is-the-wests-perception-of-china-changing.html",
       "published_at": "2026-12-18T11:52:58Z",
       "collected_at": "2026-12-22T13:01:24Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "d60f13048a51fa49c1eeeef6",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Head of Poland’s biggest charity fundraiser quits, citing “wave of hatred” over woman’s suicide",
-      "url": "https://notesfrompoland.com/2026/12/18/head-of-polands-biggest-charity-fundraiser-quits-citing-wave-of-hatred-over-womans-suicide",
-      "published_at": "2026-12-18T11:09:23Z",
-      "collected_at": "2026-12-22T12:01:20Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "8fd55721e9e609ee67aca4e0",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Are Serbia and the EU turning a new page?",
-      "url": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-18T11:03:00Z",
-      "collected_at": "2026-12-22T12:01:20Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
-      "id": "ef9361e93f4e83bd834b28a0",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Steven Spielberg, from A to Z: 80 years of the master of cinema",
-      "url": "https://english.elpais.com/culture/2026-12-18/steven-spielberg-from-a-to-z-80-years-of-the-master-of-cinema.html",
-      "published_at": "2026-12-18T10:24:42Z",
-      "collected_at": "2026-12-22T12:01:20Z",
       "topics": [
         "politics",
         "society",
