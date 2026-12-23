@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-23T15:31:10Z",
-  "last_successful_collection_at": "2026-12-23T15:31:10Z",
+  "generated_at": "2026-12-23T16:01:36Z",
+  "last_successful_collection_at": "2026-12-23T16:01:36Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-23T15:31:10Z",
-      "duration_ms": 646
+      "at": "2026-12-23T16:01:36Z",
+      "duration_ms": 334
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-23T15:31:10Z",
-      "duration_ms": 218
+      "at": "2026-12-23T16:01:36Z",
+      "duration_ms": 334
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-23T15:31:10Z",
-      "duration_ms": 175
+      "at": "2026-12-23T16:01:36Z",
+      "duration_ms": 73
     },
     {
       "id": "euractiv",
@@ -33,53 +33,76 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-23T15:31:10Z",
-      "duration_ms": 75
+      "at": "2026-12-23T16:01:36Z",
+      "duration_ms": 60
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-23T15:31:10Z",
-      "duration_ms": 1044
+      "at": "2026-12-23T16:01:36Z",
+      "duration_ms": 1228
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-23T15:31:10Z",
-      "duration_ms": 242
+      "at": "2026-12-23T16:01:36Z",
+      "duration_ms": 151
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-23T15:31:10Z",
-      "duration_ms": 204
+      "at": "2026-12-23T16:01:36Z",
+      "duration_ms": 107
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-23T15:31:10Z",
-      "duration_ms": 279
+      "at": "2026-12-23T16:01:36Z",
+      "duration_ms": 230
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-23T15:31:10Z",
-      "duration_ms": 104
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-23T16:01:36Z",
+      "duration_ms": 237
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Missile Attacks on Ukraine",
-      "summary": "Russian missile strikes have targeted Ukrainian cities just hours before a planned holiday ceasefire, resulting in multiple casualties. Emergency evacuations and ongoing military responses highlight the acute security pressures across the region.",
+      "title": "France Reschedules 2027 Presidential Election",
+      "summary": "France has brought forward its upcoming presidential election to April 11-25 in order to avoid holding the vote in the period immediately following May Day.",
+      "article_ids": [
+        "fda08aecbd2b1ea60771f360",
+        "19f8dad3e4a8cbbf5ca8e5f6"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+          "headline": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
+          "published_at": "2026-12-23T15:26:18Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+          "headline": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+          "published_at": "2026-12-23T15:21:42Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Pre-Ceasefire Strikes and Security Updates in Ukraine",
+      "summary": "Russian military strikes have resulted in multiple fatalities across Ukrainian cities as regions prepare for an impending Christmas ceasefire.",
       "article_ids": [
         "7d662f96776a60be0c256c1e",
         "e3e7957e6af8d4c11791491b",
-        "eee9407c3cdb72017623fa6b"
+        "2edb1953184fcf7c40570005"
       ],
       "sources": [
         {
@@ -96,14 +119,17 @@
         }
       ],
       "source_count": 2
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "Serbia Leadership and Post-Crisis Transition",
-      "summary": "Serbia's student movement has agreed on a candidate for prime minister following the ousting of Vučić. Concurrently, a deadly factory blast has drawn intense scrutiny regarding the nation's complex diplomatic and political ties with Russia.",
+      "title": "Serbian Political Transition and Investigations",
+      "summary": "Serbia's student movement has agreed upon a candidate for prime minister following recent leadership changes. Meanwhile, a deadly factory incident has drawn renewed attention to the country's diplomatic and economic ties with Russia.",
       "article_ids": [
         "0a3740eb850fecd81302e269",
         "d6e1bef7ecf346473789bb26",
-        "8dcd0cb9e4b94a75f8af726c"
+        "8dcd0cb9e4b94a75f8af726c",
+        "346d06261f96eb6569e5813c"
       ],
       "sources": [
         {
@@ -122,31 +148,20 @@
       "source_count": 2
     }
   ],
-  "top_stories": [
+  "developing": [
     {
-      "title": "France Presidential Election Rescheduled",
-      "summary": "France has brought forward its 2027 presidential election to prevent the vote from coinciding with post-May Day demonstrations. The adjustment aims to ensure orderly democratic proceedings amidst the country's political schedule.",
-      "article_ids": [
-        "19f8dad3e4a8cbbf5ca8e5f6"
-      ],
+      "label": "chips · US · China · curbs",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 4,
+      "latest_at": "2026-12-23T11:51:22Z",
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-          "headline": "France's 2027 presidential election brought forward to avoid post-May Day vote",
-          "published_at": "2026-12-23T15:21:42Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "China Trade Pressures and European Policy",
-      "summary": "China is reportedly considering rare earth export restrictions in response to American chip curbs while issuing warnings to European nations. These global trade tensions are increasingly driving the European Union toward heightened economic nationalism.",
-      "article_ids": [
-        "9f0258f00e939e2f4ad43c7d",
-        "cc520b9966a80ea02281453f"
-      ],
-      "sources": [
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-23/us-congress-opens-new-chapter-in-standoff-with-china-over-chips-used-in-ai.html",
+          "headline": "US Congress opens new chapter in standoff with China over chips used in AI",
+          "published_at": "2026-12-23T11:51:22Z"
+        },
         {
           "publisher": "EUobserver",
           "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in",
@@ -154,16 +169,13 @@
           "published_at": "2026-12-23T11:08:34Z"
         },
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/260726/what-might-2027-bring-china-spooks-eu-into-economic-nationalism",
-          "headline": "[What might 2027 bring?] China spooks EU into economic nationalism",
-          "published_at": "2026-12-23T10:12:00Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation",
+          "headline": "EU runs short of options to fend off US chip export curbs",
+          "published_at": "2026-12-22T19:09:23Z"
         }
-      ],
-      "source_count": 1
-    }
-  ],
-  "developing": [
+      ]
+    },
     {
       "label": "Clint · Eastwood · dies · Hollywood",
       "origin": "convergence",
@@ -186,10 +198,10 @@
       ]
     },
     {
-      "label": "death · Maradona · Diego · Argentina",
+      "label": "death · Diego · Maradona · Argentina",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 4,
+      "item_count": 3,
       "latest_at": "2026-12-23T06:18:28Z",
       "sources": [
         {
@@ -226,24 +238,23 @@
           "published_at": "2026-12-22T20:34:00Z"
         }
       ]
-    },
-    {
-      "label": "ceasefire · holiday · hours · launches",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-23T09:39:50Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
-          "headline": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-          "published_at": "2026-12-23T09:39:50Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "fda08aecbd2b1ea60771f360",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
+      "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+      "published_at": "2026-12-23T15:26:18Z",
+      "collected_at": "2026-12-23T16:01:36Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "19f8dad3e4a8cbbf5ca8e5f6",
       "source_id": "france24",
@@ -378,6 +389,20 @@
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T13:37:26Z",
       "collected_at": "2026-12-23T14:01:22Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "2edb1953184fcf7c40570005",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T13:37:26Z",
+      "collected_at": "2026-12-23T16:01:36Z",
       "topics": [
         "breaking",
         "politics",
@@ -1323,48 +1348,6 @@
       ]
     },
     {
-      "id": "581ffd5557b578f900f49d12",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-      "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-      "published_at": "2026-12-22T15:48:05Z",
-      "collected_at": "2026-12-22T16:01:31Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "bde9589e06a98f2674ef6a7b",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "🔴 Members of Maradona's medical team given prison terms of up to 10 years over football icon's death",
-      "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
-      "published_at": "2026-12-22T15:46:01Z",
-      "collected_at": "2026-12-22T16:01:31Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "3e6e251da38b3907dbfefc27",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Low consumption dampens the holiday spirit at German Christmas markets",
-      "url": "https://english.elpais.com/international/2026-12-22/low-consumption-dampens-the-holiday-spirit-at-german-christmas-markets.html",
-      "published_at": "2026-12-22T15:34:59Z",
-      "collected_at": "2026-12-22T16:01:31Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "c838e8906ac1b27a866caf9b",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1376,76 +1359,6 @@
         "politics",
         "security",
         "society"
-      ]
-    },
-    {
-      "id": "50319a718cc770785132f31e",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "The seven weapons on Ukraine’s 2027 wishlist – and what it will actually get (Ukraine Battlefield update, Day 1,762)",
-      "url": "https://euobserver.com/261378/the-seven-weapons-on-ukraines-2027-wishlist-and-what-it-will-actually-get-ukraine-battlefield-update-day-1762",
-      "published_at": "2026-12-22T15:27:03Z",
-      "collected_at": "2026-12-22T16:01:31Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "a1e82d0b0be3fc0bb46c128f",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
-      "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
-      "published_at": "2026-12-22T15:19:38Z",
-      "collected_at": "2026-12-22T15:31:21Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "31bcb1740022010b70b11d2a",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T15:18:27Z",
-      "collected_at": "2026-12-22T15:31:21Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "00b25eefd9438fe7eca72f9e",
-      "source_id": "politico_europe",
-      "source_name": "POLITICO Europe",
-      "title": "Commerce, IA, Ukraine… Les députés européens veulent amadouer leurs homologues américains",
-      "url": "https://www.politico.eu/article/commerce-ia-ukraine-les-deputes-europeens-veulent-amadouer-leurs-homologues-americains",
-      "published_at": "2026-12-22T15:16:16Z",
-      "collected_at": "2026-12-22T15:31:21Z",
-      "topics": [
-        "institutions",
-        "politics",
-        "policy"
-      ]
-    },
-    {
-      "id": "fabad601668d3c408f643ce6",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "EU won’t rule out trade action over US bill targeting chip equipment sales to China",
-      "url": "https://euobserver.com/261402/eu-wont-rule-out-trade-action-over-us-bill-targeting-chip-equipment-sales-to-china",
-      "published_at": "2026-12-22T14:59:49Z",
-      "collected_at": "2026-12-22T15:31:21Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
       ]
     },
     {
@@ -1491,31 +1404,17 @@
       ]
     },
     {
-      "id": "ac1f11db7fdb5b0b96fe6cb6",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Main accused in Maradona death trial given prison terms of up to 10 years",
-      "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
-      "published_at": "2026-12-22T06:40:02Z",
-      "collected_at": "2026-12-22T16:01:31Z",
+      "id": "051601996723ef8963f9fb4f",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Factory setting: How the EU can make its India deal work",
+      "url": "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work",
+      "published_at": "2026-12-21T14:49:42Z",
+      "collected_at": "2026-12-23T16:01:36Z",
       "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "b82fb1143f2a025b5ee4e1cb",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Live: Macron pledges French support for Lebanon's reconstruction as he wraps up visit",
-      "url": "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut",
-      "published_at": "2026-12-22T04:33:21Z",
-      "collected_at": "2026-12-22T15:31:21Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     },
     {
@@ -1911,6 +1810,62 @@
       ]
     },
     {
+      "id": "16cda844f2e08e71c4bdb6e1",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "British survivor of Kraków terror shooting seeks heroic Polish man who saved his life",
+      "url": "https://notesfrompoland.com/2026/12/17/british-survivor-of-krakow-terror-shooting-seeks-heroic-polish-man-who-saved-his-life",
+      "published_at": "2026-12-17T15:05:32Z",
+      "collected_at": "2026-12-23T16:01:36Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "4eca0d8c463d5940726c9677",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "ECB raises interest rates again amid Iran war energy inflation",
+      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-17T14:54:00Z",
+      "collected_at": "2026-12-23T16:01:36Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "0b2d6afb17a9eb25fa7c488e",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Before the phone rings: Why the EU should revive the Serbia-Kosovo dialogue",
+      "url": "https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue",
+      "published_at": "2026-12-17T14:32:53Z",
+      "collected_at": "2026-12-23T16:01:36Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "51816a1aad57c11f348b5a14",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Hugs and hummus: Why Europe’s peacebuilding model is failing Palestinian civil society",
+      "url": "https://ecfr.eu/article/hugs-and-hummus-why-europes-peacebuilding-model-is-failing-palestinian-civil-society",
+      "published_at": "2026-12-17T14:28:09Z",
+      "collected_at": "2026-12-23T16:01:36Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
       "id": "06d6b3d5de3f4fe33d349e5b",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2006,20 +1961,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "27833ba6e54163467fa7051e",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "When hedging fails: How the Iran war weakened Gulf states’ ties with China",
-      "url": "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china",
-      "published_at": "2026-12-16T14:34:49Z",
-      "collected_at": "2026-12-22T16:01:31Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
       ]
     },
     {
