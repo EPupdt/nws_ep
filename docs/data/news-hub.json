@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-23T11:31:27Z",
-  "last_successful_collection_at": "2026-12-23T11:31:27Z",
+  "generated_at": "2026-12-23T12:01:18Z",
+  "last_successful_collection_at": "2026-12-23T12:01:18Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-23T11:31:27Z",
-      "duration_ms": 226
+      "at": "2026-12-23T12:01:18Z",
+      "duration_ms": 382
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-23T11:31:27Z",
-      "duration_ms": 209
+      "at": "2026-12-23T12:01:18Z",
+      "duration_ms": 228
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-23T11:31:27Z",
-      "duration_ms": 115
+      "at": "2026-12-23T12:01:18Z",
+      "duration_ms": 121
     },
     {
       "id": "euractiv",
@@ -33,52 +33,53 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-23T11:31:27Z",
-      "duration_ms": 63
+      "at": "2026-12-23T12:01:18Z",
+      "duration_ms": 86
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-23T11:31:27Z",
-      "duration_ms": 1242
+      "at": "2026-12-23T12:01:18Z",
+      "duration_ms": 977
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-23T11:31:27Z",
-      "duration_ms": 140
+      "at": "2026-12-23T12:01:18Z",
+      "duration_ms": 242
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-23T11:31:27Z",
-      "duration_ms": 134
+      "at": "2026-12-23T12:01:18Z",
+      "duration_ms": 144
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-23T11:31:27Z",
-      "duration_ms": 175
+      "at": "2026-12-23T12:01:18Z",
+      "duration_ms": 191
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-23T11:31:27Z",
-      "duration_ms": 292
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-23T12:01:18Z",
+      "duration_ms": 107
     }
   ],
   "europe_now": [
     {
-      "title": "Russian missile strikes in Ukraine",
-      "summary": "Russian forces launched multiple missile attacks across Ukrainian cities hours before a planned holiday ceasefire. The strikes resulted in civilian casualties and significant infrastructure impact.",
+      "title": "Russian Missile Strikes Hit Ukraine Ahead of Ceasefire",
+      "summary": "Waves of Russian missile strikes hit multiple Ukrainian locations, resulting in fatalities just hours before a planned holiday ceasefire. Ukrainian leadership strongly condemned the late barrage.",
       "article_ids": [
         "eee9407c3cdb72017623fa6b",
-        "cae54008ed691534ca532e29"
+        "cae54008ed691534ca532e29",
+        "4dbb6f35872d36ed6ac2704d"
       ],
       "sources": [
         {
@@ -95,35 +96,10 @@
         }
       ],
       "source_count": 2
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Ukrainian conflict developments",
-      "summary": "Russian missile attacks struck multiple locations in Ukraine prior to a scheduled holiday truce. Officials and observers continue to monitor whether temporary holiday ceasefires can lead to broader, longer-term negotiations.",
-      "article_ids": [
-        "eee9407c3cdb72017623fa6b",
-        "b8768eb36ce8d21d69f6906e"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
-          "headline": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-          "published_at": "2026-12-23T09:39:50Z"
-        },
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-eu-2092-rdf",
-          "headline": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-          "published_at": "2026-12-22T20:38:00Z"
-        }
-      ],
-      "source_count": 2
     },
     {
-      "title": "Serbian political transition",
-      "summary": "Serbia's student-led movement agreed on a candidate for prime minister following the ouster of Vučić. This decision marks a notable step in the country's ongoing political shift.",
+      "title": "Serbia Student Movement Agrees on Prime Minister Nominee",
+      "summary": "Serbia's student movement has successfully agreed on a candidate for prime minister following the ousting of Vučić two months prior. The political transition marks a significant update in the country's leadership.",
       "article_ids": [
         "8dcd0cb9e4b94a75f8af726c",
         "346d06261f96eb6569e5813c"
@@ -145,40 +121,41 @@
       "source_count": 1
     }
   ],
-  "developing": [
+  "top_stories": [
     {
-      "label": "US · chip · China · EU",
-      "origin": "convergence",
-      "source_count": 4,
-      "item_count": 7,
-      "latest_at": "2026-12-23T11:08:34Z",
+      "title": "China Considers Export Restrictions Amid Chip Curbs",
+      "summary": "China is weighing a rare earth export ban in direct response to United States chip restrictions. The move follows warnings issued to European nations regarding alignment on the matter.",
+      "article_ids": [
+        "9f0258f00e939e2f4ad43c7d"
+      ],
       "sources": [
         {
           "publisher": "EUobserver",
           "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in",
           "headline": "China considers rare earth export ban in response to US chip curbs, after warning Europe not to join in",
           "published_at": "2026-12-23T11:08:34Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
-          "headline": "How the Nvidia scandal rattled the US in the AI race with China",
-          "published_at": "2026-12-22T19:25:05Z"
-        },
-        {
-          "publisher": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation",
-          "headline": "EU runs short of options to fend off US chip export curbs",
-          "published_at": "2026-12-22T19:09:23Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/economy-and-business/2026-12-22/brussels-criticizes-us-tech-law-that-could-restrict-europes-economic-sovereignty.html",
-          "headline": "Brussels criticizes US tech law that could restrict Europe’s economic sovereignty",
-          "published_at": "2026-12-22T11:46:01Z"
         }
-      ]
+      ],
+      "source_count": 1
     },
+    {
+      "title": "Polish Region Introduces Dating Vouchers",
+      "summary": "A local Polish region is launching a funding initiative for dating vouchers to encourage singles to connect. The measure aims to address ongoing demographic challenges in the area.",
+      "article_ids": [
+        "86782c1f66cdf704c554fc4c"
+      ],
+      "sources": [
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/23/polish-region-to-fund-dating-vouchers-for-bringing-singles-together-amid-demographic-crisis",
+          "headline": "Polish region to fund “dating vouchers” for bringing singles together amid demographic crisis",
+          "published_at": "2026-12-23T11:01:01Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "developing": [
     {
       "label": "lottery · Spain · Christmas · Gordo",
       "origin": "convergence",
@@ -247,9 +224,44 @@
           "published_at": "2026-12-22T16:56:14Z"
         }
       ]
+    },
+    {
+      "label": "blasts · Russia · death · involvement",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-12-23T00:52:58Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+          "headline": "Live: Zelensky blasts Russia's 'asinine evil', 'desire to destroy lives' after pre-ceasefire barrage",
+          "published_at": "2026-12-23T00:52:58Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+          "headline": "Serbia blast death toll rises to 20 as Russia denies involvement",
+          "published_at": "2026-12-22T12:57:35Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "307c9bb814d192eabffefb01",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "US Congress opens new chapter in standoff with China over chips used in AI",
+      "url": "https://english.elpais.com/usa/2026-12-23/us-congress-opens-new-chapter-in-standoff-with-china-over-chips-used-in-ai.html",
+      "published_at": "2026-12-23T11:51:22Z",
+      "collected_at": "2026-12-23T12:01:18Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "9f0258f00e939e2f4ad43c7d",
       "source_id": "euobserver",
