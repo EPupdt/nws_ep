@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-23T08:01:32Z",
-  "last_successful_collection_at": "2026-12-23T08:01:32Z",
+  "generated_at": "2026-12-23T08:31:07Z",
+  "last_successful_collection_at": "2026-12-23T08:31:07Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-23T08:01:32Z",
-      "duration_ms": 202
+      "at": "2026-12-23T08:31:07Z",
+      "duration_ms": 646
     },
     {
       "id": "bbc_europe",
       "status": "ok",
-      "count": "22",
-      "at": "2026-12-23T08:01:32Z",
-      "duration_ms": 106
+      "count": "23",
+      "at": "2026-12-23T08:31:07Z",
+      "duration_ms": 319
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-23T08:01:32Z",
-      "duration_ms": 95
+      "at": "2026-12-23T08:31:07Z",
+      "duration_ms": 160
     },
     {
       "id": "euractiv",
@@ -33,49 +33,83 @@
       "id": "politico_europe",
       "status": "ok",
       "count": "10",
-      "at": "2026-12-23T08:01:32Z",
-      "duration_ms": 169
+      "at": "2026-12-23T08:31:07Z",
+      "duration_ms": 249
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-23T08:01:32Z",
-      "duration_ms": 1121
+      "at": "2026-12-23T08:31:07Z",
+      "duration_ms": 945
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-23T08:01:32Z",
-      "duration_ms": 220
+      "at": "2026-12-23T08:31:07Z",
+      "duration_ms": 272
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-23T08:01:32Z",
-      "duration_ms": 199
+      "at": "2026-12-23T08:31:07Z",
+      "duration_ms": 123
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-23T08:01:32Z",
-      "duration_ms": 239
+      "at": "2026-12-23T08:31:07Z",
+      "duration_ms": 297
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-23T08:01:32Z",
-      "duration_ms": 97
+      "at": "2026-12-23T08:31:07Z",
+      "duration_ms": 106
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Strikes Before Ceasefire",
-      "summary": "Russian missile strikes have resulted in multiple fatalities across Ukrainian cities ahead of an anticipated holiday ceasefire. The attacks targeted locations including Kyiv and Zaporizhzhia, intensifying security concerns across the region.",
+      "title": "Russian strikes in Ukraine",
+      "summary": "Russian military strikes have resulted in multiple fatalities in Ukraine amid ongoing conflict developments.",
+      "article_ids": [
+        "cae54008ed691534ca532e29"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "published_at": "2026-12-23T07:21:26Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Political transition in Serbia",
+      "summary": "Serbia's student movement has agreed upon a prime minister choice following previous political upheaval.",
+      "article_ids": [
+        "8dcd0cb9e4b94a75f8af726c"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+          "headline": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+          "published_at": "2026-12-23T08:03:46Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Eastern Europe Conflict",
+      "summary": "Recent military strikes by Russia have killed several people in Ukraine. The attacks coincide with discussions surrounding potential holiday ceasefires in the region.",
       "article_ids": [
         "cae54008ed691534ca532e29",
         "4dbb6f35872d36ed6ac2704d"
@@ -86,30 +120,22 @@
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
           "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
           "published_at": "2026-12-23T07:21:26Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
-          "headline": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
-          "published_at": "2026-12-23T00:52:58Z"
         }
       ],
-      "source_count": 2
-    }
-  ],
-  "top_stories": [
+      "source_count": 1
+    },
     {
-      "title": "Conflict Developments in Ukraine",
-      "summary": "Russian military strikes caused casualties in Ukraine on the eve of a planned Christmas ceasefire. The recent attacks highlight ongoing hostilities and raise questions about the viability of temporary truce agreements.",
+      "title": "Serbian Political Developments",
+      "summary": "Serbia's student-led movement has selected a candidate for prime minister. This decision follows months after the ousting of the former leader.",
       "article_ids": [
-        "cae54008ed691534ca532e29"
+        "8dcd0cb9e4b94a75f8af726c"
       ],
       "sources": [
         {
           "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-          "published_at": "2026-12-23T07:21:26Z"
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+          "headline": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+          "published_at": "2026-12-23T08:03:46Z"
         }
       ],
       "source_count": 1
@@ -208,6 +234,34 @@
     }
   ],
   "radar": [
+    {
+      "id": "ec360faaa194362ec7917849",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+      "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+      "published_at": "2026-12-23T08:10:13Z",
+      "collected_at": "2026-12-23T08:31:07Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "8dcd0cb9e4b94a75f8af726c",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T08:03:46Z",
+      "collected_at": "2026-12-23T08:31:07Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
     {
       "id": "cae54008ed691534ca532e29",
       "source_id": "bbc_europe",
@@ -1973,20 +2027,6 @@
       ]
     },
     {
-      "id": "35ecd731fc908fe7089459b1",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "European Commission: The enlargement soufflé",
-      "url": "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle",
-      "published_at": "2026-12-18T07:25:08Z",
-      "collected_at": "2026-12-22T08:31:05Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
       "id": "3bc62a52e79c6514465edda8",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -1998,34 +2038,6 @@
         "analysis",
         "foreign_policy",
         "security"
-      ]
-    },
-    {
-      "id": "c6512128570574060c720972",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T00:34:48Z",
-      "collected_at": "2026-12-22T08:31:05Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "e9e41113aaa2a314707119f7",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T22:13:02Z",
-      "collected_at": "2026-12-22T08:31:05Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
       ]
     },
     {
