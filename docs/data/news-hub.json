@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-23T14:31:25Z",
-  "last_successful_collection_at": "2026-12-23T14:31:25Z",
+  "generated_at": "2026-12-23T15:01:45Z",
+  "last_successful_collection_at": "2026-12-23T15:01:45Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-23T14:31:25Z",
-      "duration_ms": 192
+      "at": "2026-12-23T15:01:45Z",
+      "duration_ms": 176
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-23T14:31:25Z",
-      "duration_ms": 258
+      "at": "2026-12-23T15:01:45Z",
+      "duration_ms": 143
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-23T14:31:25Z",
-      "duration_ms": 133
+      "at": "2026-12-23T15:01:45Z",
+      "duration_ms": 97
     },
     {
       "id": "euractiv",
@@ -33,52 +33,53 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-23T14:31:25Z",
-      "duration_ms": 60
+      "at": "2026-12-23T15:01:45Z",
+      "duration_ms": 30
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-23T14:31:25Z",
-      "duration_ms": 1261
+      "at": "2026-12-23T15:01:45Z",
+      "duration_ms": 1243
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-23T14:31:25Z",
-      "duration_ms": 208
+      "at": "2026-12-23T15:01:45Z",
+      "duration_ms": 142
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-23T14:31:25Z",
-      "duration_ms": 124
+      "at": "2026-12-23T15:01:45Z",
+      "duration_ms": 113
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-23T14:31:25Z",
-      "duration_ms": 189
+      "at": "2026-12-23T15:01:45Z",
+      "duration_ms": 197
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-23T14:31:25Z",
-      "duration_ms": 782
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-23T15:01:45Z",
+      "duration_ms": 367
     }
   ],
   "europe_now": [
     {
-      "title": "Russian strikes hit Ukraine ahead of Christmas truce",
-      "summary": "Russian missile strikes have killed at least 14 people across Ukraine shortly before a planned Christmas ceasefire. Ukrainian leadership strongly condemned the pre-truce barrage.",
+      "title": "Russian Strikes in Ukraine Before Truce",
+      "summary": "Russian missile attacks across multiple Ukrainian cities have resulted in numerous fatalities just hours before a planned holiday ceasefire. Ukrainian leadership condemned the barrage as a deliberate act of destruction.",
       "article_ids": [
         "e3e7957e6af8d4c11791491b",
-        "eee9407c3cdb72017623fa6b"
+        "eee9407c3cdb72017623fa6b",
+        "4dbb6f35872d36ed6ac2704d"
       ],
       "sources": [
         {
@@ -97,10 +98,11 @@
       "source_count": 2
     },
     {
-      "title": "Serbia student movement reaches consensus on prime minister choice",
-      "summary": "Serbia's student movement has agreed on a candidate for prime minister two months after former leader Vučić was ousted. The political transition follows a deadly blast that has also focused attention on Serbia-Russia relations.",
+      "title": "Serbia Leadership and Security Developments",
+      "summary": "Serbia's student movement has reached a consensus on a prime minister candidate following recent political shifts. Meanwhile, a fatal factory explosion has drawn renewed international scrutiny to the country's relations with Russia.",
       "article_ids": [
         "0a3740eb850fecd81302e269",
+        "d6e1bef7ecf346473789bb26",
         "8dcd0cb9e4b94a75f8af726c"
       ],
       "sources": [
@@ -122,11 +124,12 @@
   ],
   "top_stories": [
     {
-      "title": "Ukraine Conflict and Pre-Ceasefire Strikes",
-      "summary": "Russian missile attacks caused fatalities across Ukraine hours before the scheduled Christmas ceasefire. Ukrainian volunteers continue to evacuate residents from vulnerable frontline cities.",
+      "title": "Ukraine Conflict Escalation",
+      "summary": "Russian military strikes caused multiple deaths and injuries across Ukraine on the eve of a scheduled Christmas ceasefire. Officials and volunteers continue emergency response and civilian evacuation efforts in affected regions.",
       "article_ids": [
         "e3e7957e6af8d4c11791491b",
-        "b22c4bbbdbeb159c0db65c1f"
+        "b22c4bbbdbeb159c0db65c1f",
+        "eee9407c3cdb72017623fa6b"
       ],
       "sources": [
         {
@@ -143,31 +146,22 @@
         }
       ],
       "source_count": 2
-    },
+    }
+  ],
+  "developing": [
     {
-      "title": "Serbian Political Transition",
-      "summary": "Serbia's student movement has successfully agreed on a choice for prime minister. This political development comes two months after the ousting of Vučić.",
-      "article_ids": [
-        "8dcd0cb9e4b94a75f8af726c"
-      ],
+      "label": "chips · US · China · curbs",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 4,
+      "latest_at": "2026-12-23T11:51:22Z",
       "sources": [
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-          "headline": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
-          "published_at": "2026-12-23T08:03:46Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Trade and Economic Pressures Involving China and Europe",
-      "summary": "China is considering rare earth export bans following US chip curbs while warning Europe against joining trade restrictions. European institutions continue to navigate increasing economic nationalism and supply chain tensions.",
-      "article_ids": [
-        "9f0258f00e939e2f4ad43c7d",
-        "cc520b9966a80ea02281453f"
-      ],
-      "sources": [
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-23/us-congress-opens-new-chapter-in-standoff-with-china-over-chips-used-in-ai.html",
+          "headline": "US Congress opens new chapter in standoff with China over chips used in AI",
+          "published_at": "2026-12-23T11:51:22Z"
+        },
         {
           "publisher": "EUobserver",
           "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in",
@@ -175,39 +169,13 @@
           "published_at": "2026-12-23T11:08:34Z"
         },
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/260726/what-might-2027-bring-china-spooks-eu-into-economic-nationalism",
-          "headline": "[What might 2027 bring?] China spooks EU into economic nationalism",
-          "published_at": "2026-12-23T10:12:00Z"
+          "publisher": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation",
+          "headline": "EU runs short of options to fend off US chip export curbs",
+          "published_at": "2026-12-22T19:09:23Z"
         }
-      ],
-      "source_count": 1
+      ]
     },
-    {
-      "title": "Demographic Initiatives and Lotteries in Europe",
-      "summary": "A Polish region has decided to fund dating vouchers for singles to help address the local demographic crisis. Meanwhile, Spain's El Gordo lottery has distributed €2.9 billion in awards.",
-      "article_ids": [
-        "86782c1f66cdf704c554fc4c",
-        "4f0b758ca91e4006ad160a95"
-      ],
-      "sources": [
-        {
-          "publisher": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2026/12/23/polish-region-to-fund-dating-vouchers-for-bringing-singles-together-amid-demographic-crisis",
-          "headline": "Polish region to fund “dating vouchers” for bringing singles together amid demographic crisis",
-          "published_at": "2026-12-23T11:01:01Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261223-spain-s-el-gordo-lottery-awards-%E2%82%AC2-9-billion",
-          "headline": "Spain's El Gordo lottery awards €2.9 billion",
-          "published_at": "2026-12-23T09:38:20Z"
-        }
-      ],
-      "source_count": 2
-    }
-  ],
-  "developing": [
     {
       "label": "Clint · Eastwood · dies · Hollywood",
       "origin": "convergence",
@@ -251,37 +219,42 @@
       ]
     },
     {
-      "label": "ahead · attacks · bridges · ceasefire",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-22T15:18:27Z",
+      "label": "Gordo · lottery · Spain",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-23T09:38:20Z",
       "sources": [
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "published_at": "2026-12-22T15:18:27Z"
-        }
-      ]
-    },
-    {
-      "label": "asleep · chip · Dutch · EU",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-22T19:00:00Z",
-      "sources": [
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261223-spain-s-el-gordo-lottery-awards-%E2%82%AC2-9-billion",
+          "headline": "Spain's El Gordo lottery awards €2.9 billion",
+          "published_at": "2026-12-23T09:38:20Z"
+        },
         {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/261386/the-eu-and-the-netherlands-both-slept-on-the-ramifications-of-new-us-chip-controls",
-          "headline": "The EU and Dutch were both asleep at the wheel on impact of new US chip sanctions",
-          "published_at": "2026-12-22T19:00:00Z"
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Christmas comes early for Spain's El Gordo lottery winners",
+          "published_at": "2026-12-22T20:34:00Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "802220a5eaf3c3b8a68c23f2",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "The silent squeeze: political pressure is fuelling self-censorship in the Belgian arts",
+      "url": "https://euobserver.com/260223/the-silent-squeeze-political-pressure-is-fuelling-self-censorship-in-the-belgian-arts",
+      "published_at": "2026-12-23T14:37:00Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "0a3740eb850fecd81302e269",
       "source_id": "france24",
@@ -290,6 +263,20 @@
       "url": "https://www.france24.com/en/live-news/20261223-deadly-blast-puts-spotlight-on-problematic-serbia-russia-relations",
       "published_at": "2026-12-23T14:13:34Z",
       "collected_at": "2026-12-23T14:31:25Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "d6e1bef7ecf346473789bb26",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+      "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
+      "published_at": "2026-12-23T14:13:34Z",
+      "collected_at": "2026-12-23T15:01:45Z",
       "topics": [
         "politics",
         "security",
@@ -1417,20 +1404,6 @@
       ]
     },
     {
-      "id": "82f6fe2643b8d787d0dcabbd",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "US and Colombia offer different accounts about survivors of strike against alleged drug boat",
-      "url": "https://english.elpais.com/usa/2026-12-22/us-and-colombia-offer-different-accounts-about-survivors-of-strike-against-alleged-drug-boat.html",
-      "published_at": "2026-12-22T14:27:18Z",
-      "collected_at": "2026-12-22T15:01:21Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "a3effb59f2a7b9a34d69ee36",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1498,6 +1471,20 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "d4e511309ae638a841f4a0d2",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Staying on track: How the EU can make the Lobito Corridor outlast Angola’s succession",
+      "url": "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession",
+      "published_at": "2026-12-21T14:23:28Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     },
     {
@@ -1624,6 +1611,20 @@
         "politics",
         "society",
         "security"
+      ]
+    },
+    {
+      "id": "e5f8ec0e0f26c8db97782c3b",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T17:22:40Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
@@ -1851,34 +1852,6 @@
       ]
     },
     {
-      "id": "0d7c03bce3c1f9054902d3a7",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "EUobserver’s 2027 expansion brings more reporting from central and eastern Europe – in five more languages",
-      "url": "https://euobserver.com/259955/euobservers-2027-expansion-brings-more-reporting-from-central-and-eastern-europe-in-five-more-languages",
-      "published_at": "2026-12-18T14:14:45Z",
-      "collected_at": "2026-12-22T15:01:21Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "5c7fe4a419e981cd391d5e82",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Crimean Bridge’s second arch visibly damaged after fresh attack by up to 300 drones (Ukraine Battlefield update, Day 1,758)",
-      "url": "https://euobserver.com/260741/crimean-bridges-second-arch-visibly-damaged-after-fresh-attack-by-up-to-300-drones-ukraine-battlefield-update-day-1758",
-      "published_at": "2026-12-18T14:11:09Z",
-      "collected_at": "2026-12-22T15:01:21Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "06d6b3d5de3f4fe33d349e5b",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -1984,20 +1957,6 @@
       "url": "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china",
       "published_at": "2026-12-16T14:34:49Z",
       "collected_at": "2026-12-22T16:01:31Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
-      "id": "2c64132a785d4ef6bec5eb9d",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China",
-      "url": "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china",
-      "published_at": "2026-12-16T12:11:48Z",
-      "collected_at": "2026-12-22T15:01:21Z",
       "topics": [
         "analysis",
         "foreign_policy",
@@ -2254,6 +2213,156 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "c0d3911d5f6dc69a26c8c66d",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Session 5b: The path to Ukraine’s membership of the EU: conversation with Ambassador-designate Kachka",
+      "url": "https://www.bruegel.org/node/12486",
+      "published_at": "2026-08-19T09:43:45Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "5a3e3db96cb218692abd7084",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Session 2a: Can the EU's better regulation agenda deliver competitiveness?",
+      "url": "https://www.bruegel.org/node/12451",
+      "published_at": "2026-07-23T09:23:23Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "d1b8e11cb3441dfa0a9ba6df",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Lunch",
+      "url": "https://www.bruegel.org/node/12382",
+      "published_at": "2026-07-03T09:24:08Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "b885317f8b1de2f3d05260d3",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Session 1b: Global monetary issues",
+      "url": "https://www.bruegel.org/node/12381",
+      "published_at": "2026-07-03T09:23:49Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "76143c5a3c61bc287c36d006",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Session 2b: What would make the European Economy secure in 2030?",
+      "url": "https://www.bruegel.org/node/12380",
+      "published_at": "2026-07-03T09:22:32Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "f36c6e1eec887d0c4440b1c9",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Coffee break",
+      "url": "https://www.bruegel.org/node/12379",
+      "published_at": "2026-07-03T09:21:33Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "f146d1b8cdec80f00d59f44d",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Session 1a: Europe's digital sovereignty: lessons from China's AI quest",
+      "url": "https://www.bruegel.org/node/12377",
+      "published_at": "2026-07-03T09:19:55Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "304866c5e5cd96591c8a1e23",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Session 6b: Can Europe become more “Schumpeterian” and how?",
+      "url": "https://www.bruegel.org/node/12376",
+      "published_at": "2026-07-03T09:15:28Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "8bb700b596ea76b272ba29a5",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Session 6a: European trade policy beyond FTAs: what is feasible without the US and China?",
+      "url": "https://www.bruegel.org/node/12375",
+      "published_at": "2026-07-03T09:14:28Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
+      ]
+    },
+    {
+      "id": "dce1e7db92428df69e8c043c",
+      "source_id": "bruegel",
+      "source_name": "Bruegel",
+      "title": "Coffee break",
+      "url": "https://www.bruegel.org/node/12374",
+      "published_at": "2026-07-03T09:13:11Z",
+      "collected_at": "2026-12-23T15:01:45Z",
+      "topics": [
+        "analysis",
+        "economy",
+        "energy",
+        "climate"
       ]
     }
   ]
