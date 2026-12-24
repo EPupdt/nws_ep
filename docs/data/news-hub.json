@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-23T22:31:35Z",
-  "last_successful_collection_at": "2026-12-23T22:31:35Z",
+  "generated_at": "2026-12-24T04:31:13Z",
+  "last_successful_collection_at": "2026-12-24T04:31:13Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-23T22:31:35Z",
-      "duration_ms": 39
+      "at": "2026-12-24T04:31:13Z",
+      "duration_ms": 373
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-23T22:31:35Z",
-      "duration_ms": 56
+      "at": "2026-12-24T04:31:13Z",
+      "duration_ms": 247
     },
     {
       "id": "france24",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-23T22:31:35Z",
-      "duration_ms": 68
+      "status": "ok",
+      "count": "24",
+      "at": "2026-12-24T04:31:13Z",
+      "duration_ms": 149
     },
     {
       "id": "euractiv",
@@ -33,60 +33,53 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-23T22:31:35Z",
-      "duration_ms": 27
+      "at": "2026-12-24T04:31:13Z",
+      "duration_ms": 232
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-23T22:31:35Z",
-      "duration_ms": 707
+      "at": "2026-12-24T04:31:13Z",
+      "duration_ms": 1003
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "61",
-      "at": "2026-12-23T22:31:35Z",
-      "duration_ms": 99
+      "at": "2026-12-24T04:31:13Z",
+      "duration_ms": 251
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-23T22:31:35Z",
-      "duration_ms": 97
+      "at": "2026-12-24T04:31:13Z",
+      "duration_ms": 169
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-23T22:31:35Z",
-      "duration_ms": 168
+      "at": "2026-12-24T04:31:13Z",
+      "duration_ms": 231
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-23T22:31:35Z",
-      "duration_ms": 148
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-24T04:31:13Z",
+      "duration_ms": 86
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Strikes Precede Proposed Truce in Ukraine",
-      "summary": "Russian missile strikes have killed at least 14 people across Ukraine shortly before a proposed holiday ceasefire. Finland also reported shooting down an unmanned object that crossed its eastern border from Russia.",
+      "title": "Finland downs border intrusion from Russia",
+      "summary": "Finland reported shooting down an unmanned object that crossed its eastern border from Russia. The incident comes amid heightened regional security concerns.",
       "article_ids": [
-        "e3e7957e6af8d4c11791491b",
         "e3c02086bf1085ef9087edf6"
       ],
       "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "headline": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-          "published_at": "2026-12-23T13:37:26Z"
-        },
         {
           "publisher": "BBC News Europe",
           "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
@@ -97,8 +90,8 @@
       "source_count": 1
     },
     {
-      "title": "France Presidential Election Rescheduled",
-      "summary": "France has officially brought forward its 2027 presidential election to April 11-25. The adjustment was made to avoid holding the subsequent round of voting immediately after May Day.",
+      "title": "France reschedules 2027 presidential election",
+      "summary": "French authorities have brought forward the 2027 presidential election to April 11-25. The scheduling change is intended to avoid a vote occurring immediately after the May Day holiday.",
       "article_ids": [
         "fda08aecbd2b1ea60771f360"
       ],
@@ -115,41 +108,40 @@
   ],
   "top_stories": [
     {
-      "title": "Conflict and Security in Ukraine",
-      "summary": "Multiple Russian missile strikes killed at least 14 people in Ukraine hours before a holiday ceasefire. International observers and regional partners continue to monitor the heightened military activity.",
+      "title": "Ukraine Conflict and Ceasefire Developments",
+      "summary": "A fragile Christmas truce has begun in Ukraine following a series of deadly Russian strikes on Ukrainian cities. Russian attacks prior to the ceasefire resulted in significant casualties and heightened regional tensions.",
       "article_ids": [
-        "e3e7957e6af8d4c11791491b",
-        "7d662f96776a60be0c256c1e"
+        "534ef2b4246478c124f6fb1a",
+        "e3e7957e6af8d4c11791491b"
       ],
       "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+          "headline": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+          "published_at": "2026-12-23T23:38:15Z"
+        },
         {
           "publisher": "BBC News Europe",
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
           "headline": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
           "published_at": "2026-12-23T13:37:26Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/261625/russia-steps-up-attacks-on-ukrainian-cities-before-christmas-ceasefire-italy-reportedly-to-donate-eurofightersukraine-battlefield-update-day-1762",
-          "headline": "Russia steps up attacks on Ukrainian cities before Christmas ceasefire; Italy reportedly to donate Eurofighters(Ukraine Battlefield update, day 1,762)",
-          "published_at": "2026-12-23T15:15:35Z"
         }
       ],
       "source_count": 2
     },
     {
-      "title": "European Political and Electoral Updates",
-      "summary": "France rescheduled its upcoming presidential election to take place in April rather than May. Meanwhile, Spanish conservatives took control of the new parliament with backing from the far right.",
+      "title": "Spain Parliament Control",
+      "summary": "Spain's conservatives have assumed control of the new parliament. This political development was achieved with support from the far-right.",
       "article_ids": [
-        "00ddeec737efbe43d7f03a64",
-        "fda08aecbd2b1ea60771f360"
+        "00ddeec737efbe43d7f03a64"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-          "headline": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
-          "published_at": "2026-12-23T15:26:18Z"
+          "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
+          "headline": "Spain's conservatives take control of new parliament with support from far right",
+          "published_at": "2026-12-23T19:00:10Z"
         }
       ],
       "source_count": 1
@@ -157,10 +149,37 @@
   ],
   "developing": [
     {
+      "label": "China · US · chips",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 3,
+      "latest_at": "2026-12-24T00:54:09Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+          "headline": "US and China extend trade truce by six months, freezing tariffs until July",
+          "published_at": "2026-12-24T00:54:09Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-23/us-congress-opens-new-chapter-in-standoff-with-china-over-chips-used-in-ai.html",
+          "headline": "US Congress opens new chapter in standoff with China over chips used in AI",
+          "published_at": "2026-12-23T11:51:22Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in",
+          "headline": "China considers rare earth export ban in response to US chip curbs, after warning Europe not to join in",
+          "published_at": "2026-12-23T11:08:34Z"
+        }
+      ]
+    },
+    {
       "label": "Clint · Eastwood · dies · Hollywood",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 7,
+      "item_count": 5,
       "latest_at": "2026-12-23T12:01:08Z",
       "sources": [
         {
@@ -174,27 +193,6 @@
           "url": "https://english.elpais.com/culture/2026-12-23/clint-eastwoods-love-for-and-indebtedness-to-mexico.html",
           "headline": "Clint Eastwood’s love for (and indebtedness to) Mexico",
           "published_at": "2026-12-23T10:28:56Z"
-        }
-      ]
-    },
-    {
-      "label": "US · warnings",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-23T19:32:43Z",
-      "sources": [
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/usa/2026-12-23/us-faces-snowstorms-flooding-and-tornado-warnings-ahead-of-christmas-eve.html",
-          "headline": "US faces warnings for snowstorms, flooding and tornadoes ahead of Christmas Eve",
-          "published_at": "2026-12-23T19:32:43Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in",
-          "headline": "China considers rare earth export ban in response to US chip curbs, after warning Europe not to join in",
-          "published_at": "2026-12-23T11:08:34Z"
         }
       ]
     },
@@ -230,6 +228,62 @@
     }
   ],
   "radar": [
+    {
+      "id": "d8cdc53dddea9dcafb8b8082",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Pakistani airstrikes kill several in Afghanistan as cross-border fighting escalates",
+      "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
+      "published_at": "2026-12-24T04:19:44Z",
+      "collected_at": "2026-12-24T04:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "0a162a388cf5f9acd7577291",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Dozens killed by El Niño-fueled heavy rain in Peru",
+      "url": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
+      "published_at": "2026-12-24T03:31:05Z",
+      "collected_at": "2026-12-24T04:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "7392d17d002006ccbaff5892",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "US and China extend trade truce by six months, freezing tariffs until July",
+      "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+      "published_at": "2026-12-24T00:54:09Z",
+      "collected_at": "2026-12-24T04:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "534ef2b4246478c124f6fb1a",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+      "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+      "published_at": "2026-12-23T23:38:15Z",
+      "collected_at": "2026-12-24T04:31:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "477e2ed2df3fc7bc87d82b97",
       "source_id": "france24",
