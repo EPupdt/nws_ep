@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-24T11:01:26Z",
-  "last_successful_collection_at": "2026-12-24T11:01:26Z",
+  "generated_at": "2026-12-24T11:31:14Z",
+  "last_successful_collection_at": "2026-12-24T11:31:14Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-24T11:01:26Z",
-      "duration_ms": 154
+      "at": "2026-12-24T11:31:14Z",
+      "duration_ms": 47
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "26",
-      "at": "2026-12-24T11:01:26Z",
-      "duration_ms": 170
+      "at": "2026-12-24T11:31:14Z",
+      "duration_ms": 316
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-24T11:01:26Z",
-      "duration_ms": 84
+      "at": "2026-12-24T11:31:14Z",
+      "duration_ms": 61
     },
     {
       "id": "euractiv",
@@ -33,43 +33,43 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-24T11:01:26Z",
-      "duration_ms": 223
+      "at": "2026-12-24T11:31:14Z",
+      "duration_ms": 27
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-24T11:01:26Z",
-      "duration_ms": 809
+      "at": "2026-12-24T11:31:14Z",
+      "duration_ms": 795
     },
     {
       "id": "el_pais_english",
       "status": "ok",
-      "count": "61",
-      "at": "2026-12-24T11:01:26Z",
-      "duration_ms": 391
+      "count": "60",
+      "at": "2026-12-24T11:31:14Z",
+      "duration_ms": 143
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-24T11:01:26Z",
-      "duration_ms": 119
+      "at": "2026-12-24T11:31:14Z",
+      "duration_ms": 140
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-24T11:01:26Z",
-      "duration_ms": 263
+      "at": "2026-12-24T11:31:14Z",
+      "duration_ms": 243
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-24T11:01:26Z",
-      "duration_ms": 101
+      "at": "2026-12-24T11:31:14Z",
+      "duration_ms": 124
     }
   ],
   "europe_now": [
@@ -170,37 +170,10 @@
   ],
   "developing": [
     {
-      "label": "Christmas · Heavy · US · rain",
+      "label": "China · US",
       "origin": "convergence",
-      "source_count": 3,
-      "item_count": 4,
-      "latest_at": "2026-12-24T10:53:16Z",
-      "sources": [
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/usa/2026-12-24/powerful-storm-to-bring-heavy-rain-to-us-east-coast-over-christmas-eve-and-christmas-day.html",
-          "headline": "Powerful storm to bring heavy rain to US East Coast over Christmas Eve and Christmas Day",
-          "published_at": "2026-12-24T10:53:16Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
-          "headline": "Heavy rain and snow disrupt holiday air travel across the eastern US",
-          "published_at": "2026-12-24T07:39:57Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-          "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-          "published_at": "2026-12-24T05:21:40Z"
-        }
-      ]
-    },
-    {
-      "label": "China · US · chips",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 3,
+      "source_count": 2,
+      "item_count": 2,
       "latest_at": "2026-12-24T00:54:09Z",
       "sources": [
         {
@@ -214,12 +187,6 @@
           "url": "https://english.elpais.com/usa/2026-12-23/us-congress-opens-new-chapter-in-standoff-with-china-over-chips-used-in-ai.html",
           "headline": "US Congress opens new chapter in standoff with China over chips used in AI",
           "published_at": "2026-12-23T11:51:22Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in",
-          "headline": "China considers rare earth export ban in response to US chip curbs, after warning Europe not to join in",
-          "published_at": "2026-12-23T11:08:34Z"
         }
       ]
     },
@@ -235,6 +202,21 @@
           "url": "https://www.france24.com/en/live-news/20261223-deadly-blast-puts-spotlight-on-problematic-serbia-russia-relations",
           "headline": "Deadly blast puts spotlight on problematic Serbia-Russia relations",
           "published_at": "2026-12-23T14:13:34Z"
+        }
+      ]
+    },
+    {
+      "label": "bombardment · ceasefire · Christmas · force",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-24T05:21:40Z",
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+          "published_at": "2026-12-24T05:21:40Z"
         }
       ]
     },
@@ -255,6 +237,34 @@
     }
   ],
   "radar": [
+    {
+      "id": "af6a84d476d66cbf2306b3aa",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The US military’s Santa-tracking mission: How a mistake became a Christmas tradition",
+      "url": "https://english.elpais.com/culture/2026-12-24/the-us-militarys-santa-tracking-mission-how-a-mistake-became-a-christmas-tradition.html",
+      "published_at": "2026-12-24T11:00:01Z",
+      "collected_at": "2026-12-24T11:31:14Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "b33b8243752b6125dbb5043b",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Christmas trees made of hammocks: Brazil puts a tropical twist on the holidays",
+      "url": "https://english.elpais.com/international/2026-12-24/christmas-trees-made-of-hammocks-and-other-attempts-to-bring-a-tropical-twist-to-the-holidays-in-brazil.html",
+      "published_at": "2026-12-24T10:54:40Z",
+      "collected_at": "2026-12-24T11:31:14Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "7d5a146b109b6875e9982a65",
       "source_id": "el_pais_english",
@@ -1138,34 +1148,6 @@
       ]
     },
     {
-      "id": "86782c1f66cdf704c554fc4c",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Polish region to fund “dating vouchers” for bringing singles together amid demographic crisis",
-      "url": "https://notesfrompoland.com/2026/12/23/polish-region-to-fund-dating-vouchers-for-bringing-singles-together-amid-demographic-crisis",
-      "published_at": "2026-12-23T11:01:01Z",
-      "collected_at": "2026-12-23T11:01:40Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "8a88cfcd8412912b3a217894",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Clint Eastwood’s love for (and indebtedness to) Mexico",
-      "url": "https://english.elpais.com/culture/2026-12-23/clint-eastwoods-love-for-and-indebtedness-to-mexico.html",
-      "published_at": "2026-12-23T10:28:56Z",
-      "collected_at": "2026-12-23T11:01:40Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "e336e7b1441f3a0ce5a06061",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1527,20 +1509,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "046f649e03c4413def7cdaef",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Systems over strongmen: Why Europe must fill Libya’s diplomatic vacuum",
-      "url": "https://ecfr.eu/article/systems-over-strongmen-why-europe-must-fill-libyas-diplomatic-vacuum",
-      "published_at": "2026-12-21T10:08:06Z",
-      "collected_at": "2026-12-23T11:01:40Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
       ]
     },
     {
@@ -2059,20 +2027,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "e4898fdb915d55d12005a124",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Are we heading for world war three? No, but maybe for something just as dangerous",
-      "url": "https://ecfr.eu/article/are-we-heading-for-world-war-three-no-but-maybe-for-something-just-as-dangerous",
-      "published_at": "2026-12-15T09:32:21Z",
-      "collected_at": "2026-12-23T11:01:40Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
       ]
     },
     {
