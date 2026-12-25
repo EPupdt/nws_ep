@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-25T05:31:15Z",
-  "last_successful_collection_at": "2026-12-25T05:31:15Z",
+  "generated_at": "2026-12-25T06:01:13Z",
+  "last_successful_collection_at": "2026-12-25T06:01:13Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-25T05:31:15Z",
-      "duration_ms": 560
+      "at": "2026-12-25T06:01:13Z",
+      "duration_ms": 327
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-25T05:31:15Z",
-      "duration_ms": 301
+      "at": "2026-12-25T06:01:13Z",
+      "duration_ms": 188
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-25T05:31:15Z",
-      "duration_ms": 162
+      "at": "2026-12-25T06:01:13Z",
+      "duration_ms": 155
     },
     {
       "id": "euractiv",
@@ -33,90 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-25T05:31:15Z",
-      "duration_ms": 74
+      "at": "2026-12-25T06:01:13Z",
+      "duration_ms": 85
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-25T05:31:15Z",
-      "duration_ms": 944
+      "at": "2026-12-25T06:01:13Z",
+      "duration_ms": 963
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-25T05:31:15Z",
-      "duration_ms": 263
+      "at": "2026-12-25T06:01:13Z",
+      "duration_ms": 269
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-25T05:31:15Z",
-      "duration_ms": 193
+      "at": "2026-12-25T06:01:13Z",
+      "duration_ms": 152
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-25T05:31:15Z",
-      "duration_ms": 556
+      "at": "2026-12-25T06:01:13Z",
+      "duration_ms": 208
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-25T05:31:15Z",
-      "duration_ms": 153
+      "at": "2026-12-25T06:01:13Z",
+      "duration_ms": 95
     }
   ],
   "europe_now": [
     {
-      "title": "Ukraine Christmas Truce Holds",
-      "summary": "A 48-hour Christmas ceasefire has taken effect in Ukraine as officials report the truce is largely holding despite reported violations.",
-      "article_ids": [
-        "54917b2437baa8f4489d2e43",
-        "8444c11f4c0b278273469cff"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-          "headline": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-          "published_at": "2026-12-24T19:54:09Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "published_at": "2026-12-24T17:14:35Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "Netherlands Bans Meta Smart Glasses",
-      "summary": "Dutch authorities have enacted a ban on the sale of Meta smart glasses within the Netherlands due to regulatory concerns.",
-      "article_ids": [
-        "b12dc5f95a48737d4fdcd02c"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "headline": "Sale of Meta smart glasses banned in Netherlands",
-          "published_at": "2026-12-24T12:32:00Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Ukraine Truce Developments",
-      "summary": "Ukrainian and Russian officials noted that a holiday ceasefire is mostly holding despite mutual accusations of violations. Meanwhile, Ukraine and its international allies have called for the temporary truce to be extended.",
+      "title": "Ukraine Christmas Truce",
+      "summary": "A 48-hour Christmas ceasefire has gone into effect in Ukraine, with both sides reporting some violations while maintaining a largely holding truce. Ukrainian and allied officials are calling for the temporary suspension to be extended into January.",
       "article_ids": [
         "54917b2437baa8f4489d2e43",
         "8444c11f4c0b278273469cff",
@@ -137,14 +96,71 @@
         }
       ],
       "source_count": 2
+    },
+    {
+      "title": "SpaceX Satellite Restrictions in Ukraine",
+      "summary": "SpaceX acknowledged that it restricted satellite internet speeds and connectivity in Ukraine to prevent unauthorized drone warfare utilization. The technical adjustment has generated significant regional discussion regarding military technology dependencies.",
+      "article_ids": [
+        "a4c95c53b5fbe7597bbcd38c",
+        "a993419bd6ffacc76a7d5717"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "published_at": "2026-12-24T12:04:53Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+          "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+          "published_at": "2026-12-24T11:08:00Z"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Netherlands Bans Meta Smart Glasses",
+      "summary": "Dutch authorities have enforced an official ban on the commercial sale of Meta smart glasses within the Netherlands. The regulatory action highlights growing European scrutiny over consumer technology and privacy standards.",
+      "article_ids": [
+        "b12dc5f95a48737d4fdcd02c"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "headline": "Sale of Meta smart glasses banned in Netherlands",
+          "published_at": "2026-12-24T12:32:00Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "France-Iran Diplomatic Tensions",
+      "summary": "French President Emmanuel Macron directly condemned Tehran's hostile actions directed against France during a formal telephone call with the Iranian president. The diplomatic exchange underscores deepening strains in bilateral relations between the two nations.",
+      "article_ids": [
+        "c34027a850e19748319b5543"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+          "headline": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+          "published_at": "2026-12-24T15:18:33Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "developing": [
     {
-      "label": "Christmas · Ceasefire · Ukrainians · US",
+      "label": "Ceasefire · Christmas · Ukrainians · brings",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 5,
+      "item_count": 4,
       "latest_at": "2026-12-24T19:53:56Z",
       "sources": [
         {
@@ -152,6 +168,27 @@
           "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
           "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
           "published_at": "2026-12-24T19:53:56Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-24/powerful-storm-to-bring-heavy-rain-to-us-east-coast-over-christmas-eve-and-christmas-day.html",
+          "headline": "Powerful storm to bring heavy rain to US East Coast over Christmas Eve and Christmas Day",
+          "published_at": "2026-12-24T10:53:16Z"
+        }
+      ]
+    },
+    {
+      "label": "Christmas · Santa",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-25T05:42:05Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
+          "headline": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+          "published_at": "2026-12-25T05:42:05Z"
         },
         {
           "publisher": "EL PAÍS English",
@@ -183,27 +220,6 @@
       ]
     },
     {
-      "label": "drone · SpaceX · Ukraine",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-24T12:04:53Z",
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-          "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-          "published_at": "2026-12-24T12:04:53Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-          "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-          "published_at": "2026-12-24T11:08:00Z"
-        }
-      ]
-    },
-    {
       "label": "election · France · presidential",
       "origin": "radar",
       "source_count": 1,
@@ -220,6 +236,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "87bebd8374ce291dafa3be9f",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+      "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
+      "published_at": "2026-12-25T05:42:05Z",
+      "collected_at": "2026-12-25T06:01:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "80f392c7ebfaf4040ac6facd",
       "source_id": "france24",
