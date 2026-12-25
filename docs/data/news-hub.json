@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-25T18:31:21Z",
-  "last_successful_collection_at": "2026-12-25T18:31:21Z",
+  "generated_at": "2026-12-25T19:01:29Z",
+  "last_successful_collection_at": "2026-12-25T19:01:29Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-25T18:31:21Z",
-      "duration_ms": 76
+      "at": "2026-12-25T19:01:29Z",
+      "duration_ms": 134
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-25T18:31:21Z",
-      "duration_ms": 182
+      "at": "2026-12-25T19:01:29Z",
+      "duration_ms": 111
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-25T18:31:21Z",
-      "duration_ms": 102
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-25T19:01:29Z",
+      "duration_ms": 75
     },
     {
       "id": "euractiv",
@@ -33,74 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-25T18:31:21Z",
-      "duration_ms": 81
+      "at": "2026-12-25T19:01:29Z",
+      "duration_ms": 48
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-25T18:31:21Z",
-      "duration_ms": 1231
+      "at": "2026-12-25T19:01:29Z",
+      "duration_ms": 1313
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-25T18:31:21Z",
-      "duration_ms": 159
+      "at": "2026-12-25T19:01:29Z",
+      "duration_ms": 144
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-25T18:31:21Z",
-      "duration_ms": 154
+      "at": "2026-12-25T19:01:29Z",
+      "duration_ms": 111
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-25T18:31:21Z",
-      "duration_ms": 357
+      "at": "2026-12-25T19:01:29Z",
+      "duration_ms": 197
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-25T18:31:21Z",
-      "duration_ms": 53
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-25T19:01:29Z",
+      "duration_ms": 248
     }
   ],
   "europe_now": [
     {
-      "title": "Finland Summons Russian Envoy After Airspace Violation",
-      "summary": "The Finnish government called in Russia's ambassador following an exceptional breach of the Nordic nation's airspace. NATO's leadership condemned the intrusion as a dangerous development connected to the broader Russia-Ukraine conflict.",
-      "article_ids": [
-        "946f15787265f4a059b33f18",
-        "05fb1f35899762fa591053e9"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-          "headline": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-          "published_at": "2026-12-25T14:42:36Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-          "headline": "Live: NATO chief slams Finland airspace violation as 'dangerous' result of Russia-Ukraine war",
-          "published_at": "2026-12-25T06:18:22Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Finland Challenges Russia Over Airspace Breach",
-      "summary": "Finnish authorities summoned the Russian ambassador after an exceptional violation of the country's national airspace. NATO's leadership warned that the incident represents a dangerous consequence of the war in Ukraine.",
+      "title": "Finland Airspace Breach",
+      "summary": "Finland summoned the Russian ambassador following what officials described as a serious and exceptional violation of the country's airspace. NATO's chief condemned the intrusion as a dangerous development linked to the ongoing conflict in Ukraine.",
       "article_ids": [
         "946f15787265f4a059b33f18",
         "05fb1f35899762fa591053e9"
@@ -122,12 +97,12 @@
       "source_count": 1
     },
     {
-      "title": "Mutual Accusations of Holiday Ceasefire Breaches in Ukraine",
-      "summary": "Ukrainian and Russian authorities traded accusations concerning alleged breaches of the agreed holiday ceasefire. Regional officials reported four casualties in the Zaporizhzhia district following Russian bombardments during the truce window.",
+      "title": "Ukraine Holiday Truce and Strikes",
+      "summary": "Kyiv and Moscow traded accusations regarding violations of the holiday ceasefire while ongoing strikes continued to impact the region. Meanwhile, the Kremlin dismissed calls to extend the temporary truce beyond its initial duration.",
       "article_ids": [
         "900a3f019a55508d0de4f21e",
         "5d74a01b191ffe2e1c7af69c",
-        "1a1c14dcca505ab4915ee371"
+        "8cdbcf88b6f24815b0615668"
       ],
       "sources": [
         {
@@ -137,42 +112,19 @@
           "published_at": "2026-12-25T11:33:43Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-          "headline": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
-          "published_at": "2026-12-25T06:18:22Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
+          "headline": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+          "published_at": "2026-12-24T14:15:54Z"
         }
       ],
-      "source_count": 1
-    },
+      "source_count": 2
+    }
+  ],
+  "top_stories": [
     {
-      "title": "Papal Christmas Message Urges Global Peace",
-      "summary": "Pope Leo delivered the annual Urbi et Orbi address from the Vatican, imploring world leaders to overcome global conflict and despair. The speech highlighted ongoing suffering in multiple war-torn regions, specifically mentioning Ukraine, Gaza, and Sudan.",
-      "article_ids": [
-        "0fc04810900151ea89ee2c1e",
-        "04d96c9d4e15817a031722e2",
-        "3146c0a2d49466cd3226c124",
-        "c0972d2721b9a7030e46bedb"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
-          "headline": "Pope seeks end to humanity's darkness",
-          "published_at": "2026-12-25T12:18:27Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
-          "headline": "Pope Leo prays for end to 'darkness' in Gaza, Sudan and Ukraine in 'Urbi et Orbi' blessing",
-          "published_at": "2026-12-25T03:25:43Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "France Accelerates Rollout of Pancreatic Cancer Therapy",
-      "summary": "Health authorities in France granted expedited approval for patients to access a pancreatic cancer drug named Rasonque. The decision is designed to fast-track availability of the specialized oncology treatment throughout the country.",
+      "title": "Medical Advancements in France",
+      "summary": "France has secured accelerated access to the new pancreatic cancer treatment known as Rasonque. This initiative aims to improve patient outcomes through faster implementation of specialized therapies.",
       "article_ids": [
         "6e82475547165437a27cb49d"
       ],
@@ -232,6 +184,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "9ff2dda6247e96d84843f517",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+      "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-25T18:28:00Z",
+      "collected_at": "2026-12-25T19:01:29Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
     {
       "id": "ee7c32cd2330a2e7e55d5e38",
       "source_id": "france24",
@@ -891,6 +857,20 @@
       ]
     },
     {
+      "id": "00004d5d68c758b6898a13fa",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ck622rypgmezo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T18:27:54Z",
+      "collected_at": "2026-12-25T19:01:29Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "9559d2d941643f8dbc06b018",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1451,6 +1431,20 @@
       ]
     },
     {
+      "id": "e0b2348429d64de1dd46643d",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Court orders birth certificate with same-sex parents to be recognised in Poland for first time",
+      "url": "https://notesfrompoland.com/2026/12/19/court-orders-birth-certificate-with-same-sex-parents-to-be-recognised-in-poland-for-first-time",
+      "published_at": "2026-12-19T18:18:31Z",
+      "collected_at": "2026-12-25T19:01:29Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "fcb8e72c8ed8fafda07846cf",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -1668,6 +1662,20 @@
       "url": "https://english.elpais.com/society/branded/2026-12-16/technology-that-keeps-us-close-to-what-matters-most-12-gifts-to-start-the-year-connected.html",
       "published_at": "2026-12-16T19:28:34Z",
       "collected_at": "2026-12-25T04:31:15Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "8d0ea803fe67be8a816dac2a",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Silicon Valley’s tech oligarchs are TV’s new obsession: ‘We’ve always loved stories about the rise and fall of lone heroes’",
+      "url": "https://english.elpais.com/culture/2026-12-15/silicon-valleys-tech-oligarchs-are-tvs-new-obsession-weve-always-loved-stories-about-the-rise-and-fall-of-lone-heroes.html",
+      "published_at": "2026-12-15T16:45:56Z",
+      "collected_at": "2026-12-25T19:01:29Z",
       "topics": [
         "politics",
         "society",
