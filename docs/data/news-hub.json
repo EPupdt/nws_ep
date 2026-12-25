@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-25T19:31:14Z",
-  "last_successful_collection_at": "2026-12-25T19:31:14Z",
+  "generated_at": "2026-12-25T20:01:37Z",
+  "last_successful_collection_at": "2026-12-25T20:01:37Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-25T19:31:14Z",
-      "duration_ms": 1910
+      "at": "2026-12-25T20:01:37Z",
+      "duration_ms": 38
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-25T19:31:14Z",
-      "duration_ms": 493
+      "at": "2026-12-25T20:01:37Z",
+      "duration_ms": 40
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-25T19:31:14Z",
-      "duration_ms": 122
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-25T20:01:37Z",
+      "duration_ms": 30
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-25T19:31:14Z",
-      "duration_ms": 319
+      "at": "2026-12-25T20:01:37Z",
+      "duration_ms": 22
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-25T19:31:14Z",
-      "duration_ms": 827
+      "at": "2026-12-25T20:01:37Z",
+      "duration_ms": 710
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-25T19:31:14Z",
-      "duration_ms": 271
+      "at": "2026-12-25T20:01:37Z",
+      "duration_ms": 111
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-25T19:31:14Z",
-      "duration_ms": 164
+      "at": "2026-12-25T20:01:37Z",
+      "duration_ms": 96
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-25T19:31:14Z",
-      "duration_ms": 196
+      "at": "2026-12-25T20:01:37Z",
+      "duration_ms": 161
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-25T19:31:14Z",
-      "duration_ms": 122
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-25T20:01:37Z",
+      "duration_ms": 429
     }
   ],
   "europe_now": [
     {
-      "title": "Finland Airspace Breach",
-      "summary": "Finland has officially summoned the Russian ambassador following what officials described as a serious and exceptional violation of national airspace. NATO leadership criticized the incident as a dangerous consequence stemming from the ongoing conflict in Ukraine.",
+      "title": "Finland Airspace Violation",
+      "summary": "Finland summoned the Russian ambassador following what authorities described as a serious and exceptional violation of national airspace. The incident drew sharp criticism from NATO leadership, who characterized the breach as a dangerous consequence of the ongoing conflict.",
       "article_ids": [
         "946f15787265f4a059b33f18",
         "05fb1f35899762fa591053e9"
@@ -97,12 +97,11 @@
       "source_count": 1
     },
     {
-      "title": "Ukraine Ceasefire Developments",
-      "summary": "Kyiv and Moscow have traded accusations regarding multiple violations of the holiday truce, even as both sides acknowledge the ceasefire is largely holding. Meanwhile, the Kremlin has officially dismissed growing international calls to extend the current 48-hour cessation of hostilities.",
+      "title": "Ukraine Truce Violations",
+      "summary": "Ukrainian and Russian authorities traded blame over multiple ceasefire violations during the holiday truce. Despite the brief pause in hostilities, strikes resulting in injuries were reported in regions including Zaporizhzhia.",
       "article_ids": [
         "900a3f019a55508d0de4f21e",
-        "8cdbcf88b6f24815b0615668",
-        "54917b2437baa8f4489d2e43"
+        "5d74a01b191ffe2e1c7af69c"
       ],
       "sources": [
         {
@@ -112,19 +111,19 @@
           "published_at": "2026-12-25T11:33:43Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
-          "headline": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-          "published_at": "2026-12-24T14:15:54Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+          "headline": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+          "published_at": "2026-12-25T06:18:22Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "Finland Summons Russian Ambassador Over Airspace Violation",
-      "summary": "Helsinki summoned the Russian envoy after detecting a serious and exceptional intrusion into national airspace. NATO officials strongly condemned the incursion as a dangerous development linked to the wider regional conflict.",
+      "title": "Finland Airspace Incident",
+      "summary": "Finland summoned the Russian ambassador after a serious violation of national airspace occurred. NATO officials strongly condemned the intrusion amid regional tensions.",
       "article_ids": [
         "946f15787265f4a059b33f18",
         "05fb1f35899762fa591053e9"
@@ -146,12 +145,11 @@
       "source_count": 1
     },
     {
-      "title": "Tensions Persist Amid Holiday Ceasefire in Ukraine",
-      "summary": "Both Ukrainian and Russian authorities reported localized violations while noting that the temporary holiday truce remains largely active. The Kremlin rejected proposals to extend the 48-hour agreement despite ongoing diplomatic appeals.",
+      "title": "Ukraine Ceasefire Status",
+      "summary": "Kyiv and Moscow traded accusations regarding breaches of the holiday ceasefire agreement. Casualties were reported in strikes despite the temporary truce.",
       "article_ids": [
         "900a3f019a55508d0de4f21e",
-        "8cdbcf88b6f24815b0615668",
-        "54917b2437baa8f4489d2e43"
+        "5d74a01b191ffe2e1c7af69c"
       ],
       "sources": [
         {
@@ -161,21 +159,21 @@
           "published_at": "2026-12-25T11:33:43Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
-          "headline": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-          "published_at": "2026-12-24T14:15:54Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+          "headline": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+          "published_at": "2026-12-25T06:18:22Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
   "developing": [
     {
-      "label": "Christmas · bring · Santa",
+      "label": "Christmas · Santa",
       "origin": "convergence",
-      "source_count": 3,
-      "item_count": 3,
+      "source_count": 2,
+      "item_count": 2,
       "latest_at": "2026-12-25T10:31:34Z",
       "sources": [
         {
@@ -189,27 +187,6 @@
           "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
           "headline": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
           "published_at": "2026-12-25T05:42:05Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-          "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-          "published_at": "2026-12-24T19:53:56Z"
-        }
-      ]
-    },
-    {
-      "label": "Christmas · despite · holding · largely",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-24T19:54:09Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-          "headline": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-          "published_at": "2026-12-24T19:54:09Z"
         }
       ]
     }
@@ -762,20 +739,6 @@
       ]
     },
     {
-      "id": "54917b2437baa8f4489d2e43",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-      "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-      "published_at": "2026-12-24T19:54:09Z",
-      "collected_at": "2026-12-24T20:01:19Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "fd70f369dfa448e4a9d31bbe",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -818,20 +781,6 @@
       ]
     },
     {
-      "id": "abc26292ad1bda1236433adb",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Foie gras, oysters and bûche de Noël: A look at France’s traditional Christmas feast",
-      "url": "https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast",
-      "published_at": "2026-12-24T12:50:09Z",
-      "collected_at": "2026-12-24T20:01:19Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "f1daa216fd2a9be4fd6f0821",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -843,6 +792,20 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "1b2fa3fc9c7043d281d81fa4",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Gen Z’s sex recession: ‘We’re so exhausted that by Friday, all we want to do is masturbate and sleep’",
+      "url": "https://english.elpais.com/health/2026-12-23/gen-zs-sex-recession-were-so-exhausted-that-by-friday-all-we-want-to-do-is-masturbate-and-sleep.html",
+      "published_at": "2026-12-23T19:28:52Z",
+      "collected_at": "2026-12-25T20:01:37Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -1182,20 +1145,6 @@
       ]
     },
     {
-      "id": "6deb627927f2c655afe29ecb",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "The EU and Dutch were both asleep at the wheel on impact of new US chip sanctions",
-      "url": "https://euobserver.com/261386/the-eu-and-the-netherlands-both-slept-on-the-ramifications-of-new-us-chip-controls",
-      "published_at": "2026-12-22T19:00:00Z",
-      "collected_at": "2026-12-24T19:31:29Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "f5d5d035f2500241200a4f1f",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1416,34 +1365,6 @@
       "topics": [
         "analysis",
         "foreign_policy",
-        "security"
-      ]
-    },
-    {
-      "id": "8c03763a73190f71b1008508",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-20T19:05:00Z",
-      "collected_at": "2026-12-24T19:31:29Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
-      "id": "9edcaecfd313ed7c1536969c",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-20T19:04:00Z",
-      "collected_at": "2026-12-24T19:31:29Z",
-      "topics": [
-        "politics",
-        "society",
         "security"
       ]
     },
@@ -1903,6 +1824,20 @@
       "url": "https://english.elpais.com/sports/2026-11-25/tara-davis-woodhall-olympic-gold-medalist-some-people-dont-find-muscles-sexy-but-i-couldnt-do-what-i-do-if-i-didnt-have-this-physique.html",
       "published_at": "2026-11-25T13:44:30Z",
       "collected_at": "2026-12-25T18:01:30Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "9e0a227b9159734c55b28e7c",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "EL PAÍS offers free Spanish lessons with Gymglish",
+      "url": "https://english.elpais.com/economy-and-business/2021-11-15/el-pais-offers-free-spanish-lessons-with-gymglish.html",
+      "published_at": "2021-11-15T14:10:11Z",
+      "collected_at": "2026-12-25T20:01:37Z",
       "topics": [
         "politics",
         "society",
