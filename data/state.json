@@ -1,9 +1,5 @@
 {
   "seen": {
-    "5ef96c8c013c7a90f27cd15c": "2026-12-23T06:31:18Z",
-    "c4bacf263b5bfea423015438": "2026-12-23T06:31:18Z",
-    "30f3b2ccd3c7879f0b68d2d6": "2026-12-23T06:31:18Z",
-    "736993c1028bb2b19df85bd4": "2026-12-23T06:31:18Z",
     "9702ee145b677882c51922b3": "2026-12-23T07:01:27Z",
     "a319513d7ee5503754b45777": "2026-12-23T07:01:27Z",
     "ce25d91375884ff98f905d34": "2026-12-23T07:31:15Z",
@@ -279,7 +275,8 @@
     "530112ff688d8fb2b47946ad": "2026-12-25T04:31:15Z",
     "777ab52885054d278e962b18": "2026-12-25T04:31:15Z",
     "87bebd8374ce291dafa3be9f": "2026-12-25T06:01:13Z",
-    "5d74a01b191ffe2e1c7af69c": "2026-12-25T06:31:17Z"
+    "5d74a01b191ffe2e1c7af69c": "2026-12-25T06:31:17Z",
+    "c0972d2721b9a7030e46bedb": "2026-12-25T07:01:26Z"
   },
   "radar": [
     {
@@ -304,6 +301,20 @@
       "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
       "published_at": "2026-12-25T05:42:05Z",
       "collected_at": "2026-12-25T06:01:13Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "c0972d2721b9a7030e46bedb",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Pope Leo prays for peace as world celebrates Christmas",
+      "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+      "published_at": "2026-12-25T03:25:43Z",
+      "collected_at": "2026-12-25T07:01:26Z",
       "topics": [
         "politics",
         "security",
@@ -2175,14 +2186,6 @@
   ],
   "recent_topics": [
     {
-      "at": "2026-12-23T20:01:25Z",
-      "title": "China Trade Pressures on Europe"
-    },
-    {
-      "at": "2026-12-23T21:01:15Z",
-      "title": "France Reschedules Presidential Election"
-    },
-    {
       "at": "2026-12-23T21:01:15Z",
       "title": "China Trade Pressures and European Policy"
     },
@@ -2493,6 +2496,14 @@
     {
       "at": "2026-12-25T06:31:17Z",
       "title": "SpaceX Satellite Restrictions in Ukraine"
+    },
+    {
+      "at": "2026-12-25T07:01:26Z",
+      "title": "Ukraine Conflict and Ceasefire Developments"
+    },
+    {
+      "at": "2026-12-25T07:01:26Z",
+      "title": "SpaceX Adjusts Starlink Speeds in Ukraine"
     }
   ],
   "alerts": [],
@@ -2500,59 +2511,11 @@
     "europe_now": [
       {
         "title": "Ukraine Christmas Truce Holds Despite Reports of Violations",
-        "summary": "A 48-hour Christmas ceasefire between Ukraine and Russia is largely holding despite reported violations and ongoing strikes in regions like Zaporizhzhia. Both Ukrainian and Russian leadership acknowledge the partial calm while European allies discuss potential extensions.",
-        "article_ids": [
-          "5d74a01b191ffe2e1c7af69c",
-          "54917b2437baa8f4489d2e43",
-          "8444c11f4c0b278273469cff"
-        ],
-        "sources": [
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-            "headline": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
-            "published_at": "2026-12-25T06:18:22Z"
-          },
-          {
-            "publisher": "BBC News Europe",
-            "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-            "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-            "published_at": "2026-12-24T17:14:35Z"
-          }
-        ],
-        "source_count": 2
-      },
-      {
-        "title": "SpaceX Restricts Starlink Speeds in Ukraine Over Drone Operations",
-        "summary": "SpaceX confirmed that it limited satellite connection speeds across Ukraine due to concerns regarding unauthorized military drone usage. The adjustments impact frontline communications and technology deployment within the ongoing conflict.",
-        "article_ids": [
-          "a4c95c53b5fbe7597bbcd38c",
-          "a993419bd6ffacc76a7d5717"
-        ],
-        "sources": [
-          {
-            "publisher": "BBC News Europe",
-            "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-            "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-            "published_at": "2026-12-24T12:04:53Z"
-          },
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-            "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-            "published_at": "2026-12-24T11:08:00Z"
-          }
-        ],
-        "source_count": 2
-      }
-    ],
-    "top_stories": [
-      {
-        "title": "Ukraine Conflict and Truce Developments",
-        "summary": "Ukrainian and Russian authorities report that a temporary holiday truce is mostly holding despite isolated violations. Meanwhile, international allies and local citizens evaluate the feasibility of extending the ceasefire into January.",
+        "summary": "A holiday ceasefire between Ukraine and Russia is mostly holding despite reported violations and ongoing strikes, while leaders and international allies weigh potential extensions into January.",
         "article_ids": [
           "54917b2437baa8f4489d2e43",
-          "8444c11f4c0b278273469cff"
+          "8444c11f4c0b278273469cff",
+          "25e381b61a7f27dbeecb35a4"
         ],
         "sources": [
           {
@@ -2571,8 +2534,50 @@
         "source_count": 2
       },
       {
-        "title": "SpaceX Satellite Restrictions in Ukraine",
-        "summary": "SpaceX adjusted its Starlink network speeds in Ukraine following security concerns over drone warfare adaptations. The company implemented these technological restrictions to regulate satellite utilization in active combat zones.",
+        "title": "Netherlands Bans Sales of Meta Smart Glasses",
+        "summary": "Dutch authorities have enacted a ban on the sale of Meta smart glasses within the country, impacting the tech giant's wearable device market in Europe.",
+        "article_ids": [
+          "b12dc5f95a48737d4fdcd02c"
+        ],
+        "sources": [
+          {
+            "publisher": "BBC News Europe",
+            "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+            "headline": "Sale of Meta smart glasses banned in Netherlands",
+            "published_at": "2026-12-24T12:32:00Z"
+          }
+        ],
+        "source_count": 1
+      }
+    ],
+    "top_stories": [
+      {
+        "title": "Ukraine Conflict and Ceasefire Developments",
+        "summary": "A 48-hour holiday ceasefire between Ukraine and Russia has taken effect following intense prior strikes. Both nations report that the truce is largely holding despite localized violations and ongoing discussions regarding a potential extension.",
+        "article_ids": [
+          "54917b2437baa8f4489d2e43",
+          "8444c11f4c0b278273469cff",
+          "a58dee9143e434c875fc186f"
+        ],
+        "sources": [
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+            "headline": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+            "published_at": "2026-12-24T19:54:09Z"
+          },
+          {
+            "publisher": "BBC News Europe",
+            "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+            "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+            "published_at": "2026-12-24T17:14:35Z"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "title": "SpaceX Adjusts Starlink Speeds in Ukraine",
+        "summary": "SpaceX has acknowledged that it restricted satellite internet speeds in Ukraine due to concerns involving unauthorized drone warfare operations. The adjustments highlight the critical intersection of commercial satellite technology and active military engagements.",
         "article_ids": [
           "a4c95c53b5fbe7597bbcd38c",
           "a993419bd6ffacc76a7d5717"
@@ -2595,7 +2600,7 @@
       }
     ]
   },
-  "last_collection_at": "2026-12-25T06:31:17Z",
+  "last_collection_at": "2026-12-25T07:01:26Z",
   "llm_quota_cooldowns": {
     "gemini:gemini-4-hydrogen": "2026-12-25T08:00:00Z",
     "gemini:gemini-3.8-flash": "2026-12-25T08:00:00Z"
