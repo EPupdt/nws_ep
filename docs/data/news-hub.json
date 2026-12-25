@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-25T20:31:27Z",
-  "last_successful_collection_at": "2026-12-25T20:31:27Z",
+  "generated_at": "2026-12-25T21:01:27Z",
+  "last_successful_collection_at": "2026-12-25T21:01:27Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-25T20:31:27Z",
-      "duration_ms": 581
+      "at": "2026-12-25T21:01:27Z",
+      "duration_ms": 313
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-25T20:31:27Z",
-      "duration_ms": 311
+      "at": "2026-12-25T21:01:27Z",
+      "duration_ms": 501
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-25T20:31:27Z",
-      "duration_ms": 223
+      "at": "2026-12-25T21:01:27Z",
+      "duration_ms": 97
     },
     {
       "id": "euractiv",
@@ -33,43 +33,43 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-25T20:31:27Z",
-      "duration_ms": 74
+      "at": "2026-12-25T21:01:27Z",
+      "duration_ms": 53
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-25T20:31:27Z",
-      "duration_ms": 1230
+      "at": "2026-12-25T21:01:27Z",
+      "duration_ms": 785
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-25T20:31:27Z",
-      "duration_ms": 151
+      "at": "2026-12-25T21:01:27Z",
+      "duration_ms": 909
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-25T20:31:27Z",
-      "duration_ms": 121
+      "at": "2026-12-25T21:01:27Z",
+      "duration_ms": 164
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-25T20:31:27Z",
-      "duration_ms": 180
+      "at": "2026-12-25T21:01:27Z",
+      "duration_ms": 238
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-25T20:31:27Z",
-      "duration_ms": 225
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-25T21:01:27Z",
+      "duration_ms": 72
     }
   ],
   "europe_now": [
@@ -189,9 +189,52 @@
           "published_at": "2026-12-25T05:42:05Z"
         }
       ]
+    },
+    {
+      "label": "blast · Finals · French · Knicks",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-25T20:29:56Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
+          "headline": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
+          "published_at": "2026-12-25T20:29:56Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "8ed43dc6f82af971227d03e1",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
+      "url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
+      "published_at": "2026-12-25T20:29:56Z",
+      "collected_at": "2026-12-25T21:01:27Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "8771b10fc3c28a853e31047c",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+      "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+      "published_at": "2026-12-25T18:45:39Z",
+      "collected_at": "2026-12-25T21:01:27Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "9ff2dda6247e96d84843f517",
       "source_id": "dw_europe",
@@ -1117,34 +1160,6 @@
       ]
     },
     {
-      "id": "12418d98e9469928e8456f98",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T20:04:03Z",
-      "collected_at": "2026-12-24T20:31:28Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "cfe390c930fd42a4f82dcaf0",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Sufjan Stevens and the miracle of beautiful Christmas carols",
-      "url": "https://english.elpais.com/culture/2026-12-22/sufjan-stevens-and-the-miracle-of-beautiful-christmas-carols.html",
-      "published_at": "2026-12-22T19:32:11Z",
-      "collected_at": "2026-12-24T20:31:28Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "f5d5d035f2500241200a4f1f",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1184,6 +1199,20 @@
         "institutions",
         "policy",
         "rights"
+      ]
+    },
+    {
+      "id": "26a2585ca6bad59665a5b047",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T18:35:49Z",
+      "collected_at": "2026-12-25T21:01:27Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
