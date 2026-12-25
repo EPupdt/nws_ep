@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-25T21:31:19Z",
-  "last_successful_collection_at": "2026-12-25T21:31:19Z",
+  "generated_at": "2026-12-25T22:01:38Z",
+  "last_successful_collection_at": "2026-12-25T22:01:38Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-25T21:31:19Z",
-      "duration_ms": 205
+      "at": "2026-12-25T22:01:38Z",
+      "duration_ms": 109
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-25T21:31:19Z",
-      "duration_ms": 209
+      "at": "2026-12-25T22:01:38Z",
+      "duration_ms": 170
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-25T21:31:19Z",
-      "duration_ms": 130
+      "at": "2026-12-25T22:01:38Z",
+      "duration_ms": 80
     },
     {
       "id": "euractiv",
@@ -33,43 +33,43 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-25T21:31:19Z",
-      "duration_ms": 367
+      "at": "2026-12-25T22:01:38Z",
+      "duration_ms": 34
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-25T21:31:19Z",
-      "duration_ms": 1077
+      "at": "2026-12-25T22:01:38Z",
+      "duration_ms": 1252
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-25T21:31:19Z",
-      "duration_ms": 202
+      "at": "2026-12-25T22:01:38Z",
+      "duration_ms": 159
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-25T21:31:19Z",
-      "duration_ms": 169
+      "at": "2026-12-25T22:01:38Z",
+      "duration_ms": 110
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-25T21:31:19Z",
-      "duration_ms": 614
+      "at": "2026-12-25T22:01:38Z",
+      "duration_ms": 208
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-25T21:31:19Z",
-      "duration_ms": 71
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-25T22:01:38Z",
+      "duration_ms": 226
     }
   ],
   "europe_now": [
@@ -110,15 +110,9 @@
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
           "headline": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
           "published_at": "2026-12-25T21:14:34Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
-          "headline": "Kyiv, Moscow trade blame over ceasefire violations",
-          "published_at": "2026-12-25T11:33:43Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
   "top_stories": [
@@ -196,6 +190,21 @@
           "url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
           "headline": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
           "published_at": "2026-12-25T20:29:56Z"
+        }
+      ]
+    },
+    {
+      "label": "blame · ceasefire · Kyiv · Moscow",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-25T11:33:43Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+          "headline": "Kyiv, Moscow trade blame over ceasefire violations",
+          "published_at": "2026-12-25T11:33:43Z"
         }
       ]
     }
@@ -814,34 +823,6 @@
       "topics": [
         "politics",
         "security",
-        "society"
-      ]
-    },
-    {
-      "id": "fd70f369dfa448e4a9d31bbe",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T19:53:56Z",
-      "collected_at": "2026-12-24T22:01:22Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "8cdbcf88b6f24815b0615668",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-      "url": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T14:15:54Z",
-      "collected_at": "2026-12-24T22:01:22Z",
-      "topics": [
-        "breaking",
-        "politics",
         "society"
       ]
     },
