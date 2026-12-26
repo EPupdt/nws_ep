@@ -237,7 +237,8 @@
     "223ae407f733387d8bdcf09c": "2026-12-26T17:01:31Z",
     "29199ca0355c93094aa410bf": "2026-12-26T17:01:31Z",
     "027fa825f4416bfade94e0b2": "2026-12-26T17:31:31Z",
-    "86544497f8c6aa2462230f8f": "2026-12-26T17:31:31Z"
+    "86544497f8c6aa2462230f8f": "2026-12-26T17:31:31Z",
+    "b4451f4bb5713f26eb629475": "2026-12-26T18:01:25Z"
   },
   "radar": [
     {
@@ -335,6 +336,20 @@
       "topics": [
         "politics",
         "security",
+        "society"
+      ]
+    },
+    {
+      "id": "b4451f4bb5713f26eb629475",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T13:05:14Z",
+      "collected_at": "2026-12-26T18:01:25Z",
+      "topics": [
+        "breaking",
+        "politics",
         "society"
       ]
     },
@@ -1895,14 +1910,6 @@
   ],
   "recent_topics": [
     {
-      "at": "2026-12-25T11:31:06Z",
-      "title": "France and Iran Tensions"
-    },
-    {
-      "at": "2026-12-25T12:01:19Z",
-      "title": "Ukraine Truce Status and Extension Rejection"
-    },
-    {
       "at": "2026-12-25T12:01:19Z",
       "title": "Papal Christmas Address Highlights Global Conflicts"
     },
@@ -2213,6 +2220,14 @@
     {
       "at": "2026-12-26T17:31:31Z",
       "title": "Serbia Presidential Election"
+    },
+    {
+      "at": "2026-12-26T18:01:25Z",
+      "title": "Conflict Resumption in Ukraine"
+    },
+    {
+      "at": "2026-12-26T18:01:25Z",
+      "title": "Serbia Presidential Election"
     }
   ],
   "alerts": [],
@@ -2220,10 +2235,12 @@
     "europe_now": [
       {
         "title": "Resumption of Conflict in Ukraine",
-        "summary": "Russian missile strikes resumed across Ukraine following the conclusion of the Christmas ceasefire. The renewed attacks caused casualties and infrastructure damage in Kyiv.",
+        "summary": "Russian missile strikes have hit Kyiv and other regions following the conclusion of the Christmas ceasefire, resulting in casualties and disruptions to heating and water services. Ukrainian leadership has also warned of potential massive attacks ahead of future ceasefires.",
         "article_ids": [
           "223ae407f733387d8bdcf09c",
-          "aa3ff0b134cc5f298ef012a7"
+          "aa3ff0b134cc5f298ef012a7",
+          "b4451f4bb5713f26eb629475",
+          "dd5d0eb612f91dd56f66762a"
         ],
         "sources": [
           {
@@ -2233,10 +2250,26 @@
             "published_at": "2026-12-26T16:58:49Z"
           },
           {
+            "publisher": "BBC News Europe",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+            "published_at": "2026-12-26T13:05:14Z"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "title": "Nordic Airspace Incursion",
+        "summary": "A suspected Russian aircraft was detected near Porvoo in Finland, prompting a diplomatic response and heightened security focus regarding Nordic airspace.",
+        "article_ids": [
+          "7f3c8835abfb00a4de32405a"
+        ],
+        "sources": [
+          {
             "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
-            "headline": "Russia restarts strikes across Ukraine",
-            "published_at": "2026-12-26T14:18:37Z"
+            "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
+            "headline": "Suspected Russian plane near Porvoo",
+            "published_at": "2026-12-26T09:31:29Z"
           }
         ],
         "source_count": 1
@@ -2244,11 +2277,12 @@
     ],
     "top_stories": [
       {
-        "title": "Ukraine Conflict Updates",
-        "summary": "Russian forces resumed military strikes across Ukraine after the Christmas truce ended. The subsequent attacks resulted in casualties and left multiple residential buildings without heat or water.",
+        "title": "Conflict Resumption in Ukraine",
+        "summary": "Missile strikes hit Kyiv after the Christmas truce ended, causing casualties and leaving residential buildings without heating or water. Ukrainian officials warned the public about the risk of further large-scale Russian attacks.",
         "article_ids": [
           "223ae407f733387d8bdcf09c",
-          "aa3ff0b134cc5f298ef012a7"
+          "027fa825f4416bfade94e0b2",
+          "dd5d0eb612f91dd56f66762a"
         ],
         "sources": [
           {
@@ -2258,17 +2292,17 @@
             "published_at": "2026-12-26T16:58:49Z"
           },
           {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
-            "headline": "Russia restarts strikes across Ukraine",
-            "published_at": "2026-12-26T14:18:37Z"
+            "publisher": "Deutsche Welle",
+            "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-eu-2092-rdf",
+            "headline": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+            "published_at": "2026-12-26T17:10:00Z"
           }
         ],
-        "source_count": 1
+        "source_count": 2
       },
       {
         "title": "Serbia Presidential Election",
-        "summary": "Serbia is preparing to hold a presidential election amidst political developments. The ruling party's actions have included a boycott of the upcoming vote.",
+        "summary": "Serbia is preparing to hold a presidential election amidst political developments and an announced boycott by the SNS party. The electoral process highlights ongoing political shifts within the region.",
         "article_ids": [
           "25bc1689388dda501456eec7",
           "20a3fa3a4d7232dc2c61d3e3"
@@ -2279,13 +2313,19 @@
             "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
             "headline": "Serbia to hold presidential election",
             "published_at": "2026-12-26T17:00:48Z"
+          },
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
+            "headline": "Vucic's SNS boycotting presidential vote",
+            "published_at": "2026-12-26T09:34:27Z"
           }
         ],
         "source_count": 1
       }
     ]
   },
-  "last_collection_at": "2026-12-26T17:31:31Z",
+  "last_collection_at": "2026-12-26T18:01:25Z",
   "llm_quota_cooldowns": {
     "gemini:gemini-4-hydrogen": "2026-12-27T08:00:00Z",
     "gemini:gemini-3.8-flash": "2026-12-27T08:00:00Z"
