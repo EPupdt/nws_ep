@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-27T16:31:18Z",
-  "last_successful_collection_at": "2026-12-27T16:31:18Z",
+  "generated_at": "2026-12-27T17:01:24Z",
+  "last_successful_collection_at": "2026-12-27T17:01:24Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-27T16:31:18Z",
-      "duration_ms": 560
+      "at": "2026-12-27T17:01:24Z",
+      "duration_ms": 515
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-27T16:31:18Z",
-      "duration_ms": 386
+      "at": "2026-12-27T17:01:24Z",
+      "duration_ms": 205
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-27T16:31:18Z",
-      "duration_ms": 111
+      "at": "2026-12-27T17:01:24Z",
+      "duration_ms": 66
     },
     {
       "id": "euractiv",
@@ -33,53 +33,58 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-27T16:31:18Z",
-      "duration_ms": 84
+      "at": "2026-12-27T17:01:24Z",
+      "duration_ms": 89
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-27T16:31:18Z",
-      "duration_ms": 1002
+      "at": "2026-12-27T17:01:24Z",
+      "duration_ms": 940
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-27T16:31:18Z",
-      "duration_ms": 238
+      "at": "2026-12-27T17:01:24Z",
+      "duration_ms": 263
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-27T16:31:18Z",
-      "duration_ms": 196
+      "at": "2026-12-27T17:01:24Z",
+      "duration_ms": 163
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-27T16:31:18Z",
-      "duration_ms": 275
+      "at": "2026-12-27T17:01:24Z",
+      "duration_ms": 226
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-27T16:31:18Z",
-      "duration_ms": 87
+      "at": "2026-12-27T17:01:24Z",
+      "duration_ms": 98
     }
   ],
   "europe_now": [
     {
-      "title": "Serbia Presidential Election",
-      "summary": "Voters in Serbia are casting ballots in a presidential election held under the shadow of recent deadly factory blasts. Polling stations opened across the country following a campaign heavily impacted by the industrial tragedy.",
+      "title": "Serbian Presidential Vote Underway Following Fatal Factory Blasts",
+      "summary": "Voters across Serbia are participating in a presidential election that opened on December 27. The national ballot is proceeding in the wake of recent fatal explosions at a domestic weapons manufacturing facility.",
       "article_ids": [
         "b11a17ab1f69fca05eb286af",
+        "caf4f308225f719dac310185",
         "43a7f8e08cef6def27c2efdf",
-        "ab093df3d96b0eb61ec2c367"
+        "ab093df3d96b0eb61ec2c367",
+        "3b07439efe461813d9927b92",
+        "0ade6ecfc1c756ee8ec51ba0",
+        "4dcd5e68e8ed27fe9e6fa9ad",
+        "7c11fbd08b570fbf51d72d52"
       ],
       "sources": [
         {
@@ -100,24 +105,78 @@
   ],
   "top_stories": [
     {
-      "title": "Serbian Presidential Vote",
-      "summary": "Serbian citizens have headed to the polls to elect a new president. The electoral process takes place while the campaign remains overshadowed by recent deadly factory explosions.",
+      "title": "Presidential Election in Serbia",
+      "summary": "Polling stations opened in Serbia on December 27 for a presidential ballot, according to France 24 English and Deutsche Welle. Both outlets report that the vote is taking place following fatal explosions at a domestic arms factory.",
       "article_ids": [
+        "b11a17ab1f69fca05eb286af",
+        "caf4f308225f719dac310185",
+        "43a7f8e08cef6def27c2efdf",
         "ab093df3d96b0eb61ec2c367",
-        "3b07439efe461813d9927b92"
+        "3b07439efe461813d9927b92",
+        "0ade6ecfc1c756ee8ec51ba0",
+        "4dcd5e68e8ed27fe9e6fa9ad",
+        "7c11fbd08b570fbf51d72d52"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
-          "headline": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign",
-          "published_at": "2026-12-27T07:54:49Z"
+          "url": "https://www.france24.com/en/voting-underway-in-serbia",
+          "headline": "Voting underway in Serbia",
+          "published_at": "2026-12-27T13:16:36Z"
         },
         {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Serbia votes for president in shadow of factory blasts",
+          "published_at": "2026-12-27T09:46:00Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Permanent Closure of Paris Department Store BHV",
+      "summary": "France 24 English reports that the historic Paris department store BHV has closed permanently. The December 27 report covers the end of operations at the longstanding French retail establishment.",
+      "article_ids": [
+        "4ebe590ae9cb1edeb94b1802"
+      ],
+      "sources": [
+        {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
-          "headline": "Polls open in Serbian presidential vote in wake of deadly factory blast",
-          "published_at": "2026-12-27T07:54:49Z"
+          "url": "https://www.france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
+          "headline": "Bazar no more: Historic Paris department store BHV shuts for good",
+          "published_at": "2026-12-27T10:55:41Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Urban Mobility Transformation in Paris",
+      "summary": "An EL PAÍS English feature examines how Paris has significantly curtailed the role of automobiles within the city. The article frames the French capital's urban shift around the 15-minute city model.",
+      "article_ids": [
+        "3b53a02ebd259d023d6a412f"
+      ],
+      "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/lifestyle/2026-12-27/the-15-minute-miracle-or-how-paris-dethroned-the-car.html",
+          "headline": "The 15-minute miracle, or how Paris dethroned the car",
+          "published_at": "2026-12-27T04:00:00Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "European Football Ties with Africa",
+      "summary": "An EUobserver article examines the commercial and institutional relationship between European football and Africa. The report characterizes the arrangement as unequal, contrasting global branding strategies with local supporter culture.",
+      "article_ids": [
+        "7eb16dabd89487cce9f3ec0b"
+      ],
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/260188/tribal-fans-but-global-brands-european-footballs-lopsided-deal-with-africa",
+          "headline": "Tribal fans but global brands – European football’s lopsided deal with Africa",
+          "published_at": "2026-12-27T08:34:00Z"
         }
       ],
       "source_count": 1
@@ -125,10 +184,10 @@
   ],
   "developing": [
     {
-      "label": "ceasefire · Christmas · ends · Kyiv",
+      "label": "Russian · strikes",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 3,
+      "item_count": 2,
       "latest_at": "2026-12-26T21:11:33Z",
       "sources": [
         {
@@ -146,6 +205,21 @@
       ]
     },
     {
+      "label": "blasts · deadly · factory · Polls",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 4,
+      "latest_at": "2026-12-27T07:54:49Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+          "headline": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign",
+          "published_at": "2026-12-27T07:54:49Z"
+        }
+      ]
+    },
+    {
       "label": "Cameroon · concert · crush · French",
       "origin": "radar",
       "source_count": 1,
@@ -157,36 +231,6 @@
           "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
           "headline": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
           "published_at": "2026-12-27T15:41:04Z"
-        }
-      ]
-    },
-    {
-      "label": "election · hold · presidential · Serbia",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-26T17:00:48Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-          "headline": "Serbia to hold presidential election",
-          "published_at": "2026-12-26T17:00:48Z"
-        }
-      ]
-    },
-    {
-      "label": "accuses · airspace · days · Finland",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-26T16:48:08Z",
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "published_at": "2026-12-26T16:48:08Z"
         }
       ]
     }
@@ -1061,6 +1105,48 @@
       ]
     },
     {
+      "id": "c0b85228be4e7effdb277cda",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "No contact with women and time to study the Torah: the Israeli army brigades for ultra-Orthodox Jews",
+      "url": "https://english.elpais.com/international/2026-12-23/no-contact-with-women-and-time-to-study-the-torah-the-israeli-army-brigades-for-ultra-orthodox-jews.html",
+      "published_at": "2026-12-23T16:04:23Z",
+      "collected_at": "2026-12-27T17:01:24Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "80f67a51c3413e30e29ebc01",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "How Babiš could follow Orbán’s recipe for weakening Czech democracy",
+      "url": "https://euobserver.com/260975/how-babis-could-follow-orbans-recipe-for-weakening-czech-democracy",
+      "published_at": "2026-12-23T15:54:00Z",
+      "collected_at": "2026-12-27T17:01:24Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "732660149daa84e8259794ca",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The promise and pitfalls of the new blood test for cancer: ‘It has not demonstrated clinical benefit’",
+      "url": "https://english.elpais.com/health/2026-12-23/the-promise-and-pitfalls-of-the-new-blood-test-for-cancer-it-has-not-demonstrated-clinical-benefit.html",
+      "published_at": "2026-12-23T15:39:37Z",
+      "collected_at": "2026-12-27T17:01:24Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "7d662f96776a60be0c256c1e",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1341,6 +1427,20 @@
       ]
     },
     {
+      "id": "051601996723ef8963f9fb4f",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Factory setting: How the EU can make its India deal work",
+      "url": "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work",
+      "published_at": "2026-12-21T14:49:42Z",
+      "collected_at": "2026-12-27T17:01:24Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
       "id": "29fa361a31edd524cd719294",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -1572,6 +1672,62 @@
       "url": "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government",
       "published_at": "2026-12-18T15:54:11Z",
       "collected_at": "2026-12-26T18:31:24Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "16cda844f2e08e71c4bdb6e1",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "British survivor of Kraków terror shooting seeks heroic Polish man who saved his life",
+      "url": "https://notesfrompoland.com/2026/12/17/british-survivor-of-krakow-terror-shooting-seeks-heroic-polish-man-who-saved-his-life",
+      "published_at": "2026-12-17T15:05:32Z",
+      "collected_at": "2026-12-27T17:01:24Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "4eca0d8c463d5940726c9677",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "ECB raises interest rates again amid Iran war energy inflation",
+      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-17T14:54:00Z",
+      "collected_at": "2026-12-27T17:01:24Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "0b2d6afb17a9eb25fa7c488e",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Before the phone rings: Why the EU should revive the Serbia-Kosovo dialogue",
+      "url": "https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue",
+      "published_at": "2026-12-17T14:32:53Z",
+      "collected_at": "2026-12-27T17:01:24Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "51816a1aad57c11f348b5a14",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Hugs and hummus: Why Europe’s peacebuilding model is failing Palestinian civil society",
+      "url": "https://ecfr.eu/article/hugs-and-hummus-why-europes-peacebuilding-model-is-failing-palestinian-civil-society",
+      "published_at": "2026-12-17T14:28:09Z",
+      "collected_at": "2026-12-27T17:01:24Z",
       "topics": [
         "analysis",
         "foreign_policy",
