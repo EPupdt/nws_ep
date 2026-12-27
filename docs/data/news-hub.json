@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-27T11:01:28Z",
-  "last_successful_collection_at": "2026-12-27T11:01:28Z",
+  "generated_at": "2026-12-27T11:31:15Z",
+  "last_successful_collection_at": "2026-12-27T11:31:15Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-27T11:01:28Z",
-      "duration_ms": 237
+      "at": "2026-12-27T11:31:15Z",
+      "duration_ms": 288
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-27T11:01:28Z",
-      "duration_ms": 33
+      "at": "2026-12-27T11:31:15Z",
+      "duration_ms": 62
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-27T11:01:28Z",
-      "duration_ms": 195
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-27T11:31:15Z",
+      "duration_ms": 102
     },
     {
       "id": "euractiv",
@@ -33,70 +33,52 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-27T11:01:28Z",
-      "duration_ms": 94
+      "at": "2026-12-27T11:31:15Z",
+      "duration_ms": 260
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-27T11:01:28Z",
-      "duration_ms": 1222
+      "at": "2026-12-27T11:31:15Z",
+      "duration_ms": 813
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-27T11:01:28Z",
-      "duration_ms": 147
+      "at": "2026-12-27T11:31:15Z",
+      "duration_ms": 160
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-27T11:01:28Z",
-      "duration_ms": 131
+      "at": "2026-12-27T11:31:15Z",
+      "duration_ms": 154
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-27T11:01:28Z",
-      "duration_ms": 261
+      "at": "2026-12-27T11:31:15Z",
+      "duration_ms": 219
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-27T11:01:28Z",
-      "duration_ms": 54
+      "at": "2026-12-27T11:31:15Z",
+      "duration_ms": 103
     }
   ],
   "europe_now": [
     {
-      "title": "Serbia Presidential Election",
-      "summary": "Voters in Serbia are casting ballots in a presidential election held amidst heightened security concerns following recent fatal factory blasts that impacted the campaign. Polling stations opened across the country as candidates competed for the presidency under the shadow of the industrial disaster.",
-      "article_ids": [
-        "43a7f8e08cef6def27c2efdf",
-        "ab093df3d96b0eb61ec2c367"
-      ],
-      "sources": [
-        {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-eu-2092-rdf",
-          "headline": "Serbia votes for president in shadow of factory blasts",
-          "published_at": "2026-12-27T09:46:00Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Resumption of Hostilities in Ukraine",
-      "summary": "Russian military strikes resumed across Ukraine following the conclusion of a Christmas ceasefire, resulting in casualties and infrastructure damage. Officials in Kyiv reported multiple attacks affecting residential buildings and heating services, while warnings were issued regarding potential further large-scale strikes.",
+      "title": "Resumption of Conflict in Ukraine",
+      "summary": "Russian military strikes have resumed across Ukraine following the conclusion of the Christmas ceasefire period, causing casualties and infrastructural damage in Kyiv. President Volodymyr Zelenskyy has issued warnings regarding potential large-scale attacks ahead of the upcoming new year.",
       "article_ids": [
         "ef41731425d75d124bcdc0d0",
-        "223ae407f733387d8bdcf09c",
-        "af1c0cabca46471ba160ae6a"
+        "223ae407f733387d8bdcf09c"
       ],
       "sources": [
         {
@@ -113,12 +95,10 @@
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "Serbian Presidential Vote",
-      "summary": "Polls opened across Serbia for the presidential election following a campaign overshadowed by deadly factory explosions. Citizens cast their votes while local authorities managed the political aftermath of the industrial tragedy.",
+      "title": "Serbian Presidential Election",
+      "summary": "Polls have opened across Serbia for the presidential election following a campaign heavily overshadowed by recent deadly factory blasts. Voters are casting their ballots amid heightened security and public scrutiny.",
       "article_ids": [
         "43a7f8e08cef6def27c2efdf",
         "ab093df3d96b0eb61ec2c367"
@@ -138,14 +118,16 @@
         }
       ],
       "source_count": 2
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "Conflict Resumption in Ukraine",
-      "summary": "Russian missile and drone strikes hit Ukrainian territory shortly after the expiration of a temporary Christmas ceasefire. The renewed bombardments caused casualties in Kyiv and left thousands of homes without essential heating.",
+      "title": "Ukrainian Conflict and Airspace Incidents",
+      "summary": "Russian military operations resumed in Ukraine after the Christmas ceasefire ended, resulting in casualties and infrastructure disruptions. Meanwhile, regional security concerns grew as Nordic and Polish authorities reported airspace violations involving Russian drones and missiles.",
       "article_ids": [
         "ef41731425d75d124bcdc0d0",
-        "223ae407f733387d8bdcf09c",
-        "af1c0cabca46471ba160ae6a"
+        "82edef25d0466b290eebd001",
+        "f49f9915c3d99dbb4faad0ce"
       ],
       "sources": [
         {
@@ -156,12 +138,35 @@
         },
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-          "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-          "published_at": "2026-12-26T16:58:49Z"
+          "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+          "headline": "Polish army says airspace breached by Russian drone",
+          "published_at": "2026-12-26T06:05:34Z"
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Electoral Developments in Serbia",
+      "summary": "Citizens in Serbia headed to the polls to participate in the presidential election. The electoral process took place under the shadow of recent fatal factory explosions that impacted the preceding political campaign.",
+      "article_ids": [
+        "43a7f8e08cef6def27c2efdf",
+        "ab093df3d96b0eb61ec2c367"
+      ],
+      "sources": [
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Serbia votes for president in shadow of factory blasts",
+          "published_at": "2026-12-27T09:46:00Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+          "headline": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign",
+          "published_at": "2026-12-27T07:54:49Z"
+        }
+      ],
+      "source_count": 2
     }
   ],
   "developing": [
@@ -774,48 +779,6 @@
       ]
     },
     {
-      "id": "9af9c3f95e0c177e08a578bc",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "US warship spotted off the coast of Cuba amid mounting tensions",
-      "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
-      "published_at": "2026-12-26T11:11:43Z",
-      "collected_at": "2026-12-26T11:31:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "34bcae20f52256dfbb5abca1",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Far right in power: How Europe's parties compare to AfD",
-      "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-26T10:58:00Z",
-      "collected_at": "2026-12-26T11:31:11Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
-      "id": "870ae90f6e1aa38ab66c816a",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "US warship spotted off Cuban coast",
-      "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
-      "published_at": "2026-12-26T10:48:12Z",
-      "collected_at": "2026-12-26T11:31:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "e04e85188a2c1d589542c367",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -869,6 +832,48 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "ccdd4c7fc538f3431313ad21",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Georgia's surrogacy industry is booming, but at what cost?",
+      "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-25T10:51:00Z",
+      "collected_at": "2026-12-27T11:31:15Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "ac4b1470df47ad5ec5d92b70",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Children who can’t sleep without their parents’ help: Experts explain the phenomenon",
+      "url": "https://english.elpais.com/health/2026-12-25/children-who-cant-sleep-without-their-parents-help-experts-explain-the-phenomenon.html",
+      "published_at": "2026-12-25T10:36:32Z",
+      "collected_at": "2026-12-27T11:31:15Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "37ce289f4768decda1ad62d5",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The moral collapse of polyester",
+      "url": "https://english.elpais.com/eps/2026-12-25/the-moral-collapse-of-polyester.html",
+      "published_at": "2026-12-25T10:19:42Z",
+      "collected_at": "2026-12-27T11:31:15Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -1065,6 +1070,34 @@
         "politics",
         "society",
         "security"
+      ]
+    },
+    {
+      "id": "86782c1f66cdf704c554fc4c",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Polish region to fund “dating vouchers” for bringing singles together amid demographic crisis",
+      "url": "https://notesfrompoland.com/2026/12/23/polish-region-to-fund-dating-vouchers-for-bringing-singles-together-amid-demographic-crisis",
+      "published_at": "2026-12-23T11:01:01Z",
+      "collected_at": "2026-12-27T11:31:15Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "8a88cfcd8412912b3a217894",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Clint Eastwood’s love for (and indebtedness to) Mexico",
+      "url": "https://english.elpais.com/culture/2026-12-23/clint-eastwoods-love-for-and-indebtedness-to-mexico.html",
+      "published_at": "2026-12-23T10:28:56Z",
+      "collected_at": "2026-12-27T11:31:15Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -1334,73 +1367,17 @@
       ]
     },
     {
-      "id": "e336e7b1441f3a0ce5a06061",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "[What might 2027 bring?] Montenegro could be the EU’s next member, but old Balkan disputes and Europe’s own divisions threaten to derail enlargement",
-      "url": "https://euobserver.com/259716/what-might-2027-bring-montenegro-could-be-the-eus-next-member-but-old-balkan-disputes-and-europes-own-divisions-threaten-to-derail-enlargement",
-      "published_at": "2026-12-22T10:45:33Z",
-      "collected_at": "2026-12-26T11:31:11Z",
+      "id": "046f649e03c4413def7cdaef",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Systems over strongmen: Why Europe must fill Libya’s diplomatic vacuum",
+      "url": "https://ecfr.eu/article/systems-over-strongmen-why-europe-must-fill-libyas-diplomatic-vacuum",
+      "published_at": "2026-12-21T10:08:06Z",
+      "collected_at": "2026-12-27T11:31:15Z",
       "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "4650e18fd8daa993b8159de0",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Ant ice cream and worm chocolate: The Amazonian tradition of eating insects takes the culinary world by storm",
-      "url": "https://english.elpais.com/international/2026-12-22/ant-ice-cream-and-worm-chocolate-the-amazonian-tradition-of-eating-insects-takes-the-culinary-world-by-storm.html",
-      "published_at": "2026-12-22T10:37:12Z",
-      "collected_at": "2026-12-26T11:31:11Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "5a9c63a39494a119c03e8cce",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "On the new Israeli government, Europe is rewarding a change of faces, not a change of policy",
-      "url": "https://euobserver.com/261278/on-the-new-israeli-government-europe-is-rewarding-a-change-of-faces-not-a-change-of-policy",
-      "published_at": "2026-12-22T10:27:29Z",
-      "collected_at": "2026-12-26T11:31:11Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "dd13f4e3770faaf28fa3794e",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Trump administration boasts about drop in immigration despite economic consequences",
-      "url": "https://english.elpais.com/usa/2026-12-22/trump-administration-boasts-about-drop-in-immigration-despite-economic-consequences.html",
-      "published_at": "2026-12-22T10:20:24Z",
-      "collected_at": "2026-12-26T11:31:11Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "1ad55f2e27a582f53b39a45d",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Proportion of Poles who have no doubt in existence of God falls below half for first time",
-      "url": "https://notesfrompoland.com/2026/12/22/proportion-of-poles-who-have-no-doubt-in-existence-of-god-falls-below-half-for-first-time",
-      "published_at": "2026-12-22T10:14:42Z",
-      "collected_at": "2026-12-26T11:31:11Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     },
     {
@@ -1628,20 +1605,6 @@
       ]
     },
     {
-      "id": "acba49c07edc61ab711cf661",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Polish state energy firms Orlen and Tauron hit by cyberattacks",
-      "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks",
-      "published_at": "2026-12-18T09:41:29Z",
-      "collected_at": "2026-12-26T11:31:11Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "df44388af3041904baaa3012",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -1712,20 +1675,6 @@
       ]
     },
     {
-      "id": "2df52c95bb54307acfbd16ee",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "The Galician drug trade, out of control: ‘It’s more active than ever’",
-      "url": "https://english.elpais.com/spain/2026-12-16/the-galician-drug-trade-out-of-control-its-more-active-than-ever.html",
-      "published_at": "2026-12-16T10:26:37Z",
-      "collected_at": "2026-12-26T11:31:11Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "49fc609c12d5949ac7587bf0",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -1750,6 +1699,20 @@
       "topics": [
         "politics",
         "society",
+        "security"
+      ]
+    },
+    {
+      "id": "e4898fdb915d55d12005a124",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Are we heading for world war three? No, but maybe for something just as dangerous",
+      "url": "https://ecfr.eu/article/are-we-heading-for-world-war-three-no-but-maybe-for-something-just-as-dangerous",
+      "published_at": "2026-12-15T09:32:21Z",
+      "collected_at": "2026-12-27T11:31:15Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
         "security"
       ]
     },
