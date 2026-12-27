@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-27T08:31:19Z",
-  "last_successful_collection_at": "2026-12-27T08:31:19Z",
+  "generated_at": "2026-12-27T09:01:27Z",
+  "last_successful_collection_at": "2026-12-27T09:01:27Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-27T08:31:19Z",
-      "duration_ms": 381
+      "at": "2026-12-27T09:01:27Z",
+      "duration_ms": 357
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-27T08:31:19Z",
-      "duration_ms": 239
+      "at": "2026-12-27T09:01:27Z",
+      "duration_ms": 76
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-27T08:31:19Z",
-      "duration_ms": 112
+      "at": "2026-12-27T09:01:27Z",
+      "duration_ms": 165
     },
     {
       "id": "euractiv",
@@ -33,52 +33,99 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-27T08:31:19Z",
-      "duration_ms": 84
+      "at": "2026-12-27T09:01:27Z",
+      "duration_ms": 299
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-27T08:31:19Z",
-      "duration_ms": 1214
+      "at": "2026-12-27T09:01:27Z",
+      "duration_ms": 815
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-27T08:31:19Z",
-      "duration_ms": 1379
+      "at": "2026-12-27T09:01:27Z",
+      "duration_ms": 170
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-27T08:31:19Z",
-      "duration_ms": 172
+      "at": "2026-12-27T09:01:27Z",
+      "duration_ms": 108
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-27T08:31:19Z",
-      "duration_ms": 268
+      "at": "2026-12-27T09:01:27Z",
+      "duration_ms": 380
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-27T08:31:19Z",
-      "duration_ms": 45
+      "at": "2026-12-27T09:01:27Z",
+      "duration_ms": 115
     }
   ],
   "europe_now": [
     {
-      "title": "Resumption of Conflict in Ukraine",
-      "summary": "Russian strikes resumed across Ukraine following the conclusion of the Christmas ceasefire, resulting in casualties and infrastructure damage in Kyiv. Officials have warned of further large-scale attacks as hostilities continue.",
+      "title": "Russian Strikes Resume in Ukraine Following Ceasefire",
+      "summary": "Russian military strikes have recommenced across Ukraine after the conclusion of the Christmas ceasefire, resulting in casualties and disruptions to infrastructure in Kyiv.",
       "article_ids": [
         "ef41731425d75d124bcdc0d0",
-        "223ae407f733387d8bdcf09c",
+        "223ae407f733387d8bdcf09c"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+          "headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+          "published_at": "2026-12-26T21:11:33Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+          "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+          "published_at": "2026-12-26T16:58:49Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Polls Open in Serbia Presidential Election",
+      "summary": "Voting has begun in Serbia for the presidential election following a campaign overshadowed by deadly factory blasts and a political boycott.",
+      "article_ids": [
+        "ab093df3d96b0eb61ec2c367",
+        "3b07439efe461813d9927b92"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+          "headline": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign",
+          "published_at": "2026-12-27T07:54:49Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+          "headline": "Polls open in Serbian presidential vote in wake of deadly factory blast",
+          "published_at": "2026-12-27T07:54:49Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Resumption of Hostilities in Ukraine",
+      "summary": "Russian missile attacks targeted Kyiv following the expiration of the Christmas truce, leaving thousands of residential buildings without heating. Ukrainian leadership has issued warnings regarding further large-scale strikes expected before the New Year.",
+      "article_ids": [
+        "ef41731425d75d124bcdc0d0",
         "027fa825f4416bfade94e0b2"
       ],
       "sources": [
@@ -98,30 +145,10 @@
       "source_count": 2
     },
     {
-      "title": "Nordic Airspace Incursions",
-      "summary": "Finland accused Russia of a new airspace violation, coming just days after a suspected missile was intercepted. Regional security concerns have intensified following repeated airspace breaches in the area.",
-      "article_ids": [
-        "82edef25d0466b290eebd001",
-        "7f3c8835abfb00a4de32405a"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "published_at": "2026-12-26T16:48:08Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Serbian Presidential Elections",
-      "summary": "Polling stations opened for the Serbian presidential election amid a backdrop of campaign turbulence and factory blasts. Major political factions boycotted the vote as citizens headed to the polls.",
+      "title": "Serbian Presidential Election",
+      "summary": "Citizens in Serbia have headed to the polls to vote in the presidential election. The electoral process takes place amidst intense political tensions and a boycott by the SNS.",
       "article_ids": [
         "ab093df3d96b0eb61ec2c367",
-        "25bc1689388dda501456eec7",
         "20a3fa3a4d7232dc2c61d3e3"
       ],
       "sources": [
@@ -130,13 +157,19 @@
           "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
           "headline": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign",
           "published_at": "2026-12-27T07:54:49Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
+          "headline": "Vucic's SNS boycotting presidential vote",
+          "published_at": "2026-12-26T09:34:27Z"
         }
       ],
       "source_count": 1
     },
     {
       "title": "Nordic Airspace Security",
-      "summary": "Finland reported a fresh airspace violation by Russian aircraft near its borders. This incident follows closely on previous security events involving suspected missiles in Nordic airspace.",
+      "summary": "Finland has accused Russia of a fresh airspace violation just days after security forces shot down a suspected missile. Regional authorities remain on high alert following multiple incursions.",
       "article_ids": [
         "82edef25d0466b290eebd001",
         "7f3c8835abfb00a4de32405a"
@@ -147,15 +180,9 @@
           "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
           "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
           "published_at": "2026-12-26T16:48:08Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
-          "headline": "Suspected Russian plane near Porvoo",
-          "published_at": "2026-12-26T09:31:29Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
   "developing": [
@@ -196,6 +223,21 @@
       ]
     },
     {
+      "label": "Africa · brands · deal · European",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-27T08:34:00Z",
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/260188/tribal-fans-but-global-brands-european-footballs-lopsided-deal-with-africa",
+          "headline": "Tribal fans but global brands – European football’s lopsided deal with Africa",
+          "published_at": "2026-12-27T08:34:00Z"
+        }
+      ]
+    },
+    {
       "label": "accept · anti · charity · clearing",
       "origin": "radar",
       "source_count": 1,
@@ -213,6 +255,20 @@
   ],
   "radar": [
     {
+      "id": "7eb16dabd89487cce9f3ec0b",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Tribal fans but global brands – European football’s lopsided deal with Africa",
+      "url": "https://euobserver.com/260188/tribal-fans-but-global-brands-european-footballs-lopsided-deal-with-africa",
+      "published_at": "2026-12-27T08:34:00Z",
+      "collected_at": "2026-12-27T09:01:27Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
       "id": "ab093df3d96b0eb61ec2c367",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -220,6 +276,20 @@
       "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
       "published_at": "2026-12-27T07:54:49Z",
       "collected_at": "2026-12-27T08:01:39Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "3b07439efe461813d9927b92",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Polls open in Serbian presidential vote in wake of deadly factory blast",
+      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+      "published_at": "2026-12-27T07:54:49Z",
+      "collected_at": "2026-12-27T09:01:27Z",
       "topics": [
         "politics",
         "security",
@@ -759,48 +829,6 @@
       ]
     },
     {
-      "id": "f91ac00db9de5008d1fb4a6d",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-      "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-      "published_at": "2026-12-26T08:25:23Z",
-      "collected_at": "2026-12-26T08:31:26Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "691a64ad7ef72eabf5465f3c",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Ukraine war live: Russian missiles strike Kyiv as Christmas truce ends",
-      "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-      "published_at": "2026-12-26T06:05:34Z",
-      "collected_at": "2026-12-26T08:31:26Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "dd301d3d8c8a583643a28965",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
-      "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-      "published_at": "2026-12-26T06:05:34Z",
-      "collected_at": "2026-12-26T09:01:19Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "af1c0cabca46471ba160ae6a",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1039,6 +1067,20 @@
       ]
     },
     {
+      "id": "8438ac31a8f3b2a8fd61a0f9",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T00:24:28Z",
+      "collected_at": "2026-12-27T09:01:27Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "64464045ee844992c60d7dd2",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -1120,6 +1162,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "f5d5d035f2500241200a4f1f",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T16:41:08Z",
+      "collected_at": "2026-12-27T09:01:27Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
@@ -1221,6 +1277,20 @@
       ]
     },
     {
+      "id": "979323d20c661f6fdb8fadbf",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Man fined €150 for early alarm clock in Austria",
+      "url": "https://www.bbc.co.uk/news/articles/c65yy50xly3lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T11:07:35Z",
+      "collected_at": "2026-12-27T09:01:27Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "e336e7b1441f3a0ce5a06061",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1305,20 +1375,6 @@
       ]
     },
     {
-      "id": "0d1f53197922a5caad031838",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
-      "url": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T10:11:38Z",
-      "collected_at": "2026-12-26T08:31:26Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "8c03763a73190f71b1008508",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -1354,6 +1410,20 @@
       "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-eu-2092-rdf",
       "published_at": "2026-12-20T08:07:00Z",
       "collected_at": "2026-12-26T10:01:25Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "fcb8e72c8ed8fafda07846cf",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
+      "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-19T07:24:00Z",
+      "collected_at": "2026-12-27T09:01:27Z",
       "topics": [
         "politics",
         "society",
@@ -1554,20 +1624,6 @@
         "central_europe",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "35ecd731fc908fe7089459b1",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "European Commission: The enlargement soufflé",
-      "url": "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle",
-      "published_at": "2026-12-18T07:25:08Z",
-      "collected_at": "2026-12-26T08:31:26Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
       ]
     },
     {
