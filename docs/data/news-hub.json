@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-27T07:01:40Z",
-  "last_successful_collection_at": "2026-12-27T07:01:40Z",
+  "generated_at": "2026-12-27T07:31:27Z",
+  "last_successful_collection_at": "2026-12-27T07:31:27Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-27T07:01:40Z",
-      "duration_ms": 110
+      "at": "2026-12-27T07:31:27Z",
+      "duration_ms": 714
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-27T07:01:40Z",
-      "duration_ms": 634
+      "at": "2026-12-27T07:31:27Z",
+      "duration_ms": 64
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-27T07:01:40Z",
-      "duration_ms": 104
+      "at": "2026-12-27T07:31:27Z",
+      "duration_ms": 112
     },
     {
       "id": "euractiv",
@@ -33,53 +33,52 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-27T07:01:40Z",
-      "duration_ms": 58
+      "at": "2026-12-27T07:31:27Z",
+      "duration_ms": 48
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-27T07:01:40Z",
-      "duration_ms": 1273
+      "at": "2026-12-27T07:31:27Z",
+      "duration_ms": 1241
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-27T07:01:40Z",
+      "at": "2026-12-27T07:31:27Z",
       "duration_ms": 154
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-27T07:01:40Z",
-      "duration_ms": 103
+      "at": "2026-12-27T07:31:27Z",
+      "duration_ms": 123
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-27T07:01:40Z",
-      "duration_ms": 168
+      "at": "2026-12-27T07:31:27Z",
+      "duration_ms": 199
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-27T07:01:40Z",
-      "duration_ms": 752
+      "status": "error",
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-27T07:31:27Z",
+      "duration_ms": 808
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Strikes Resume Across Ukraine",
-      "summary": "Russian military forces launched new missile attacks across Ukraine following the conclusion of the Christmas ceasefire, resulting in casualties and infrastructure damage in Kyiv.",
+      "title": "Resumption of Conflict in Ukraine",
+      "summary": "Russian missile strikes hit Kyiv following the conclusion of the Christmas ceasefire, resulting in multiple casualties and leaving thousands of residential buildings without heating.",
       "article_ids": [
         "ef41731425d75d124bcdc0d0",
-        "223ae407f733387d8bdcf09c",
-        "abd2c4ae9d3978774badeed0"
+        "223ae407f733387d8bdcf09c"
       ],
       "sources": [
         {
@@ -89,17 +88,17 @@
           "published_at": "2026-12-26T21:11:33Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
-          "published_at": "2026-12-26T09:35:19Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+          "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+          "published_at": "2026-12-26T16:58:49Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
-      "title": "Nordic Airspace Security Concerns",
-      "summary": "Finland has accused Russia of a fresh airspace violation following previous incidents involving intercepted aerial threats near the region.",
+      "title": "Nordic Airspace Security Incidents",
+      "summary": "Finland has accused Russia of a fresh airspace violation just days after security forces intercepted and shot down a suspected missile in the region.",
       "article_ids": [
         "82edef25d0466b290eebd001",
         "7f3c8835abfb00a4de32405a"
@@ -117,11 +116,11 @@
   ],
   "top_stories": [
     {
-      "title": "Escalation in Eastern Europe",
-      "summary": "Russian missile strikes hit Kyiv and other regions after the end of the Christmas truce. Officials reported multiple casualties and significant disruptions to heating in residential buildings.",
+      "title": "Eastern European Hostilities Resume",
+      "summary": "Russian military operations recommenced across Ukraine with missile attacks targeting the capital city. Authorities reported extensive damage to civilian infrastructure as heating systems failed in numerous residential structures.",
       "article_ids": [
         "ef41731425d75d124bcdc0d0",
-        "aa3ff0b134cc5f298ef012a7"
+        "223ae407f733387d8bdcf09c"
       ],
       "sources": [
         {
@@ -129,40 +128,29 @@
           "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
           "headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
           "published_at": "2026-12-26T21:11:33Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+          "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+          "published_at": "2026-12-26T16:58:49Z"
         }
       ],
       "source_count": 1
     },
     {
-      "title": "Nordic Airspace Incursions",
-      "summary": "Finnish authorities reported a new airspace violation by Russia. This event follows earlier security incidents involving suspected aircraft and missiles in the area.",
+      "title": "Regional Airspace Violations",
+      "summary": "Finnish authorities reported a new unauthorized entry into national airspace by a suspected Russian aircraft. This security incident follows previous interception events involving suspected airborne threats in the Nordic region.",
       "article_ids": [
         "82edef25d0466b290eebd001",
         "7f3c8835abfb00a4de32405a"
       ],
       "sources": [
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "published_at": "2026-12-26T16:48:08Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Political Developments in Serbia",
-      "summary": "Serbia is preparing to hold a presidential election amidst ongoing political positioning. Key political factions have announced decisions regarding their participation in the upcoming vote.",
-      "article_ids": [
-        "25bc1689388dda501456eec7",
-        "20a3fa3a4d7232dc2c61d3e3"
-      ],
-      "sources": [
-        {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-          "headline": "Serbia to hold presidential election",
-          "published_at": "2026-12-26T17:00:48Z"
+          "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
+          "headline": "Suspected Russian plane near Porvoo",
+          "published_at": "2026-12-26T09:31:29Z"
         }
       ],
       "source_count": 1
@@ -170,32 +158,38 @@
   ],
   "developing": [
     {
-      "label": "large · Russian · strikes · Ukraine",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-26T17:10:00Z",
+      "label": "across · Russia · strikes · Ukraine",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-26T14:18:37Z",
       "sources": [
         {
-          "publisher": "Deutsche Welle",
-          "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-eu-2092-rdf",
-          "headline": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-          "published_at": "2026-12-26T17:10:00Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+          "headline": "Russia restarts strikes across Ukraine",
+          "published_at": "2026-12-26T14:18:37Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "published_at": "2026-12-26T09:35:19Z"
         }
       ]
     },
     {
-      "label": "ceasefire · Christmas · ends · killed",
+      "label": "election · hold · presidential · Serbia",
       "origin": "radar",
       "source_count": 1,
       "item_count": 1,
-      "latest_at": "2026-12-26T16:58:49Z",
+      "latest_at": "2026-12-26T17:00:48Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-          "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-          "published_at": "2026-12-26T16:58:49Z"
+          "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+          "headline": "Serbia to hold presidential election",
+          "published_at": "2026-12-26T17:00:48Z"
         }
       ]
     },
@@ -216,6 +210,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "520320c55e392c65e2ab4ca4",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Some of the science, policy and people in Europe that proves humanity still exists",
+      "url": "https://euobserver.com/261597/some-of-the-science-policy-and-people-in-europe-that-proves-humanity-still-exists",
+      "published_at": "2026-12-27T07:00:00Z",
+      "collected_at": "2026-12-27T07:31:27Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "e86274006893c119aace257c",
       "source_id": "france24",
@@ -749,20 +757,6 @@
       ]
     },
     {
-      "id": "ac6315fbb4ab9464306ccf0e",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-      "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-      "published_at": "2026-12-26T07:15:13Z",
-      "collected_at": "2026-12-26T07:31:17Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "691a64ad7ef72eabf5465f3c",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -830,6 +824,20 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "f4ec23c26c1cbc7a32a680a0",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "The new right and the greenlash",
+      "url": "https://ecfr.eu/podcasts/episode/the-new-right-and-the-greenlash",
+      "published_at": "2026-12-25T06:00:00Z",
+      "collected_at": "2026-12-27T07:31:27Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     },
     {
