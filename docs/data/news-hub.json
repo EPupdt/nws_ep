@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-28T16:01:26Z",
-  "last_successful_collection_at": "2026-12-28T16:01:26Z",
+  "generated_at": "2026-12-28T16:31:32Z",
+  "last_successful_collection_at": "2026-12-28T16:31:32Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-28T16:01:26Z",
-      "duration_ms": 196
+      "at": "2026-12-28T16:31:32Z",
+      "duration_ms": 364
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-28T16:01:26Z",
-      "duration_ms": 494
+      "at": "2026-12-28T16:31:32Z",
+      "duration_ms": 116
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-28T16:01:26Z",
-      "duration_ms": 127
+      "at": "2026-12-28T16:31:32Z",
+      "duration_ms": 108
     },
     {
       "id": "euractiv",
@@ -33,49 +33,65 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-28T16:01:26Z",
-      "duration_ms": 70
+      "at": "2026-12-28T16:31:32Z",
+      "duration_ms": 65
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-28T16:01:26Z",
-      "duration_ms": 807
+      "at": "2026-12-28T16:31:32Z",
+      "duration_ms": 1248
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "63",
-      "at": "2026-12-28T16:01:26Z",
-      "duration_ms": 176
+      "at": "2026-12-28T16:31:32Z",
+      "duration_ms": 156
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-28T16:01:26Z",
-      "duration_ms": 148
+      "at": "2026-12-28T16:31:32Z",
+      "duration_ms": 142
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-28T16:01:26Z",
-      "duration_ms": 227
+      "at": "2026-12-28T16:31:32Z",
+      "duration_ms": 195
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-28T16:01:26Z",
-      "duration_ms": 116
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-28T16:31:32Z",
+      "duration_ms": 693
     }
   ],
   "europe_now": [
     {
-      "title": "Security Incident Involving Drone Strike in Poland",
-      "summary": "Investigators report that an object striking Poland was likely a Russian jet-powered attack drone equipped with a warhead. The incident highlights rising regional security concerns in Central Europe.",
+      "title": "Russian Missile Enters Finnish Airspace Due to Technical Malfunction",
+      "summary": "President Vladimir Putin attributed the entry of a Russian missile into Finnish airspace to a technical malfunction, according to the Finnish president.",
+      "article_ids": [
+        "618bb384206caa963ec2acf4"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+          "headline": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+          "published_at": "2026-12-28T16:27:24Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Investigative Findings on Object that Hit Poland",
+      "summary": "Investigators reported that an object which struck Poland was likely a Russian jet-powered attack drone equipped with a warhead.",
       "article_ids": [
         "daf523c4ed2bfb434c06dcdf"
       ],
@@ -88,28 +104,12 @@
         }
       ],
       "source_count": 1
-    },
-    {
-      "title": "Concerns Raised Over Data Integrity in European Legislation",
-      "summary": "Reports indicate that potentially flawed workplace survey data spanning 15 countries may have been utilized in the formulation of EU laws. The issue raises questions regarding the reliability of empirical evidence used in regulatory processes.",
-      "article_ids": [
-        "a75197fc28cb1063148a71ec"
-      ],
-      "sources": [
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/261800/dodgy-workplace-survey-data-from-15-countries-could-have-been-used-to-make-eu-laws",
-          "headline": "Dodgy workplace survey data from 15 countries could have been used to make EU laws",
-          "published_at": "2026-12-28T11:57:47Z"
-        }
-      ],
-      "source_count": 1
     }
   ],
   "top_stories": [
     {
       "title": "United States Launches Military Strikes Against Cuba",
-      "summary": "United States forces conducted precision air attacks targeting locations in Havana, including the port area, deploying multiple fighter jets and munitions. President Trump defended the operation as a successful action against military targets, while Cuban officials and international observers condemned the escalation.",
+      "summary": "The United States military carried out precision strikes targeting locations in Cuba, including the port of Havana. President Trump defended the operation as a flawless performance while Cuban officials condemned the action.",
       "article_ids": [
         "062cfa63a262b3e19ac96deb",
         "4c6f3c77a9f00ad1fad06cee"
@@ -131,19 +131,12 @@
       "source_count": 2
     },
     {
-      "title": "Serbian Presidential Election",
-      "summary": "Radomir Saicic, a student-backed professor, has been declared the winner of the presidential vote in Serbia. The election outcome has drawn significant attention regarding the country's political direction.",
+      "title": "Student-Backed Candidate Wins Serbian Presidential Election",
+      "summary": "Radomir Saicic, a student-backed professor, emerged as the victor in the Serbian presidential election. The outcome marks a notable political development for the country.",
       "article_ids": [
-        "210af145c723ac9b4fced991",
         "9af75efe33f42b1c5f7ca412"
       ],
       "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner",
-          "headline": "Serbia election: Who is Radomir Saicic, the declared winner?",
-          "published_at": "2026-12-28T15:06:04Z"
-        },
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
@@ -155,6 +148,60 @@
     }
   ],
   "developing": [
+    {
+      "label": "Cuba · US · strikes · Trump",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 34,
+      "latest_at": "2026-12-28T15:57:54Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba",
+          "headline": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba",
+          "published_at": "2026-12-28T15:57:54Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-28/analysis-of-the-arsenal-the-us-cited-to-justify-its-attack-on-cuba-a-large-naval-drone-and-a-handful-of-low-cost-uavs.html",
+          "headline": "Analysis of the arsenal the US cited to justify its attack on Cuba: A large naval drone and a handful of low-cost UAVs",
+          "published_at": "2026-12-28T15:57:24Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/261857/us-launches-military-attack-on-cuba-with-trump-claiming-drone-threat",
+          "headline": "US launches military attack on Cuba, with Trump claiming drone threat",
+          "published_at": "2026-12-28T11:19:54Z"
+        }
+      ]
+    },
+    {
+      "label": "Serbia · election · presidential · Student",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 9,
+      "latest_at": "2026-12-28T15:06:04Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner",
+          "headline": "Serbia election: Who is Radomir Saicic, the declared winner?",
+          "published_at": "2026-12-28T15:06:04Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "headline": "Serbia's student-led movement declares victory in presidential election",
+          "published_at": "2026-12-28T03:10:33Z"
+        },
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Serbia's student movement declares victory in presidential election",
+          "published_at": "2026-12-27T20:31:00Z"
+        }
+      ]
+    },
     {
       "label": "US · attack · Cuban · government",
       "origin": "convergence",
@@ -183,27 +230,6 @@
       ]
     },
     {
-      "label": "BHV · department · Historic · Paris",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-28T09:54:09Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
-          "headline": "Bazar no more: Historic Paris department store BHV shuts for good",
-          "published_at": "2026-12-28T09:54:09Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-          "headline": "Historic Paris BHV department store closes after 170 years",
-          "published_at": "2026-12-27T16:09:39Z"
-        }
-      ]
-    },
-    {
       "label": "States · United",
       "origin": "convergence",
       "source_count": 2,
@@ -223,24 +249,37 @@
           "published_at": "2026-12-28T08:57:03Z"
         }
       ]
-    },
-    {
-      "label": "declares · election · movement · presidential",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-28T03:10:33Z",
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "headline": "Serbia's student-led movement declares victory in presidential election",
-          "published_at": "2026-12-28T03:10:33Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "618bb384206caa963ec2acf4",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+      "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+      "published_at": "2026-12-28T16:27:24Z",
+      "collected_at": "2026-12-28T16:31:32Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "b686e0ffebc2a681229147a0",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "At the Kaliningrad border the greatest threat is a false-flag operation",
+      "url": "https://euobserver.com/261834/at-the-kaliningrad-border-the-greatest-threat-is-a-false-flag-operation",
+      "published_at": "2026-12-28T16:01:33Z",
+      "collected_at": "2026-12-28T16:31:32Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "9ec7f3e8fe7d36e8575db4bc",
       "source_id": "france24",
@@ -253,6 +292,34 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "4a24c7649b778236bd608dfe",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Analysis of the arsenal the US cited to justify its attack on Cuba: A large naval drone and a handful of low-cost UAVs",
+      "url": "https://english.elpais.com/international/2026-12-28/analysis-of-the-arsenal-the-us-cited-to-justify-its-attack-on-cuba-a-large-naval-drone-and-a-handful-of-low-cost-uavs.html",
+      "published_at": "2026-12-28T15:57:24Z",
+      "collected_at": "2026-12-28T16:31:32Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "86ed3f7e1a2d1a513118e2bd",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The planet Arrakis in ‘Dune’ isn’t just fiction: Three real attempts to turn the desert green",
+      "url": "https://english.elpais.com/climate/2026-12-28/the-planet-arrakis-in-dune-isnt-just-fiction-three-real-attempts-to-turn-the-desert-green.html",
+      "published_at": "2026-12-28T15:37:19Z",
+      "collected_at": "2026-12-28T16:31:32Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -1348,6 +1415,20 @@
       ]
     },
     {
+      "id": "f3785d3b4618ebb6a0cee948",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+      "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-26T16:03:00Z",
+      "collected_at": "2026-12-28T16:31:32Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
       "id": "06ae7fbc84271586b3217b4b",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -2048,6 +2129,34 @@
       ]
     },
     {
+      "id": "8befa44238be69f968fe0d9c",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Poland recovers first edition of groundbreaking Copernicus book stolen in 1998",
+      "url": "https://notesfrompoland.com/2026/12/18/poland-recovers-first-edition-of-groundbreaking-copernicus-book-stolen-in-1998",
+      "published_at": "2026-12-18T15:05:22Z",
+      "collected_at": "2026-12-28T16:31:32Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "b7be147405265048a5ec10b5",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Justin Timberlake’s painful documentary revelation: ‘I was abused’",
+      "url": "https://english.elpais.com/people/2026-12-18/justin-timberlakes-painful-documentary-revelation-i-was-abused.html",
+      "published_at": "2026-12-18T15:04:58Z",
+      "collected_at": "2026-12-28T16:31:32Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "8f875579fca604d8d71fb636",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2181,6 +2290,34 @@
       "url": "https://ecfr.eu/article/hugs-and-hummus-why-europes-peacebuilding-model-is-failing-palestinian-civil-society",
       "published_at": "2026-12-17T14:28:09Z",
       "collected_at": "2026-12-27T17:01:24Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "27833ba6e54163467fa7051e",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "When hedging fails: How the Iran war weakened Gulf states’ ties with China",
+      "url": "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china",
+      "published_at": "2026-12-16T14:34:49Z",
+      "collected_at": "2026-12-28T16:31:32Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "2c64132a785d4ef6bec5eb9d",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China",
+      "url": "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china",
+      "published_at": "2026-12-16T12:11:48Z",
+      "collected_at": "2026-12-28T16:31:32Z",
       "topics": [
         "analysis",
         "foreign_policy",
