@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-28T12:31:10Z",
-  "last_successful_collection_at": "2026-12-28T12:31:10Z",
+  "generated_at": "2026-12-28T13:01:22Z",
+  "last_successful_collection_at": "2026-12-28T13:01:22Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-28T12:31:10Z",
-      "duration_ms": 2498
+      "at": "2026-12-28T13:01:22Z",
+      "duration_ms": 2946
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-28T12:31:10Z",
-      "duration_ms": 365
+      "at": "2026-12-28T13:01:22Z",
+      "duration_ms": 72
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-28T12:31:10Z",
-      "duration_ms": 118
+      "at": "2026-12-28T13:01:22Z",
+      "duration_ms": 355
     },
     {
       "id": "euractiv",
@@ -33,72 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-28T12:31:10Z",
-      "duration_ms": 107
+      "at": "2026-12-28T13:01:22Z",
+      "duration_ms": 94
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-28T12:31:10Z",
-      "duration_ms": 1169
+      "at": "2026-12-28T13:01:22Z",
+      "duration_ms": 1257
     },
     {
       "id": "el_pais_english",
       "status": "ok",
-      "count": "60",
-      "at": "2026-12-28T12:31:10Z",
-      "duration_ms": 214
+      "count": "62",
+      "at": "2026-12-28T13:01:22Z",
+      "duration_ms": 207
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-28T12:31:10Z",
-      "duration_ms": 169
+      "at": "2026-12-28T13:01:22Z",
+      "duration_ms": 165
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-28T12:31:10Z",
-      "duration_ms": 210
+      "at": "2026-12-28T13:01:22Z",
+      "duration_ms": 254
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-28T12:31:10Z",
-      "duration_ms": 171
+      "at": "2026-12-28T13:01:22Z",
+      "duration_ms": 159
     }
   ],
   "europe_now": [
     {
-      "title": "Serbia Presidential Election",
-      "summary": "Serbia's student-led movement declared victory in the presidential election, with student-backed professor Radomir Saicic winning the vote.",
-      "article_ids": [
-        "1fd6a7d1ee1fad415cddda64",
-        "9af75efe33f42b1c5f7ca412"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "headline": "Serbia's student-led movement declares victory in presidential election",
-          "published_at": "2026-12-28T03:10:33Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
-          "headline": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
-          "published_at": "2026-12-28T09:47:14Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "Security Incident in Poland",
-      "summary": "Investigators reported that an object which struck Poland was likely a Russian jet-powered attack drone armed with a warhead.",
+      "title": "Suspected Russian Attack Drone Hits Poland",
+      "summary": "Investigators report that an object striking Poland was likely a Russian jet-powered attack drone equipped with a warhead. The incident highlights rising regional security concerns within Central Europe.",
       "article_ids": [
         "daf523c4ed2bfb434c06dcdf"
       ],
@@ -111,12 +88,35 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Student-Backed Movement Wins Serbian Presidency",
+      "summary": "Serbia's student-led movement declared victory in the presidential election, with professor Radomir Saicic securing the win. The outcome marks a significant political shift following the recent vote.",
+      "article_ids": [
+        "9af75efe33f42b1c5f7ca412",
+        "1fd6a7d1ee1fad415cddda64"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+          "headline": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+          "published_at": "2026-12-28T09:47:14Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "headline": "Serbia's student-led movement declares victory in presidential election",
+          "published_at": "2026-12-28T03:10:33Z"
+        }
+      ],
+      "source_count": 2
     }
   ],
   "top_stories": [
     {
-      "title": "US Military Action Against Cuba",
-      "summary": "The United States launched precision strikes against the Port of Havana following announced drone threats. Cuban authorities strongly condemned the military action as a violation of international law.",
+      "title": "United States Launches Military Strikes Against Cuba",
+      "summary": "The United States military has carried out precision strikes targeting the Port of Havana following an announcement by President Trump. Cuban officials have condemned the action as a violation of international law.",
       "article_ids": [
         "cd51f14840753b4d22e86f6b",
         "43398a5cdc932326d91c09ac",
@@ -139,25 +139,17 @@
       "source_count": 2
     },
     {
-      "title": "Political Turmoil in Bangladesh",
-      "summary": "Ousted former Prime Minister Sheikh Hasina attempted to return to Bangladesh from exile. Authorities ultimately blocked her entry at the border.",
+      "title": "Closure of Historic Paris Department Store",
+      "summary": "The historic Paris department store BHV has permanently closed its doors. The iconic retail establishment ceased operations, concluding its long presence in the French capital.",
       "article_ids": [
-        "6f38ea3dcce11d963c185bf5",
-        "9c49977dd3b5b1c254b95ed8",
-        "cffe69b5c9b599e9cc4ce46c"
+        "ec3cd9ea622b33d1a37807c5"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
-          "headline": "Ousted Bangladesh PM Hasina arrives at India border ahead of risky return home",
-          "published_at": "2026-12-28T06:10:21Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
-          "headline": "Ousted PM Hasina says she was denied entry into Bangladesh",
-          "published_at": "2026-12-28T06:10:21Z"
+          "url": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
+          "headline": "Bazar no more: Historic Paris department store BHV shuts for good",
+          "published_at": "2026-12-28T09:54:09Z"
         }
       ],
       "source_count": 1
@@ -165,23 +157,23 @@
   ],
   "developing": [
     {
-      "label": "BHV · department · Historic · Paris",
+      "label": "US · Cuba · strikes · Cuban",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-28T09:54:09Z",
+      "item_count": 9,
+      "latest_at": "2026-12-28T12:05:32Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
-          "headline": "Bazar no more: Historic Paris department store BHV shuts for good",
-          "published_at": "2026-12-28T09:54:09Z"
+          "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
+          "headline": "US strikes on Cuba: The situation on the ground",
+          "published_at": "2026-12-28T12:05:32Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-          "headline": "Historic Paris BHV department store closes after 170 years",
-          "published_at": "2026-12-27T16:09:39Z"
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-28/the-targets-of-the-us-strike-on-cuba-in-images.html",
+          "headline": "The targets of the US strike on Cuba, in images",
+          "published_at": "2026-12-28T09:43:08Z"
         }
       ]
     },
@@ -238,6 +230,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "65dc7a7c631c4297499a45d7",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Democrats condemn Trump’s attack on Cuba without congressional approval",
+      "url": "https://english.elpais.com/usa/2026-12-28/democrats-condemn-trump-for-launching-cuba-strikes-without-congressional-approval.html",
+      "published_at": "2026-12-28T12:38:34Z",
+      "collected_at": "2026-12-28T13:01:22Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "e49a5c3caeef745c858ac83a",
       "source_id": "france24",
@@ -491,6 +497,20 @@
       ]
     },
     {
+      "id": "6ab1ff50098151ff71857773",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The targets of the US strike on Cuba, in images",
+      "url": "https://english.elpais.com/international/2026-12-28/the-targets-of-the-us-strike-on-cuba-in-images.html",
+      "published_at": "2026-12-28T09:43:08Z",
+      "collected_at": "2026-12-28T13:01:22Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "f046f0d134ca0fe0079f2cc2",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -694,6 +714,20 @@
       "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
       "published_at": "2026-12-28T07:16:33Z",
       "collected_at": "2026-12-28T11:31:20Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "8e63ab9edf30ac4b6f8c17c1",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Live: President Díaz-Canel says Cuba will do everything possible to avoid military escalation",
+      "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+      "published_at": "2026-12-28T07:16:33Z",
+      "collected_at": "2026-12-28T13:01:22Z",
       "topics": [
         "politics",
         "security",
@@ -1244,6 +1278,20 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "06ae7fbc84271586b3217b4b",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "[Interview] ‘We need to be realistic and accept some fairly obvious truths,’ says retired general who leads mine clearing charity after five EU states withdrew from anti-mine treaty",
+      "url": "https://euobserver.com/259577/interview-we-need-to-be-realistic-and-accept-some-fairly-obvious-truths-says-retired-general-who-leads-mine-clearing-charity-after-five-eu-states-withdrew-from-anti-mine-treaty",
+      "published_at": "2026-12-26T12:04:00Z",
+      "collected_at": "2026-12-28T13:01:22Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
       ]
     },
     {
@@ -1944,6 +1992,34 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "d60f13048a51fa49c1eeeef6",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Head of Poland’s biggest charity fundraiser quits, citing “wave of hatred” over woman’s suicide",
+      "url": "https://notesfrompoland.com/2026/12/18/head-of-polands-biggest-charity-fundraiser-quits-citing-wave-of-hatred-over-womans-suicide",
+      "published_at": "2026-12-18T11:09:23Z",
+      "collected_at": "2026-12-28T13:01:22Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "8fd55721e9e609ee67aca4e0",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Are Serbia and the EU turning a new page?",
+      "url": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-18T11:03:00Z",
+      "collected_at": "2026-12-28T13:01:22Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
       ]
     },
     {
