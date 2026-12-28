@@ -1,6 +1,5 @@
 {
   "seen": {
-    "ac6315fbb4ab9464306ccf0e": "2026-12-26T07:31:17Z",
     "441c2c470173ab42009f79d0": "2026-12-26T08:01:28Z",
     "0d1f53197922a5caad031838": "2026-12-26T08:31:26Z",
     "f91ac00db9de5008d1fb4a6d": "2026-12-26T08:31:26Z",
@@ -254,7 +253,8 @@
     "08d16517541b7efe2a876a9a": "2026-12-28T07:31:11Z",
     "80f7753eb656b5a5888d7161": "2026-12-28T07:31:11Z",
     "b6e78faf95de84f17bb31bd3": "2026-12-28T07:31:11Z",
-    "95c1cfb69df12d07d9bee309": "2026-12-28T07:31:11Z"
+    "95c1cfb69df12d07d9bee309": "2026-12-28T07:31:11Z",
+    "e73ed4f91e1fb64b9faa5169": "2026-12-28T08:01:28Z"
   },
   "radar": [
     {
@@ -307,6 +307,20 @@
       "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
       "published_at": "2026-12-28T06:10:21Z",
       "collected_at": "2026-12-28T06:31:14Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "e73ed4f91e1fb64b9faa5169",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Ousted Bangladesh PM Hasina 'turned back from border crossing' ahead of planned return",
+      "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
+      "published_at": "2026-12-28T06:10:21Z",
+      "collected_at": "2026-12-28T08:01:28Z",
       "topics": [
         "politics",
         "security",
@@ -958,20 +972,6 @@
       ]
     },
     {
-      "id": "520320c55e392c65e2ab4ca4",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Some of the science, policy and people in Europe that proves humanity still exists",
-      "url": "https://euobserver.com/261597/some-of-the-science-policy-and-people-in-europe-that-proves-humanity-still-exists",
-      "published_at": "2026-12-27T07:00:00Z",
-      "collected_at": "2026-12-27T07:31:27Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "0a15d8705ec8cd21328a2daa",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1221,20 +1221,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "f4ec23c26c1cbc7a32a680a0",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "The new right and the greenlash",
-      "url": "https://ecfr.eu/podcasts/episode/the-new-right-and-the-greenlash",
-      "published_at": "2026-12-25T06:00:00Z",
-      "collected_at": "2026-12-27T07:31:27Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
       ]
     },
     {
@@ -2095,10 +2081,6 @@
   "recent_topics": [
     {
       "at": "2026-12-26T17:31:31Z",
-      "title": "Ukraine Conflict Updates"
-    },
-    {
-      "at": "2026-12-26T17:31:31Z",
       "title": "Serbia Presidential Election"
     },
     {
@@ -2412,6 +2394,10 @@
     {
       "at": "2026-12-28T07:31:11Z",
       "title": "Closure of Paris Department Store"
+    },
+    {
+      "at": "2026-12-28T08:01:28Z",
+      "title": "Closure of Paris Landmark"
     }
   ],
   "alerts": [],
@@ -2419,10 +2405,11 @@
     "europe_now": [
       {
         "title": "Serbia Presidential Election",
-        "summary": "Serbia's student-led movement has declared victory for candidate Radomir Saicic in the presidential election following the conclusion of voting. The election takes place as the country awaits its new president and experiences significant political shifts.",
+        "summary": "Serbia held its presidential election following the ousting of former leader Aleksandar Vučić, with the student-backed movement declaring victory for candidate Radomir Saicic. Voting concluded as the nation awaited the official outcome.",
         "article_ids": [
           "1fd6a7d1ee1fad415cddda64",
-          "c289689f3fa8972ae1109104"
+          "c289689f3fa8972ae1109104",
+          "882fa889a2a5de7b52b75e33"
         ],
         "sources": [
           {
@@ -2441,8 +2428,8 @@
         "source_count": 2
       },
       {
-        "title": "Conflict Escalation in Eastern Europe",
-        "summary": "Russian strikes have resulted in at least twelve deaths in Ukraine alongside reported airspace incursions in neighboring countries. Meanwhile, President Zelenskyy has acknowledged a strike inside Russia carried out using purely Ukrainian ballistic and cruise missiles.",
+        "title": "Escalation in Eastern Europe",
+        "summary": "Russian strikes resulted in multiple casualties across Ukraine while neighboring countries reported concerning airspace incursions. Meanwhile, Ukrainian leadership highlighted a recent strike utilizing domestically produced ballistic and cruise missiles.",
         "article_ids": [
           "83f954ad3163b06fc462a640",
           "f99d65216ad12eeaadbbd521"
@@ -2466,31 +2453,8 @@
     ],
     "top_stories": [
       {
-        "title": "Serbian Electoral Developments",
-        "summary": "Voters across Serbia cast ballots in a presidential election that concluded with the student movement declaring victory. The political developments follow weeks after the ousting of the former leader.",
-        "article_ids": [
-          "1fd6a7d1ee1fad415cddda64",
-          "f6603ebc0fe1270613b0e45f"
-        ],
-        "sources": [
-          {
-            "publisher": "BBC News Europe",
-            "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-            "headline": "Serbia's student-led movement declares victory in presidential election",
-            "published_at": "2026-12-28T03:10:33Z"
-          },
-          {
-            "publisher": "BBC News Europe",
-            "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-            "headline": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-            "published_at": "2026-12-27T20:01:39Z"
-          }
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "Closure of Paris Department Store",
-        "summary": "The historic BHV department store in Paris has permanently closed its doors after operating for 170 years. The landmark retail location has officially shut down for good.",
+        "title": "Closure of Paris Landmark",
+        "summary": "The historic BHV department store in Paris officially closed its doors permanently after operating for 170 years. The closure marks a notable shift in the retail landscape of the French capital.",
         "article_ids": [
           "48502f826a0966fd5ba18e1e",
           "4ebe590ae9cb1edeb94b1802"
@@ -2513,10 +2477,7 @@
       }
     ]
   },
-  "last_collection_at": "2026-12-28T07:31:11Z",
-  "llm_quota_cooldowns": {
-    "gemini:gemini-3.8-flash": "2026-12-28T08:00:00Z",
-    "gemini:gemini-4-hydrogen": "2026-12-28T08:00:00Z"
-  },
+  "last_collection_at": "2026-12-28T08:01:28Z",
+  "llm_quota_cooldowns": {},
   "consecutive_llm_failures": 0
 }
