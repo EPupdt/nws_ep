@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-28T13:31:24Z",
-  "last_successful_collection_at": "2026-12-28T13:31:24Z",
+  "generated_at": "2026-12-28T14:01:18Z",
+  "last_successful_collection_at": "2026-12-28T14:01:18Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-28T13:31:24Z",
-      "duration_ms": 79
+      "at": "2026-12-28T14:01:18Z",
+      "duration_ms": 820
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-28T13:31:24Z",
-      "duration_ms": 309
+      "at": "2026-12-28T14:01:18Z",
+      "duration_ms": 402
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-28T13:31:24Z",
-      "duration_ms": 43
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-28T14:01:18Z",
+      "duration_ms": 205
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-28T13:31:24Z",
-      "duration_ms": 28
+      "at": "2026-12-28T14:01:18Z",
+      "duration_ms": 420
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-28T13:31:24Z",
-      "duration_ms": 678
+      "at": "2026-12-28T14:01:18Z",
+      "duration_ms": 1001
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "62",
-      "at": "2026-12-28T13:31:24Z",
-      "duration_ms": 115
+      "at": "2026-12-28T14:01:18Z",
+      "duration_ms": 205
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-28T13:31:24Z",
-      "duration_ms": 92
+      "at": "2026-12-28T14:01:18Z",
+      "duration_ms": 199
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-28T13:31:24Z",
-      "duration_ms": 169
+      "at": "2026-12-28T14:01:18Z",
+      "duration_ms": 243
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-28T13:31:24Z",
-      "duration_ms": 356
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-28T14:01:18Z",
+      "duration_ms": 83
     }
   ],
   "europe_now": [
     {
-      "title": "Suspected Russian Attack Drone Hits Poland",
-      "summary": "Investigators state that an object striking Polish territory was likely a Russian jet-powered attack drone equipped with a warhead. The incident highlights ongoing security risks along Europe's eastern border.",
+      "title": "Suspected Russian attack drone lands in Poland",
+      "summary": "Investigators report that an object striking Poland was likely a Russian jet-powered attack drone equipped with a warhead. This incident highlights heightened regional security concerns regarding cross-border airspace breaches.",
       "article_ids": [
         "daf523c4ed2bfb434c06dcdf"
       ],
@@ -90,33 +90,8 @@
       "source_count": 1
     },
     {
-      "title": "Serbian Presidential Election Victory",
-      "summary": "Serbia's student-led movement and their candidate have declared victory in the presidential election. International observers are monitoring the outcome and subsequent political developments in the region.",
-      "article_ids": [
-        "1fd6a7d1ee1fad415cddda64",
-        "9af75efe33f42b1c5f7ca412"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "headline": "Serbia's student-led movement declares victory in presidential election",
-          "published_at": "2026-12-28T03:10:33Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
-          "headline": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
-          "published_at": "2026-12-28T09:47:14Z"
-        }
-      ],
-      "source_count": 2
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Defective Workplace Data in EU Legislation",
-      "summary": "Flawed survey data collected across fifteen different countries may have been utilized in the formulation of European Union legislation. This discovery raises questions regarding the reliability of empirical evidence used in regulatory processes.",
+      "title": "Flawed survey data discovered in EU legislation assessments",
+      "summary": "Reports indicate that potentially defective workplace survey data originating from multiple countries may have influenced the creation of EU laws. The findings raise questions about the reliability of evidence used in European policymaking.",
       "article_ids": [
         "a75197fc28cb1063148a71ec"
       ],
@@ -129,19 +104,61 @@
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "Closure of Historic Parisian Department Store",
-      "summary": "The historic BHV department store in Paris has permanently closed its doors to the public. The permanent shutdown marks the end of an era for the long-standing retail landmark in the French capital.",
+      "title": "US military strikes target locations in Cuba",
+      "summary": "United States forces launched precision military strikes targeting infrastructure in Cuba. Cuban officials condemned the action as a violation of international law while international reactions continue to develop.",
       "article_ids": [
-        "ec3cd9ea622b33d1a37807c5"
+        "fdeeb0bf3b8c3abd3c3ed576",
+        "cd51f14840753b4d22e86f6b",
+        "8d5f215a176651e3b655f5c6"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
-          "headline": "Bazar no more: Historic Paris department store BHV shuts for good",
-          "published_at": "2026-12-28T09:54:09Z"
+          "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+          "headline": "🔴 Live: President Díaz-Canel says Cuba will do everything possible to avoid a military escalation",
+          "published_at": "2026-12-28T11:21:20Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/261857/us-launches-military-attack-on-cuba-with-trump-claiming-drone-threat",
+          "headline": "US launches military attack on Cuba, with Trump claiming drone threat",
+          "published_at": "2026-12-28T11:19:54Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Security incident involving drone strike in Poland",
+      "summary": "Polish investigators announced that an object which impacted national territory appears to be a Russian attack drone containing a warhead. Security authorities are actively analyzing the device and investigating the circumstances of the strike.",
+      "article_ids": [
+        "daf523c4ed2bfb434c06dcdf"
+      ],
+      "sources": [
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators",
+          "headline": "Object that hit Poland likely Russian jet-powered attack drone armed with warhead, say investigators",
+          "published_at": "2026-12-28T10:55:12Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Concerns raised over data integrity in European legislation",
+      "summary": "Investigations revealed that compromised workplace survey data across several nations could have factored into the formulation of EU regulations. Lawmakers and institutions face scrutiny regarding the vetting processes for legislative data.",
+      "article_ids": [
+        "a75197fc28cb1063148a71ec"
+      ],
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/261800/dodgy-workplace-survey-data-from-15-countries-could-have-been-used-to-make-eu-laws",
+          "headline": "Dodgy workplace survey data from 15 countries could have been used to make EU laws",
+          "published_at": "2026-12-28T11:57:47Z"
         }
       ],
       "source_count": 1
@@ -149,37 +166,37 @@
   ],
   "developing": [
     {
-      "label": "Cuba · Trump · US · strikes",
+      "label": "Serbia · Student · presidential · election",
       "origin": "convergence",
       "source_count": 3,
-      "item_count": 11,
-      "latest_at": "2026-12-28T12:38:34Z",
+      "item_count": 8,
+      "latest_at": "2026-12-28T09:47:14Z",
       "sources": [
         {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/usa/2026-12-28/democrats-condemn-trump-for-launching-cuba-strikes-without-congressional-approval.html",
-          "headline": "Democrats condemn Trump’s attack on Cuba without congressional approval",
-          "published_at": "2026-12-28T12:38:34Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/261857/us-launches-military-attack-on-cuba-with-trump-claiming-drone-threat",
-          "headline": "US launches military attack on Cuba, with Trump claiming drone threat",
-          "published_at": "2026-12-28T11:19:54Z"
-        },
-        {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba",
-          "headline": "Havana port strikes: Trump talks of 'freeing Cuba'",
-          "published_at": "2026-12-28T09:41:04Z"
+          "url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+          "headline": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+          "published_at": "2026-12-28T09:47:14Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "headline": "Serbia's student-led movement declares victory in presidential election",
+          "published_at": "2026-12-28T03:10:33Z"
+        },
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-eu-2092-rdf",
+          "headline": "Serbia's student movement declares victory in presidential election",
+          "published_at": "2026-12-27T20:31:00Z"
         }
       ]
     },
     {
-      "label": "Cuba · strikes · US · Images",
+      "label": "Cuba · strikes · US · Trump",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 8,
+      "item_count": 12,
       "latest_at": "2026-12-28T12:05:32Z",
       "sources": [
         {
@@ -193,6 +210,27 @@
           "url": "https://english.elpais.com/international/2026-12-28/the-targets-of-the-us-strike-on-cuba-in-images.html",
           "headline": "The targets of the US strike on Cuba, in images",
           "published_at": "2026-12-28T09:43:08Z"
+        }
+      ]
+    },
+    {
+      "label": "BHV · department · Historic · Paris",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-28T09:54:09Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
+          "headline": "Bazar no more: Historic Paris department store BHV shuts for good",
+          "published_at": "2026-12-28T09:54:09Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+          "headline": "Historic Paris BHV department store closes after 170 years",
+          "published_at": "2026-12-27T16:09:39Z"
         }
       ]
     },
@@ -216,24 +254,37 @@
           "published_at": "2026-12-28T08:57:03Z"
         }
       ]
-    },
-    {
-      "label": "candidate · declares · election · movement",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-27T20:41:01Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
-          "headline": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
-          "published_at": "2026-12-27T20:41:01Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "087b6b079083443229c21749",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Polish foreign minister denies government dispute over costs of planned US military base",
+      "url": "https://notesfrompoland.com/2026/12/28/polish-foreign-minister-denies-government-dispute-over-costs-of-planned-us-military-base",
+      "published_at": "2026-12-28T13:42:58Z",
+      "collected_at": "2026-12-28T14:01:18Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "465927c75f3c8498c99a3f4f",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "A family portrait of the attack on Cuba",
+      "url": "https://english.elpais.com/opinion/2026-12-28/a-family-portrait-of-the-attack-on-cuba.html",
+      "published_at": "2026-12-28T13:28:10Z",
+      "collected_at": "2026-12-28T14:01:18Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "65dc7a7c631c4297499a45d7",
       "source_id": "el_pais_english",
@@ -1131,48 +1182,6 @@
       ]
     },
     {
-      "id": "f9c079ff92cf281b2f15997d",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Ex PM Hasina to return to Bangladesh",
-      "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
-      "published_at": "2026-12-27T13:17:31Z",
-      "collected_at": "2026-12-27T13:31:32Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "b11a17ab1f69fca05eb286af",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Voting underway in Serbia",
-      "url": "https://www.france24.com/en/voting-underway-in-serbia",
-      "published_at": "2026-12-27T13:16:36Z",
-      "collected_at": "2026-12-27T13:31:32Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "6e4ee4c2a90f2c1ea261110f",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
-      "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
-      "published_at": "2026-12-27T13:15:52Z",
-      "collected_at": "2026-12-27T13:31:32Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "7a7da9b1e4281c6b001acecd",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1208,20 +1217,6 @@
       "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
       "published_at": "2026-12-27T10:08:35Z",
       "collected_at": "2026-12-27T15:01:33Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "7c11fbd08b570fbf51d72d52",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Serbia votes for new president in wake of deadly arms factory blast",
-      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
-      "published_at": "2026-12-27T07:54:49Z",
-      "collected_at": "2026-12-27T13:31:32Z",
       "topics": [
         "politics",
         "security",
@@ -1663,20 +1658,6 @@
       ]
     },
     {
-      "id": "002d588589b0ce9583f35370",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "The designers of the new euro banknotes: ‘We hope they convey a spirit of unity’",
-      "url": "https://english.elpais.com/economy-and-business/2026-12-23/the-designers-of-the-new-euro-banknotes-we-hope-they-convey-a-spirit-of-unity.html",
-      "published_at": "2026-12-23T13:21:38Z",
-      "collected_at": "2026-12-27T13:31:32Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "bea1118c28c37d0ea551d95f",
       "source_id": "notes_from_poland",
       "source_name": "Notes from Poland",
@@ -1828,34 +1809,6 @@
         "analysis",
         "foreign_policy",
         "security"
-      ]
-    },
-    {
-      "id": "e23be4bf065a5581df7a9e97",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Poland condemns German auction house’s sale of photo album depicting WWII atrocities",
-      "url": "https://notesfrompoland.com/2026/12/21/poland-condemns-german-auction-houses-sale-of-photo-album-depicting-wwii-atrocities",
-      "published_at": "2026-12-21T13:03:37Z",
-      "collected_at": "2026-12-27T13:31:32Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "319a016bb580d7d0ae088164",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Ceci Bastida, singer-songwriter and activist: ‘Musicians must use their mic to speak out against injustice’",
-      "url": "https://english.elpais.com/culture/2026-12-21/ceci-bastida-singer-songwriter-and-activist-musicians-must-use-their-mic-to-speak-out-against-injustice.html",
-      "published_at": "2026-12-21T12:15:29Z",
-      "collected_at": "2026-12-27T13:31:32Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     },
     {
