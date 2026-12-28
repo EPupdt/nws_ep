@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-28T08:01:28Z",
-  "last_successful_collection_at": "2026-12-28T08:01:28Z",
+  "generated_at": "2026-12-28T08:31:37Z",
+  "last_successful_collection_at": "2026-12-28T08:31:37Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-28T08:01:28Z",
-      "duration_ms": 664
+      "at": "2026-12-28T08:31:37Z",
+      "duration_ms": 93
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-28T08:01:28Z",
-      "duration_ms": 341
+      "at": "2026-12-28T08:31:37Z",
+      "duration_ms": 214
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-28T08:01:28Z",
-      "duration_ms": 268
+      "at": "2026-12-28T08:31:37Z",
+      "duration_ms": 111
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-28T08:01:28Z",
-      "duration_ms": 102
+      "at": "2026-12-28T08:31:37Z",
+      "duration_ms": 58
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-28T08:01:28Z",
-      "duration_ms": 1189
+      "at": "2026-12-28T08:31:37Z",
+      "duration_ms": 1266
     },
     {
       "id": "el_pais_english",
       "status": "ok",
-      "count": "59",
-      "at": "2026-12-28T08:01:28Z",
-      "duration_ms": 273
+      "count": "60",
+      "at": "2026-12-28T08:31:37Z",
+      "duration_ms": 196
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-28T08:01:28Z",
-      "duration_ms": 199
+      "at": "2026-12-28T08:31:37Z",
+      "duration_ms": 110
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-28T08:01:28Z",
-      "duration_ms": 309
+      "at": "2026-12-28T08:31:37Z",
+      "duration_ms": 202
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-28T08:01:28Z",
-      "duration_ms": 106
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-28T08:31:37Z",
+      "duration_ms": 748
     }
   ],
   "europe_now": [
     {
-      "title": "Serbia Presidential Election",
-      "summary": "Serbia held its presidential election following the ousting of former leader Aleksandar Vučić, with the student-backed movement declaring victory for candidate Radomir Saicic. Voting concluded as the nation awaited the official outcome.",
+      "title": "Serbia Presidential Election Victory",
+      "summary": "Serbia's student-led movement declared victory for candidate Radomir Saicic following the presidential election. Voting concluded following weeks of political shifts after the ousting of former leadership.",
       "article_ids": [
         "1fd6a7d1ee1fad415cddda64",
         "c289689f3fa8972ae1109104",
@@ -99,7 +99,7 @@
     },
     {
       "title": "Escalation in Eastern Europe",
-      "summary": "Russian strikes resulted in multiple casualties across Ukraine while neighboring countries reported concerning airspace incursions. Meanwhile, Ukrainian leadership highlighted a recent strike utilizing domestically produced ballistic and cruise missiles.",
+      "summary": "Recent Russian strikes resulted in multiple casualties in Ukraine alongside reported airspace incursions in neighboring countries. Meanwhile, Ukrainian leadership reported conducting a strike utilizing domestically produced ballistic and cruise missiles.",
       "article_ids": [
         "83f954ad3163b06fc462a640",
         "f99d65216ad12eeaadbbd521"
@@ -123,8 +123,31 @@
   ],
   "top_stories": [
     {
-      "title": "Closure of Paris Landmark",
-      "summary": "The historic BHV department store in Paris officially closed its doors permanently after operating for 170 years. The closure marks a notable shift in the retail landscape of the French capital.",
+      "title": "US Military Action Against Cuba",
+      "summary": "United States officials announced the launch of a precision military strike targeting Cuba. The announcement followed heightened tensions and the reported positioning of a US warship near the island nation.",
+      "article_ids": [
+        "4e61059e2898a5fb45cf33d1",
+        "80f7753eb656b5a5888d7161"
+      ],
+      "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-28/trump-says-us-has-launched-attack-on-cuba.html",
+          "headline": "Trump says US has launched strike on Cuba",
+          "published_at": "2026-12-28T08:05:18Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+          "headline": "🔴 Trump announces US military launched 'precision' strike against Cuba",
+          "published_at": "2026-12-28T07:18:32Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Closure of Historic Paris Department Store",
+      "summary": "The historic BHV department store in Paris permanently closed its doors after operating for 170 years. The closure marks a significant change for retail landmarks within the French capital.",
       "article_ids": [
         "48502f826a0966fd5ba18e1e",
         "4ebe590ae9cb1edeb94b1802"
@@ -216,6 +239,20 @@
   ],
   "radar": [
     {
+      "id": "4e61059e2898a5fb45cf33d1",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Trump says US has launched strike on Cuba",
+      "url": "https://english.elpais.com/usa/2026-12-28/trump-says-us-has-launched-attack-on-cuba.html",
+      "published_at": "2026-12-28T08:05:18Z",
+      "collected_at": "2026-12-28T08:31:37Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "80f7753eb656b5a5888d7161",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -279,6 +316,20 @@
       "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
       "published_at": "2026-12-28T06:10:21Z",
       "collected_at": "2026-12-28T08:01:28Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "9c49977dd3b5b1c254b95ed8",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Ousted PM Hasina says she was denied entry into Bangladesh",
+      "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
+      "published_at": "2026-12-28T06:10:21Z",
+      "collected_at": "2026-12-28T08:31:37Z",
       "topics": [
         "politics",
         "security",
@@ -860,20 +911,6 @@
       ]
     },
     {
-      "id": "ab093df3d96b0eb61ec2c367",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign",
-      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
-      "published_at": "2026-12-27T07:54:49Z",
-      "collected_at": "2026-12-27T08:01:39Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "3b07439efe461813d9927b92",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -979,20 +1016,6 @@
       "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
       "published_at": "2026-12-27T06:03:18Z",
       "collected_at": "2026-12-27T15:31:07Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "605453c5f43268b0645b64bc",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Wave of US military aircrafts deploy near Cuba as fears of a strike grow",
-      "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
-      "published_at": "2026-12-26T22:57:41Z",
-      "collected_at": "2026-12-27T08:31:19Z",
       "topics": [
         "politics",
         "security",
@@ -1616,6 +1639,20 @@
       ]
     },
     {
+      "id": "0d1f53197922a5caad031838",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
+      "url": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T10:11:38Z",
+      "collected_at": "2026-12-28T08:31:37Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "046f649e03c4413def7cdaef",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -1781,6 +1818,20 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "35ecd731fc908fe7089459b1",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "European Commission: The enlargement soufflé",
+      "url": "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle",
+      "published_at": "2026-12-18T07:25:08Z",
+      "collected_at": "2026-12-28T08:31:37Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     },
     {
