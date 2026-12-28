@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-28T19:01:24Z",
-  "last_successful_collection_at": "2026-12-28T19:01:24Z",
+  "generated_at": "2026-12-28T19:31:20Z",
+  "last_successful_collection_at": "2026-12-28T19:31:20Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-28T19:01:24Z",
-      "duration_ms": 367
+      "at": "2026-12-28T19:31:20Z",
+      "duration_ms": 505
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-28T19:01:24Z",
-      "duration_ms": 53
+      "at": "2026-12-28T19:31:20Z",
+      "duration_ms": 257
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-28T19:01:24Z",
-      "duration_ms": 56
+      "at": "2026-12-28T19:31:20Z",
+      "duration_ms": 208
     },
     {
       "id": "euractiv",
@@ -33,70 +33,52 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-28T19:01:24Z",
-      "duration_ms": 24
+      "at": "2026-12-28T19:31:20Z",
+      "duration_ms": 101
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-28T19:01:24Z",
-      "duration_ms": 717
+      "at": "2026-12-28T19:31:20Z",
+      "duration_ms": 1080
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "63",
-      "at": "2026-12-28T19:01:24Z",
-      "duration_ms": 119
+      "at": "2026-12-28T19:31:20Z",
+      "duration_ms": 265
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-28T19:01:24Z",
-      "duration_ms": 99
+      "at": "2026-12-28T19:31:20Z",
+      "duration_ms": 190
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-28T19:01:24Z",
-      "duration_ms": 148
+      "at": "2026-12-28T19:31:20Z",
+      "duration_ms": 353
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-28T19:01:24Z",
-      "duration_ms": 399
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-28T19:31:20Z",
+      "duration_ms": 91
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Strikes and Power Disruptions in Ukraine",
-      "summary": "Russian military strikes in Ukraine have resulted in multiple fatalities and left parts of Kyiv without power ahead of planned holiday ceasefires.",
-      "article_ids": [
-        "cd8861532fd81f842ebdd419"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
-          "headline": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-          "published_at": "2026-12-28T17:07:01Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Airspace Incidents Involving Russian Assets in Europe",
-      "summary": "European authorities are investigating airspace incursions and security threats, including statements from Russia attributing a missile breach in Finland to a technical malfunction.",
+      "title": "Russian Missile Incident in Finland",
+      "summary": "Russian President Vladimir Putin attributed the incursion of a Russian missile into Finnish airspace to a technical malfunction. The Finnish president acknowledged Putin's acceptance of responsibility for the airspace breach.",
       "article_ids": [
         "618bb384206caa963ec2acf4",
-        "14886fdcaf03ea6a762c61ee",
-        "d809fc792ca13f171b6763ac",
-        "daf523c4ed2bfb434c06dcdf"
+        "14886fdcaf03ea6a762c61ee"
       ],
       "sources": [
         {
@@ -106,10 +88,33 @@
           "published_at": "2026-12-28T16:27:24Z"
         },
         {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-28/romania-hunts-russian-drones-in-its-waters-and-skies.html",
-          "headline": "Romania hunts Russian drones in its waters and skies",
-          "published_at": "2026-12-28T16:24:53Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+          "headline": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+          "published_at": "2026-12-28T16:27:24Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Russian Strikes and Casualties in Ukraine",
+      "summary": "Recent Russian strikes in Ukraine resulted in at least four deaths and cut power in Kyiv prior to a planned holiday ceasefire. Meanwhile, investigators in Poland indicated that an object which struck the country was likely a Russian jet-powered attack drone equipped with a warhead.",
+      "article_ids": [
+        "cd8861532fd81f842ebdd419",
+        "daf523c4ed2bfb434c06dcdf"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+          "headline": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+          "published_at": "2026-12-28T17:07:01Z"
+        },
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators",
+          "headline": "Object that hit Poland likely Russian jet-powered attack drone armed with warhead, say investigators",
+          "published_at": "2026-12-28T10:55:12Z"
         }
       ],
       "source_count": 2
@@ -117,54 +122,12 @@
   ],
   "top_stories": [
     {
-      "title": "Conflict Escalation in Ukraine",
-      "summary": "Recent Russian strikes in Ukraine have caused civilian casualties and disrupted power supplies in Kyiv. The attacks occurred prior to a scheduled holiday ceasefire.",
+      "title": "US Military Strikes on Cuba",
+      "summary": "The United States conducted precision military strikes utilizing F-35 fighter jets against targets in Havana, prompting Cuba to sever diplomatic ties. President Trump defended the action by citing sophisticated drone threats, while international and domestic reactions varied sharply.",
       "article_ids": [
-        "cd8861532fd81f842ebdd419"
+        "f57724cac0fe7a60f6d89d4b",
+        "4c6f3c77a9f00ad1fad06cee"
       ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
-          "headline": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-          "published_at": "2026-12-28T17:07:01Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "European Airspace and Border Security",
-      "summary": "Investigators reported that an object hitting Poland was likely a Russian attack drone equipped with a warhead. Meanwhile, Russia blamed a technical malfunction for a missile entering Finnish airspace.",
-      "article_ids": [
-        "618bb384206caa963ec2acf4",
-        "14886fdcaf03ea6a762c61ee",
-        "d809fc792ca13f171b6763ac",
-        "daf523c4ed2bfb434c06dcdf"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-          "headline": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-          "published_at": "2026-12-28T16:27:24Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-28/romania-hunts-russian-drones-in-its-waters-and-skies.html",
-          "headline": "Romania hunts Russian drones in its waters and skies",
-          "published_at": "2026-12-28T16:24:53Z"
-        }
-      ],
-      "source_count": 2
-    }
-  ],
-  "developing": [
-    {
-      "label": "Cuba · US · strike · Military",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 41,
-      "latest_at": "2026-12-28T17:08:27Z",
       "sources": [
         {
           "publisher": "EL PAÍS English",
@@ -173,10 +136,50 @@
           "published_at": "2026-12-28T17:08:27Z"
         },
         {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-28/how-trumps-precision-strike-on-cuba-unfolded-f-35-fighter-jets-and-32-bombs-dropped-on-havana-port.html",
+          "headline": "How Trump’s ‘precision strike’ on Cuba unfolded: F-35 fighter jets and 32 bombs dropped on Havana port",
+          "published_at": "2026-12-28T14:17:14Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Data Integrity Issues in EU Legislation",
+      "summary": "Flawed workplace survey data gathered from 15 different countries may have been utilized in the formulation of European Union legislation. This discovery has raised significant questions regarding the reliability of empirical evidence used in European policy-making.",
+      "article_ids": [
+        "a75197fc28cb1063148a71ec"
+      ],
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/261800/dodgy-workplace-survey-data-from-15-countries-could-have-been-used-to-make-eu-laws",
+          "headline": "Dodgy workplace survey data from 15 countries could have been used to make EU laws",
+          "published_at": "2026-12-28T11:57:47Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "developing": [
+    {
+      "label": "US · attack · Cuba · Cuban",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 11,
+      "latest_at": "2026-12-28T15:57:24Z",
+      "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-28/analysis-of-the-arsenal-the-us-cited-to-justify-its-attack-on-cuba-a-large-naval-drone-and-a-handful-of-low-cost-uavs.html",
+          "headline": "Analysis of the arsenal the US cited to justify its attack on Cuba: A large naval drone and a handful of low-cost UAVs",
+          "published_at": "2026-12-28T15:57:24Z"
+        },
+        {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
-          "headline": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-          "published_at": "2026-12-28T16:45:10Z"
+          "url": "https://www.france24.com/en/video/20261228-us-cuba-a-history-of-tensions-between-two-neighbours",
+          "headline": "US-Cuba: A history of tensions between two neighbours",
+          "published_at": "2026-12-28T15:24:19Z"
         },
         {
           "publisher": "Notes from Poland",
@@ -190,7 +193,7 @@
       "label": "Serbia · election · presidential · Student",
       "origin": "convergence",
       "source_count": 3,
-      "item_count": 9,
+      "item_count": 8,
       "latest_at": "2026-12-28T15:06:04Z",
       "sources": [
         {
@@ -241,28 +244,56 @@
       ]
     },
     {
-      "label": "Cuba · Trump",
+      "label": "States · United",
       "origin": "convergence",
       "source_count": 2,
       "item_count": 2,
-      "latest_at": "2026-12-28T16:41:25Z",
+      "latest_at": "2026-12-28T09:14:44Z",
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons",
-          "headline": "Trump says Cuba had 'unbelievably sophisticated' weapons",
-          "published_at": "2026-12-28T16:41:25Z"
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-28/broken-ties-missiles-and-threats-nearly-seven-decades-of-hostility-between-cuba-and-the-united-states.html",
+          "headline": "Broken ties, missiles and threats: Nearly seven decades of hostility between Cuba and the United States",
+          "published_at": "2026-12-28T09:14:44Z"
         },
         {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/usa/2026-12-28/democrats-condemn-trump-for-launching-cuba-strikes-without-congressional-approval.html",
-          "headline": "Democrats condemn Trump’s attack on Cuba without congressional approval",
-          "published_at": "2026-12-28T12:38:34Z"
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/261807/donald-of-oz-downfall-the-united-states-remains-a-law-governed-democracy-what-about-europe",
+          "headline": "Donald of Oz: Downfall. The United States remains a law-governed democracy. What about Europe?",
+          "published_at": "2026-12-28T08:57:03Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "0b65bb9ba5d2cdff305a94cf",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The story of David Bowie’s worst album: A first in Spain, a deleted song and an attempt to remake it before his death",
+      "url": "https://english.elpais.com/culture/2026-12-28/the-story-of-david-bowies-worst-album-a-first-in-spain-a-deleted-song-and-an-attempt-to-remake-it-before-his-death.html",
+      "published_at": "2026-12-28T19:21:06Z",
+      "collected_at": "2026-12-28T19:31:20Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "67712cba96355318f9a892ea",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Seven litres of water, a few batteries and plenty of questions.",
+      "url": "https://euobserver.com/261892/seven-litres-of-water-a-few-batteries-and-plenty-of-questions",
+      "published_at": "2026-12-28T19:01:00Z",
+      "collected_at": "2026-12-28T19:31:20Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "5f2c711d2679e7cf0a58360c",
       "source_id": "el_pais_english",
@@ -275,6 +306,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "ef4d61b87c1fc89f633de8eb",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Trump gives shifting justifications for Cuba strikes",
+      "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+      "published_at": "2026-12-28T17:15:40Z",
+      "collected_at": "2026-12-28T19:31:20Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -1482,20 +1527,6 @@
       ]
     },
     {
-      "id": "77fcfd61acab5e604873d23e",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Serbia: Voting wraps up as country awaits new president",
-      "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-27T19:13:00Z",
-      "collected_at": "2026-12-27T19:31:16Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
       "id": "36b74747d40bd1ba01536027",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -1507,20 +1538,6 @@
         "politics",
         "society",
         "security"
-      ]
-    },
-    {
-      "id": "42025bd8970d00e2fa447089",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Inside the student movement reshaping Serbia",
-      "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
-      "published_at": "2026-12-27T19:06:15Z",
-      "collected_at": "2026-12-27T19:31:16Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
       ]
     },
     {
@@ -1734,20 +1751,6 @@
       ]
     },
     {
-      "id": "9ff2dda6247e96d84843f517",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Falling birth rates: Russia's controversial anti-abortion drive",
-      "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-25T18:28:00Z",
-      "collected_at": "2026-12-27T19:31:16Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
       "id": "bdba598be07af18e53b1dc32",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1871,34 +1874,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "4a1d3042b914dd725b50f52d",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "I feel like King Canute against an incoming tide of AI slop",
-      "url": "https://euobserver.com/261556/i-feel-like-king-canute-against-an-incoming-tide-of-ai-slop",
-      "published_at": "2026-12-23T19:00:00Z",
-      "collected_at": "2026-12-27T19:31:16Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "00004d5d68c758b6898a13fa",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ck622rypgmezo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T18:27:54Z",
-      "collected_at": "2026-12-27T19:31:16Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
       ]
     },
     {
@@ -2196,17 +2171,17 @@
       ]
     },
     {
-      "id": "e0b2348429d64de1dd46643d",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Court orders birth certificate with same-sex parents to be recognised in Poland for first time",
-      "url": "https://notesfrompoland.com/2026/12/19/court-orders-birth-certificate-with-same-sex-parents-to-be-recognised-in-poland-for-first-time",
-      "published_at": "2026-12-19T18:18:31Z",
-      "collected_at": "2026-12-27T19:31:16Z",
+      "id": "2ceaf94840231a895f910d4b",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+      "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-18T17:33:00Z",
+      "collected_at": "2026-12-28T19:31:20Z",
       "topics": [
-        "central_europe",
         "politics",
-        "society"
+        "society",
+        "security"
       ]
     },
     {
@@ -2434,13 +2409,13 @@
       ]
     },
     {
-      "id": "8d0ea803fe67be8a816dac2a",
+      "id": "7a718b34e75d027ef99da5ee",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
-      "title": "Silicon Valley’s tech oligarchs are TV’s new obsession: ‘We’ve always loved stories about the rise and fall of lone heroes’",
-      "url": "https://english.elpais.com/culture/2026-12-15/silicon-valleys-tech-oligarchs-are-tvs-new-obsession-weve-always-loved-stories-about-the-rise-and-fall-of-lone-heroes.html",
-      "published_at": "2026-12-15T16:45:56Z",
-      "collected_at": "2026-12-27T19:31:16Z",
+      "title": "The development of mouse embryos outside the uterus until mid-gestation opens up the possibility of doing the same in humans",
+      "url": "https://english.elpais.com/science-tech/2026-12-14/the-development-of-mouse-embryos-outside-the-uterus-until-mid-gestation-opens-up-the-possibility-of-doing-the-same-in-humans.html",
+      "published_at": "2026-12-14T14:07:19Z",
+      "collected_at": "2026-12-28T19:31:20Z",
       "topics": [
         "politics",
         "society",
