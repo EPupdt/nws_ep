@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-29T07:01:43Z",
-  "last_successful_collection_at": "2026-12-29T07:01:43Z",
+  "generated_at": "2026-12-29T07:31:17Z",
+  "last_successful_collection_at": "2026-12-29T07:31:17Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-29T07:01:43Z",
-      "duration_ms": 46
+      "at": "2026-12-29T07:31:17Z",
+      "duration_ms": 268
     },
     {
       "id": "bbc_europe",
       "status": "ok",
-      "count": "23",
-      "at": "2026-12-29T07:01:43Z",
-      "duration_ms": 80
+      "count": "21",
+      "at": "2026-12-29T07:31:17Z",
+      "duration_ms": 294
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-29T07:01:43Z",
-      "duration_ms": 56
+      "at": "2026-12-29T07:31:17Z",
+      "duration_ms": 176
     },
     {
       "id": "euractiv",
@@ -33,49 +33,72 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-29T07:01:43Z",
-      "duration_ms": 200
+      "at": "2026-12-29T07:31:17Z",
+      "duration_ms": 86
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-29T07:01:43Z",
-      "duration_ms": 672
+      "at": "2026-12-29T07:31:17Z",
+      "duration_ms": 979
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "63",
-      "at": "2026-12-29T07:01:43Z",
-      "duration_ms": 104
+      "at": "2026-12-29T07:31:17Z",
+      "duration_ms": 214
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-29T07:01:43Z",
-      "duration_ms": 95
+      "at": "2026-12-29T07:31:17Z",
+      "duration_ms": 200
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-29T07:01:43Z",
-      "duration_ms": 164
+      "at": "2026-12-29T07:31:17Z",
+      "duration_ms": 344
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2026-12-29T07:01:43Z",
-      "duration_ms": 118
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-29T07:31:17Z",
+      "duration_ms": 140
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Warnings Over German Radars in Poland and Romania",
-      "summary": "Moscow has issued a warning to Poland and Romania stating that hosting German radars would designate them as primary targets. This geopolitical tension highlights ongoing regional security concerns regarding European defense infrastructure.",
+      "title": "Russian Missile Enters Finnish Airspace",
+      "summary": "President Vladimir Putin acknowledged that a Russian cruise missile entered Finnish airspace, attributing the incident to a technical malfunction and accepting responsibility.",
+      "article_ids": [
+        "8c42e65c3996de4a0e1a2006",
+        "14886fdcaf03ea6a762c61ee"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "headline": "Putin admits Russian cruise missile entered Finnish airspace",
+          "published_at": "2026-12-28T20:03:17Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+          "headline": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+          "published_at": "2026-12-28T16:27:24Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Warnings Issued Over German Radars in Poland and Romania",
+      "summary": "Russian officials warned that Poland and Romania hosting German radar systems would designate those installations as primary targets.",
       "article_ids": [
         "ab9f032b399cd4b88cab491c"
       ],
@@ -88,58 +111,36 @@
         }
       ],
       "source_count": 1
-    },
-    {
-      "title": "Russian Missile Incursion into Finnish Airspace",
-      "summary": "President Vladimir Putin attributed a recent Russian missile incursion into Finnish airspace to a technical malfunction and accepted responsibility for the incident. The breach has heightened diplomatic and security vigilance among European nations.",
-      "article_ids": [
-        "618bb384206caa963ec2acf4",
-        "14886fdcaf03ea6a762c61ee"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-          "headline": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-          "published_at": "2026-12-28T16:27:24Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-          "headline": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
-          "published_at": "2026-12-28T16:27:24Z"
-        }
-      ],
-      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "Regional Security and Defense Warnings",
-      "summary": "Russian officials warned Poland and Romania that hosting German radar installations would make their territories primary targets. Meanwhile, Moscow accepted responsibility for a missile entering Finnish airspace, attributing the occurrence to a technical malfunction.",
+      "title": "US Military Strikes on Cuba",
+      "summary": "United States forces launched precision airstrikes against military targets in Havana. The action prompted diplomatic fallout and an emergency session of the UN Security Council.",
       "article_ids": [
-        "ab9f032b399cd4b88cab491c",
-        "14886fdcaf03ea6a762c61ee"
+        "3a3280e50526646ea911b1dc",
+        "f57724cac0fe7a60f6d89d4b",
+        "fccf320b2fe8dabb789084d0"
       ],
       "sources": [
         {
-          "publisher": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2026/12/28/russian-warns-poland-and-romania-that-hosting-german-radars-would-make-them-first-targets",
-          "headline": "Russian warns Poland and Romania that hosting German radars would make them first targets",
-          "published_at": "2026-12-28T21:16:59Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
+          "headline": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba",
+          "published_at": "2026-12-29T02:48:54Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-          "headline": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
-          "published_at": "2026-12-28T16:27:24Z"
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-28/cuba-severs-ties-with-the-us-after-military-strike-on-havana.html",
+          "headline": "Cuba severs ties with the US after military strike on Havana",
+          "published_at": "2026-12-28T17:08:27Z"
         }
       ],
       "source_count": 2
     },
     {
-      "title": "Escalation of Attacks in Ukraine",
-      "summary": "Recent Russian strikes in Ukraine resulted in multiple fatalities and left parts of Kyiv without power ahead of a planned holiday ceasefire. Additionally, officials indicated that Russia and Ukraine are preparing to execute another major exchange of prisoners of war.",
+      "title": "Conflict and Attacks in Ukraine",
+      "summary": "Recent Russian strikes in Ukraine resulted in multiple fatalities and left parts of Kyiv without power. Meanwhile, lawmakers reported preparations for an upcoming exchange of hundreds of prisoners of war.",
       "article_ids": [
         "b6074e56121a7ca07a6db822",
         "cd8861532fd81f842ebdd419"
@@ -162,33 +163,6 @@
     }
   ],
   "developing": [
-    {
-      "label": "Cuba · US · Strikes · Trump",
-      "origin": "convergence",
-      "source_count": 3,
-      "item_count": 43,
-      "latest_at": "2026-12-29T02:48:54Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
-          "headline": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba",
-          "published_at": "2026-12-29T02:48:54Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-28/cuba-severs-ties-with-the-us-after-military-strike-on-havana.html",
-          "headline": "Cuba severs ties with the US after military strike on Havana",
-          "published_at": "2026-12-28T17:08:27Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/261857/us-launches-military-attack-on-cuba-with-trump-claiming-drone-threat",
-          "headline": "US launches military attack on Cuba, with Trump claiming drone threat",
-          "published_at": "2026-12-28T11:19:54Z"
-        }
-      ]
-    },
     {
       "label": "US · attack · Cuban · government",
       "origin": "convergence",
@@ -255,6 +229,21 @@
           "url": "https://euobserver.com/261807/donald-of-oz-downfall-the-united-states-remains-a-law-governed-democracy-what-about-europe",
           "headline": "Donald of Oz: Downfall. The United States remains a law-governed democracy. What about Europe?",
           "published_at": "2026-12-28T08:57:03Z"
+        }
+      ]
+    },
+    {
+      "label": "armed · attack · drone · investigators",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-28T10:55:12Z",
+      "sources": [
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators",
+          "headline": "Object that hit Poland likely Russian jet-powered attack drone armed with warhead, say investigators",
+          "published_at": "2026-12-28T10:55:12Z"
         }
       ]
     }
@@ -383,6 +372,20 @@
       "topics": [
         "politics",
         "security",
+        "society"
+      ]
+    },
+    {
+      "id": "8c42e65c3996de4a0e1a2006",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T20:03:17Z",
+      "collected_at": "2026-12-29T07:31:17Z",
+      "topics": [
+        "breaking",
+        "politics",
         "society"
       ]
     },
@@ -611,6 +614,20 @@
       ]
     },
     {
+      "id": "3e87db1c3d84697bad3eb0b2",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "CAF boss 'confident' in success of 2027 AFCON",
+      "url": "https://www.france24.com/en/sport/20261228-caf-boss-confident-in-success-of-2027-afcon",
+      "published_at": "2026-12-28T15:59:40Z",
+      "collected_at": "2026-12-29T07:31:17Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
       "id": "9ec7f3e8fe7d36e8575db4bc",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -663,6 +680,20 @@
       "topics": [
         "politics",
         "security",
+        "society"
+      ]
+    },
+    {
+      "id": "f89040070aa4ad2f13eb1325",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "What Russia thinks of US strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T15:26:43Z",
+      "collected_at": "2026-12-29T07:31:17Z",
+      "topics": [
+        "breaking",
+        "politics",
         "society"
       ]
     },
@@ -1325,34 +1356,6 @@
       ]
     },
     {
-      "id": "80f7753eb656b5a5888d7161",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "🔴 Trump announces US military launched 'precision' strike against Cuba",
-      "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-      "published_at": "2026-12-28T07:18:32Z",
-      "collected_at": "2026-12-28T07:31:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "b6e78faf95de84f17bb31bd3",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Live: US military launches a precision strike against Cuba, Trump announces",
-      "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-      "published_at": "2026-12-28T07:16:33Z",
-      "collected_at": "2026-12-28T07:31:11Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "7413fbf419b3f166855fcc48",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1444,20 +1447,6 @@
       "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
       "published_at": "2026-12-28T06:10:21Z",
       "collected_at": "2026-12-28T08:31:37Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "95c1cfb69df12d07d9bee309",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-      "url": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
-      "published_at": "2026-12-28T03:33:01Z",
-      "collected_at": "2026-12-28T07:31:11Z",
       "topics": [
         "politics",
         "security",
@@ -1619,17 +1608,17 @@
       ]
     },
     {
-      "id": "08d16517541b7efe2a876a9a",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Georgia's surrogacy industry is booming but at what cost?",
-      "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-25T10:51:00Z",
-      "collected_at": "2026-12-28T07:31:11Z",
+      "id": "fc13e95dc766fbdbd05931c4",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T00:15:05Z",
+      "collected_at": "2026-12-29T07:31:17Z",
       "topics": [
+        "breaking",
         "politics",
-        "society",
-        "security"
+        "society"
       ]
     },
     {
