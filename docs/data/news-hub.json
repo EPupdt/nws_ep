@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-30T13:31:21Z",
-  "last_successful_collection_at": "2026-12-30T13:31:21Z",
+  "generated_at": "2026-12-30T14:01:45Z",
+  "last_successful_collection_at": "2026-12-30T14:01:45Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-30T13:31:21Z",
-      "duration_ms": 305
+      "at": "2026-12-30T14:01:45Z",
+      "duration_ms": 273
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "21",
-      "at": "2026-12-30T13:31:21Z",
-      "duration_ms": 529
+      "at": "2026-12-30T14:01:45Z",
+      "duration_ms": 176
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-30T13:31:21Z",
-      "duration_ms": 227
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-30T14:01:45Z",
+      "duration_ms": 99
     },
     {
       "id": "euractiv",
@@ -33,72 +33,76 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-30T13:31:21Z",
-      "duration_ms": 65
+      "at": "2026-12-30T14:01:45Z",
+      "duration_ms": 60
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-30T13:31:21Z",
-      "duration_ms": 772
+      "at": "2026-12-30T14:01:45Z",
+      "duration_ms": 1265
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-30T13:31:21Z",
-      "duration_ms": 208
+      "at": "2026-12-30T14:01:45Z",
+      "duration_ms": 145
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-30T13:31:21Z",
-      "duration_ms": 151
+      "at": "2026-12-30T14:01:45Z",
+      "duration_ms": 133
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-30T13:31:21Z",
-      "duration_ms": 503
+      "at": "2026-12-30T14:01:45Z",
+      "duration_ms": 187
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-30T13:31:21Z",
-      "duration_ms": 118
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-30T14:01:45Z",
+      "duration_ms": 729
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Missile Attacks Strike Ukraine Before Truce",
-      "summary": "Russian missile strikes have hit Kyiv and other regions of Ukraine, causing widespread power cuts just hours before a planned New Year ceasefire. The ongoing conflict continues to result in significant civilian and infrastructure casualties.",
+      "title": "Russian Missile Barrage Strikes Ukraine",
+      "summary": "Russian missile strikes hit Kyiv and other regions of Ukraine, causing widespread power cuts just hours before a planned New Year ceasefire.",
       "article_ids": [
+        "530fb1e1eed105b7108b8578",
         "fe0f9acedf6961816d5c556e",
-        "511ed8dd09e0ced70778127e"
+        "511ed8dd09e0ced70778127e",
+        "ad5ba6d9e447af94c0030d5c",
+        "f068c9edcf6f6fe135d15672",
+        "ef52c8cb85c252c9f00871b2"
       ],
       "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+          "headline": "Russian barrage hits Ukraine hours before New Year truce",
+          "published_at": "2026-12-30T11:37:23Z"
+        },
         {
           "publisher": "BBC News Europe",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
           "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
           "published_at": "2026-12-30T11:29:11Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
-          "headline": "Widespread power cuts as Russia strikes ahead of truce",
-          "published_at": "2026-12-30T09:31:58Z"
         }
       ],
       "source_count": 2
     },
     {
-      "title": "Cyberattack Disrupts French National Assembly Website",
-      "summary": "The official website of the French National Assembly experienced service disruptions following a cyberattack. Institutional cybersecurity measures were activated as authorities investigated the incident.",
+      "title": "France's National Assembly Targeted by Cyberattack",
+      "summary": "The website of the French National Assembly experienced a disruption following a cyberattack affecting institutional online services.",
       "article_ids": [
         "18ed409d88a0ad97d4d3eec7"
       ],
@@ -115,8 +119,8 @@
   ],
   "top_stories": [
     {
-      "title": "Implementation of EU Environmental Legislation",
-      "summary": "A landmark European Union anti-deforestation regulation has officially taken effect across member states. The new policy aims to curb environmental degradation by restricting the import of commodities linked to forest destruction.",
+      "title": "Implementation of EU Anti-Deforestation Legislation",
+      "summary": "A landmark European Union regulation designed to combat global deforestation formally takes effect. The new policy places strict compliance requirements on commodities entering the European market.",
       "article_ids": [
         "4b139bcba6a295a93afdd9a4"
       ],
@@ -132,7 +136,7 @@
     },
     {
       "title": "Russian LNG Tankers Gather Near Norway",
-      "summary": "Multiple Russian liquefied natural gas tankers have accumulated off the coast of Norway. The gathering follows tightening European Union sanctions designed to restrict Moscow's Arctic energy trade.",
+      "summary": "Multiple Russian liquefied natural gas tankers have accumulated off the coast of Norway. The gathering follows mounting European Union sanctions threatening Moscow's Arctic energy trade.",
       "article_ids": [
         "2ad36d8ccfcc4db68d1d5a81"
       ],
@@ -191,21 +195,6 @@
       ]
     },
     {
-      "label": "Russian · ceasefire · Ukraine · hours",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 5,
-      "latest_at": "2026-12-30T11:37:23Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
-          "headline": "Russian barrage hits Ukraine hours before New Year truce",
-          "published_at": "2026-12-30T11:37:23Z"
-        }
-      ]
-    },
-    {
       "label": "blunder · court · drug · French",
       "origin": "radar",
       "source_count": 1,
@@ -217,6 +206,21 @@
           "url": "https://www.france24.com/en/live-news/20261229-french-drug-trafficker-on-the-run-after-court-blunder",
           "headline": "French drug trafficker on the run after court blunder",
           "published_at": "2026-12-29T16:46:03Z"
+        }
+      ]
+    },
+    {
+      "label": "ahead · cuts · power · Russia",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-30T09:31:58Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
+          "headline": "Widespread power cuts as Russia strikes ahead of truce",
+          "published_at": "2026-12-30T09:31:58Z"
         }
       ]
     }
@@ -1301,48 +1305,6 @@
       ]
     },
     {
-      "id": "3a07712713bc57bb4103ad7c",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "A recipe for resentment: cooking up Europe’s ‘gastronativism’",
-      "url": "https://euobserver.com/260203/a-recipe-for-resentment-cooking-up-europes-gastronativism",
-      "published_at": "2026-12-29T13:40:00Z",
-      "collected_at": "2026-12-29T14:01:27Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "b8964d6011e30390c43a8b19",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "From the Himalayan avalanche to wildfires in Spain and extreme global heat: Climate change shapes 2026",
-      "url": "https://english.elpais.com/climate/2026-12-29/from-the-himalayan-avalanche-to-wildfires-in-spain-and-extreme-global-heat-climate-change-shapes-2026.html",
-      "published_at": "2026-12-29T13:03:11Z",
-      "collected_at": "2026-12-29T13:31:27Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "575a471c421297c95a88ef06",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Security camera captures US attacks on Cuba",
-      "url": "https://english.elpais.com/international/2026-12-29/security-camera-captures-us-attacks-on-cuba.html",
-      "published_at": "2026-12-29T12:55:23Z",
-      "collected_at": "2026-12-29T13:31:27Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "74d03cff4913c3513f8fdcb8",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1371,20 +1333,6 @@
       ]
     },
     {
-      "id": "b2dd72960d8e9fe262f6a2da",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Live: UK's Burnham says Britain 'can't support' US Cuba strikes, citing lack of evidence",
-      "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
-      "published_at": "2026-12-29T02:48:54Z",
-      "collected_at": "2026-12-29T14:01:27Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "2bac43ebb748df6e7e2d6080",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1395,6 +1343,20 @@
       "topics": [
         "politics",
         "security",
+        "society"
+      ]
+    },
+    {
+      "id": "087b6b079083443229c21749",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Polish foreign minister denies government dispute over costs of planned US military base",
+      "url": "https://notesfrompoland.com/2026/12/28/polish-foreign-minister-denies-government-dispute-over-costs-of-planned-us-military-base",
+      "published_at": "2026-12-28T13:42:58Z",
+      "collected_at": "2026-12-30T14:01:45Z",
+      "topics": [
+        "central_europe",
+        "politics",
         "society"
       ]
     },
@@ -1763,6 +1725,34 @@
       ]
     },
     {
+      "id": "10e0e30e037c04a30104e441",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T00:02:53Z",
+      "collected_at": "2026-12-30T14:01:45Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "27cf828808cba63bafe5e2fa",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T12:22:55Z",
+      "collected_at": "2026-12-30T14:01:45Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "7b911b2d941a10bbd812c70e",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -1833,17 +1823,17 @@
       ]
     },
     {
-      "id": "002d588589b0ce9583f35370",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "The designers of the new euro banknotes: ‘We hope they convey a spirit of unity’",
-      "url": "https://english.elpais.com/economy-and-business/2026-12-23/the-designers-of-the-new-euro-banknotes-we-hope-they-convey-a-spirit-of-unity.html",
-      "published_at": "2026-12-23T13:21:38Z",
-      "collected_at": "2026-12-29T14:01:27Z",
+      "id": "bea1118c28c37d0ea551d95f",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Polish president vetoes bill on Russia sanctions citing threat to free speech",
+      "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech",
+      "published_at": "2026-12-22T12:46:51Z",
+      "collected_at": "2026-12-30T14:01:45Z",
       "topics": [
+        "central_europe",
         "politics",
-        "society",
-        "economy"
+        "society"
       ]
     },
     {
@@ -1956,34 +1946,6 @@
         "analysis",
         "foreign_policy",
         "security"
-      ]
-    },
-    {
-      "id": "e23be4bf065a5581df7a9e97",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Poland condemns German auction house’s sale of photo album depicting WWII atrocities",
-      "url": "https://notesfrompoland.com/2026/12/21/poland-condemns-german-auction-houses-sale-of-photo-album-depicting-wwii-atrocities",
-      "published_at": "2026-12-21T13:03:37Z",
-      "collected_at": "2026-12-29T14:01:27Z",
-      "topics": [
-        "central_europe",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "319a016bb580d7d0ae088164",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Ceci Bastida, singer-songwriter and activist: ‘Musicians must use their mic to speak out against injustice’",
-      "url": "https://english.elpais.com/culture/2026-12-21/ceci-bastida-singer-songwriter-and-activist-musicians-must-use-their-mic-to-speak-out-against-injustice.html",
-      "published_at": "2026-12-21T12:15:29Z",
-      "collected_at": "2026-12-29T14:01:27Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     },
     {
@@ -2197,6 +2159,20 @@
       ]
     },
     {
+      "id": "d838b93670860dbee3d848be",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Rage bait: How information warfare is undermining peace efforts in Africa",
+      "url": "https://ecfr.eu/article/rage-bait-how-information-warfare-is-undermining-peace-efforts-in-africa",
+      "published_at": "2026-12-16T11:30:15Z",
+      "collected_at": "2026-12-30T14:01:45Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
       "id": "2df52c95bb54307acfbd16ee",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2208,6 +2184,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "49fc609c12d5949ac7587bf0",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "India’s turn to Europe",
+      "url": "https://ecfr.eu/podcasts/episode/indias-turn-to-europe",
+      "published_at": "2026-12-16T10:09:18Z",
+      "collected_at": "2026-12-30T14:01:45Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     },
     {
@@ -2302,6 +2292,48 @@
       "url": "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami",
       "published_at": "2026-12-11T16:05:54Z",
       "collected_at": "2026-12-29T19:01:32Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "b1dcfeb01140eb698c2622a1",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Ode to joining: The geoeconomic case for a bigger EU",
+      "url": "https://ecfr.eu/special/the-case-for-a-bigger-eu",
+      "published_at": "2026-12-10T10:40:03Z",
+      "collected_at": "2026-12-30T14:01:45Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "04905f002f46984d00e73dfa",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Benefit 2: More resilient transport networks",
+      "url": "https://ecfr.eu/special/the-case-for-a-bigger-eu/transport",
+      "published_at": "2026-12-10T10:39:36Z",
+      "collected_at": "2026-12-30T14:01:45Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "ce31d0be9f1e472babcefafe",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Benefit 1: Trade that flows more freely",
+      "url": "https://ecfr.eu/special/the-case-for-a-bigger-eu/trade",
+      "published_at": "2026-12-10T10:39:29Z",
+      "collected_at": "2026-12-30T14:01:45Z",
       "topics": [
         "analysis",
         "foreign_policy",
