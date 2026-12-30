@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-30T19:01:22Z",
-  "last_successful_collection_at": "2026-12-30T19:01:22Z",
+  "generated_at": "2026-12-30T19:31:29Z",
+  "last_successful_collection_at": "2026-12-30T19:31:29Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-30T19:01:22Z",
-      "duration_ms": 482
+      "at": "2026-12-30T19:31:29Z",
+      "duration_ms": 65
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-30T19:01:22Z",
-      "duration_ms": 375
+      "at": "2026-12-30T19:31:29Z",
+      "duration_ms": 54
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-30T19:01:22Z",
-      "duration_ms": 78
+      "at": "2026-12-30T19:31:29Z",
+      "duration_ms": 48
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-30T19:01:22Z",
-      "duration_ms": 117
+      "at": "2026-12-30T19:31:29Z",
+      "duration_ms": 27
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-30T19:01:22Z",
-      "duration_ms": 927
+      "at": "2026-12-30T19:31:29Z",
+      "duration_ms": 720
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-30T19:01:22Z",
-      "duration_ms": 265
+      "at": "2026-12-30T19:31:29Z",
+      "duration_ms": 95
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-30T19:01:22Z",
-      "duration_ms": 171
+      "at": "2026-12-30T19:31:29Z",
+      "duration_ms": 130
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-30T19:01:22Z",
-      "duration_ms": 263
+      "at": "2026-12-30T19:31:29Z",
+      "duration_ms": 180
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-30T19:01:22Z",
-      "duration_ms": 123
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2026-12-30T19:31:29Z",
+      "duration_ms": 395
     }
   ],
   "europe_now": [
     {
-      "title": "France Reports Cyberattacks on Parliament",
-      "summary": "French Prime Minister Sébastien Lecornu attributed a series of cyberattacks to artificial intelligence after the National Assembly website was taken offline.",
+      "title": "Cyberattack on French National Assembly",
+      "summary": "French Prime Minister Lecornu attributed a wave of cyberattacks to artificial intelligence after the parliament's website experienced an outage.",
       "article_ids": [
         "dfab69f980102f6c494ff764",
         "848f23c17d0f37aaec90ff29"
@@ -97,8 +97,33 @@
       "source_count": 1
     },
     {
-      "title": "Russian Vessels Gather Near Norway",
-      "summary": "Russian liquefied natural gas tankers have accumulated off the coast of Norway as upcoming European Union sanctions threaten Moscow's Arctic gas trade.",
+      "title": "Russia-Ukraine Conflict and Prisoner Exchange",
+      "summary": "Russia and Ukraine conducted a significant prisoner swap involving hundreds of detainees as deadly strikes occurred prior to a planned New Year ceasefire.",
+      "article_ids": [
+        "fc774b2d123600e14fa7caf4",
+        "fe0f9acedf6961816d5c556e"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+          "headline": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+          "published_at": "2026-12-30T14:12:25Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+          "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "published_at": "2026-12-30T11:29:11Z"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Russian LNG Tankers Gather Near Norway",
+      "summary": "Russian LNG tankers gathered near Norway amid increasing EU sanctions threatening Moscow's Arctic gas trade. These movements highlight ongoing energy logistics pressures in the region.",
       "article_ids": [
         "2ad36d8ccfcc4db68d1d5a81"
       ],
@@ -111,40 +136,65 @@
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "Russia-Ukraine Prisoner Exchange and Ceasefire",
-      "summary": "Russia and Ukraine carried out a major prisoner exchange involving hundreds of captured personnel on each side. The swap coincided with pre-ceasefire strikes and military preparations ahead of a brief New Year truce.",
+      "title": "German Building Collapse Investigation",
+      "summary": "German police charged a man with murder following a fire that triggered an apartment collapse resulting in fatalities. A resident is currently under investigation regarding the incident.",
       "article_ids": [
-        "761a3af338821aa9ac10c601",
-        "fc774b2d123600e14fa7caf4",
-        "fe0f9acedf6961816d5c556e"
+        "cac1849d26b018d825c007b3",
+        "e803828d3360af43a809b39b"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
-          "headline": "Largest Russia-Ukraine POW swap since start of war enters final stage",
-          "published_at": "2026-12-30T16:20:24Z"
+          "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+          "headline": "German police charge man with murder after fire triggers apartment collapse",
+          "published_at": "2026-12-30T17:56:06Z"
         },
         {
           "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-          "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-          "published_at": "2026-12-30T11:29:11Z"
+          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+          "headline": "Resident investigated after eight killed in German building collapse",
+          "published_at": "2026-12-30T11:30:30Z"
         }
       ],
       "source_count": 2
+    }
+  ],
+  "developing": [
+    {
+      "label": "Cuba · Trump · extremely · good",
+      "origin": "convergence",
+      "source_count": 3,
+      "item_count": 10,
+      "latest_at": "2026-12-30T19:00:00Z",
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/262071/ignoring-trumps-cuba-adventure-is-cowardly-but-makes-sense",
+          "headline": "Ignoring Trump’s Cuba adventure is cowardly, but makes sense",
+          "published_at": "2026-12-30T19:00:00Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
+          "headline": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
+          "published_at": "2026-12-30T17:00:07Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/usa/2026-12-30/an-attack-aimed-at-washington-trump-asserts-his-authority-and-uses-cuba-to-challenge-democrats.html",
+          "headline": "‘An attack aimed at Washington’: Trump asserts his authority and uses Cuba to challenge Democrats",
+          "published_at": "2026-12-30T12:03:27Z"
+        }
+      ]
     },
     {
-      "title": "Luxury Brand Leadership Controversy",
-      "summary": "The chief executive officer of Gucci owner Kering issued an apology following controversial remarks regarding high-spending customers. The statements triggered an immediate drop in company shares.",
-      "article_ids": [
-        "1a678480425899986f8a5222",
-        "62ea9f69761780da5915b9d3"
-      ],
+      "label": "cows · Gucci · milk · owner",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 4,
+      "latest_at": "2026-12-30T15:54:02Z",
       "sources": [
         {
           "publisher": "France 24 English",
@@ -157,30 +207,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
           "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
           "published_at": "2026-12-30T14:53:49Z"
-        }
-      ],
-      "source_count": 2
-    }
-  ],
-  "developing": [
-    {
-      "label": "Trump · Cuba · extremely · good",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 9,
-      "latest_at": "2026-12-30T17:00:07Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
-          "headline": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
-          "published_at": "2026-12-30T17:00:07Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-30/trump-needs-a-victory-the-cuban-regime-needs-to-survive.html",
-          "headline": "Trump needs a victory; the Cuban regime needs to survive",
-          "published_at": "2026-12-30T13:00:16Z"
         }
       ]
     },
@@ -225,30 +251,23 @@
           "published_at": "2026-12-30T12:56:51Z"
         }
       ]
-    },
-    {
-      "label": "collapse · German",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-30T17:56:06Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
-          "headline": "German police charge man with murder after fire triggers apartment collapse",
-          "published_at": "2026-12-30T17:56:06Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-          "headline": "Resident investigated after eight killed in German building collapse",
-          "published_at": "2026-12-30T11:30:30Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "9ea93b5b46961307d83b20df",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Ignoring Trump’s Cuba adventure is cowardly, but makes sense",
+      "url": "https://euobserver.com/262071/ignoring-trumps-cuba-adventure-is-cowardly-but-makes-sense",
+      "published_at": "2026-12-30T19:00:00Z",
+      "collected_at": "2026-12-30T19:31:29Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "cf4399ecbd890efdf4c7332c",
       "source_id": "bbc_europe",
@@ -1286,34 +1305,6 @@
       ]
     },
     {
-      "id": "ace74d8c473243560b000349",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Spain’s Ceuta emergency ends on December 31. But try telling that to migrants and aid workers",
-      "url": "https://euobserver.com/261991/spains-ceuta-emergency-ends-on-december-31-but-try-telling-that-to-migrants-and-aid-workers",
-      "published_at": "2026-12-29T19:01:00Z",
-      "collected_at": "2026-12-29T19:31:25Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "10f1e28739617aea8b4e53c2",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Slovakia’s Fico holds Putin talks as critics accuse him of using Russia to boost election campaign",
-      "url": "https://euobserver.com/261964/slovakias-fico-holds-putin-talks-as-critics-accuse-him-of-using-russia-to-boost-election-campaign",
-      "published_at": "2026-12-29T18:56:40Z",
-      "collected_at": "2026-12-29T19:01:32Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "b88efc1b6ca1e81daf795dc7",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1367,6 +1358,20 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "0b65bb9ba5d2cdff305a94cf",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The story of David Bowie’s worst album: A first in Spain, a deleted song and an attempt to remake it before his death",
+      "url": "https://english.elpais.com/culture/2026-12-28/the-story-of-david-bowies-worst-album-a-first-in-spain-a-deleted-song-and-an-attempt-to-remake-it-before-his-death.html",
+      "published_at": "2026-12-28T19:21:06Z",
+      "collected_at": "2026-12-30T19:31:29Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -1692,20 +1697,6 @@
       ]
     },
     {
-      "id": "9ff2dda6247e96d84843f517",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Falling birth rates: Russia's controversial anti-abortion drive",
-      "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-25T18:28:00Z",
-      "collected_at": "2026-12-29T19:31:25Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
       "id": "bdba598be07af18e53b1dc32",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1759,6 +1750,20 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "aa474f6ada751c421cc88ec6",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Nathan Fielder, the master of awkwardness behind ‘You Can See Everything’: ‘I love meeting weird people’",
+      "url": "https://english.elpais.com/people/2026-12-22/nathan-fielder-the-master-of-awkwardness-behind-you-can-see-everything-i-love-meeting-weird-people.html",
+      "published_at": "2026-12-22T17:45:25Z",
+      "collected_at": "2026-12-30T19:31:29Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -1841,20 +1846,6 @@
       "collected_at": "2026-12-30T04:31:16Z",
       "topics": [
         "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "35f94b8b5f433b3775116296",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Poland says it foiled planned Russian arson attack on Ukrainian supply store",
-      "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store",
-      "published_at": "2026-12-21T10:17:34Z",
-      "collected_at": "2026-12-29T19:01:32Z",
-      "topics": [
-        "central_europe",
         "politics",
         "society"
       ]
@@ -1958,17 +1949,45 @@
       ]
     },
     {
-      "id": "e0b2348429d64de1dd46643d",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Court orders birth certificate with same-sex parents to be recognised in Poland for first time",
-      "url": "https://notesfrompoland.com/2026/12/19/court-orders-birth-certificate-with-same-sex-parents-to-be-recognised-in-poland-for-first-time",
-      "published_at": "2026-12-19T18:18:31Z",
-      "collected_at": "2026-12-29T19:31:25Z",
+      "id": "2ceaf94840231a895f910d4b",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+      "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-18T17:33:00Z",
+      "collected_at": "2026-12-30T19:31:29Z",
       "topics": [
-        "central_europe",
         "politics",
-        "society"
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "4d8023fb69f722e1bd05922f",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Hold the applause: How Europeans should approach Eisenkot’s government in Israel",
+      "url": "https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel",
+      "published_at": "2026-12-18T16:15:10Z",
+      "collected_at": "2026-12-30T19:31:29Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "312cd29023572d4f460b2a26",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Old story, new characters: The struggle to strengthen Iraq’s central government",
+      "url": "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government",
+      "published_at": "2026-12-18T15:54:11Z",
+      "collected_at": "2026-12-30T19:31:29Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
       ]
     },
     {
@@ -2098,17 +2117,17 @@
       ]
     },
     {
-      "id": "c65e756a995eea1356f15500",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Licence to trade: Why bureaucracy could hobble the EU-India agreement",
-      "url": "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement",
-      "published_at": "2026-12-15T15:52:42Z",
-      "collected_at": "2026-12-29T19:01:32Z",
+      "id": "7a718b34e75d027ef99da5ee",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The development of mouse embryos outside the uterus until mid-gestation opens up the possibility of doing the same in humans",
+      "url": "https://english.elpais.com/science-tech/2026-12-14/the-development-of-mouse-embryos-outside-the-uterus-until-mid-gestation-opens-up-the-possibility-of-doing-the-same-in-humans.html",
+      "published_at": "2026-12-14T14:07:19Z",
+      "collected_at": "2026-12-30T19:31:29Z",
       "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
@@ -2123,20 +2142,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "4019730718bbd20cad551dc8",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Shock treatment: What Europeans should tell Xi in Miami",
-      "url": "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami",
-      "published_at": "2026-12-11T16:05:54Z",
-      "collected_at": "2026-12-29T19:01:32Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
       ]
     },
     {
@@ -2221,20 +2226,6 @@
         "analysis",
         "foreign_policy",
         "security"
-      ]
-    },
-    {
-      "id": "f2a40e5aa56003d30a085456",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Tara Davis-Woodhall, Olympic gold medalist: ‘Some people don’t find muscles sexy, but I couldn’t do what I do if I didn’t have this physique’",
-      "url": "https://english.elpais.com/sports/2026-11-25/tara-davis-woodhall-olympic-gold-medalist-some-people-dont-find-muscles-sexy-but-i-couldnt-do-what-i-do-if-i-didnt-have-this-physique.html",
-      "published_at": "2026-11-25T13:44:30Z",
-      "collected_at": "2026-12-29T19:01:32Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     },
     {
