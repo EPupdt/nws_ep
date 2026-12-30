@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-30T16:31:16Z",
-  "last_successful_collection_at": "2026-12-30T16:31:16Z",
+  "generated_at": "2026-12-30T17:01:21Z",
+  "last_successful_collection_at": "2026-12-30T17:01:21Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-30T16:31:16Z",
-      "duration_ms": 415
+      "at": "2026-12-30T17:01:21Z",
+      "duration_ms": 497
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-30T16:31:16Z",
-      "duration_ms": 254
+      "at": "2026-12-30T17:01:21Z",
+      "duration_ms": 188
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2026-12-30T16:31:16Z",
-      "duration_ms": 215
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-30T17:01:21Z",
+      "duration_ms": 92
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-30T16:31:16Z",
-      "duration_ms": 72
+      "at": "2026-12-30T17:01:21Z",
+      "duration_ms": 96
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-30T16:31:16Z",
-      "duration_ms": 757
+      "at": "2026-12-30T17:01:21Z",
+      "duration_ms": 904
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-30T16:31:16Z",
-      "duration_ms": 199
+      "at": "2026-12-30T17:01:21Z",
+      "duration_ms": 275
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-30T16:31:16Z",
-      "duration_ms": 143
+      "at": "2026-12-30T17:01:21Z",
+      "duration_ms": 197
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-30T16:31:16Z",
-      "duration_ms": 181
+      "at": "2026-12-30T17:01:21Z",
+      "duration_ms": 213
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-30T16:31:16Z",
-      "duration_ms": 67
+      "at": "2026-12-30T17:01:21Z",
+      "duration_ms": 207
     }
   ],
   "europe_now": [
     {
-      "title": "Russia and Ukraine conduct major prisoner exchange ahead of New Year ceasefire",
-      "summary": "Russia and Ukraine have completed a large prisoner exchange involving hundreds of captured personnel on each side. The swap occurred just prior to an intended temporary ceasefire agreement.",
+      "title": "Russian Strikes and Prisoner Exchange Involving Ukraine",
+      "summary": "Russia and Ukraine conducted a prisoner swap involving 350 individuals each prior to an upcoming New Year ceasefire. Concurrently, heavy Russian missile barrages struck Ukraine, resulting in widespread power outages.",
       "article_ids": [
         "fc774b2d123600e14fa7caf4",
         "530fb1e1eed105b7108b8578"
@@ -97,8 +97,33 @@
       "source_count": 1
     },
     {
-      "title": "Russian liquefied natural gas carriers gather near Norway amid Western sanctions",
-      "summary": "Multiple Russian LNG vessels have accumulated off the coast of Norway. This movement comes as new EU sanctions threaten to impact Moscow's Arctic energy trade routes.",
+      "title": "Cyberattack Impacts French National Assembly Website",
+      "summary": "The website of the French National Assembly experienced downtime following a cyberattack. French Prime Minister Lecornu attributed this wave of digital intrusions to artificial intelligence.",
+      "article_ids": [
+        "dfab69f980102f6c494ff764",
+        "18ed409d88a0ad97d4d3eec7"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+          "headline": "French PM Lecornu blames AI for 'wave' of cyberattacks after parliament site hit",
+          "published_at": "2026-12-30T16:12:07Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
+          "headline": "France's National Assembly website down after cyberattack",
+          "published_at": "2026-12-30T09:08:05Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Russian LNG Tankers Gather Near Norway",
+      "summary": "Russian liquefied natural gas tankers have accumulated off the coast of Norway. This gathering occurs as European Union sanctions pose a threat to Moscow's Arctic gas trade.",
       "article_ids": [
         "2ad36d8ccfcc4db68d1d5a81"
       ],
@@ -111,35 +136,10 @@
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Russia and Ukraine Prisoner Swap and Pre-Ceasefire Strikes",
-      "summary": "Russian forces launched missile strikes causing widespread power cuts in Ukraine ahead of a planned holiday truce. Concurrently, both nations executed a substantial prisoner exchange involving 350 individuals each.",
-      "article_ids": [
-        "fc774b2d123600e14fa7caf4",
-        "511ed8dd09e0ced70778127e"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
-          "headline": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-          "published_at": "2026-12-30T14:12:25Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
-          "headline": "Widespread power cuts as Russia strikes ahead of truce",
-          "published_at": "2026-12-30T09:31:58Z"
-        }
-      ],
-      "source_count": 1
     },
     {
-      "title": "Turkey Resolves Major Dispute With United States",
-      "summary": "Turkey has taken a significant step toward ending its prolonged dispute with the United States by removing Russian S-400 missile systems. The decision marks a notable shift in defense alignment between the two allies.",
+      "title": "Turkey Removes Russian S-400 Systems",
+      "summary": "Turkey has taken steps to remove Russian S-400 missile systems. This action represents a major development toward resolving an ongoing dispute with the United States.",
       "article_ids": [
         "1f1cfea3f7d8e802ab188e3f"
       ],
@@ -156,10 +156,10 @@
   ],
   "developing": [
     {
-      "label": "Cuba · US · strikes · Trump",
+      "label": "Cuba · strikes · US · Trump",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 12,
+      "item_count": 9,
       "latest_at": "2026-12-30T14:14:30Z",
       "sources": [
         {
@@ -1376,6 +1376,34 @@
       ]
     },
     {
+      "id": "b686e0ffebc2a681229147a0",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "At the Kaliningrad border the greatest threat is a false-flag operation",
+      "url": "https://euobserver.com/261834/at-the-kaliningrad-border-the-greatest-threat-is-a-false-flag-operation",
+      "published_at": "2026-12-28T16:01:33Z",
+      "collected_at": "2026-12-30T17:01:21Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
+      "id": "86ed3f7e1a2d1a513118e2bd",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "The planet Arrakis in ‘Dune’ isn’t just fiction: Three real attempts to turn the desert green",
+      "url": "https://english.elpais.com/climate/2026-12-28/the-planet-arrakis-in-dune-isnt-just-fiction-three-real-attempts-to-turn-the-desert-green.html",
+      "published_at": "2026-12-28T15:37:19Z",
+      "collected_at": "2026-12-30T17:01:21Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "087b6b079083443229c21749",
       "source_id": "notes_from_poland",
       "source_name": "Notes from Poland",
@@ -1639,6 +1667,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "f3785d3b4618ebb6a0cee948",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+      "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-26T16:03:00Z",
+      "collected_at": "2026-12-30T17:01:21Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
       ]
     },
     {
@@ -1950,34 +1992,6 @@
       ]
     },
     {
-      "id": "29fa361a31edd524cd719294",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Kaliningrad, the exclave from which Russia puts pressure on NATO",
-      "url": "https://english.elpais.com/international/2026-12-21/kaliningrad-the-exclave-from-which-russia-puts-pressure-on-nato.html",
-      "published_at": "2026-12-21T14:49:41Z",
-      "collected_at": "2026-12-29T16:31:21Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "d4e511309ae638a841f4a0d2",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Staying on track: How the EU can make the Lobito Corridor outlast Angola’s succession",
-      "url": "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession",
-      "published_at": "2026-12-21T14:23:28Z",
-      "collected_at": "2026-12-29T16:31:21Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
       "id": "35f94b8b5f433b3775116296",
       "source_id": "notes_from_poland",
       "source_name": "Notes from Poland",
@@ -2104,6 +2118,20 @@
       ]
     },
     {
+      "id": "b7be147405265048a5ec10b5",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Justin Timberlake’s painful documentary revelation: ‘I was abused’",
+      "url": "https://english.elpais.com/people/2026-12-18/justin-timberlakes-painful-documentary-revelation-i-was-abused.html",
+      "published_at": "2026-12-18T15:04:58Z",
+      "collected_at": "2026-12-30T17:01:21Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
       "id": "8fd55721e9e609ee67aca4e0",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -2181,6 +2209,34 @@
       "url": "https://ecfr.eu/article/hugs-and-hummus-why-europes-peacebuilding-model-is-failing-palestinian-civil-society",
       "published_at": "2026-12-17T14:28:09Z",
       "collected_at": "2026-12-29T17:01:32Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "27833ba6e54163467fa7051e",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "When hedging fails: How the Iran war weakened Gulf states’ ties with China",
+      "url": "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china",
+      "published_at": "2026-12-16T14:34:49Z",
+      "collected_at": "2026-12-30T17:01:21Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
+      "id": "2c64132a785d4ef6bec5eb9d",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China",
+      "url": "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china",
+      "published_at": "2026-12-16T12:11:48Z",
+      "collected_at": "2026-12-30T17:01:21Z",
       "topics": [
         "analysis",
         "foreign_policy",
