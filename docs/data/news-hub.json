@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-30T12:31:34Z",
-  "last_successful_collection_at": "2026-12-30T12:31:34Z",
+  "generated_at": "2026-12-30T13:01:32Z",
+  "last_successful_collection_at": "2026-12-30T13:01:32Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-30T12:31:34Z",
-      "duration_ms": 257
+      "at": "2026-12-30T13:01:32Z",
+      "duration_ms": 399
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "21",
-      "at": "2026-12-30T12:31:34Z",
-      "duration_ms": 177
+      "at": "2026-12-30T13:01:32Z",
+      "duration_ms": 265
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-30T12:31:34Z",
-      "duration_ms": 104
+      "at": "2026-12-30T13:01:32Z",
+      "duration_ms": 95
     },
     {
       "id": "euractiv",
@@ -33,52 +33,53 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-30T12:31:34Z",
-      "duration_ms": 60
+      "at": "2026-12-30T13:01:32Z",
+      "duration_ms": 211
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-30T12:31:34Z",
-      "duration_ms": 1228
+      "at": "2026-12-30T13:01:32Z",
+      "duration_ms": 1195
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-30T12:31:34Z",
-      "duration_ms": 144
+      "at": "2026-12-30T13:01:32Z",
+      "duration_ms": 444
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-30T12:31:34Z",
-      "duration_ms": 113
+      "at": "2026-12-30T13:01:32Z",
+      "duration_ms": 171
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-30T12:31:34Z",
-      "duration_ms": 172
+      "at": "2026-12-30T13:01:32Z",
+      "duration_ms": 394
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-30T12:31:34Z",
-      "duration_ms": 391
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-30T13:01:32Z",
+      "duration_ms": 72
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Missile Attacks Strike Ukraine Before Ceasefire",
-      "summary": "Russian missile strikes hit Kyiv and other parts of Ukraine, causing widespread power outages just hours before a planned New Year ceasefire. The military escalation highlights ongoing security challenges in the region.",
+      "title": "Russian missile strikes hit Ukraine ahead of proposed truce",
+      "summary": "Russian missile attacks struck Kyiv and caused widespread power outages across Ukraine just hours before a planned New Year ceasefire. The military escalation highlights ongoing security concerns in the region.",
       "article_ids": [
         "530fb1e1eed105b7108b8578",
         "fe0f9acedf6961816d5c556e",
+        "511ed8dd09e0ced70778127e",
         "ef52c8cb85c252c9f00871b2"
       ],
       "sources": [
@@ -98,8 +99,26 @@
       "source_count": 2
     },
     {
-      "title": "Russian LNG Tankers Gather Near Norway Amid EU Sanctions",
-      "summary": "Russian liquefied natural gas tankers have gathered off the coast of Norway as new European Union sanctions threaten Moscow's Arctic gas trade. The development underscores intensifying economic and diplomatic pressures between Europe and Russia.",
+      "title": "Cyberattack disrupts French National Assembly website",
+      "summary": "The website of the French National Assembly experienced service disruptions following a cyberattack. Institutional cybersecurity incidents in France remain a focal point for authorities.",
+      "article_ids": [
+        "18ed409d88a0ad97d4d3eec7"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
+          "headline": "France's National Assembly website down after cyberattack",
+          "published_at": "2026-12-30T09:08:05Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Russian LNG Tankers Gather Near Norway Amid Sanctions",
+      "summary": "Russian liquefied natural gas tankers have gathered off the coast of Norway. This movement comes as European Union sanctions threaten Moscow's Arctic gas trade.",
       "article_ids": [
         "2ad36d8ccfcc4db68d1d5a81"
       ],
@@ -112,12 +131,10 @@
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "EU Implements Landmark Anti-Deforestation Legislation",
-      "summary": "The European Union's landmark anti-deforestation legislation officially took effect. The new rules aim to curb global forest destruction linked to EU consumption.",
+      "title": "Landmark EU Anti-Deforestation Legislation Takes Effect",
+      "summary": "A landmark European Union law aimed at preventing deforestation has officially taken effect. The new regulation introduces significant policy requirements across member states.",
       "article_ids": [
         "4b139bcba6a295a93afdd9a4"
       ],
@@ -127,22 +144,6 @@
           "url": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
           "headline": "Landmark EU anti-deforestation law takes effect",
           "published_at": "2026-12-30T07:43:40Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Cyberattack Disrupts French National Assembly Website",
-      "summary": "The official website of the French National Assembly was taken offline following a cyberattack. Authorities are managing the institutional cybersecurity incident.",
-      "article_ids": [
-        "18ed409d88a0ad97d4d3eec7"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
-          "headline": "France's National Assembly website down after cyberattack",
-          "published_at": "2026-12-30T09:08:05Z"
         }
       ],
       "source_count": 1
@@ -192,27 +193,6 @@
       ]
     },
     {
-      "label": "US · attacks · Cubans",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 4,
-      "latest_at": "2026-12-30T12:08:41Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
-          "headline": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations",
-          "published_at": "2026-12-30T12:08:41Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-29/security-camera-captures-us-attacks-on-cuba.html",
-          "headline": "Security camera captures US attacks on Cuba",
-          "published_at": "2026-12-29T12:55:23Z"
-        }
-      ]
-    },
-    {
       "label": "Downed · Putin · Russian",
       "origin": "convergence",
       "source_count": 2,
@@ -230,6 +210,27 @@
           "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial",
           "headline": "Downed drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial",
           "published_at": "2026-12-29T14:56:55Z"
+        }
+      ]
+    },
+    {
+      "label": "Climate · wildfires",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-29T14:49:26Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
+          "headline": "From wildfires to floods: The growing cost of the climate crisis",
+          "published_at": "2026-12-29T14:49:26Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/climate/2026-12-29/from-the-himalayan-avalanche-to-wildfires-in-spain-and-extreme-global-heat-climate-change-shapes-2026.html",
+          "headline": "From the Himalayan avalanche to wildfires in Spain and extreme global heat: Climate change shapes 2026",
+          "published_at": "2026-12-29T13:03:11Z"
         }
       ]
     }
@@ -1314,48 +1315,6 @@
       ]
     },
     {
-      "id": "f885308b688ab686b5eefca4",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
-      "url": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump",
-      "published_at": "2026-12-29T12:49:24Z",
-      "collected_at": "2026-12-29T13:01:29Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "3a8bb9d96ce78b01b522ad02",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "A decade at the helm of the UN: Assessing Guterres's legacy",
-      "url": "https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy",
-      "published_at": "2026-12-29T12:43:53Z",
-      "collected_at": "2026-12-29T13:01:29Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "4a7e4fcdd5a4975d062bf70d",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Cuba: The trophy Trump needs and Rubio cannot afford to lose",
-      "url": "https://english.elpais.com/international/2026-12-29/cuba-the-trophy-trump-needs-and-rubio-cannot-afford-to-lose.html",
-      "published_at": "2026-12-29T12:25:23Z",
-      "collected_at": "2026-12-29T13:01:29Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "74d03cff4913c3513f8fdcb8",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -2123,6 +2082,20 @@
         "central_europe",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "8fd55721e9e609ee67aca4e0",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Are Serbia and the EU turning a new page?",
+      "url": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-18T11:03:00Z",
+      "collected_at": "2026-12-30T13:01:32Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
       ]
     },
     {
