@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-30T08:31:20Z",
-  "last_successful_collection_at": "2026-12-30T08:31:20Z",
+  "generated_at": "2026-12-30T09:01:30Z",
+  "last_successful_collection_at": "2026-12-30T09:01:30Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-30T08:31:20Z",
-      "duration_ms": 41
+      "at": "2026-12-30T09:01:30Z",
+      "duration_ms": 832
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "21",
-      "at": "2026-12-30T08:31:20Z",
-      "duration_ms": 154
+      "at": "2026-12-30T09:01:30Z",
+      "duration_ms": 409
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-30T08:31:20Z",
-      "duration_ms": 218
+      "at": "2026-12-30T09:01:30Z",
+      "duration_ms": 115
     },
     {
       "id": "euractiv",
@@ -33,65 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-30T08:31:20Z",
-      "duration_ms": 52
+      "at": "2026-12-30T09:01:30Z",
+      "duration_ms": 56
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-30T08:31:20Z",
-      "duration_ms": 761
+      "at": "2026-12-30T09:01:30Z",
+      "duration_ms": 995
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-30T08:31:20Z",
-      "duration_ms": 195
+      "at": "2026-12-30T09:01:30Z",
+      "duration_ms": 164
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-30T08:31:20Z",
-      "duration_ms": 148
+      "at": "2026-12-30T09:01:30Z",
+      "duration_ms": 154
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-30T08:31:20Z",
-      "duration_ms": 204
+      "at": "2026-12-30T09:01:30Z",
+      "duration_ms": 373
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-30T08:31:20Z",
-      "duration_ms": 91
+      "at": "2026-12-30T09:01:30Z",
+      "duration_ms": 89
     }
   ],
   "europe_now": [
     {
-      "title": "Russian Missile Attack on Kyiv",
-      "summary": "A Russian missile strike hit Kyiv just hours before a planned holiday ceasefire was set to begin. The assault adds to the ongoing casualties and destruction in the region.",
-      "article_ids": [
-        "f068c9edcf6f6fe135d15672"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
-          "headline": "Russian missile attack hits Kyiv hours before New Year ceasefire",
-          "published_at": "2026-12-30T00:59:52Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Airspace Violations and Regional Security",
-      "summary": "Polish Prime Minister Donald Tusk warned that recent airspace violations are deliberate Russian attempts to divide NATO. Tusk stated that physical evidence of the downed drone will be sent directly to the Kremlin despite denials.",
+      "title": "Airspace Violations and Regional Security Tensions",
+      "summary": "Polish leadership has strongly responded to recent airspace violations, presenting evidence of a downed drone despite denials from the Kremlin. Prime Minister Donald Tusk emphasized that these actions are deliberate attempts by Russia to create divisions within NATO.",
       "article_ids": [
         "dbd2e6f5c6148662ffd4f2ac",
         "b1428b1354960f75f450a42b"
@@ -111,12 +95,35 @@
         }
       ],
       "source_count": 2
+    },
+    {
+      "title": "Escalating Conflict in Ukraine Ahead of Ceasefire",
+      "summary": "Russian missile and drone strikes targeted Ukrainian population centers, including Kyiv and Zaporizhzhia, resulting in multiple casualties just hours before a planned holiday ceasefire. The ongoing military actions continue to exact a severe humanitarian toll across the region.",
+      "article_ids": [
+        "f068c9edcf6f6fe135d15672",
+        "2839450c509e76fc537311a2"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+          "headline": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+          "published_at": "2026-12-30T00:59:52Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+          "headline": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+          "published_at": "2026-12-29T14:43:12Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "Implementation of EU Environmental Legislation",
-      "summary": "The European Union has officially implemented a landmark anti-deforestation law aimed at protecting global forests. This major environmental legislation took effect amidst broader discussions surrounding climate policy and regulations.",
+      "title": "Implementation of EU Anti-Deforestation Legislation",
+      "summary": "A major environmental policy designed to curb deforestation has officially taken effect across the European Union. The landmark regulation aims to ensure that products sold within the bloc do not contribute to global forest destruction.",
       "article_ids": [
         "4b139bcba6a295a93afdd9a4"
       ],
@@ -131,10 +138,9 @@
       "source_count": 1
     },
     {
-      "title": "Political and Diplomatic Tensions in Europe",
-      "summary": "Slovakian Prime Minister Robert Fico held talks with Russian leadership, drawing domestic criticism and allegations of leveraging foreign relations for political gain. Meanwhile, political friction intensified following an incident where an activist targeted a radical-right leader in Poland.",
+      "title": "Political and Diplomatic Tensions Surrounding Slovakia",
+      "summary": "Critics have raised concerns over diplomatic engagements between Slovak leadership and Moscow. Opponents argue that these meetings are utilized domestically to influence upcoming political campaigns.",
       "article_ids": [
-        "90ea6631500b643518740a05",
         "10f1e28739617aea8b4e53c2"
       ],
       "sources": [
@@ -192,6 +198,27 @@
       ]
     },
     {
+      "label": "Trump · US · money · plans",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-12-29T21:44:47Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+          "headline": "Trump plans to ban money transfers from the US to Somalia",
+          "published_at": "2026-12-29T21:44:47Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/260786/what-might-2027-bring-us-presidential-contenders-emerge-from-shadows-as-trump-era-draws-to-an-end",
+          "headline": "[What might 2027 bring?] US presidential contenders emerge from shadows, as Trump era draws to an end",
+          "published_at": "2026-12-29T09:14:00Z"
+        }
+      ]
+    },
+    {
       "label": "Cuban · US · attack",
       "origin": "convergence",
       "source_count": 2,
@@ -211,30 +238,23 @@
           "published_at": "2026-12-29T11:23:45Z"
         }
       ]
-    },
-    {
-      "label": "Trump · US",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-29T21:44:47Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
-          "headline": "Trump plans to ban money transfers from the US to Somalia",
-          "published_at": "2026-12-29T21:44:47Z"
-        },
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/260786/what-might-2027-bring-us-presidential-contenders-emerge-from-shadows-as-trump-era-draws-to-an-end",
-          "headline": "[What might 2027 bring?] US presidential contenders emerge from shadows, as Trump era draws to an end",
-          "published_at": "2026-12-29T09:14:00Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "d6bd54240619d8cc70e4e07d",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "How has 20 years in the EU changed Bulgaria and Romania?",
+      "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-30T08:28:00Z",
+      "collected_at": "2026-12-30T09:01:30Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
     {
       "id": "100f35283520504eedfd8cbe",
       "source_id": "france24",
@@ -355,6 +375,20 @@
       "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
       "published_at": "2026-12-29T21:44:47Z",
       "collected_at": "2026-12-29T22:01:22Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "2301ac8a7a98395051eee12e",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Trump administration plans to ban money transfers from US to Somalia",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+      "published_at": "2026-12-29T21:44:47Z",
+      "collected_at": "2026-12-30T09:01:30Z",
       "topics": [
         "politics",
         "security",
@@ -1384,20 +1418,6 @@
       ]
     },
     {
-      "id": "7eb16dabd89487cce9f3ec0b",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Tribal fans but global brands – European football’s lopsided deal with Africa",
-      "url": "https://euobserver.com/260188/tribal-fans-but-global-brands-european-footballs-lopsided-deal-with-africa",
-      "published_at": "2026-12-27T08:34:00Z",
-      "collected_at": "2026-12-29T09:01:28Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
       "id": "f64cb783a8f7fd60e5890d86",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -1944,16 +1964,16 @@
       ]
     },
     {
-      "id": "fcb8e72c8ed8fafda07846cf",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
-      "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-19T07:24:00Z",
-      "collected_at": "2026-12-29T09:01:28Z",
+      "id": "35ecd731fc908fe7089459b1",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "European Commission: The enlargement soufflé",
+      "url": "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle",
+      "published_at": "2026-12-18T07:25:08Z",
+      "collected_at": "2026-12-30T09:01:30Z",
       "topics": [
-        "politics",
-        "society",
+        "analysis",
+        "foreign_policy",
         "security"
       ]
     },
