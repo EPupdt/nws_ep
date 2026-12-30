@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-30T20:01:25Z",
-  "last_successful_collection_at": "2026-12-30T20:01:25Z",
+  "generated_at": "2026-12-30T20:31:07Z",
+  "last_successful_collection_at": "2026-12-30T20:31:07Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-30T20:01:25Z",
-      "duration_ms": 699
+      "at": "2026-12-30T20:31:07Z",
+      "duration_ms": 501
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-30T20:01:25Z",
-      "duration_ms": 89
+      "at": "2026-12-30T20:31:07Z",
+      "duration_ms": 138
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-30T20:01:25Z",
-      "duration_ms": 137
+      "at": "2026-12-30T20:31:07Z",
+      "duration_ms": 98
     },
     {
       "id": "euractiv",
@@ -33,49 +33,97 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-30T20:01:25Z",
-      "duration_ms": 63
+      "at": "2026-12-30T20:31:07Z",
+      "duration_ms": 57
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-30T20:01:25Z",
-      "duration_ms": 1133
+      "at": "2026-12-30T20:31:07Z",
+      "duration_ms": 780
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-30T20:01:25Z",
-      "duration_ms": 210
+      "at": "2026-12-30T20:31:07Z",
+      "duration_ms": 175
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-30T20:01:25Z",
-      "duration_ms": 193
+      "at": "2026-12-30T20:31:07Z",
+      "duration_ms": 132
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-30T20:01:25Z",
-      "duration_ms": 278
+      "at": "2026-12-30T20:31:07Z",
+      "duration_ms": 161
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-30T20:01:25Z",
-      "duration_ms": 95
+      "at": "2026-12-30T20:31:07Z",
+      "duration_ms": 110
     }
   ],
   "europe_now": [
     {
-      "title": "Cyberattack on French National Assembly",
-      "summary": "French Prime Minister Lecornu attributed a wave of cyberattacks to artificial intelligence after the parliament's website experienced an outage.",
+      "title": "France and Norway Confront Major Security and Energy Pressures",
+      "summary": "The French National Assembly website experienced disruptions following a wave of cyberattacks, prompting government responses regarding AI-driven threats. Meanwhile, Russian liquefied natural gas tankers gathered near Norway as tightening European sanctions continue to impact Moscow's Arctic energy trade.",
+      "article_ids": [
+        "dfab69f980102f6c494ff764",
+        "2ad36d8ccfcc4db68d1d5a81"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+          "headline": "French PM Lecornu blames AI for 'wave' of cyberattacks after parliament site hit",
+          "published_at": "2026-12-30T16:12:07Z"
+        },
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/262034/russian-lng-tankers-gather-off-norway-as-eu-sanctions-threaten-moscowa-arctic-gas-trade",
+          "headline": "Russian LNG tankers gather off Norway as EU sanctions threaten Moscow’a Arctic gas trade",
+          "published_at": "2026-12-30T12:00:00Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "Ukraine Conflict Sees Heavy Pre-Ceasefire Strikes and Major Prisoner Exchange",
+      "summary": "Russian barrages struck Ukraine ahead of a planned New Year ceasefire, while both nations engaged in a large-scale prisoner exchange involving hundreds of captured personnel. Ukrainians anticipate a brief respite from hostilities as diplomatic and military developments unfold across the region.",
+      "article_ids": [
+        "fc774b2d123600e14fa7caf4",
+        "530fb1e1eed105b7108b8578"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+          "headline": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+          "published_at": "2026-12-30T14:12:25Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+          "headline": "Russian barrage hits Ukraine hours before New Year truce",
+          "published_at": "2026-12-30T11:37:23Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "France Investigates Cyber Incidents Impacting Parliamentary Infrastructure",
+      "summary": "The French National Assembly website went offline following a series of digital intrusions. French officials attributed the broader wave of cyber disruptions to artificial intelligence capabilities.",
       "article_ids": [
         "dfab69f980102f6c494ff764",
         "848f23c17d0f37aaec90ff29"
@@ -97,33 +145,8 @@
       "source_count": 1
     },
     {
-      "title": "Russia-Ukraine Conflict and Prisoner Exchange",
-      "summary": "Russia and Ukraine conducted a significant prisoner swap involving hundreds of detainees as deadly strikes occurred prior to a planned New Year ceasefire.",
-      "article_ids": [
-        "fc774b2d123600e14fa7caf4",
-        "fe0f9acedf6961816d5c556e"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
-          "headline": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-          "published_at": "2026-12-30T14:12:25Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-          "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-          "published_at": "2026-12-30T11:29:11Z"
-        }
-      ],
-      "source_count": 2
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Russian LNG Tankers Gather Near Norway",
-      "summary": "Russian LNG tankers gathered near Norway amid increasing EU sanctions threatening Moscow's Arctic gas trade. These movements highlight ongoing energy logistics pressures in the region.",
+      "title": "Russian Energy Shipping Gathers Near Norway Amid Sanctions",
+      "summary": "Multiple Russian liquefied natural gas tankers have accumulated off the coast of Norway. The development comes as European Union sanctions pose growing operational challenges to Moscow's Arctic gas trade routes.",
       "article_ids": [
         "2ad36d8ccfcc4db68d1d5a81"
       ],
@@ -136,29 +159,6 @@
         }
       ],
       "source_count": 1
-    },
-    {
-      "title": "German Building Collapse Investigation",
-      "summary": "German police charged a man with murder following a fire that triggered an apartment collapse resulting in fatalities. A resident is currently under investigation regarding the incident.",
-      "article_ids": [
-        "cac1849d26b018d825c007b3",
-        "e803828d3360af43a809b39b"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
-          "headline": "German police charge man with murder after fire triggers apartment collapse",
-          "published_at": "2026-12-30T17:56:06Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-          "headline": "Resident investigated after eight killed in German building collapse",
-          "published_at": "2026-12-30T11:30:30Z"
-        }
-      ],
-      "source_count": 2
     }
   ],
   "developing": [
@@ -254,6 +254,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "6b9f4e08fb4e69f44d53f943",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood",
+      "url": "https://www.france24.com/en/culture/20261230-look-back-at-those-we-lost-in-2026-from-dolly-parton-to-jesse-jackson-and-clint-eastwood",
+      "published_at": "2026-12-30T20:22:05Z",
+      "collected_at": "2026-12-30T20:31:07Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "9ea93b5b46961307d83b20df",
       "source_id": "euobserver",
@@ -1361,6 +1375,20 @@
       ]
     },
     {
+      "id": "330e3369c83525dc7ce96ba7",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Seven litres of water, a few batteries and plenty of questions",
+      "url": "https://euobserver.com/261892/seven-litres-of-water-a-few-batteries-and-plenty-of-questions",
+      "published_at": "2026-12-28T19:01:00Z",
+      "collected_at": "2026-12-30T20:31:07Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
       "id": "d809fc792ca13f171b6763ac",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -1613,6 +1641,20 @@
       ]
     },
     {
+      "id": "82edef25d0466b290eebd001",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T16:48:08Z",
+      "collected_at": "2026-12-30T20:31:07Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "f3785d3b4618ebb6a0cee948",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -1834,6 +1876,34 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "8c03763a73190f71b1008508",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-20T19:05:00Z",
+      "collected_at": "2026-12-30T20:31:07Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "9edcaecfd313ed7c1536969c",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-20T19:04:00Z",
+      "collected_at": "2026-12-30T20:31:07Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
       ]
     },
     {
