@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-31T19:01:24Z",
-  "last_successful_collection_at": "2026-12-31T19:01:24Z",
+  "generated_at": "2026-12-31T19:31:16Z",
+  "last_successful_collection_at": "2026-12-31T19:31:16Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-31T19:01:24Z",
-      "duration_ms": 43
+      "at": "2026-12-31T19:31:16Z",
+      "duration_ms": 2038
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2026-12-31T19:01:24Z",
-      "duration_ms": 239
+      "at": "2026-12-31T19:31:16Z",
+      "duration_ms": 412
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-31T19:01:24Z",
-      "duration_ms": 175
+      "at": "2026-12-31T19:31:16Z",
+      "duration_ms": 180
     },
     {
       "id": "euractiv",
@@ -33,51 +33,53 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-31T19:01:24Z",
-      "duration_ms": 85
+      "at": "2026-12-31T19:31:16Z",
+      "duration_ms": 81
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-31T19:01:24Z",
-      "duration_ms": 1278
+      "at": "2026-12-31T19:31:16Z",
+      "duration_ms": 974
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2026-12-31T19:01:24Z",
-      "duration_ms": 183
+      "at": "2026-12-31T19:31:16Z",
+      "duration_ms": 275
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-31T19:01:24Z",
-      "duration_ms": 168
+      "at": "2026-12-31T19:31:16Z",
+      "duration_ms": 183
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-31T19:01:24Z",
-      "duration_ms": 302
+      "at": "2026-12-31T19:31:16Z",
+      "duration_ms": 263
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-31T19:01:24Z",
-      "duration_ms": 39
+      "at": "2026-12-31T19:31:16Z",
+      "duration_ms": 104
     }
   ],
   "europe_now": [
     {
-      "title": "Russia-Ukraine Ceasefire and Prisoner Exchange",
-      "summary": "Russia and Ukraine are observing a New Year ceasefire alongside a large-scale prisoner exchange involving hundreds of captured personnel on both sides.",
+      "title": "Russia-Ukraine New Year Ceasefire and Prisoner Exchanges",
+      "summary": "Russia and Ukraine implemented a New Year ceasefire alongside major prisoner swaps involving hundreds of personnel.",
       "article_ids": [
-        "fe98177f2ebfe975ba37ccd0"
+        "fe98177f2ebfe975ba37ccd0",
+        "dcc0ca62d82963b0c19f4cd0",
+        "98479e6907622eba1c73b28d"
       ],
       "sources": [
         {
@@ -85,13 +87,19 @@
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
           "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
           "published_at": "2026-12-31T14:55:56Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange",
+          "headline": "Russia, Ukraine swap 350 POWs each in US-brokered exchange",
+          "published_at": "2026-12-31T10:25:08Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
-      "title": "French Data Breach Precautions",
-      "summary": "France has temporarily taken down its official identification and passport website as a precautionary measure following recent cyberattacks and data breaches.",
+      "title": "France Takes Down ID Website After Data Breaches",
+      "summary": "French authorities temporarily took down the official identity and passport website as a precautionary measure following recent data breaches.",
       "article_ids": [
         "30f01e518341156ca21c106d"
       ],
@@ -108,11 +116,12 @@
   ],
   "top_stories": [
     {
-      "title": "Russia-Ukraine Ceasefire Implementation",
-      "summary": "Russia and Ukraine have initiated a temporary New Year ceasefire accompanied by substantial prisoner swaps. Observers and citizens are monitoring whether the temporary truce will lead to longer-term stability.",
+      "title": "Russia-Ukraine Ceasefire",
+      "summary": "Russia and Ukraine have engaged in a temporary New Year ceasefire accompanied by large-scale prisoner exchanges. Observers note that the truce appears to hold while citizens voice mixed feelings about long-term prospects.",
       "article_ids": [
         "fe98177f2ebfe975ba37ccd0",
-        "e03226a3ce01e5622d19759b"
+        "dcc0ca62d82963b0c19f4cd0",
+        "98479e6907622eba1c73b28d"
       ],
       "sources": [
         {
@@ -120,16 +129,23 @@
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
           "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
           "published_at": "2026-12-31T14:55:56Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange",
+          "headline": "Russia, Ukraine swap 350 POWs each in US-brokered exchange",
+          "published_at": "2026-12-31T10:25:08Z"
         }
       ],
-      "source_count": 1
+      "source_count": 2
     },
     {
-      "title": "French Presidential Address and Security Measures",
-      "summary": "French President Emmanuel Macron is delivering his final New Year's address amid various domestic challenges. Meanwhile, French authorities have taken down identity and passport websites as a precaution following recent data breaches.",
+      "title": "French Leadership Address",
+      "summary": "French President Emmanuel Macron prepares to deliver his final New Year's address amid a turbulent domestic political backdrop. The speech is expected to touch upon major challenges facing the nation.",
       "article_ids": [
         "341e4e666860e00a50d38935",
-        "30f01e518341156ca21c106d"
+        "798b3a84b4fe7b05e3a4906c",
+        "82c2cae4d1a360a5d0e361c7"
       ],
       "sources": [
         {
@@ -137,6 +153,35 @@
           "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
           "headline": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
           "published_at": "2026-12-31T18:58:36Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261231-france-s-macron-prepares-for-his-final-new-year-s-address-after-two-tumultuous-terms",
+          "headline": "France's Macron prepares for his final New Year’s address after two tumultuous terms",
+          "published_at": "2026-12-31T12:28:09Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Severe Weather Disruption",
+      "summary": "Storm Eric is projected to cause significant disruptions to New Year's Day rail travel across large portions of France. Transport authorities have issued warnings as severe weather conditions approach.",
+      "article_ids": [
+        "5bb4069fa7b56be1a7b45411",
+        "71e1383e6ea5f7f4ca332e1a"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france",
+          "headline": "Storm Eric to disrupt New Year's Day rail travel across swathes of France",
+          "published_at": "2026-12-31T14:59:25Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france",
+          "headline": "Storm Eric to disrupt New Year's Day rail travel across swaths of France",
+          "published_at": "2026-12-31T14:59:25Z"
         }
       ],
       "source_count": 1
@@ -180,21 +225,6 @@
       ]
     },
     {
-      "label": "across · disrupt · Eric · France",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 2,
-      "latest_at": "2026-12-31T14:59:25Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france",
-          "headline": "Storm Eric to disrupt New Year's Day rail travel across swathes of France",
-          "published_at": "2026-12-31T14:59:25Z"
-        }
-      ]
-    },
-    {
       "label": "appears · hold · Russia · truce",
       "origin": "radar",
       "source_count": 1,
@@ -206,6 +236,21 @@
           "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
           "headline": "Russia-Ukraine New Year's truce appears to hold",
           "published_at": "2026-12-31T11:51:23Z"
+        }
+      ]
+    },
+    {
+      "label": "crash · highway · kills · northeast",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-31T13:54:58Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
+          "headline": "Bus crash on highway in northeast Turkey kills 23 people",
+          "published_at": "2026-12-31T13:54:58Z"
         }
       ]
     }
@@ -1122,6 +1167,20 @@
       ]
     },
     {
+      "id": "10f1e28739617aea8b4e53c2",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Slovakia’s Fico holds Putin talks as critics accuse him of using Russia to boost election campaign",
+      "url": "https://euobserver.com/261964/slovakias-fico-holds-putin-talks-as-critics-accuse-him-of-using-russia-to-boost-election-campaign",
+      "published_at": "2026-12-29T18:56:40Z",
+      "collected_at": "2026-12-31T19:31:16Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
+    {
       "id": "f2d875365a5c4711eccfea5a",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -1976,6 +2035,20 @@
       ]
     },
     {
+      "id": "c65e756a995eea1356f15500",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Licence to trade: Why bureaucracy could hobble the EU-India agreement",
+      "url": "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement",
+      "published_at": "2026-12-15T15:52:42Z",
+      "collected_at": "2026-12-31T19:31:16Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
       "id": "fa6dc19473d20a234da1b241",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -2032,6 +2105,20 @@
       ]
     },
     {
+      "id": "4019730718bbd20cad551dc8",
+      "source_id": "ecfr",
+      "source_name": "European Council on Foreign Relations",
+      "title": "Shock treatment: What Europeans should tell Xi in Miami",
+      "url": "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami",
+      "published_at": "2026-12-11T16:05:54Z",
+      "collected_at": "2026-12-31T19:31:16Z",
+      "topics": [
+        "analysis",
+        "foreign_policy",
+        "security"
+      ]
+    },
+    {
       "id": "6cf1f84276a449ee0d62c20c",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -2081,6 +2168,20 @@
       "url": "https://english.elpais.com/culture/2026-12-05/big-name-museums-hit-a-ceiling-after-decades-of-global-expansion.html",
       "published_at": "2026-12-05T04:00:00Z",
       "collected_at": "2026-12-31T16:01:21Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "f2a40e5aa56003d30a085456",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Tara Davis-Woodhall, Olympic gold medalist: ‘Some people don’t find muscles sexy, but I couldn’t do what I do if I didn’t have this physique’",
+      "url": "https://english.elpais.com/sports/2026-11-25/tara-davis-woodhall-olympic-gold-medalist-some-people-dont-find-muscles-sexy-but-i-couldnt-do-what-i-do-if-i-didnt-have-this-physique.html",
+      "published_at": "2026-11-25T13:44:30Z",
+      "collected_at": "2026-12-31T19:31:16Z",
       "topics": [
         "politics",
         "society",
