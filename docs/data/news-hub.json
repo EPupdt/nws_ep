@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-31T08:31:20Z",
-  "last_successful_collection_at": "2026-12-31T08:31:20Z",
+  "generated_at": "2026-12-31T09:01:41Z",
+  "last_successful_collection_at": "2026-12-31T09:01:41Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-31T08:31:20Z",
-      "duration_ms": 522
+      "at": "2026-12-31T09:01:41Z",
+      "duration_ms": 144
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-31T08:31:20Z",
-      "duration_ms": 289
+      "at": "2026-12-31T09:01:41Z",
+      "duration_ms": 207
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-31T08:31:20Z",
-      "duration_ms": 169
+      "at": "2026-12-31T09:01:41Z",
+      "duration_ms": 109
     },
     {
       "id": "euractiv",
@@ -33,75 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-31T08:31:20Z",
-      "duration_ms": 53
+      "at": "2026-12-31T09:01:41Z",
+      "duration_ms": 59
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-31T08:31:20Z",
-      "duration_ms": 995
+      "at": "2026-12-31T09:01:41Z",
+      "duration_ms": 1225
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-31T08:31:20Z",
-      "duration_ms": 246
+      "at": "2026-12-31T09:01:41Z",
+      "duration_ms": 146
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-31T08:31:20Z",
-      "duration_ms": 164
+      "at": "2026-12-31T09:01:41Z",
+      "duration_ms": 106
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-31T08:31:20Z",
-      "duration_ms": 400
+      "at": "2026-12-31T09:01:41Z",
+      "duration_ms": 188
     },
     {
       "id": "bruegel",
-      "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-31T08:31:20Z",
-      "duration_ms": 158
+      "status": "ok",
+      "count": "10",
+      "at": "2026-12-31T09:01:41Z",
+      "duration_ms": 712
     }
   ],
   "europe_now": [
     {
-      "title": "Russia-Ukraine Ceasefire",
-      "summary": "A New Year ceasefire agreement between Russia and Ukraine has taken effect, accompanied by a major prisoner exchange involving hundreds of captured personnel. Monitoring efforts are underway as international observers track whether the temporary truce will hold.",
-      "article_ids": [
-        "8d6aa2a4059b701909f6851d",
-        "36cc814622315ce16bc70ff9",
-        "3b0de3048e0e1e14482a4464",
-        "081ef6fdbcf73fb6ce828b1c",
-        "fc774b2d123600e14fa7caf4"
-      ],
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "headline": "New year ceasefire between Russia and Ukraine appears to hold",
-          "published_at": "2026-12-31T06:49:42Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
-          "headline": "Live: Ceasefire in effect between Ukraine and Russia as US monitors",
-          "published_at": "2026-12-31T06:31:38Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "French Parliamentary Infrastructure Cyberattacks",
-      "summary": "French parliamentary infrastructure has been disrupted following a wave of cyberattacks targeting official websites. Prime Minister Lecornu publicly attributed this surge in digital intrusions to artificial intelligence capabilities.",
+      "title": "France Investigates Cyber Incidents",
+      "summary": "French officials have attributed a recent spike in digital disruptions targeting parliamentary infrastructure to artificial intelligence. Prime Minister expressed concern over the rising wave of automated cyber threats impacting national institutions.",
       "article_ids": [
         "dfab69f980102f6c494ff764",
         "848f23c17d0f37aaec90ff29"
@@ -121,12 +95,10 @@
         }
       ],
       "source_count": 1
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "Russian LNG Tanker Accumulation Near Norway",
-      "summary": "Multiple Russian liquefied natural gas tankers have gathered off the coast of Norway. This maritime accumulation comes as upcoming European Union sanctions threaten Moscow's broader Arctic gas trade routes.",
+      "title": "Russian Energy Shipping Accumulation Near Norway",
+      "summary": "Multiple liquefied natural gas carriers linked to Russia have clustered off the coast of Norway. The maritime gathering coincides with upcoming European Union sanctions intended to restrict Moscow's Arctic gas trade.",
       "article_ids": [
         "2ad36d8ccfcc4db68d1d5a81"
       ],
@@ -139,15 +111,38 @@
         }
       ],
       "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Russia-Ukraine Ceasefire and Prisoner Exchange",
+      "summary": "A temporary New Year ceasefire between Russian and Ukrainian forces has gone into effect with international observation. Additionally, both sides have completed a large-scale exchange involving hundreds of prisoners of war.",
+      "article_ids": [
+        "8d6aa2a4059b701909f6851d",
+        "fc774b2d123600e14fa7caf4"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "headline": "New year ceasefire between Russia and Ukraine appears to hold",
+          "published_at": "2026-12-31T06:49:42Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+          "headline": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+          "published_at": "2026-12-30T14:12:25Z"
+        }
+      ],
+      "source_count": 2
     },
     {
-      "title": "Kering Leadership Controversy and Share Drop",
-      "summary": "Shares in luxury group Kering declined following controversial remarks made by the chief executive officer regarding major brand clients. The executive subsequently issued an apology for the public statements.",
+      "title": "Kering Corporate Leadership Controversy",
+      "summary": "The leader of the luxury group owning Gucci faced significant backlash following controversial remarks regarding high-spending customers. Following the public fallout and subsequent apologies, shares for the company experienced a notable decline.",
       "article_ids": [
         "1a678480425899986f8a5222",
-        "d22961e34ede03438fb7ad1f",
-        "62ea9f69761780da5915b9d3",
-        "deca42ac1b7c4a55ae9d3dab"
+        "62ea9f69761780da5915b9d3"
       ],
       "sources": [
         {
@@ -157,29 +152,13 @@
           "published_at": "2026-12-30T15:54:02Z"
         },
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows",
-          "headline": "CEO of Gucci owner Kering calls clients 'crazies' to 'milk like cows'",
-          "published_at": "2026-12-30T15:54:02Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+          "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "published_at": "2026-12-30T14:53:49Z"
         }
       ],
-      "source_count": 1
-    },
-    {
-      "title": "German Building Collapse Murder Investigation",
-      "summary": "German police have charged a man with murder following an apartment building collapse triggered by a residential fire. Law enforcement authorities are continuing their investigation into the fatal incident.",
-      "article_ids": [
-        "cac1849d26b018d825c007b3"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
-          "headline": "German police charge man with murder after fire triggers apartment collapse",
-          "published_at": "2026-12-30T17:56:06Z"
-        }
-      ],
-      "source_count": 1
+      "source_count": 2
     }
   ],
   "developing": [
@@ -232,6 +211,27 @@
       ]
     },
     {
+      "label": "collapse · German",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2026-12-30T17:56:06Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+          "headline": "German police charge man with murder after fire triggers apartment collapse",
+          "published_at": "2026-12-30T17:56:06Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+          "headline": "Resident investigated after eight killed in German building collapse",
+          "published_at": "2026-12-30T11:30:30Z"
+        }
+      ]
+    },
+    {
       "label": "battle · War",
       "origin": "convergence",
       "source_count": 2,
@@ -249,21 +249,6 @@
           "url": "https://english.elpais.com/usa/2026-12-30/trumps-next-battle-is-in-congress-as-he-seeks-to-block-war-powers-resolution.html",
           "headline": "Trump’s next battle is in Congress as he seeks to block War Powers Resolution",
           "published_at": "2026-12-30T11:40:35Z"
-        }
-      ]
-    },
-    {
-      "label": "ahead · brief · ceasefire · POWs",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-30T14:12:25Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
-          "headline": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-          "published_at": "2026-12-30T14:12:25Z"
         }
       ]
     }
@@ -1236,20 +1221,6 @@
       ]
     },
     {
-      "id": "d6bd54240619d8cc70e4e07d",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "How has 20 years in the EU changed Bulgaria and Romania?",
-      "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-30T08:28:00Z",
-      "collected_at": "2026-12-30T09:01:30Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
       "id": "a58a80daf1ec4c95e6a85aa7",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1261,34 +1232,6 @@
         "breaking",
         "politics",
         "society"
-      ]
-    },
-    {
-      "id": "100f35283520504eedfd8cbe",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Hacker copied code for two Gemini AI models, Google says",
-      "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
-      "published_at": "2026-12-30T08:16:15Z",
-      "collected_at": "2026-12-30T08:31:20Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "f04a69ca1b217986d56fe925",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Israeli politicians praise Europe’s far-right, as funding cuts poised to close EU’s largest anti-racism NGO",
-      "url": "https://euobserver.com/260210/israeli-politicians-praise-europes-far-right-as-funding-cuts-poised-to-close-eus-largest-anti-racism-ngo",
-      "published_at": "2026-12-30T08:11:09Z",
-      "collected_at": "2026-12-30T08:31:20Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
       ]
     },
     {
@@ -1313,20 +1256,6 @@
       "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
       "published_at": "2026-12-30T00:59:52Z",
       "collected_at": "2026-12-30T10:31:20Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "2301ac8a7a98395051eee12e",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Trump administration plans to ban money transfers from US to Somalia",
-      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
-      "published_at": "2026-12-29T21:44:47Z",
-      "collected_at": "2026-12-30T09:01:30Z",
       "topics": [
         "politics",
         "security",
@@ -1922,6 +1851,20 @@
       ]
     },
     {
+      "id": "fcb8e72c8ed8fafda07846cf",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
+      "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-19T07:24:00Z",
+      "collected_at": "2026-12-31T09:01:41Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
       "id": "9b46c895d970ce2eb4302bcd",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -2030,20 +1973,6 @@
       "topics": [
         "politics",
         "society",
-        "security"
-      ]
-    },
-    {
-      "id": "35ecd731fc908fe7089459b1",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "European Commission: The enlargement soufflé",
-      "url": "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle",
-      "published_at": "2026-12-18T07:25:08Z",
-      "collected_at": "2026-12-30T09:01:30Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
         "security"
       ]
     },
