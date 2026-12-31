@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-31T09:31:18Z",
-  "last_successful_collection_at": "2026-12-31T09:31:18Z",
+  "generated_at": "2026-12-31T10:01:18Z",
+  "last_successful_collection_at": "2026-12-31T10:01:18Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-31T09:31:18Z",
-      "duration_ms": 316
+      "at": "2026-12-31T10:01:18Z",
+      "duration_ms": 481
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-31T09:31:18Z",
-      "duration_ms": 77
+      "at": "2026-12-31T10:01:18Z",
+      "duration_ms": 285
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-31T09:31:18Z",
-      "duration_ms": 99
+      "at": "2026-12-31T10:01:18Z",
+      "duration_ms": 140
     },
     {
       "id": "euractiv",
@@ -33,43 +33,43 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-31T09:31:18Z",
-      "duration_ms": 51
+      "at": "2026-12-31T10:01:18Z",
+      "duration_ms": 86
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-31T09:31:18Z",
-      "duration_ms": 1000
+      "at": "2026-12-31T10:01:18Z",
+      "duration_ms": 996
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-31T09:31:18Z",
-      "duration_ms": 200
+      "at": "2026-12-31T10:01:18Z",
+      "duration_ms": 213
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-31T09:31:18Z",
-      "duration_ms": 167
+      "at": "2026-12-31T10:01:18Z",
+      "duration_ms": 164
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-31T09:31:18Z",
-      "duration_ms": 435
+      "at": "2026-12-31T10:01:18Z",
+      "duration_ms": 204
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-31T09:31:18Z",
-      "duration_ms": 103
+      "at": "2026-12-31T10:01:18Z",
+      "duration_ms": 153
     }
   ],
   "europe_now": [
@@ -237,6 +237,27 @@
       ]
     },
     {
+      "label": "Cuban · Trump · alleged · bluff",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 3,
+      "latest_at": "2026-12-30T13:43:06Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261230-threat-bluff-images-alleged-cuban-drones-trump",
+          "headline": "Real threat or bluff?: What images of alleged Cuban drones shared by Trump reveal",
+          "published_at": "2026-12-30T13:43:06Z"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-30/trump-needs-a-victory-the-cuban-regime-needs-to-survive.html",
+          "headline": "Trump needs a victory; the Cuban regime needs to survive",
+          "published_at": "2026-12-30T13:00:16Z"
+        }
+      ]
+    },
+    {
       "label": "collapse · German",
       "origin": "convergence",
       "source_count": 2,
@@ -256,30 +277,37 @@
           "published_at": "2026-12-30T11:30:30Z"
         }
       ]
-    },
-    {
-      "label": "battle · War",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 2,
-      "latest_at": "2026-12-30T17:27:23Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/ukraine-war-the-battle-goes-underground",
-          "headline": "Ukraine war: The battle goes underground",
-          "published_at": "2026-12-30T17:27:23Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/usa/2026-12-30/trumps-next-battle-is-in-congress-as-he-seeks-to-block-war-powers-resolution.html",
-          "headline": "Trump’s next battle is in Congress as he seeks to block War Powers Resolution",
-          "published_at": "2026-12-30T11:40:35Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "c4a333ff9023086e1fbb8a88",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
+      "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-31T09:48:00Z",
+      "collected_at": "2026-12-31T10:01:18Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "e5aa6aab70ab9a87cc8423b2",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
+      "url": "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami",
+      "published_at": "2026-12-31T09:39:46Z",
+      "collected_at": "2026-12-31T10:01:18Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "52ba8eb8893bf131ab6f8e86",
       "source_id": "france24",
@@ -1286,6 +1314,20 @@
         "politics",
         "security",
         "society"
+      ]
+    },
+    {
+      "id": "6d99e6120d9fe52f7a132527",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "[What might 2027 bring?] US presidential contenders emerge from shadows, as Trump era draws to an end",
+      "url": "https://euobserver.com/260786/what-might-2027-bring-us-presidential-contenders-emerge-from-shadows-as-trump-era-draws-to-an-end",
+      "published_at": "2026-12-29T09:14:00Z",
+      "collected_at": "2026-12-31T10:01:18Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
       ]
     },
     {
