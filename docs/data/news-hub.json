@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-31T09:01:41Z",
-  "last_successful_collection_at": "2026-12-31T09:01:41Z",
+  "generated_at": "2026-12-31T09:31:18Z",
+  "last_successful_collection_at": "2026-12-31T09:31:18Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-31T09:01:41Z",
-      "duration_ms": 144
+      "at": "2026-12-31T09:31:18Z",
+      "duration_ms": 316
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "22",
-      "at": "2026-12-31T09:01:41Z",
-      "duration_ms": 207
+      "at": "2026-12-31T09:31:18Z",
+      "duration_ms": 77
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2026-12-31T09:01:41Z",
-      "duration_ms": 109
+      "at": "2026-12-31T09:31:18Z",
+      "duration_ms": 99
     },
     {
       "id": "euractiv",
@@ -33,90 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2026-12-31T09:01:41Z",
-      "duration_ms": 59
+      "at": "2026-12-31T09:31:18Z",
+      "duration_ms": 51
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2026-12-31T09:01:41Z",
-      "duration_ms": 1225
+      "at": "2026-12-31T09:31:18Z",
+      "duration_ms": 1000
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "60",
-      "at": "2026-12-31T09:01:41Z",
-      "duration_ms": 146
+      "at": "2026-12-31T09:31:18Z",
+      "duration_ms": 200
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2026-12-31T09:01:41Z",
-      "duration_ms": 106
+      "at": "2026-12-31T09:31:18Z",
+      "duration_ms": 167
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2026-12-31T09:01:41Z",
-      "duration_ms": 188
+      "at": "2026-12-31T09:31:18Z",
+      "duration_ms": 435
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2026-12-31T09:01:41Z",
-      "duration_ms": 712
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2026-12-31T09:31:18Z",
+      "duration_ms": 103
     }
   ],
   "europe_now": [
     {
-      "title": "France Investigates Cyber Incidents",
-      "summary": "French officials have attributed a recent spike in digital disruptions targeting parliamentary infrastructure to artificial intelligence. Prime Minister expressed concern over the rising wave of automated cyber threats impacting national institutions.",
-      "article_ids": [
-        "dfab69f980102f6c494ff764",
-        "848f23c17d0f37aaec90ff29"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
-          "headline": "French PM Lecornu blames AI for 'wave' of cyberattacks after parliament site hit",
-          "published_at": "2026-12-30T16:12:07Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
-          "headline": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline",
-          "published_at": "2026-12-30T16:12:07Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Russian Energy Shipping Accumulation Near Norway",
-      "summary": "Multiple liquefied natural gas carriers linked to Russia have clustered off the coast of Norway. The maritime gathering coincides with upcoming European Union sanctions intended to restrict Moscow's Arctic gas trade.",
-      "article_ids": [
-        "2ad36d8ccfcc4db68d1d5a81"
-      ],
-      "sources": [
-        {
-          "publisher": "EUobserver",
-          "url": "https://euobserver.com/262034/russian-lng-tankers-gather-off-norway-as-eu-sanctions-threaten-moscowa-arctic-gas-trade",
-          "headline": "Russian LNG tankers gather off Norway as EU sanctions threaten Moscow’a Arctic gas trade",
-          "published_at": "2026-12-30T12:00:00Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Russia-Ukraine Ceasefire and Prisoner Exchange",
-      "summary": "A temporary New Year ceasefire between Russian and Ukrainian forces has gone into effect with international observation. Additionally, both sides have completed a large-scale exchange involving hundreds of prisoners of war.",
+      "title": "Russia-Ukraine Ceasefire",
+      "summary": "A 48-hour New Year ceasefire between Russia and Ukraine took effect and appeared to hold alongside a major prisoner exchange.",
       "article_ids": [
         "8d6aa2a4059b701909f6851d",
         "fc774b2d123600e14fa7caf4"
@@ -138,8 +97,65 @@
       "source_count": 2
     },
     {
-      "title": "Kering Corporate Leadership Controversy",
-      "summary": "The leader of the luxury group owning Gucci faced significant backlash following controversial remarks regarding high-spending customers. Following the public fallout and subsequent apologies, shares for the company experienced a notable decline.",
+      "title": "French Parliamentary Cyberattacks",
+      "summary": "French Prime Minister Lecornu attributed a wave of cyberattacks disrupting parliamentary infrastructure to artificial intelligence.",
+      "article_ids": [
+        "dfab69f980102f6c494ff764"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+          "headline": "French PM Lecornu blames AI for 'wave' of cyberattacks after parliament site hit",
+          "published_at": "2026-12-30T16:12:07Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Russia-Ukraine Ceasefire and POW Swap",
+      "summary": "A new year ceasefire between Russia and Ukraine appeared to be holding after multiple days of implementation. The development coincided with a large-scale prisoner exchange involving hundreds of captured personnel from both sides.",
+      "article_ids": [
+        "8d6aa2a4059b701909f6851d",
+        "fc774b2d123600e14fa7caf4"
+      ],
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "headline": "New year ceasefire between Russia and Ukraine appears to hold",
+          "published_at": "2026-12-31T06:49:42Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+          "headline": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+          "published_at": "2026-12-30T14:12:25Z"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "title": "French Parliamentary Cyber Incidents",
+      "summary": "France faced a wave of cyberattacks that temporarily knocked the parliamentary website offline. Prime Minister Lecornu explicitly blamed artificial intelligence for facilitating these disruptive digital intrusions.",
+      "article_ids": [
+        "dfab69f980102f6c494ff764"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+          "headline": "French PM Lecornu blames AI for 'wave' of cyberattacks after parliament site hit",
+          "published_at": "2026-12-30T16:12:07Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Corporate Leadership Controversy at Kering",
+      "summary": "Shares in luxury group Kering dropped following controversial remarks made by its chief executive regarding high-spending clients. The executive subsequently apologized for the statements after they drew widespread public criticism.",
       "article_ids": [
         "1a678480425899986f8a5222",
         "62ea9f69761780da5915b9d3"
@@ -150,23 +166,33 @@
           "url": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows",
           "headline": "Kering shares drop after Gucci owner's CEO calls clients 'crazies' to 'milk like cows'",
           "published_at": "2026-12-30T15:54:02Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-          "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-          "published_at": "2026-12-30T14:53:49Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
+    },
+    {
+      "title": "Russian Energy Shipping Near Norway",
+      "summary": "Several Russian liquefied natural gas tankers gathered off the coast of Norway. The accumulation occurred as incoming European Union sanctions threaten Moscow's Arctic gas trade routes.",
+      "article_ids": [
+        "2ad36d8ccfcc4db68d1d5a81"
+      ],
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/262034/russian-lng-tankers-gather-off-norway-as-eu-sanctions-threaten-moscowa-arctic-gas-trade",
+          "headline": "Russian LNG tankers gather off Norway as EU sanctions threaten Moscow’a Arctic gas trade",
+          "published_at": "2026-12-30T12:00:00Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "developing": [
     {
-      "label": "Cuba · Trump · attack",
+      "label": "Cuba · Trump",
       "origin": "convergence",
       "source_count": 3,
-      "item_count": 6,
+      "item_count": 5,
       "latest_at": "2026-12-30T19:00:00Z",
       "sources": [
         {
@@ -190,10 +216,10 @@
       ]
     },
     {
-      "label": "Cuba · strikes · US · Trump",
+      "label": "Cuba · strikes · US · extremely",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 7,
+      "item_count": 6,
       "latest_at": "2026-12-30T21:57:56Z",
       "sources": [
         {
@@ -254,6 +280,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "52ba8eb8893bf131ab6f8e86",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "What next after UNIFIL? UN peacekeepers begin withdrawing from southern Lebanon",
+      "url": "https://www.france24.com/en/tv-shows/focus/20261231-what-next-after-unifil-un-peacekeepers-begin-withdrawing-from-southern-lebanon",
+      "published_at": "2026-12-31T08:55:37Z",
+      "collected_at": "2026-12-31T09:31:18Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "cba3b5c46f67c419cf08ba7e",
       "source_id": "france24",
@@ -360,6 +400,20 @@
       "url": "https://www.france24.com/en/tv-shows/sports/20261231-premier-league-arsenal-extend-their-lead-with-victory-at-fulham",
       "published_at": "2026-12-31T06:24:39Z",
       "collected_at": "2026-12-31T07:31:21Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "b4d4fb83f10a18cbe67348e1",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Premier League: Arsenal extend lead with victory at Fulham",
+      "url": "https://www.france24.com/en/tv-shows/sports/20261231-premier-league-arsenal-extend-their-lead-with-victory-at-fulham",
+      "published_at": "2026-12-31T06:24:39Z",
+      "collected_at": "2026-12-31T09:31:18Z",
       "topics": [
         "politics",
         "security",
@@ -1193,34 +1247,6 @@
       ]
     },
     {
-      "id": "a06ea466a04e7f977ad5ee2e",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Trump basks in support from Latin America’s far right after attack on Cuba",
-      "url": "https://english.elpais.com/usa/2026-12-30/trump-basks-in-support-from-latin-americas-far-right-after-attack-on-cuba.html",
-      "published_at": "2026-12-30T09:21:22Z",
-      "collected_at": "2026-12-30T09:31:10Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "18ed409d88a0ad97d4d3eec7",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "France's National Assembly website down after cyberattack",
-      "url": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
-      "published_at": "2026-12-30T09:08:05Z",
-      "collected_at": "2026-12-30T09:31:10Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "a58a80daf1ec4c95e6a85aa7",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1494,34 +1520,6 @@
       "url": "https://euobserver.com/260725/what-might-2027-bring-it-must-be-the-year-europe-takes-control-of-putins-billions-before-someone-else-does",
       "published_at": "2026-12-28T09:51:00Z",
       "collected_at": "2026-12-30T10:31:20Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "3655861e921c79ffda1873d9",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "Donald of Oz: Downfall. The United States remains a law-governed democracy. What about Europe?",
-      "url": "https://euobserver.com/261807/donald-of-oz-downfall-the-united-states-remains-a-law-governed-democracy-what-about-europe",
-      "published_at": "2026-12-28T08:57:03Z",
-      "collected_at": "2026-12-30T09:31:10Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
-      ]
-    },
-    {
-      "id": "4975dfc2daa5347d166a1c82",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "[What might 2027 bring?] Far-right will use migration to dismantle the EU, but they won’t succeed",
-      "url": "https://euobserver.com/260099/what-might-2027-bring-far-right-will-use-migration-to-dismantle-the-eu-but-they-wont-succeed",
-      "published_at": "2026-12-28T08:37:00Z",
-      "collected_at": "2026-12-30T09:31:10Z",
       "topics": [
         "institutions",
         "policy",
