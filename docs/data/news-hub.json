@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-01T18:01:24Z",
-  "last_successful_collection_at": "2027-01-01T18:01:24Z",
+  "generated_at": "2027-01-01T18:31:04Z",
+  "last_successful_collection_at": "2027-01-01T18:31:04Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-01T18:01:24Z",
-      "duration_ms": 751
+      "at": "2027-01-01T18:31:04Z",
+      "duration_ms": 562
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-01T18:01:24Z",
-      "duration_ms": 194
+      "at": "2027-01-01T18:31:04Z",
+      "duration_ms": 505
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2027-01-01T18:01:24Z",
-      "duration_ms": 143
+      "at": "2027-01-01T18:31:04Z",
+      "duration_ms": 129
     },
     {
       "id": "euractiv",
@@ -33,73 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-01T18:01:24Z",
-      "duration_ms": 70
+      "at": "2027-01-01T18:31:04Z",
+      "duration_ms": 152
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-01T18:01:24Z",
-      "duration_ms": 1081
+      "at": "2027-01-01T18:31:04Z",
+      "duration_ms": 963
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2027-01-01T18:01:24Z",
-      "duration_ms": 230
+      "at": "2027-01-01T18:31:04Z",
+      "duration_ms": 261
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-01T18:01:24Z",
-      "duration_ms": 182
+      "at": "2027-01-01T18:31:04Z",
+      "duration_ms": 140
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-01T18:01:24Z",
-      "duration_ms": 249
+      "at": "2027-01-01T18:31:04Z",
+      "duration_ms": 550
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-01T18:01:24Z",
-      "duration_ms": 165
+      "at": "2027-01-01T18:31:04Z",
+      "duration_ms": 156
     }
   ],
   "europe_now": [
     {
-      "title": "Russia and Ukraine accuse each other of truce violations",
-      "summary": "Both sides report ongoing incidents despite the declared ceasefire, resulting in casualties and injuries.",
-      "article_ids": [
-        "ce76f1f2bcfb7067a136b666",
-        "8acad935754c4032bf0e69de",
-        "5ecf6fc6fdc7354e4cbee25a"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-          "headline": "Russia, Ukraine accuse each other of ceasefire violations",
-          "published_at": "2027-01-01T16:50:24Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
-          "headline": "Six civilians killed in Ukraine truce",
-          "published_at": "2027-01-01T11:44:04Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Storm Éric causes major power outages and travel disruptions in France",
-      "summary": "Severe weather brings heavy wind, rain, and snow, leaving hundreds of thousands of households without electricity.",
+      "title": "Severe Storm Disruptions in France",
+      "summary": "Storm Éric has brought heavy wind, rain, and snow to France, causing significant travel disruptions and leaving 400,000 households without power.",
       "article_ids": [
         "c59ccc87187eae17d56a4dff",
         "a5bb966a7a963fd6f4411d20"
@@ -119,16 +95,39 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Ceasefire Violations Reported in Russia-Ukraine Conflict",
+      "summary": "Russia and Ukraine have accused each other of violating the ongoing ceasefire, with multiple casualties reported since the truce began.",
+      "article_ids": [
+        "ce76f1f2bcfb7067a136b666",
+        "8acad935754c4032bf0e69de"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+          "headline": "Russia, Ukraine accuse each other of ceasefire violations",
+          "published_at": "2027-01-01T16:50:24Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+          "headline": "Six civilians killed in Ukraine truce",
+          "published_at": "2027-01-01T11:44:04Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "top_stories": [
     {
       "title": "Anniversary of Swiss Resort Fire",
-      "summary": "Survivors and bereaved families mark one year since the deadly Crans-Montana bar fire. Commemorations include reflections on the tragedy and ongoing recovery efforts.",
+      "summary": "Survivors and bereaved families are marking one year since the deadly Crans-Montana bar fire in Switzerland. Participants and media are reflecting on the emotional toll and ongoing remembrance of the tragedy.",
       "article_ids": [
         "2f7289c0d405a4d1fd2e13b5",
         "610b81698dafe722539046f0",
-        "88c228617c2968ea5aef87fb"
+        "1a8fefd8896fa5c8b7df9258"
       ],
       "sources": [
         {
@@ -147,8 +146,8 @@
       "source_count": 2
     },
     {
-      "title": "French Leadership Transition",
-      "summary": "President Emmanuel Macron delivers his final New Year's address ahead of his departure this spring. The upcoming presidential election has both the country and the wider European region on edge.",
+      "title": "French Political Transition",
+      "summary": "French President Emmanuel Macron delivered his final New Year's address as he prepares to leave office this spring. The upcoming presidential election has drawn significant attention across France and the wider European region.",
       "article_ids": [
         "dc8236f8b7fe3e7cc3c40fba",
         "a1f6f2223250537c6bc87a64"
@@ -159,6 +158,12 @@
           "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
           "headline": "Macron delivers his final New Year's address ahead of departure this spring",
           "published_at": "2027-01-01T16:41:20Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
+          "headline": "France’s 2027 presidential election has the country and Europe on edge",
+          "published_at": "2027-01-01T06:29:22Z"
         }
       ],
       "source_count": 1
@@ -202,21 +207,6 @@
       ]
     },
     {
-      "label": "2027 · country · edge · election",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2027-01-01T06:29:22Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-          "headline": "France’s 2027 presidential election has the country and Europe on edge",
-          "published_at": "2027-01-01T06:29:22Z"
-        }
-      ]
-    },
-    {
       "label": "deadly · emotions · fire · flood",
       "origin": "radar",
       "source_count": 1,
@@ -230,9 +220,38 @@
           "published_at": "2027-01-01T12:16:53Z"
         }
       ]
+    },
+    {
+      "label": "abuse · alleged · Former · government",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2027-01-01T13:56:16Z",
+      "sources": [
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2027/01/01/former-polish-government-minister-to-stand-trial-over-alleged-abuse-of-power",
+          "headline": "Former Polish government minister to stand trial over alleged abuse of power",
+          "published_at": "2027-01-01T13:56:16Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "56acb8115f7756dcd82e6fad",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+      "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+      "published_at": "2027-01-01T18:02:14Z",
+      "collected_at": "2027-01-01T18:31:04Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "2ee42905cb371a573e13668e",
       "source_id": "notes_from_poland",
@@ -1228,62 +1247,6 @@
       ]
     },
     {
-      "id": "f2d875365a5c4711eccfea5a",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "More than just doner: 65 years of Turkish cuisine in Germany",
-      "url": "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-29T17:19:00Z",
-      "collected_at": "2026-12-31T18:01:28Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
-      "id": "bf4fb6f31277c7c6b3b17c96",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Danny Boyle, filmmaker: ‘Young people will rise up against the tech giants and free us from this nightmare’",
-      "url": "https://english.elpais.com/culture/2026-12-29/danny-boyle-filmmaker-young-people-will-rise-up-against-the-tech-giants-and-free-us-from-this-nightmare.html",
-      "published_at": "2026-12-29T17:08:11Z",
-      "collected_at": "2026-12-31T18:01:28Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "bad8e5da048da2a22a9ecf4a",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "A woman’s cavity-fighting kisses inspire a toothpaste made with dead bacteria",
-      "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
-      "published_at": "2026-12-29T16:57:07Z",
-      "collected_at": "2026-12-31T18:01:28Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "440c0ef842ea98b6362ba04e",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Epidemiologist Antonis Antoniou: ‘The critical question is whether people want to know their cancer risk’",
-      "url": "https://english.elpais.com/science-tech/2026-12-29/epidemiologist-antonis-antoniou-the-critical-question-is-whether-people-want-to-know-their-cancer-risk.html",
-      "published_at": "2026-12-29T16:49:41Z",
-      "collected_at": "2026-12-31T18:01:28Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "b686e0ffebc2a681229147a0",
       "source_id": "euobserver",
       "source_name": "EUobserver",
@@ -1396,48 +1359,6 @@
       ]
     },
     {
-      "id": "b4884aae9a0cd0b9ece67bb1",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Journey to Studio Ghibli: The quiet present and mysterious future of a timeless animation powerhouse",
-      "url": "https://english.elpais.com/culture/2026-12-27/journey-to-studio-ghibli-the-quiet-present-and-mysterious-future-of-a-timeless-animation-powerhouse.html",
-      "published_at": "2026-12-27T04:00:00Z",
-      "collected_at": "2026-12-31T18:01:28Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "a98fdbd92fc5533125e33c0c",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Riesling, one of the world’s most versatile white grape varieties",
-      "url": "https://english.elpais.com/lifestyle/2026-12-27/riesling-one-of-the-worlds-most-versatile-white-grape-varieties.html",
-      "published_at": "2026-12-27T04:00:00Z",
-      "collected_at": "2026-12-31T18:01:28Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "d697c69aa1c5463ffa2c93d1",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Tiara Roxanne: ‘The border between Mexico and the US has become a lab for control technology’",
-      "url": "https://english.elpais.com/usa/2026-12-27/tiara-roxanne-the-border-between-mexico-and-the-us-has-become-a-lab-for-control-technology.html",
-      "published_at": "2026-12-27T04:00:00Z",
-      "collected_at": "2026-12-31T18:01:28Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "f3785d3b4618ebb6a0cee948",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -1463,34 +1384,6 @@
         "politics",
         "society",
         "security"
-      ]
-    },
-    {
-      "id": "788b9c853a246def9bbd53e5",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Latin America: A continent in constant construction",
-      "url": "https://english.elpais.com/culture/2026-12-26/latin-america-a-continent-in-constant-construction.html",
-      "published_at": "2026-12-26T04:00:00Z",
-      "collected_at": "2026-12-31T18:01:28Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "d815c4f6213b78f8dff86fb2",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "C. Thi Nguyen, philosopher: ‘It’s absurd to think that we can move away from large-scale standardization and retreat to an idyllic, anarchic world’",
-      "url": "https://english.elpais.com/education/2026-12-26/c-thi-nguyen-philosopher-its-absurd-to-think-that-we-can-move-away-from-large-scale-standardization-and-retreat-to-an-idyllic-anarchic-world.html",
-      "published_at": "2026-12-26T04:00:00Z",
-      "collected_at": "2026-12-31T18:01:28Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     },
     {
@@ -1592,20 +1485,6 @@
       ]
     },
     {
-      "id": "7b911b2d941a10bbd812c70e",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Who wants all our personal data? The surge in cyberattacks brings new and unknown dangers: ‘We’re in for a few years of the Wild West’",
-      "url": "https://english.elpais.com/technology/2026-12-23/who-wants-all-our-personal-data-the-surge-in-cyberattacks-brings-new-and-unknown-dangers-were-in-for-a-few-years-of-the-wild-west.html",
-      "published_at": "2026-12-23T16:45:38Z",
-      "collected_at": "2026-12-31T18:01:28Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "db4ce394865b73ff93e9a1c6",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -1671,20 +1550,6 @@
       "collected_at": "2027-01-01T05:01:22Z",
       "topics": [
         "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "9584c447124eb3fcdd06f6e6",
-      "source_id": "notes_from_poland",
-      "source_name": "Notes from Poland",
-      "title": "Owner of escape room in Poland where fire killed five teens sees prison sentence more than tripled",
-      "url": "https://notesfrompoland.com/2026/12/21/owner-of-escape-room-in-poland-where-fire-killed-five-teens-sees-prison-sentence-more-than-tripled",
-      "published_at": "2026-12-21T16:12:16Z",
-      "collected_at": "2026-12-31T18:01:28Z",
-      "topics": [
-        "central_europe",
         "politics",
         "society"
       ]
@@ -1900,20 +1765,6 @@
       ]
     },
     {
-      "id": "3ac01f0e1a81f2aabcdcd1ee",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Brazil, Mexico and Canada to form group on trade and organized crime",
-      "url": "https://english.elpais.com/economy-and-business/2026-12-15/brazil-mexico-and-canada-to-form-group-on-trade-and-organized-crime.html",
-      "published_at": "2026-12-15T16:08:51Z",
-      "collected_at": "2026-12-31T18:01:28Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "c65e756a995eea1356f15500",
       "source_id": "ecfr",
       "source_name": "European Council on Foreign Relations",
@@ -1921,20 +1772,6 @@
       "url": "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement",
       "published_at": "2026-12-15T15:52:42Z",
       "collected_at": "2026-12-31T19:31:16Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
-        "security"
-      ]
-    },
-    {
-      "id": "fa6dc19473d20a234da1b241",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "Mightier than the sword: The EU’s legal armoury against US tech coercion",
-      "url": "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion",
-      "published_at": "2026-12-15T14:49:40Z",
-      "collected_at": "2026-12-31T18:01:28Z",
       "topics": [
         "analysis",
         "foreign_policy",
