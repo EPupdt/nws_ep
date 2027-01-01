@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-01T12:01:45Z",
-  "last_successful_collection_at": "2027-01-01T12:01:45Z",
+  "generated_at": "2027-01-01T12:31:03Z",
+  "last_successful_collection_at": "2027-01-01T12:31:03Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-01T12:01:45Z",
-      "duration_ms": 132
+      "at": "2027-01-01T12:31:03Z",
+      "duration_ms": 366
     },
     {
       "id": "bbc_europe",
       "status": "ok",
-      "count": "23",
-      "at": "2027-01-01T12:01:45Z",
-      "duration_ms": 167
+      "count": "24",
+      "at": "2027-01-01T12:31:03Z",
+      "duration_ms": 224
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2027-01-01T12:01:45Z",
-      "duration_ms": 79
+      "at": "2027-01-01T12:31:03Z",
+      "duration_ms": 123
     },
     {
       "id": "euractiv",
@@ -33,52 +33,51 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-01T12:01:45Z",
-      "duration_ms": 51
+      "at": "2027-01-01T12:31:03Z",
+      "duration_ms": 95
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-01T12:01:45Z",
-      "duration_ms": 1272
+      "at": "2027-01-01T12:31:03Z",
+      "duration_ms": 973
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2027-01-01T12:01:45Z",
-      "duration_ms": 1154
+      "at": "2027-01-01T12:31:03Z",
+      "duration_ms": 239
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-01T12:01:45Z",
-      "duration_ms": 103
+      "at": "2027-01-01T12:31:03Z",
+      "duration_ms": 152
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-01T12:01:45Z",
-      "duration_ms": 170
+      "at": "2027-01-01T12:31:03Z",
+      "duration_ms": 231
     },
     {
       "id": "bruegel",
-      "status": "ok",
-      "count": "10",
-      "at": "2027-01-01T12:01:45Z",
-      "duration_ms": 533
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2027-01-01T12:31:03Z",
+      "duration_ms": 108
     }
   ],
   "europe_now": [
     {
-      "title": "France takes down ID and passport website after data breach",
-      "summary": "French authorities took their official identification and passport website offline as a precautionary measure following recent cyberattacks and data breaches. President Emmanuel Macron also addressed the nation in his final New Year's speech as the country prepares for the upcoming 2027 presidential election.",
+      "title": "France takes down ID and passport portal following cyberattacks",
+      "summary": "French authorities temporarily shut down the official website for identity documents as a preventative measure following recent data security breaches. The precautionary outage affects public digital services while security teams investigate the underlying vulnerabilities.",
       "article_ids": [
-        "30f01e518341156ca21c106d",
-        "341e4e666860e00a50d38935"
+        "30f01e518341156ca21c106d"
       ],
       "sources": [
         {
@@ -86,6 +85,49 @@
           "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
           "headline": "France takes down ID and passport website as a precaution after hacks",
           "published_at": "2026-12-31T18:12:23Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Russia and Ukraine execute prisoner exchanges during ongoing New Year truce",
+      "summary": "Hundreds of detained individuals were traded between Russian and Ukrainian forces on the first day of a declared holiday ceasefire. International observers continue to monitor the frontline areas as officials report multiple reported violations since the cessation of hostilities took effect.",
+      "article_ids": [
+        "03e95d7c64fef6a34ab2020a",
+        "025c18b473c3c77e86294de8"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+          "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+          "published_at": "2026-12-31T21:51:20Z"
+        },
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "published_at": "2026-12-31T20:15:31Z"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "France Prepares for Political Transition and Weather Disruptions",
+      "summary": "President Emmanuel Macron delivered his final New Year address as the nation faces heightened political scrutiny ahead of the 2027 presidential election. Concurrently, approaching severe weather conditions prompted warnings of significant disruptions to rail travel across multiple regions.",
+      "article_ids": [
+        "a1f6f2223250537c6bc87a64",
+        "341e4e666860e00a50d38935",
+        "5bb4069fa7b56be1a7b45411"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
+          "headline": "France’s 2027 presidential election has the country and Europe on edge",
+          "published_at": "2027-01-01T06:29:22Z"
         },
         {
           "publisher": "France 24 English",
@@ -97,77 +139,36 @@
       "source_count": 1
     },
     {
-      "title": "Russia-Ukraine ceasefire and prisoner exchanges",
-      "summary": "Russia and Ukraine continued a newly enacted New Year ceasefire while executing large-scale prisoner swaps involving hundreds of captured individuals. Kyiv reported a number of injuries resulting from reported violations since the cessation of hostilities commenced on December 30.",
+      "title": "Commemorations Mark One Year Since Swiss Resort Fire",
+      "summary": "Survivors and bereaved families gathered to observe the one-year anniversary of a fatal bar fire in the alpine resort town of Crans-Montana. Memorial events highlighted the ongoing grief and emotional impact experienced by the community following the tragedy.",
       "article_ids": [
-        "03e95d7c64fef6a34ab2020a",
-        "5ecf6fc6fdc7354e4cbee25a"
+        "88c228617c2968ea5aef87fb",
+        "1a8fefd8896fa5c8b7df9258",
+        "b59192bdceb397ae49b03bfb"
       ],
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-          "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-          "published_at": "2026-12-31T21:51:20Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+          "headline": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+          "published_at": "2027-01-01T12:16:53Z"
         },
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says",
-          "headline": "15 injured since ceasefire began on December 30, Kyiv says",
-          "published_at": "2027-01-01T09:26:15Z"
+          "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+          "headline": "Crans Montana: Swiss bar fire remembered one year on",
+          "published_at": "2027-01-01T09:30:32Z"
         }
       ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "European Political and Regional Developments",
-      "summary": "France implemented temporary offline security measures on its primary identity portal following recent hacking incidents. Meanwhile, upcoming political transitions and electoral pressures continue to draw regional attention across Europe.",
-      "article_ids": [
-        "30f01e518341156ca21c106d",
-        "a1f6f2223250537c6bc87a64"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
-          "headline": "France takes down ID and passport website as a precaution after hacks",
-          "published_at": "2026-12-31T18:12:23Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-          "headline": "France’s 2027 presidential election has the country and Europe on edge",
-          "published_at": "2027-01-01T06:29:22Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Conflict and Humanitarian Updates",
-      "summary": "Russia and Ukraine carried out extensive prisoner exchanges while maintaining a fragile holiday truce despite documented violations and injuries. International observers continue to monitor broader geopolitical tensions and security challenges across the region.",
-      "article_ids": [
-        "03e95d7c64fef6a34ab2020a",
-        "5ecf6fc6fdc7354e4cbee25a"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-          "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-          "published_at": "2026-12-31T21:51:20Z"
-        }
-      ],
-      "source_count": 1
+      "source_count": 2
     }
   ],
   "developing": [
     {
-      "label": "Trump · Cuba · strikes · security",
+      "label": "Trump · Cuba · security · strikes",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 6,
+      "item_count": 5,
       "latest_at": "2027-01-01T11:09:03Z",
       "sources": [
         {
@@ -181,27 +182,6 @@
           "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
           "headline": "Raul Castro says Cuba can 'overcome' as Trump warns Castros will leave",
           "published_at": "2027-01-01T08:45:27Z"
-        }
-      ]
-    },
-    {
-      "label": "Russia · Ukraine · ceasefire · prisoners",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 4,
-      "latest_at": "2027-01-01T06:10:28Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-          "headline": "Live: Russia and Ukraine mark New Year as truce appears to hold",
-          "published_at": "2027-01-01T06:10:28Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-          "published_at": "2026-12-31T20:15:31Z"
         }
       ]
     },
@@ -234,9 +214,38 @@
           "published_at": "2026-12-31T16:06:17Z"
         }
       ]
+    },
+    {
+      "label": "crash · highway · kills · northeast",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2026-12-31T13:54:58Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
+          "headline": "Bus crash on highway in northeast Turkey kills 23 people",
+          "published_at": "2026-12-31T13:54:58Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "88c228617c2968ea5aef87fb",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T12:16:53Z",
+      "collected_at": "2027-01-01T12:31:03Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
     {
       "id": "7d4ad5eabceec0d1599ba879",
       "source_id": "el_pais_english",
