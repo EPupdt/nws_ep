@@ -1,6 +1,5 @@
 {
   "seen": {
-    "081ef6fdbcf73fb6ce828b1c": "2026-12-30T21:31:14Z",
     "ab9f032b399cd4b88cab491c": "2026-12-30T22:01:17Z",
     "5008b384cd79afa99b44772d": "2026-12-31T04:31:21Z",
     "b8768eb36ce8d21d69f6906e": "2026-12-31T05:31:20Z",
@@ -257,7 +256,8 @@
     "9edcaecfd313ed7c1536969c": "2027-01-01T20:31:27Z",
     "82edef25d0466b290eebd001": "2027-01-01T20:31:27Z",
     "330e3369c83525dc7ce96ba7": "2027-01-01T20:31:27Z",
-    "c354260a4274e75b8a8d23e7": "2027-01-01T21:01:21Z"
+    "c354260a4274e75b8a8d23e7": "2027-01-01T21:01:21Z",
+    "630ef3408483a65a0fef4c22": "2027-01-01T21:31:28Z"
   },
   "radar": [
     {
@@ -912,6 +912,20 @@
       "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
       "published_at": "2027-01-01T06:10:28Z",
       "collected_at": "2027-01-01T06:31:15Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "630ef3408483a65a0fef4c22",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Live: Missile alerts in Kyiv as New Year ceasefire between Ukraine and Russia ends",
+      "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+      "published_at": "2027-01-01T06:10:28Z",
+      "collected_at": "2027-01-01T21:31:28Z",
       "topics": [
         "politics",
         "security",
@@ -1999,14 +2013,6 @@
   ],
   "recent_topics": [
     {
-      "at": "2026-12-31T16:31:15Z",
-      "title": "Severe Weather Disruption"
-    },
-    {
-      "at": "2026-12-31T17:01:44Z",
-      "title": "Russia-Ukraine Ceasefire and Prisoner Swaps"
-    },
-    {
       "at": "2026-12-31T17:01:44Z",
       "title": "Severe Weather Disruption in France"
     },
@@ -2317,18 +2323,58 @@
     {
       "at": "2027-01-01T21:01:21Z",
       "title": "French Leadership Transition"
+    },
+    {
+      "at": "2027-01-01T21:31:28Z",
+      "title": "Anniversary of Swiss Resort Fire"
+    },
+    {
+      "at": "2027-01-01T21:31:28Z",
+      "title": "French Leadership Transition"
     }
   ],
   "alerts": [],
   "last_selection": {
     "europe_now": [
       {
-        "title": "Severe Weather Hits France",
-        "summary": "Storm Eric has caused widespread travel disruptions and left hundreds of thousands of homes without power across France.",
+        "title": "Russia-Ukraine Ceasefire",
+        "summary": "Russia and Ukraine have traded accusations regarding violations of the ongoing ceasefire agreement. Kyiv reported that fifteen people have sustained injuries since the truce went into effect on December 30.",
         "article_ids": [
-          "a5bb966a7a963fd6f4411d20"
+          "ce76f1f2bcfb7067a136b666",
+          "8acad935754c4032bf0e69de",
+          "5ecf6fc6fdc7354e4cbee25a"
         ],
         "sources": [
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+            "headline": "Russia, Ukraine accuse each other of ceasefire violations",
+            "published_at": "2027-01-01T16:50:24Z"
+          },
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+            "headline": "Six civilians killed in Ukraine truce",
+            "published_at": "2027-01-01T11:44:04Z"
+          }
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Severe Weather in France",
+        "summary": "Storm Eric has caused widespread travel disruptions and left hundreds of thousands of residents without power across France. High winds, heavy rain, and snow accompanied the severe weather system.",
+        "article_ids": [
+          "c59ccc87187eae17d56a4dff",
+          "a5bb966a7a963fd6f4411d20",
+          "5f2fee14661dc1c89e6be0d0"
+        ],
+        "sources": [
+          {
+            "publisher": "France 24 English",
+            "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+            "headline": "France hit with travel disruptions as storm Éric brings blast of wind, rain and snow",
+            "published_at": "2027-01-01T14:39:32Z"
+          },
           {
             "publisher": "France 24 English",
             "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
@@ -2337,31 +2383,17 @@
           }
         ],
         "source_count": 1
-      },
-      {
-        "title": "Ceasefire Violations Reported in Ukraine",
-        "summary": "Both Russian and Ukrainian officials have accused each other of violating the ongoing ceasefire agreement.",
-        "article_ids": [
-          "ce76f1f2bcfb7067a136b666"
-        ],
-        "sources": [
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-            "headline": "Russia, Ukraine accuse each other of ceasefire violations",
-            "published_at": "2027-01-01T16:50:24Z"
-          }
-        ],
-        "source_count": 1
       }
     ],
     "top_stories": [
       {
         "title": "Anniversary of Swiss Resort Fire",
-        "summary": "Survivors and bereaved families have marked one year since the deadly bar fire in Crans-Montana. Memorial events and reflections highlighted the enduring impact of the tragedy.",
+        "summary": "Survivors and families of victims gathered to mark one year since the deadly bar fire in Crans-Montana. Participants reflected on the tragedy and the emotional journey of the past year.",
         "article_ids": [
           "2f7289c0d405a4d1fd2e13b5",
-          "610b81698dafe722539046f0"
+          "610b81698dafe722539046f0",
+          "88c228617c2968ea5aef87fb",
+          "1a8fefd8896fa5c8b7df9258"
         ],
         "sources": [
           {
@@ -2381,10 +2413,9 @@
       },
       {
         "title": "French Leadership Transition",
-        "summary": "French President Emmanuel Macron delivered his final New Year's address as he prepares to step down in the spring. The speech comes amid a period of administrative challenges and severe winter weather.",
+        "summary": "French President Emmanuel Macron delivered his final New Year's address as he prepares to leave office this spring. The country faces an upcoming political transition alongside domestic and administrative challenges.",
         "article_ids": [
-          "dc8236f8b7fe3e7cc3c40fba",
-          "a5bb966a7a963fd6f4411d20"
+          "dc8236f8b7fe3e7cc3c40fba"
         ],
         "sources": [
           {
@@ -2398,7 +2429,7 @@
       }
     ]
   },
-  "last_collection_at": "2027-01-01T21:01:21Z",
+  "last_collection_at": "2027-01-01T21:31:28Z",
   "llm_quota_cooldowns": {
     "gemini:gemini-3.8-flash": "2027-01-02T08:00:00Z",
     "gemini:gemini-4-hydrogen": "2027-01-02T08:00:00Z"
