@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-01T17:31:13Z",
-  "last_successful_collection_at": "2027-01-01T17:31:13Z",
+  "generated_at": "2027-01-01T18:01:24Z",
+  "last_successful_collection_at": "2027-01-01T18:01:24Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-01T17:31:13Z",
-      "duration_ms": 444
+      "at": "2027-01-01T18:01:24Z",
+      "duration_ms": 751
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-01T17:31:13Z",
-      "duration_ms": 244
+      "at": "2027-01-01T18:01:24Z",
+      "duration_ms": 194
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2027-01-01T17:31:13Z",
-      "duration_ms": 131
+      "at": "2027-01-01T18:01:24Z",
+      "duration_ms": 143
     },
     {
       "id": "euractiv",
@@ -33,49 +33,73 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-01T17:31:13Z",
-      "duration_ms": 49
+      "at": "2027-01-01T18:01:24Z",
+      "duration_ms": 70
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-01T17:31:13Z",
-      "duration_ms": 781
+      "at": "2027-01-01T18:01:24Z",
+      "duration_ms": 1081
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2027-01-01T17:31:13Z",
-      "duration_ms": 152
+      "at": "2027-01-01T18:01:24Z",
+      "duration_ms": 230
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-01T17:31:13Z",
-      "duration_ms": 148
+      "at": "2027-01-01T18:01:24Z",
+      "duration_ms": 182
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-01T17:31:13Z",
-      "duration_ms": 235
+      "at": "2027-01-01T18:01:24Z",
+      "duration_ms": 249
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-01T17:31:13Z",
-      "duration_ms": 52
+      "at": "2027-01-01T18:01:24Z",
+      "duration_ms": 165
     }
   ],
   "europe_now": [
     {
-      "title": "Severe Storm Disrupts France",
-      "summary": "Storm Éric has caused widespread travel disruptions and left hundreds of thousands of homes without power across France. The extreme weather system brought heavy winds, rain, and snow to the region.",
+      "title": "Russia and Ukraine accuse each other of truce violations",
+      "summary": "Both sides report ongoing incidents despite the declared ceasefire, resulting in casualties and injuries.",
+      "article_ids": [
+        "ce76f1f2bcfb7067a136b666",
+        "8acad935754c4032bf0e69de",
+        "5ecf6fc6fdc7354e4cbee25a"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+          "headline": "Russia, Ukraine accuse each other of ceasefire violations",
+          "published_at": "2027-01-01T16:50:24Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+          "headline": "Six civilians killed in Ukraine truce",
+          "published_at": "2027-01-01T11:44:04Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Storm Éric causes major power outages and travel disruptions in France",
+      "summary": "Severe weather brings heavy wind, rain, and snow, leaving hundreds of thousands of households without electricity.",
       "article_ids": [
         "c59ccc87187eae17d56a4dff",
         "a5bb966a7a963fd6f4411d20"
@@ -95,38 +119,16 @@
         }
       ],
       "source_count": 1
-    },
-    {
-      "title": "Ceasefire Accusations in Russia-Ukraine Conflict",
-      "summary": "Russia and Ukraine have accused each other of violating the newly established ceasefire agreement. Officials reported casualties and ongoing incidents despite the initial truce arrangements.",
-      "article_ids": [
-        "ce76f1f2bcfb7067a136b666",
-        "8acad935754c4032bf0e69de"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-          "headline": "Russia, Ukraine accuse each other of ceasefire violations",
-          "published_at": "2027-01-01T16:50:24Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
-          "headline": "Six civilians killed in Ukraine truce",
-          "published_at": "2027-01-01T11:44:04Z"
-        }
-      ],
-      "source_count": 1
     }
   ],
   "top_stories": [
     {
       "title": "Anniversary of Swiss Resort Fire",
-      "summary": "Survivors and bereaved families gathered to mark one year since the deadly Crans-Montana bar fire. Participants shared emotional reflections during the solemn anniversary commemorations in Switzerland.",
+      "summary": "Survivors and bereaved families mark one year since the deadly Crans-Montana bar fire. Commemorations include reflections on the tragedy and ongoing recovery efforts.",
       "article_ids": [
         "2f7289c0d405a4d1fd2e13b5",
-        "610b81698dafe722539046f0"
+        "610b81698dafe722539046f0",
+        "88c228617c2968ea5aef87fb"
       ],
       "sources": [
         {
@@ -146,7 +148,7 @@
     },
     {
       "title": "French Leadership Transition",
-      "summary": "President Emmanuel Macron delivered his final New Year's address as he prepares to leave office this spring. The upcoming presidential transition has left both the nation and wider Europe on edge.",
+      "summary": "President Emmanuel Macron delivers his final New Year's address ahead of his departure this spring. The upcoming presidential election has both the country and the wider European region on edge.",
       "article_ids": [
         "dc8236f8b7fe3e7cc3c40fba",
         "a1f6f2223250537c6bc87a64"
@@ -231,6 +233,20 @@
     }
   ],
   "radar": [
+    {
+      "id": "2ee42905cb371a573e13668e",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Poland condemns killings of Christians in Nigeria and Mozambique",
+      "url": "https://notesfrompoland.com/2027/01/01/poland-condemns-killings-of-christians-in-nigeria-and-mozambique",
+      "published_at": "2027-01-01T17:51:29Z",
+      "collected_at": "2027-01-01T18:01:24Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
     {
       "id": "ce76f1f2bcfb7067a136b666",
       "source_id": "france24",
@@ -1429,6 +1445,20 @@
       "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-eu-2092-rdf",
       "published_at": "2026-12-26T16:03:00Z",
       "collected_at": "2027-01-01T17:31:13Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "26d59011c8dd3f4dd2063a37",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "How Europe's far-right parties compare to Germany's hardline AfD",
+      "url": "https://www.dw.com/en/how-europe-s-far-right-parties-compare-to-germany-s-hardline-afd/a-80272507?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-26T10:58:00Z",
+      "collected_at": "2027-01-01T18:01:24Z",
       "topics": [
         "politics",
         "society",
