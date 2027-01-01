@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-01T12:31:03Z",
-  "last_successful_collection_at": "2027-01-01T12:31:03Z",
+  "generated_at": "2027-01-01T13:01:25Z",
+  "last_successful_collection_at": "2027-01-01T13:01:25Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-01T12:31:03Z",
-      "duration_ms": 366
+      "at": "2027-01-01T13:01:25Z",
+      "duration_ms": 504
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "24",
-      "at": "2027-01-01T12:31:03Z",
-      "duration_ms": 224
+      "at": "2027-01-01T13:01:25Z",
+      "duration_ms": 72
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2027-01-01T12:31:03Z",
-      "duration_ms": 123
+      "at": "2027-01-01T13:01:25Z",
+      "duration_ms": 69
     },
     {
       "id": "euractiv",
@@ -33,68 +33,53 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-01T12:31:03Z",
-      "duration_ms": 95
+      "at": "2027-01-01T13:01:25Z",
+      "duration_ms": 362
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-01T12:31:03Z",
-      "duration_ms": 973
+      "at": "2027-01-01T13:01:25Z",
+      "duration_ms": 800
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2027-01-01T12:31:03Z",
-      "duration_ms": 239
+      "at": "2027-01-01T13:01:25Z",
+      "duration_ms": 181
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-01T12:31:03Z",
-      "duration_ms": 152
+      "at": "2027-01-01T13:01:25Z",
+      "duration_ms": 146
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-01T12:31:03Z",
-      "duration_ms": 231
+      "at": "2027-01-01T13:01:25Z",
+      "duration_ms": 257
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-01T12:31:03Z",
-      "duration_ms": 108
+      "at": "2027-01-01T13:01:25Z",
+      "duration_ms": 136
     }
   ],
   "europe_now": [
     {
-      "title": "France takes down ID and passport portal following cyberattacks",
-      "summary": "French authorities temporarily shut down the official website for identity documents as a preventative measure following recent data security breaches. The precautionary outage affects public digital services while security teams investigate the underlying vulnerabilities.",
-      "article_ids": [
-        "30f01e518341156ca21c106d"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
-          "headline": "France takes down ID and passport website as a precaution after hacks",
-          "published_at": "2026-12-31T18:12:23Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Russia and Ukraine execute prisoner exchanges during ongoing New Year truce",
-      "summary": "Hundreds of detained individuals were traded between Russian and Ukrainian forces on the first day of a declared holiday ceasefire. International observers continue to monitor the frontline areas as officials report multiple reported violations since the cessation of hostilities took effect.",
+      "title": "Russia-Ukraine Truce and Prisoner Exchange",
+      "summary": "Russia and Ukraine enacted a New Year ceasefire accompanied by large-scale prisoner swaps. Kyiv reported multiple civilian casualties and injuries following the commencement of the truce.",
       "article_ids": [
         "03e95d7c64fef6a34ab2020a",
-        "025c18b473c3c77e86294de8"
+        "025c18b473c3c77e86294de8",
+        "5ecf6fc6fdc7354e4cbee25a"
       ],
       "sources": [
         {
@@ -111,23 +96,20 @@
         }
       ],
       "source_count": 2
-    }
-  ],
-  "top_stories": [
+    },
     {
-      "title": "France Prepares for Political Transition and Weather Disruptions",
-      "summary": "President Emmanuel Macron delivered his final New Year address as the nation faces heightened political scrutiny ahead of the 2027 presidential election. Concurrently, approaching severe weather conditions prompted warnings of significant disruptions to rail travel across multiple regions.",
+      "title": "French Digital Infrastructure and Leadership Transition",
+      "summary": "French authorities suspended online ID and passport services following recent security breaches. Meanwhile, President Emmanuel Macron delivered his final New Year's address as the nation prepares for upcoming elections.",
       "article_ids": [
-        "a1f6f2223250537c6bc87a64",
-        "341e4e666860e00a50d38935",
-        "5bb4069fa7b56be1a7b45411"
+        "30f01e518341156ca21c106d",
+        "341e4e666860e00a50d38935"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-          "headline": "France’s 2027 presidential election has the country and Europe on edge",
-          "published_at": "2027-01-01T06:29:22Z"
+          "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
+          "headline": "France takes down ID and passport website as a precaution after hacks",
+          "published_at": "2026-12-31T18:12:23Z"
         },
         {
           "publisher": "France 24 English",
@@ -137,38 +119,56 @@
         }
       ],
       "source_count": 1
-    },
+    }
+  ],
+  "top_stories": [
     {
-      "title": "Commemorations Mark One Year Since Swiss Resort Fire",
-      "summary": "Survivors and bereaved families gathered to observe the one-year anniversary of a fatal bar fire in the alpine resort town of Crans-Montana. Memorial events highlighted the ongoing grief and emotional impact experienced by the community following the tragedy.",
+      "title": "Russia-Ukraine Ceasefire",
+      "summary": "Russia and Ukraine implemented a New Year truce accompanied by mutual prisoner exchanges. Despite the agreement, ongoing security incidents resulted in reported casualties and injuries.",
       "article_ids": [
-        "88c228617c2968ea5aef87fb",
-        "1a8fefd8896fa5c8b7df9258",
-        "b59192bdceb397ae49b03bfb"
+        "03e95d7c64fef6a34ab2020a",
+        "5ecf6fc6fdc7354e4cbee25a"
       ],
       "sources": [
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-          "headline": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-          "published_at": "2027-01-01T12:16:53Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+          "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+          "published_at": "2026-12-31T21:51:20Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "French Administrative and Political Updates",
+      "summary": "France temporarily disabled its identity and passport portal as a precautionary security measure following data hacks. President Emmanuel Macron subsequently delivered his concluding New Year address as the country approaches an electoral transition.",
+      "article_ids": [
+        "341e4e666860e00a50d38935",
+        "30f01e518341156ca21c106d"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
+          "headline": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
+          "published_at": "2026-12-31T18:58:36Z"
         },
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
-          "headline": "Crans Montana: Swiss bar fire remembered one year on",
-          "published_at": "2027-01-01T09:30:32Z"
+          "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
+          "headline": "France takes down ID and passport website as a precaution after hacks",
+          "published_at": "2026-12-31T18:12:23Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     }
   ],
   "developing": [
     {
-      "label": "Trump · Cuba · security · strikes",
+      "label": "Cuba · Trump · strikes",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 5,
+      "item_count": 4,
       "latest_at": "2027-01-01T11:09:03Z",
       "sources": [
         {
@@ -186,6 +186,42 @@
       ]
     },
     {
+      "label": "fire · Swiss",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2027-01-01T12:16:53Z",
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+          "headline": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+          "published_at": "2027-01-01T12:16:53Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+          "headline": "Crans Montana: Swiss bar fire remembered one year on",
+          "published_at": "2027-01-01T09:30:32Z"
+        }
+      ]
+    },
+    {
+      "label": "truce · Ukraine",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 2,
+      "latest_at": "2027-01-01T11:44:04Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+          "headline": "Six civilians killed in Ukraine truce",
+          "published_at": "2027-01-01T11:44:04Z"
+        }
+      ]
+    },
+    {
       "label": "across · disrupt · Eric · France",
       "origin": "radar",
       "source_count": 1,
@@ -199,39 +235,23 @@
           "published_at": "2026-12-31T14:59:25Z"
         }
       ]
-    },
-    {
-      "label": "2026 · capture · defined · events",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-31T16:06:17Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261231-from-the-capture-of-maduro-to-french-students-protests-the-events-that-defined-2026",
-          "headline": "From the capture of Maduro to French students protests: The events that defined 2026",
-          "published_at": "2026-12-31T16:06:17Z"
-        }
-      ]
-    },
-    {
-      "label": "crash · highway · kills · northeast",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2026-12-31T13:54:58Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
-          "headline": "Bus crash on highway in northeast Turkey kills 23 people",
-          "published_at": "2026-12-31T13:54:58Z"
-        }
-      ]
     }
   ],
   "radar": [
+    {
+      "id": "4d16ce675839362eabf934cc",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Between loyalty and subordination: 2026, the year that Colombia once again looked to the United States as an ally",
+      "url": "https://english.elpais.com/international/2027-01-01/between-loyalty-and-subordination-2026-the-year-that-colombia-once-again-looked-to-the-united-states-as-an-ally.html",
+      "published_at": "2027-01-01T12:41:46Z",
+      "collected_at": "2027-01-01T13:01:25Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "88c228617c2968ea5aef87fb",
       "source_id": "bbc_europe",
@@ -258,6 +278,34 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "8acad935754c4032bf0e69de",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Six civilians killed in Ukraine truce",
+      "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+      "published_at": "2027-01-01T11:44:04Z",
+      "collected_at": "2027-01-01T13:01:25Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "e64c545be346aa2629439363",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "14 killed in Israeli strikes on Gaza",
+      "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+      "published_at": "2027-01-01T11:43:12Z",
+      "collected_at": "2027-01-01T13:01:25Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
       ]
     },
     {
@@ -919,132 +967,6 @@
       ]
     },
     {
-      "id": "07b4e0b722093f5d4cb7cbca",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "'I escaped': Americans arrive in Miami on charter flights from Cuba",
-      "url": "https://www.france24.com/en/video/20261231-i-escaped-americans-arrive-in-miami-on-charter-flights-from-cuba",
-      "published_at": "2026-12-31T12:29:47Z",
-      "collected_at": "2026-12-31T12:31:31Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "798b3a84b4fe7b05e3a4906c",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "France's Macron prepares for his final New Year’s address after two tumultuous terms",
-      "url": "https://www.france24.com/en/video/20261231-france-s-macron-prepares-for-his-final-new-year-s-address-after-two-tumultuous-terms",
-      "published_at": "2026-12-31T12:28:09Z",
-      "collected_at": "2026-12-31T12:31:31Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "127f0158fd436fd1eb6c821c",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "The videos and stories that made us smile in 2026",
-      "url": "https://www.france24.com/en/video/20261231-the-videos-and-stories-that-made-us-smile-in-2026",
-      "published_at": "2026-12-31T12:26:42Z",
-      "collected_at": "2026-12-31T12:31:31Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "e03226a3ce01e5622d19759b",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Ukrainians welcome 48-hour New Year truce but fear what comes next",
-      "url": "https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next",
-      "published_at": "2026-12-31T12:03:23Z",
-      "collected_at": "2026-12-31T12:31:31Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "b17a25d22d6db43d3c218d65",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Crans-Montana fire: One year on, Switzerland remembers the victims",
-      "url": "https://www.france24.com/en/video/20261231-crans-montana-fire-one-year-on-switzerland-remembers-the-victims",
-      "published_at": "2026-12-31T11:53:05Z",
-      "collected_at": "2026-12-31T12:31:31Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "ba7c9d0937777f35559b65c7",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "From ‘no new wars’ to military strikes around the world: Trump’s dramatic reversal",
-      "url": "https://english.elpais.com/usa/2026-12-31/from-no-new-wars-to-military-strikes-around-the-world-trumps-dramatic-reversal.html",
-      "published_at": "2026-12-31T11:52:51Z",
-      "collected_at": "2026-12-31T12:31:31Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "3c54b20dc23ab7dab92a415f",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Russia-Ukraine New Year's truce appears to hold",
-      "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
-      "published_at": "2026-12-31T11:51:23Z",
-      "collected_at": "2026-12-31T12:31:31Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "5534e85e60dc4a125c19b63c",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Federico García Lorca’s stellar year",
-      "url": "https://english.elpais.com/eps/2026-12-31/federico-garcia-lorcas-stellar-year.html",
-      "published_at": "2026-12-31T11:49:30Z",
-      "collected_at": "2026-12-31T12:31:31Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
-      "id": "53cb0740f7160ce5259e3af0",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Trump’s Washington: A visual look at the president’s changes to the US capital",
-      "url": "https://english.elpais.com/usa/2026-12-31/trumps-washington-a-visual-look-at-the-presidents-changes-to-the-us-capital.html",
-      "published_at": "2026-12-31T11:47:18Z",
-      "collected_at": "2026-12-31T12:31:31Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
-      ]
-    },
-    {
       "id": "d160c48713a61287067dc503",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1056,20 +978,6 @@
         "politics",
         "security",
         "society"
-      ]
-    },
-    {
-      "id": "d349666698a547d1ea3c983a",
-      "source_id": "el_pais_english",
-      "source_name": "EL PAÍS English",
-      "title": "Jenniffer González Colón, governor of Puerto Rico: ‘Trump has given the Cuban people a great ray of hope’",
-      "url": "https://english.elpais.com/international/2026-12-31/jenniffer-gonzalez-colon-governor-of-puerto-rico-trump-has-given-the-cuban-people-a-great-ray-of-hope.html",
-      "published_at": "2026-12-31T10:58:25Z",
-      "collected_at": "2026-12-31T12:31:31Z",
-      "topics": [
-        "politics",
-        "society",
-        "economy"
       ]
     },
     {
@@ -1115,6 +1023,20 @@
       ]
     },
     {
+      "id": "837417ccd96d1d9227d02ac9",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Corsican crime figure shot dead in French Riviera",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T11:50:23Z",
+      "collected_at": "2027-01-01T13:01:25Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "01d6dd6317516fa4399b695e",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -1126,6 +1048,20 @@
         "politics",
         "society",
         "economy"
+      ]
+    },
+    {
+      "id": "e803828d3360af43a809b39b",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Resident investigated after eight killed in German building collapse",
+      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T11:30:30Z",
+      "collected_at": "2027-01-01T13:01:25Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
@@ -1406,20 +1342,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "791198a8f191e7bd050833db",
-      "source_id": "euobserver",
-      "source_name": "EUobserver",
-      "title": "[What might 2027 bring?] Next year will be the coldest year of the rest of your life",
-      "url": "https://euobserver.com/260036/what-might-2027-bring-next-year-will-be-the-coldest-year-of-the-rest-of-your-life",
-      "published_at": "2026-12-29T11:37:00Z",
-      "collected_at": "2026-12-31T12:31:31Z",
-      "topics": [
-        "institutions",
-        "policy",
-        "rights"
       ]
     },
     {
