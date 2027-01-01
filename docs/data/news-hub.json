@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-01T07:31:13Z",
-  "last_successful_collection_at": "2027-01-01T07:31:13Z",
+  "generated_at": "2027-01-01T08:01:22Z",
+  "last_successful_collection_at": "2027-01-01T08:01:22Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-01T07:31:13Z",
-      "duration_ms": 150
+      "at": "2027-01-01T08:01:22Z",
+      "duration_ms": 480
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "23",
-      "at": "2027-01-01T07:31:13Z",
-      "duration_ms": 182
+      "at": "2027-01-01T08:01:22Z",
+      "duration_ms": 177
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2027-01-01T07:31:13Z",
-      "duration_ms": 61
+      "at": "2027-01-01T08:01:22Z",
+      "duration_ms": 132
     },
     {
       "id": "euractiv",
@@ -33,53 +33,52 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-01T07:31:13Z",
-      "duration_ms": 220
+      "at": "2027-01-01T08:01:22Z",
+      "duration_ms": 58
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-01T07:31:13Z",
-      "duration_ms": 890
+      "at": "2027-01-01T08:01:22Z",
+      "duration_ms": 792
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2027-01-01T07:31:13Z",
-      "duration_ms": 167
+      "at": "2027-01-01T08:01:22Z",
+      "duration_ms": 209
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-01T07:31:13Z",
-      "duration_ms": 149
+      "at": "2027-01-01T08:01:22Z",
+      "duration_ms": 165
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-01T07:31:13Z",
-      "duration_ms": 237
+      "at": "2027-01-01T08:01:22Z",
+      "duration_ms": 427
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-01T07:31:13Z",
-      "duration_ms": 88
+      "at": "2027-01-01T08:01:22Z",
+      "duration_ms": 107
     }
   ],
   "europe_now": [
     {
-      "title": "Russia-Ukraine Ceasefire and Prisoner Exchanges",
-      "summary": "Russia and Ukraine marked the New Year under a temporary truce while exchanging hundreds of prisoners. Despite reported violations, the ceasefire appeared to generally hold across the region.",
+      "title": "Russia-Ukraine Ceasefire",
+      "summary": "Russia and Ukraine enacted a New Year truce accompanied by significant prisoner exchanges despite reported violations.",
       "article_ids": [
         "c4c0207bade1a8ab9899c8fd",
-        "03e95d7c64fef6a34ab2020a",
-        "025c18b473c3c77e86294de8"
+        "03e95d7c64fef6a34ab2020a"
       ],
       "sources": [
         {
@@ -89,17 +88,58 @@
           "published_at": "2027-01-01T06:10:28Z"
         },
         {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-          "published_at": "2026-12-31T20:15:31Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+          "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+          "published_at": "2026-12-31T21:51:20Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
-      "title": "France Infrastructure and Security Precautions",
-      "summary": "France temporarily took down its identity and passport website following recent data breaches as a security precaution. Meanwhile, severe weather from Storm Eric caused disruptions to rail travel across swathes of the country.",
+      "title": "Severe Weather in France",
+      "summary": "Storm Eric is expected to cause major disruptions to rail travel across multiple regions of France on New Year's Day.",
+      "article_ids": [
+        "5bb4069fa7b56be1a7b45411"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france",
+          "headline": "Storm Eric to disrupt New Year's Day rail travel across swathes of France",
+          "published_at": "2026-12-31T14:59:25Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Russia-Ukraine Truce and Exchanges",
+      "summary": "The opposing sides have implemented a holiday ceasefire and carried out large-scale prisoner swaps. Observers note that the truce persists despite early concerns over potential violations.",
+      "article_ids": [
+        "c4c0207bade1a8ab9899c8fd",
+        "03e95d7c64fef6a34ab2020a"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+          "headline": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+          "published_at": "2027-01-01T06:10:28Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+          "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+          "published_at": "2026-12-31T21:51:20Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "French Infrastructure Disruptions",
+      "summary": "Storm Eric is forecast to severely impact railway operations throughout France as citizens travel for the holiday. Meanwhile, French authorities have taken precautionary measures regarding online identity portals following security breaches.",
       "article_ids": [
         "30f01e518341156ca21c106d",
         "5bb4069fa7b56be1a7b45411"
@@ -116,56 +156,6 @@
           "url": "https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france",
           "headline": "Storm Eric to disrupt New Year's Day rail travel across swathes of France",
           "published_at": "2026-12-31T14:59:25Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Russia-Ukraine Truce and Prisoner Swaps",
-      "summary": "Russia and Ukraine have engaged in large-scale prisoner exchanges during the implementation of a New Year ceasefire. Observers continue to monitor the fragile truce amidst concerns over potential violations and the long-term outlook.",
-      "article_ids": [
-        "c4c0207bade1a8ab9899c8fd",
-        "03e95d7c64fef6a34ab2020a",
-        "fe98177f2ebfe975ba37ccd0"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-          "headline": "Live: Russia and Ukraine mark New Year as truce appears to hold",
-          "published_at": "2027-01-01T06:10:28Z"
-        },
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-          "published_at": "2026-12-31T14:55:56Z"
-        }
-      ],
-      "source_count": 2
-    },
-    {
-      "title": "French Leadership and Severe Weather Challenges",
-      "summary": "French President Emmanuel Macron delivered his final New Year address as the country faces a pivotal political landscape heading toward the 2027 presidential election. Concurrently, Storm Eric brought significant travel disruptions and infrastructure challenges across parts of France.",
-      "article_ids": [
-        "a1f6f2223250537c6bc87a64",
-        "341e4e666860e00a50d38935",
-        "5bb4069fa7b56be1a7b45411"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-          "headline": "France’s 2027 presidential election has the country and Europe on edge",
-          "published_at": "2027-01-01T06:29:22Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
-          "headline": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
-          "published_at": "2026-12-31T18:58:36Z"
         }
       ],
       "source_count": 1
@@ -230,17 +220,17 @@
       ]
     },
     {
-      "label": "ceasefire · hundreds · prisoners · Russia",
+      "label": "ceasefire · claims · despite · exchange",
       "origin": "radar",
       "source_count": 1,
       "item_count": 1,
-      "latest_at": "2026-12-31T21:51:20Z",
+      "latest_at": "2026-12-31T20:15:31Z",
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-          "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-          "published_at": "2026-12-31T21:51:20Z"
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "published_at": "2026-12-31T20:15:31Z"
         }
       ]
     }
@@ -1073,48 +1063,6 @@
       ]
     },
     {
-      "id": "7a65dd949982929750129a05",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
-      "url": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
-      "published_at": "2026-12-31T07:26:37Z",
-      "collected_at": "2026-12-31T07:31:21Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "36cc814622315ce16bc70ff9",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T06:49:42Z",
-      "collected_at": "2026-12-31T07:31:21Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "3b0de3048e0e1e14482a4464",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Live: Ceasefire in effect between Ukraine and Russia as US monitors",
-      "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
-      "published_at": "2026-12-31T06:31:38Z",
-      "collected_at": "2026-12-31T07:31:21Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "4d03d5b76320c673d3a44dc7",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1150,20 +1098,6 @@
       "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
       "published_at": "2026-12-31T06:31:38Z",
       "collected_at": "2026-12-31T14:31:24Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
-      "id": "274a869e1a3551385b42865f",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Premier League: Arsenal extend their lead with victory at Fulham",
-      "url": "https://www.france24.com/en/tv-shows/sports/20261231-premier-league-arsenal-extend-their-lead-with-victory-at-fulham",
-      "published_at": "2026-12-31T06:24:39Z",
-      "collected_at": "2026-12-31T07:31:21Z",
       "topics": [
         "politics",
         "security",
@@ -1465,34 +1399,6 @@
       ]
     },
     {
-      "id": "8c42e65c3996de4a0e1a2006",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T20:03:17Z",
-      "collected_at": "2026-12-31T07:31:21Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
-      "id": "f89040070aa4ad2f13eb1325",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "What Russia thinks of US strikes on Cuba",
-      "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T15:26:43Z",
-      "collected_at": "2026-12-31T07:31:21Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "1fd6a7d1ee1fad415cddda64",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1647,20 +1553,6 @@
       ]
     },
     {
-      "id": "fc13e95dc766fbdbd05931c4",
-      "source_id": "bbc_europe",
-      "source_name": "BBC News Europe",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T00:15:05Z",
-      "collected_at": "2026-12-31T07:31:21Z",
-      "topics": [
-        "breaking",
-        "politics",
-        "society"
-      ]
-    },
-    {
       "id": "9ff2dda6247e96d84843f517",
       "source_id": "dw_europe",
       "source_name": "Deutsche Welle",
@@ -1668,6 +1560,20 @@
       "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-eu-2092-rdf",
       "published_at": "2026-12-25T18:28:00Z",
       "collected_at": "2026-12-31T20:01:28Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "08d16517541b7efe2a876a9a",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Georgia's surrogacy industry is booming but at what cost?",
+      "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-25T10:51:00Z",
+      "collected_at": "2027-01-01T08:01:22Z",
       "topics": [
         "politics",
         "society",
