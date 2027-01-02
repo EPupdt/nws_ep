@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-02T08:31:14Z",
-  "last_successful_collection_at": "2027-01-02T08:31:14Z",
+  "generated_at": "2027-01-02T09:01:22Z",
+  "last_successful_collection_at": "2027-01-02T09:01:22Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T08:31:14Z",
-      "duration_ms": 507
+      "at": "2027-01-02T09:01:22Z",
+      "duration_ms": 2549
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T08:31:14Z",
-      "duration_ms": 368
+      "at": "2027-01-02T09:01:22Z",
+      "duration_ms": 204
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2027-01-02T08:31:14Z",
-      "duration_ms": 190
+      "at": "2027-01-02T09:01:22Z",
+      "duration_ms": 97
     },
     {
       "id": "euractiv",
@@ -33,51 +33,75 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T08:31:14Z",
-      "duration_ms": 85
+      "at": "2027-01-02T09:01:22Z",
+      "duration_ms": 84
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T08:31:14Z",
-      "duration_ms": 1020
+      "at": "2027-01-02T09:01:22Z",
+      "duration_ms": 1227
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2027-01-02T08:31:14Z",
-      "duration_ms": 288
+      "at": "2027-01-02T09:01:22Z",
+      "duration_ms": 139
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-02T08:31:14Z",
-      "duration_ms": 172
+      "at": "2027-01-02T09:01:22Z",
+      "duration_ms": 123
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T08:31:14Z",
-      "duration_ms": 272
+      "at": "2027-01-02T09:01:22Z",
+      "duration_ms": 210
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T08:31:14Z",
-      "duration_ms": 116
+      "at": "2027-01-02T09:01:22Z",
+      "duration_ms": 41
     }
   ],
   "europe_now": [
     {
-      "title": "Russia-Ukraine Ceasefire Ends",
-      "summary": "Russia and Ukraine accuse each other of violations as a fragile New Year ceasefire ends.",
+      "title": "Storm Eric Impacts France",
+      "summary": "Storm Eric has caused widespread power outages and travel disruptions across France. Authorities have placed several departments on orange alert as heavy rain and snow continue to affect the region.",
       "article_ids": [
-        "b0ca031712ff5d9b50c407fb"
+        "92c2dfccf5fd36e07b2cc43c",
+        "5f2fee14661dc1c89e6be0d0"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
+          "headline": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+          "published_at": "2027-01-02T08:33:13Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+          "headline": "France hit with travel disruptions as Storm Eric leaves half a million without power",
+          "published_at": "2027-01-01T14:39:32Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Russia and Ukraine Ceasefire Accusations",
+      "summary": "Russia and Ukraine have accused each other of violating a fragile New Year ceasefire. The exchange of blame follows the conclusion of the temporary truce period.",
+      "article_ids": [
+        "b0ca031712ff5d9b50c407fb",
+        "ce76f1f2bcfb7067a136b666"
       ],
       "sources": [
         {
@@ -85,22 +109,12 @@
           "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
           "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
           "published_at": "2027-01-01T21:59:01Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Storm Éric Disrupts France",
-      "summary": "Storm Éric brings strong winds, rain, and snow to France, causing significant travel disruptions and leaving hundreds of thousands without power.",
-      "article_ids": [
-        "a5bb966a7a963fd6f4411d20"
-      ],
-      "sources": [
+        },
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
-          "headline": "France hit with travel disruptions as Storm Éric leaves 400,000 without power",
-          "published_at": "2027-01-01T14:39:32Z"
+          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+          "headline": "Russia, Ukraine accuse each other of ceasefire violations",
+          "published_at": "2027-01-01T16:50:24Z"
         }
       ],
       "source_count": 1
@@ -109,7 +123,7 @@
   "top_stories": [
     {
       "title": "Anniversary of Swiss Resort Fire",
-      "summary": "Survivors and bereaved individuals are marking the anniversary of a deadly bar fire in Crans-Montana. Participants reflect on the tragedy one year after the devastating incident.",
+      "summary": "Survivors and bereaved families marked the one-year anniversary of the deadly Crans-Montana bar fire. Memorial events and reflections were held to remember the victims of the tragedy.",
       "article_ids": [
         "2f7289c0d405a4d1fd2e13b5",
         "610b81698dafe722539046f0"
@@ -132,7 +146,7 @@
     },
     {
       "title": "French Leadership Transition",
-      "summary": "Emmanuel Macron delivered his final New Year's address ahead of his expected departure this spring. The upcoming transition marks a major political shift for the country.",
+      "summary": "French President Emmanuel Macron delivered his final New Year's address ahead of his departure this spring. The speech highlights the upcoming political transition in the country.",
       "article_ids": [
         "dc8236f8b7fe3e7cc3c40fba"
       ],
@@ -170,10 +184,10 @@
       ]
     },
     {
-      "label": "Cuba · Trump · Castro · overcome",
+      "label": "Cuba · Trump",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 5,
+      "item_count": 2,
       "latest_at": "2027-01-01T13:03:19Z",
       "sources": [
         {
@@ -191,21 +205,6 @@
       ]
     },
     {
-      "label": "accuse · ceasefire · Russia · Ukraine",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2027-01-01T16:50:24Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-          "headline": "Russia, Ukraine accuse each other of ceasefire violations",
-          "published_at": "2027-01-01T16:50:24Z"
-        }
-      ]
-    },
-    {
       "label": "deadly · emotions · fire · flood",
       "origin": "radar",
       "source_count": 1,
@@ -219,9 +218,52 @@
           "published_at": "2027-01-01T12:16:53Z"
         }
       ]
+    },
+    {
+      "label": "civilians · killed · truce · Ukraine",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2027-01-01T11:44:04Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+          "headline": "Six civilians killed in Ukraine truce",
+          "published_at": "2027-01-01T11:44:04Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "5e09e30ff3736c15561079ae",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "From asylum rules to citizenship: How Europe has changed for migrants",
+      "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2027-01-02T08:52:00Z",
+      "collected_at": "2027-01-02T09:01:22Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
+      "id": "92c2dfccf5fd36e07b2cc43c",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+      "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
+      "published_at": "2027-01-02T08:33:13Z",
+      "collected_at": "2027-01-02T09:01:22Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "d9c90cec32460cb6b993757f",
       "source_id": "france24",
@@ -1357,13 +1399,13 @@
       ]
     },
     {
-      "id": "f04a69ca1b217986d56fe925",
+      "id": "dac03fe92179c7f13e75afd7",
       "source_id": "euobserver",
       "source_name": "EUobserver",
-      "title": "Israeli politicians praise Europe’s far-right, as funding cuts poised to close EU’s largest anti-racism NGO",
-      "url": "https://euobserver.com/260210/israeli-politicians-praise-europes-far-right-as-funding-cuts-poised-to-close-eus-largest-anti-racism-ngo",
-      "published_at": "2026-12-30T08:11:09Z",
-      "collected_at": "2027-01-01T09:01:15Z",
+      "title": "What Russia lost elsewhere, it wants from Europe",
+      "url": "https://euobserver.com/261713/what-russia-lost-elsewhere-it-wants-from-europe",
+      "published_at": "2026-12-29T08:00:39Z",
+      "collected_at": "2027-01-02T09:01:22Z",
       "topics": [
         "institutions",
         "policy",
