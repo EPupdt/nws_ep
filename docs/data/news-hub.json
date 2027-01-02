@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-02T16:01:22Z",
-  "last_successful_collection_at": "2027-01-02T16:01:22Z",
+  "generated_at": "2027-01-02T16:31:27Z",
+  "last_successful_collection_at": "2027-01-02T16:31:27Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T16:01:22Z",
-      "duration_ms": 2609
+      "at": "2027-01-02T16:31:27Z",
+      "duration_ms": 386
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T16:01:22Z",
-      "duration_ms": 207
+      "at": "2027-01-02T16:31:27Z",
+      "duration_ms": 159
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2027-01-02T16:01:22Z",
-      "duration_ms": 296
+      "at": "2027-01-02T16:31:27Z",
+      "duration_ms": 64
     },
     {
       "id": "euractiv",
@@ -33,52 +33,52 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T16:01:22Z",
-      "duration_ms": 92
+      "at": "2027-01-02T16:31:27Z",
+      "duration_ms": 60
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T16:01:22Z",
-      "duration_ms": 982
+      "at": "2027-01-02T16:31:27Z",
+      "duration_ms": 1240
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2027-01-02T16:01:22Z",
-      "duration_ms": 273
+      "at": "2027-01-02T16:31:27Z",
+      "duration_ms": 156
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-02T16:01:22Z",
-      "duration_ms": 217
+      "at": "2027-01-02T16:31:27Z",
+      "duration_ms": 121
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T16:01:22Z",
-      "duration_ms": 301
+      "at": "2027-01-02T16:31:27Z",
+      "duration_ms": 191
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T16:01:22Z",
-      "duration_ms": 105
+      "detail": "<unknown>:94:2: mismatched tag",
+      "at": "2027-01-02T16:31:27Z",
+      "duration_ms": 219
     }
   ],
   "europe_now": [
     {
-      "title": "Severe Weather Disruptions in France",
-      "summary": "Storm Eric has left numerous French households without power and placed multiple departments on orange alert due to heavy rain and snow.",
+      "title": "Storm Eric Hits France",
+      "summary": "Severe weather from Storm Eric has left numerous households without power and prompted orange alerts across multiple French departments.",
       "article_ids": [
         "92c2dfccf5fd36e07b2cc43c",
-        "01ee7d91b758ebb7524fa078"
+        "e2866ec2a70ba519e3c524da"
       ],
       "sources": [
         {
@@ -90,7 +90,7 @@
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
-          "headline": "Storm Eric: Orange alert across 13 French departments, 290,000 households without power",
+          "headline": "Storm Eric: 13 French departments on orange alert, 290,000 households still without power",
           "published_at": "2027-01-02T08:33:13Z"
         }
       ],
@@ -99,11 +99,11 @@
   ],
   "top_stories": [
     {
-      "title": "US and Israeli Military Action Against Iran",
-      "summary": "The United States and Israel launched major military strikes across Iran, resulting in numerous casualties and widespread regional retaliation. American leadership stated that the campaign aims to dismantle Iran's military capabilities and alleged threats regarding unconventional weapons.",
+      "title": "US and Israeli Military Strikes on Iran",
+      "summary": "United States and Israeli forces launched extensive military strikes across Iran following a reignition of the conflict. Iranian health officials reported dozens of casualties while regional airspace emptied out.",
       "article_ids": [
         "e9ad673913da0d975718f385",
-        "2f870b8ebc7523237bb7ad3b"
+        "870700e6ea65274ac420e03a"
       ],
       "sources": [
         {
@@ -114,16 +114,16 @@
         },
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday",
-          "headline": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
-          "published_at": "2027-01-02T12:32:21Z"
+          "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+          "headline": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+          "published_at": "2027-01-02T12:34:56Z"
         }
       ],
       "source_count": 1
     },
     {
-      "title": "Severe Weather Impacts France",
-      "summary": "Storm Eric prompted orange weather alerts across several French departments as heavy precipitation caused significant disruptions. Hundreds of thousands of households remained without electricity as crews responded to the conditions.",
+      "title": "Severe Weather Disruptions in France",
+      "summary": "Storm Eric caused heavy disruptions throughout France with dozens of departments placed under weather warnings. Hundreds of thousands of residents experienced prolonged power outages due to strong winds and heavy precipitation.",
       "article_ids": [
         "92c2dfccf5fd36e07b2cc43c",
         "01ee7d91b758ebb7524fa078"
@@ -150,41 +150,20 @@
       "label": "Iran · US · strikes · Israel",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 31,
-      "latest_at": "2027-01-02T15:53:33Z",
+      "item_count": 33,
+      "latest_at": "2027-01-02T16:11:16Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/director-of-us-national-intelligence-jay-clayton-speaks-on-iran",
-          "headline": "Director of US National Intelligence Jay Clayton speaks on Iran",
-          "published_at": "2027-01-02T15:53:33Z"
+          "url": "https://www.france24.com/en/press-secretary-mike-waltz-says-us-suffered-no-casualties-in-iran-attacks",
+          "headline": "Press Secretary Mike Waltz says US suffered no casualties in Iran attacks",
+          "published_at": "2027-01-02T16:11:16Z"
         },
         {
           "publisher": "EL PAÍS English",
           "url": "https://english.elpais.com/international/2027-01-02/dozens-killed-or-wounded-across-middle-east-as-us-israel-and-iran-exchange-fresh-strikes.html",
           "headline": "Dozens killed or wounded across Middle East as US, Israel and Iran exchange fresh strikes",
           "published_at": "2027-01-02T12:04:23Z"
-        }
-      ]
-    },
-    {
-      "label": "Iran · weapons · Trump",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2027-01-02T15:16:03Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/rubio-says-iran-has-been-hyper-fueling-its-weapons-programs",
-          "headline": "Rubio says Iran has been 'hyper-fueling' its weapons programs",
-          "published_at": "2027-01-02T15:16:03Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2027-01-02/trump-justifies-attack-and-accuses-iran-of-developing-chemical-weapons.html",
-          "headline": "Trump justifies attack and accuses Iran of developing chemical weapons",
-          "published_at": "2027-01-02T11:43:36Z"
         }
       ]
     },
@@ -229,9 +208,52 @@
           "published_at": "2027-01-02T11:05:05Z"
         }
       ]
+    },
+    {
+      "label": "accuse · ceasefire · Russia · Ukraine",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 2,
+      "latest_at": "2027-01-01T21:59:01Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+          "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+          "published_at": "2027-01-01T21:59:01Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "5cbeff7ee1f14758d13867b3",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Press Secretary Mike Waltz says US suffered no casualties in Iran attacks",
+      "url": "https://www.france24.com/en/press-secretary-mike-waltz-says-us-suffered-no-casualties-in-iran-attacks",
+      "published_at": "2027-01-02T16:11:16Z",
+      "collected_at": "2027-01-02T16:31:27Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "1ebf086d0c881b7271638019",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Ligue 1: Marseille kick off 2027 in Brest",
+      "url": "https://www.france24.com/en/tv-shows/sports/20270102-ligue-1-marseille-kick-off-2027-in-brest",
+      "published_at": "2027-01-02T16:05:28Z",
+      "collected_at": "2027-01-02T16:31:27Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "f5f568fe1608e21a9ea5a66d",
       "source_id": "france24",
