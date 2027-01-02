@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-02T09:01:22Z",
-  "last_successful_collection_at": "2027-01-02T09:01:22Z",
+  "generated_at": "2027-01-02T09:31:17Z",
+  "last_successful_collection_at": "2027-01-02T09:31:17Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T09:01:22Z",
-      "duration_ms": 2549
+      "at": "2027-01-02T09:31:17Z",
+      "duration_ms": 72
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T09:01:22Z",
-      "duration_ms": 204
+      "at": "2027-01-02T09:31:17Z",
+      "duration_ms": 330
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2027-01-02T09:01:22Z",
-      "duration_ms": 97
+      "at": "2027-01-02T09:31:17Z",
+      "duration_ms": 318
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T09:01:22Z",
-      "duration_ms": 84
+      "at": "2027-01-02T09:31:17Z",
+      "duration_ms": 103
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T09:01:22Z",
-      "duration_ms": 1227
+      "at": "2027-01-02T09:31:17Z",
+      "duration_ms": 1102
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2027-01-02T09:01:22Z",
-      "duration_ms": 139
+      "at": "2027-01-02T09:31:17Z",
+      "duration_ms": 1432
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-02T09:01:22Z",
-      "duration_ms": 123
+      "at": "2027-01-02T09:31:17Z",
+      "duration_ms": 212
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T09:01:22Z",
-      "duration_ms": 210
+      "at": "2027-01-02T09:31:17Z",
+      "duration_ms": 287
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T09:01:22Z",
-      "duration_ms": 41
+      "at": "2027-01-02T09:31:17Z",
+      "duration_ms": 150
     }
   ],
   "europe_now": [
     {
-      "title": "Storm Eric Impacts France",
-      "summary": "Storm Eric has caused widespread power outages and travel disruptions across France. Authorities have placed several departments on orange alert as heavy rain and snow continue to affect the region.",
+      "title": "Storm Eric impacts France",
+      "summary": "Storm Eric has left hundreds of thousands of households without power and placed 13 French departments on orange alert. Heavy rain and snow continue to cause travel disruptions across the country.",
       "article_ids": [
         "92c2dfccf5fd36e07b2cc43c",
         "5f2fee14661dc1c89e6be0d0"
@@ -97,8 +97,8 @@
       "source_count": 1
     },
     {
-      "title": "Russia and Ukraine Ceasefire Accusations",
-      "summary": "Russia and Ukraine have accused each other of violating a fragile New Year ceasefire. The exchange of blame follows the conclusion of the temporary truce period.",
+      "title": "Russia-Ukraine ceasefire violations",
+      "summary": "Russia and Ukraine have accused each other of violating a fragile New Year ceasefire as fighting continues. Both sides reported breaches as the temporary agreement drew to a close.",
       "article_ids": [
         "b0ca031712ff5d9b50c407fb",
         "ce76f1f2bcfb7067a136b666"
@@ -123,7 +123,7 @@
   "top_stories": [
     {
       "title": "Anniversary of Swiss Resort Fire",
-      "summary": "Survivors and bereaved families marked the one-year anniversary of the deadly Crans-Montana bar fire. Memorial events and reflections were held to remember the victims of the tragedy.",
+      "summary": "Survivors and bereaved individuals have marked the one-year anniversary of the deadly bar fire in Crans-Montana. Memorial events and reflections highlight the ongoing recovery efforts one year after the tragedy.",
       "article_ids": [
         "2f7289c0d405a4d1fd2e13b5",
         "610b81698dafe722539046f0"
@@ -146,7 +146,7 @@
     },
     {
       "title": "French Leadership Transition",
-      "summary": "French President Emmanuel Macron delivered his final New Year's address ahead of his departure this spring. The speech highlights the upcoming political transition in the country.",
+      "summary": "French President Emmanuel Macron delivered his final New Year's address ahead of his departure this spring. The speech marks the approach of a significant political transition in French leadership.",
       "article_ids": [
         "dc8236f8b7fe3e7cc3c40fba"
       ],
@@ -205,21 +205,6 @@
       ]
     },
     {
-      "label": "deadly · emotions · fire · flood",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2027-01-01T12:16:53Z",
-      "sources": [
-        {
-          "publisher": "BBC News Europe",
-          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-          "headline": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-          "published_at": "2027-01-01T12:16:53Z"
-        }
-      ]
-    },
-    {
       "label": "civilians · killed · truce · Ukraine",
       "origin": "radar",
       "source_count": 1,
@@ -233,9 +218,38 @@
           "published_at": "2027-01-01T11:44:04Z"
         }
       ]
+    },
+    {
+      "label": "deadly · emotions · fire · flood",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2027-01-01T12:16:53Z",
+      "sources": [
+        {
+          "publisher": "BBC News Europe",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+          "headline": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+          "published_at": "2027-01-01T12:16:53Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "78ac9f55bc3e7c3994a3554f",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "Brussels’ House of European History museum shows who suffered under colonialism — but sidesteps who profited",
+      "url": "https://euobserver.com/255517/brussels-house-of-european-history-museum-shows-who-suffered-under-colonialism-but-sidesteps-who-profited",
+      "published_at": "2027-01-02T09:00:00Z",
+      "collected_at": "2027-01-02T09:31:17Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "5e09e30ff3736c15561079ae",
       "source_id": "dw_europe",
@@ -1371,20 +1385,6 @@
       ]
     },
     {
-      "id": "d6bd54240619d8cc70e4e07d",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "How has 20 years in the EU changed Bulgaria and Romania?",
-      "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-30T08:28:00Z",
-      "collected_at": "2027-01-01T09:31:05Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
-      ]
-    },
-    {
       "id": "a58a80daf1ec4c95e6a85aa7",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1941,20 +1941,6 @@
       "topics": [
         "politics",
         "society",
-        "security"
-      ]
-    },
-    {
-      "id": "35ecd731fc908fe7089459b1",
-      "source_id": "ecfr",
-      "source_name": "European Council on Foreign Relations",
-      "title": "European Commission: The enlargement soufflé",
-      "url": "https://ecfr.eu/podcasts/episode/european-commission-the-enlargement-souffle",
-      "published_at": "2026-12-18T07:25:08Z",
-      "collected_at": "2027-01-01T09:31:05Z",
-      "topics": [
-        "analysis",
-        "foreign_policy",
         "security"
       ]
     },
