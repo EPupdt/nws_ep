@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-02T12:31:15Z",
-  "last_successful_collection_at": "2027-01-02T12:31:15Z",
+  "generated_at": "2027-01-02T13:01:17Z",
+  "last_successful_collection_at": "2027-01-02T13:01:17Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T12:31:15Z",
-      "duration_ms": 2526
+      "at": "2027-01-02T13:01:17Z",
+      "duration_ms": 316
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T12:31:15Z",
-      "duration_ms": 225
+      "at": "2027-01-02T13:01:17Z",
+      "duration_ms": 97
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2027-01-02T12:31:15Z",
-      "duration_ms": 99
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2027-01-02T13:01:17Z",
+      "duration_ms": 195
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T12:31:15Z",
-      "duration_ms": 43
+      "at": "2027-01-02T13:01:17Z",
+      "duration_ms": 59
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T12:31:15Z",
-      "duration_ms": 1366
+      "at": "2027-01-02T13:01:17Z",
+      "duration_ms": 794
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2027-01-02T12:31:15Z",
-      "duration_ms": 1386
+      "at": "2027-01-02T13:01:17Z",
+      "duration_ms": 144
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-02T12:31:15Z",
-      "duration_ms": 144
+      "at": "2027-01-02T13:01:17Z",
+      "duration_ms": 157
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T12:31:15Z",
-      "duration_ms": 243
+      "at": "2027-01-02T13:01:17Z",
+      "duration_ms": 390
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T12:31:15Z",
-      "duration_ms": 62
+      "at": "2027-01-02T13:01:17Z",
+      "duration_ms": 111
     }
   ],
   "europe_now": [
     {
-      "title": "Severe weather impacts France",
-      "summary": "Storm Eric has left numerous households without power across several French departments while bringing heavy rain and snow.",
+      "title": "Severe Weather Impacts France",
+      "summary": "Storm Eric has left numerous households without power across several French departments, maintaining regional orange weather alerts.",
       "article_ids": [
         "92c2dfccf5fd36e07b2cc43c"
       ],
@@ -90,8 +90,8 @@
       "source_count": 1
     },
     {
-      "title": "Russia-Ukraine ceasefire concludes",
-      "summary": "Russia and Ukraine have accused each other of violating terms as their fragile New Year ceasefire comes to an end.",
+      "title": "Russia-Ukraine Ceasefire Concludes",
+      "summary": "The fragile New Year ceasefire between Russia and Ukraine has ended amid mutual accusations of ongoing violations.",
       "article_ids": [
         "b0ca031712ff5d9b50c407fb"
       ],
@@ -108,11 +108,11 @@
   ],
   "top_stories": [
     {
-      "title": "US and Israeli strikes on Iran",
-      "summary": "The United States and Israel launched a new wave of major military strikes against Iran. Tehran responded with counterattacks and missile launches across the region.",
+      "title": "Middle East Conflict Escalation",
+      "summary": "United States and Israeli forces launched extensive strikes targeting Iranian leadership and infrastructure. Iran and regional aligned groups responded with retaliatory missile and drone attacks.",
       "article_ids": [
         "c6d7602db0f5a1ff0604b8a0",
-        "744a5bba9a57a05a3261ad7e"
+        "c972b554af29596c31681140"
       ],
       "sources": [
         {
@@ -123,15 +123,68 @@
         },
         {
           "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2027-01-02/united-states-drops-the-mother-of-all-bombs-on-iran.html",
-          "headline": "United States drops the ‘mother of all bombs’ on Iran",
-          "published_at": "2027-01-02T11:12:42Z"
+          "url": "https://english.elpais.com/international/2027-01-02/israelis-return-to-shelters-as-iran-launches-first-wave-of-missiles-in-months.html",
+          "headline": "Israelis return to shelters as Iran launches first wave of missiles in months",
+          "published_at": "2027-01-02T11:49:54Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "European Weather and Disruption",
+      "summary": "Storm conditions across France placed multiple departments under alert status while hundreds of thousands remained without electricity. Heavy rain and snow continue to impact local infrastructure.",
+      "article_ids": [
+        "92c2dfccf5fd36e07b2cc43c"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
+          "headline": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+          "published_at": "2027-01-02T08:33:13Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Eastern European Security Developments",
+      "summary": "The recent holiday ceasefire agreed upon by Russia and Ukraine has officially lapsed. Both governments reported multiple violations as hostilities resumed along the front lines.",
+      "article_ids": [
+        "b0ca031712ff5d9b50c407fb"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+          "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+          "published_at": "2027-01-01T21:59:01Z"
         }
       ],
       "source_count": 1
     }
   ],
   "developing": [
+    {
+      "label": "bombs · Iran · mother",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 2,
+      "latest_at": "2027-01-02T11:12:42Z",
+      "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2027-01-02/united-states-drops-the-mother-of-all-bombs-on-iran.html",
+          "headline": "United States drops the ‘mother of all bombs’ on Iran",
+          "published_at": "2027-01-02T11:12:42Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
+          "headline": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+          "published_at": "2027-01-02T11:05:05Z"
+        }
+      ]
+    },
     {
       "label": "blast · brings · disruptions · France",
       "origin": "radar",
@@ -174,21 +227,6 @@
           "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-eu-2092-rdf",
           "headline": "From asylum rules to citizenship: How Europe has changed for migrants",
           "published_at": "2027-01-02T08:52:00Z"
-        }
-      ]
-    },
-    {
-      "label": "abuse · alleged · Former · government",
-      "origin": "radar",
-      "source_count": 1,
-      "item_count": 1,
-      "latest_at": "2027-01-01T13:56:16Z",
-      "sources": [
-        {
-          "publisher": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2027/01/01/former-polish-government-minister-to-stand-trial-over-alleged-abuse-of-power",
-          "headline": "Former Polish government minister to stand trial over alleged abuse of power",
-          "published_at": "2027-01-01T13:56:16Z"
         }
       ]
     }
@@ -1438,6 +1476,20 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "791198a8f191e7bd050833db",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "[What might 2027 bring?] Next year will be the coldest year of the rest of your life",
+      "url": "https://euobserver.com/260036/what-might-2027-bring-next-year-will-be-the-coldest-year-of-the-rest-of-your-life",
+      "published_at": "2026-12-29T11:37:00Z",
+      "collected_at": "2027-01-02T13:01:17Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
       ]
     },
     {
