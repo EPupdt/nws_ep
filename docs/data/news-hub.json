@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-02T09:31:17Z",
-  "last_successful_collection_at": "2027-01-02T09:31:17Z",
+  "generated_at": "2027-01-02T10:01:23Z",
+  "last_successful_collection_at": "2027-01-02T10:01:23Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T09:31:17Z",
-      "duration_ms": 72
+      "at": "2027-01-02T10:01:23Z",
+      "duration_ms": 1833
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T09:31:17Z",
-      "duration_ms": 330
+      "at": "2027-01-02T10:01:23Z",
+      "duration_ms": 265
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2027-01-02T09:31:17Z",
-      "duration_ms": 318
+      "at": "2027-01-02T10:01:23Z",
+      "duration_ms": 88
     },
     {
       "id": "euractiv",
@@ -33,52 +33,86 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T09:31:17Z",
-      "duration_ms": 103
+      "at": "2027-01-02T10:01:23Z",
+      "duration_ms": 59
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T09:31:17Z",
-      "duration_ms": 1102
+      "at": "2027-01-02T10:01:23Z",
+      "duration_ms": 791
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2027-01-02T09:31:17Z",
-      "duration_ms": 1432
+      "at": "2027-01-02T10:01:23Z",
+      "duration_ms": 161
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-02T09:31:17Z",
-      "duration_ms": 212
+      "at": "2027-01-02T10:01:23Z",
+      "duration_ms": 146
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T09:31:17Z",
-      "duration_ms": 287
+      "at": "2027-01-02T10:01:23Z",
+      "duration_ms": 207
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T09:31:17Z",
-      "duration_ms": 150
+      "at": "2027-01-02T10:01:23Z",
+      "duration_ms": 107
     }
   ],
   "europe_now": [
     {
-      "title": "Storm Eric impacts France",
-      "summary": "Storm Eric has left hundreds of thousands of households without power and placed 13 French departments on orange alert. Heavy rain and snow continue to cause travel disruptions across the country.",
+      "title": "Storm Eric Impacts France",
+      "summary": "Storm Eric has left dozens of French departments on orange alert and hundreds of thousands of households without electricity following severe winds, rain, and snow. Authorities have lifted red flood alerts as adverse weather conditions persist across the country.",
+      "article_ids": [
+        "92c2dfccf5fd36e07b2cc43c"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
+          "headline": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+          "published_at": "2027-01-02T08:33:13Z"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "title": "Russia-Ukraine Ceasefire Collapses",
+      "summary": "The fragile New Year ceasefire between Russia and Ukraine has come to an end with both sides accusing each other of violations. Fighting and tensions continue to persist along the frontlines as the conflict extends.",
+      "article_ids": [
+        "b0ca031712ff5d9b50c407fb"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+          "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+          "published_at": "2027-01-01T21:59:01Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Severe Weather in France",
+      "summary": "Storm Eric brought heavy wind, rain, and snow, causing travel disruptions throughout France. Hundreds of thousands of households were left without power as authorities maintained orange alerts across multiple departments.",
       "article_ids": [
         "92c2dfccf5fd36e07b2cc43c",
-        "5f2fee14661dc1c89e6be0d0"
+        "c59ccc87187eae17d56a4dff"
       ],
       "sources": [
         {
@@ -90,40 +124,15 @@
         {
           "publisher": "France 24 English",
           "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
-          "headline": "France hit with travel disruptions as Storm Eric leaves half a million without power",
+          "headline": "France hit with travel disruptions as storm Éric brings blast of wind, rain and snow",
           "published_at": "2027-01-01T14:39:32Z"
         }
       ],
       "source_count": 1
     },
     {
-      "title": "Russia-Ukraine ceasefire violations",
-      "summary": "Russia and Ukraine have accused each other of violating a fragile New Year ceasefire as fighting continues. Both sides reported breaches as the temporary agreement drew to a close.",
-      "article_ids": [
-        "b0ca031712ff5d9b50c407fb",
-        "ce76f1f2bcfb7067a136b666"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
-          "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-          "published_at": "2027-01-01T21:59:01Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-          "headline": "Russia, Ukraine accuse each other of ceasefire violations",
-          "published_at": "2027-01-01T16:50:24Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "top_stories": [
-    {
-      "title": "Anniversary of Swiss Resort Fire",
-      "summary": "Survivors and bereaved individuals have marked the one-year anniversary of the deadly bar fire in Crans-Montana. Memorial events and reflections highlight the ongoing recovery efforts one year after the tragedy.",
+      "title": "Anniversary of Swiss Resort Tragedy",
+      "summary": "Survivors and bereaved families marked the one-year anniversary of the deadly ski resort bar fire in Crans-Montana. Commemorations reflected on the tragedy and the ongoing recovery efforts one year later.",
       "article_ids": [
         "2f7289c0d405a4d1fd2e13b5",
         "610b81698dafe722539046f0"
@@ -145,44 +154,30 @@
       "source_count": 2
     },
     {
-      "title": "French Leadership Transition",
-      "summary": "French President Emmanuel Macron delivered his final New Year's address ahead of his departure this spring. The speech marks the approach of a significant political transition in French leadership.",
+      "title": "Russia-Ukraine Ceasefire Violations",
+      "summary": "Russia and Ukraine accused each other of violating the terms of a fragile New Year ceasefire. The exchange of blame followed the end of the short-lived truce as military hostilities persisted.",
       "article_ids": [
-        "dc8236f8b7fe3e7cc3c40fba"
+        "b0ca031712ff5d9b50c407fb",
+        "ce76f1f2bcfb7067a136b666"
       ],
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
-          "headline": "Macron delivers his final New Year's address ahead of departure this spring",
-          "published_at": "2027-01-01T16:41:20Z"
+          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+          "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+          "published_at": "2027-01-01T21:59:01Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+          "headline": "Russia, Ukraine accuse each other of ceasefire violations",
+          "published_at": "2027-01-01T16:50:24Z"
         }
       ],
       "source_count": 1
     }
   ],
   "developing": [
-    {
-      "label": "strikes · Iran · Israeli · US",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 10,
-      "latest_at": "2027-01-02T08:06:55Z",
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
-          "headline": "🔴 Saudi Arabia, Bahrain, Iraq, Oman… Iran hits back after US-Israeli strikes. Follow our live coverage",
-          "published_at": "2027-01-02T08:06:55Z"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/economy-and-business/2027-01-02/saudi-arabia-suffers-biggest-economic-setback-in-five-years-due-to-the-strait-of-hormuz-and-houthi-attacks.html",
-          "headline": "Saudi Arabia suffers biggest economic setback in five years due to the Strait of Hormuz and Houthi attacks",
-          "published_at": "2027-01-02T04:00:00Z"
-        }
-      ]
-    },
     {
       "label": "Cuba · Trump",
       "origin": "convergence",
@@ -233,9 +228,38 @@
           "published_at": "2027-01-01T12:16:53Z"
         }
       ]
+    },
+    {
+      "label": "asylum · changed · citizenship · Europe",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 1,
+      "latest_at": "2027-01-02T08:52:00Z",
+      "sources": [
+        {
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-eu-2092-rdf",
+          "headline": "From asylum rules to citizenship: How Europe has changed for migrants",
+          "published_at": "2027-01-02T08:52:00Z"
+        }
+      ]
     }
   ],
   "radar": [
+    {
+      "id": "d15aa970c74b7f4354f72278",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "US and Israel relaunch campaign against Iran: Two people hurt in Jerusalem",
+      "url": "https://www.france24.com/en/us-and-israel-relaunch-campaign-against-iran-two-people-hurt-in-jerusalem",
+      "published_at": "2027-01-02T09:41:07Z",
+      "collected_at": "2027-01-02T10:01:23Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "78ac9f55bc3e7c3994a3554f",
       "source_id": "euobserver",
@@ -293,6 +317,34 @@
       ]
     },
     {
+      "id": "069dccce591d0183915d5bb2",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran",
+      "url": "https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran",
+      "published_at": "2027-01-02T07:48:09Z",
+      "collected_at": "2027-01-02T10:01:23Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "9d0db9d0d68c54fcf6e42349",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Air raid sirens sound amid sense of 'massive attack' across Israel",
+      "url": "https://www.france24.com/en/air-raid-sirens-sound-amid-sense-of-massive-attack-across-israel",
+      "published_at": "2027-01-02T07:01:22Z",
+      "collected_at": "2027-01-02T10:01:23Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
       "id": "fbd56cb7bbf82aa0ca19b191",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -314,6 +366,20 @@
       "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
       "published_at": "2027-01-02T04:41:36Z",
       "collected_at": "2027-01-02T08:31:14Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "476f2692bcb79306d233270e",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Live: Tehran denies assassination plots, developing chemical weapons amid US-Israeli strikes",
+      "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+      "published_at": "2027-01-02T04:41:36Z",
+      "collected_at": "2027-01-02T10:01:23Z",
       "topics": [
         "politics",
         "security",
@@ -461,6 +527,20 @@
       ]
     },
     {
+      "id": "2557892a2bafd8440ecc254d",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "US and Israel relaunch campaign against Iran and target key leaders",
+      "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+      "published_at": "2027-01-02T02:29:23Z",
+      "collected_at": "2027-01-02T10:01:23Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
       "id": "3e42b3b7ba716007dd3a7d0e",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -468,6 +548,20 @@
       "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
       "published_at": "2027-01-02T02:04:40Z",
       "collected_at": "2027-01-02T04:31:11Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
+    {
+      "id": "cf558d01ca365ebcae5f5712",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "US and Israel launch new strikes on Iran as Tehran fires back",
+      "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-new-strikes-on-iran-as-tehran-fires-back",
+      "published_at": "2027-01-02T00:14:13Z",
+      "collected_at": "2027-01-02T10:01:23Z",
       "topics": [
         "politics",
         "security",
@@ -1175,6 +1269,20 @@
       ]
     },
     {
+      "id": "c4a333ff9023086e1fbb8a88",
+      "source_id": "dw_europe",
+      "source_name": "Deutsche Welle",
+      "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
+      "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-eu-2092-rdf",
+      "published_at": "2026-12-31T09:48:00Z",
+      "collected_at": "2027-01-02T10:01:23Z",
+      "topics": [
+        "politics",
+        "society",
+        "security"
+      ]
+    },
+    {
       "id": "cf4399ecbd890efdf4c7332c",
       "source_id": "bbc_europe",
       "source_name": "BBC News Europe",
@@ -1396,6 +1504,20 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "6d99e6120d9fe52f7a132527",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "[What might 2027 bring?] US presidential contenders emerge from shadows, as Trump era draws to an end",
+      "url": "https://euobserver.com/260786/what-might-2027-bring-us-presidential-contenders-emerge-from-shadows-as-trump-era-draws-to-an-end",
+      "published_at": "2026-12-29T09:14:00Z",
+      "collected_at": "2027-01-02T10:01:23Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
       ]
     },
     {
