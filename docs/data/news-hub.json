@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-02T13:31:17Z",
-  "last_successful_collection_at": "2027-01-02T13:31:17Z",
+  "generated_at": "2027-01-02T14:01:19Z",
+  "last_successful_collection_at": "2027-01-02T14:01:19Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T13:31:17Z",
-      "duration_ms": 538
+      "at": "2027-01-02T14:01:19Z",
+      "duration_ms": 573
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T13:31:17Z",
-      "duration_ms": 135
+      "at": "2027-01-02T14:01:19Z",
+      "duration_ms": 71
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2027-01-02T13:31:17Z",
-      "duration_ms": 122
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2027-01-02T14:01:19Z",
+      "duration_ms": 84
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T13:31:17Z",
-      "duration_ms": 95
+      "at": "2027-01-02T14:01:19Z",
+      "duration_ms": 101
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T13:31:17Z",
-      "duration_ms": 1149
+      "at": "2027-01-02T14:01:19Z",
+      "duration_ms": 1108
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2027-01-02T13:31:17Z",
-      "duration_ms": 236
+      "at": "2027-01-02T14:01:19Z",
+      "duration_ms": 232
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-02T13:31:17Z",
-      "duration_ms": 205
+      "at": "2027-01-02T14:01:19Z",
+      "duration_ms": 167
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T13:31:17Z",
-      "duration_ms": 307
+      "at": "2027-01-02T14:01:19Z",
+      "duration_ms": 358
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T13:31:17Z",
-      "duration_ms": 78
+      "at": "2027-01-02T14:01:19Z",
+      "duration_ms": 86
     }
   ],
   "europe_now": [
     {
-      "title": "Severe Storm Disrupts Power in France",
-      "summary": "Storm Eric has left 350,000 households without power in France while placing 13 departments on orange alert. Heavy rain and snow continue to affect the region as emergency services respond to ongoing disruptions.",
+      "title": "Severe Weather in France",
+      "summary": "Storm Eric has left numerous French departments under orange weather alerts with hundreds of thousands of households experiencing power outages due to heavy rain and snow.",
       "article_ids": [
         "92c2dfccf5fd36e07b2cc43c"
       ],
@@ -85,22 +85,6 @@
           "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
           "headline": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
           "published_at": "2027-01-02T08:33:13Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "New Year Ceasefire Concludes Between Russia and Ukraine",
-      "summary": "A fragile New Year ceasefire between Russia and Ukraine has come to an end amid mutual accusations of violations. Both sides reported breaches as the temporary agreement concluded.",
-      "article_ids": [
-        "b0ca031712ff5d9b50c407fb"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
-          "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-          "published_at": "2027-01-01T21:59:01Z"
         }
       ],
       "source_count": 1
@@ -108,45 +92,12 @@
   ],
   "top_stories": [
     {
-      "title": "Severe Weather Impacts France",
-      "summary": "Storm Eric has left hundreds of thousands of households without electricity across multiple French departments. Heavy precipitation and adverse conditions continue to impact local infrastructure and daily life.",
+      "title": "Middle East Conflict Escalation",
+      "summary": "The United States and Israel launched major military strikes against Iran, prompting regional retaliation and missile fire. Iranian health authorities reported nearly one hundred deaths and hundreds of injuries resulting from the attacks.",
       "article_ids": [
-        "92c2dfccf5fd36e07b2cc43c"
+        "cb74a69e8fd19bac1829f630",
+        "870700e6ea65274ac420e03a"
       ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
-          "headline": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
-          "published_at": "2027-01-02T08:33:13Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Russia-Ukraine Ceasefire Concludes",
-      "summary": "The temporary New Year ceasefire between Russian and Ukrainian forces has officially ended. Both nations exchanged mutual accusations regarding violations during the brief truce period.",
-      "article_ids": [
-        "b0ca031712ff5d9b50c407fb"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
-          "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-          "published_at": "2027-01-01T21:59:01Z"
-        }
-      ],
-      "source_count": 1
-    }
-  ],
-  "developing": [
-    {
-      "label": "Iran · US · strikes · Israel",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 26,
-      "latest_at": "2027-01-02T12:57:10Z",
       "sources": [
         {
           "publisher": "France 24 English",
@@ -155,13 +106,32 @@
           "published_at": "2027-01-02T12:57:10Z"
         },
         {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2027-01-02/dozens-killed-or-wounded-across-middle-east-as-us-israel-and-iran-exchange-fresh-strikes.html",
-          "headline": "Dozens killed or wounded across Middle East as US, Israel and Iran exchange fresh strikes",
-          "published_at": "2027-01-02T12:04:23Z"
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+          "headline": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+          "published_at": "2027-01-02T12:34:56Z"
         }
-      ]
+      ],
+      "source_count": 1
     },
+    {
+      "title": "Severe Weather Impacts France",
+      "summary": "Storm Eric generated severe conditions across France, maintaining orange alerts in multiple departments. Heavy rainfall and snow persisted, leaving over three hundred thousand households without electricity.",
+      "article_ids": [
+        "92c2dfccf5fd36e07b2cc43c"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
+          "headline": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+          "published_at": "2027-01-02T08:33:13Z"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "developing": [
     {
       "label": "bombs · Iran · mother",
       "origin": "convergence",
@@ -184,6 +154,21 @@
       ]
     },
     {
+      "label": "accuse · ceasefire · Russia · Ukraine",
+      "origin": "radar",
+      "source_count": 1,
+      "item_count": 2,
+      "latest_at": "2027-01-01T21:59:01Z",
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+          "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+          "published_at": "2027-01-01T21:59:01Z"
+        }
+      ]
+    },
+    {
       "label": "blast · brings · disruptions · France",
       "origin": "radar",
       "source_count": 1,
@@ -199,22 +184,36 @@
       ]
     },
     {
-      "label": "accuse · ceasefire · Russia · Ukraine",
+      "label": "asylum · changed · citizenship · Europe",
       "origin": "radar",
       "source_count": 1,
       "item_count": 1,
-      "latest_at": "2027-01-01T16:50:24Z",
+      "latest_at": "2027-01-02T08:52:00Z",
       "sources": [
         {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-          "headline": "Russia, Ukraine accuse each other of ceasefire violations",
-          "published_at": "2027-01-01T16:50:24Z"
+          "publisher": "Deutsche Welle",
+          "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-eu-2092-rdf",
+          "headline": "From asylum rules to citizenship: How Europe has changed for migrants",
+          "published_at": "2027-01-02T08:52:00Z"
         }
       ]
     }
   ],
   "radar": [
+    {
+      "id": "ac1d5405c993b97215a3cebe",
+      "source_id": "euobserver",
+      "source_name": "EUobserver",
+      "title": "How the Gaza genocide split Europe’s Jewish communities",
+      "url": "https://euobserver.com/260221/how-the-gaza-genocide-split-europes-jewish-communities",
+      "published_at": "2027-01-02T13:54:00Z",
+      "collected_at": "2027-01-02T14:01:19Z",
+      "topics": [
+        "institutions",
+        "policy",
+        "rights"
+      ]
+    },
     {
       "id": "cb74a69e8fd19bac1829f630",
       "source_id": "france24",
@@ -1389,6 +1388,20 @@
         "breaking",
         "politics",
         "society"
+      ]
+    },
+    {
+      "id": "b8964d6011e30390c43a8b19",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "From the Himalayan avalanche to wildfires in Spain and extreme global heat: Climate change shapes 2026",
+      "url": "https://english.elpais.com/climate/2026-12-29/from-the-himalayan-avalanche-to-wildfires-in-spain-and-extreme-global-heat-climate-change-shapes-2026.html",
+      "published_at": "2026-12-29T13:03:11Z",
+      "collected_at": "2027-01-02T14:01:19Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
       ]
     },
     {
