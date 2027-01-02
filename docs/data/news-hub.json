@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-02T18:31:26Z",
-  "last_successful_collection_at": "2027-01-02T18:31:26Z",
+  "generated_at": "2027-01-02T19:01:21Z",
+  "last_successful_collection_at": "2027-01-02T19:01:21Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T18:31:26Z",
-      "duration_ms": 369
+      "at": "2027-01-02T19:01:21Z",
+      "duration_ms": 2471
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T18:31:26Z",
-      "duration_ms": 186
+      "at": "2027-01-02T19:01:21Z",
+      "duration_ms": 165
     },
     {
       "id": "france24",
-      "status": "ok",
-      "count": "24",
-      "at": "2027-01-02T18:31:26Z",
-      "duration_ms": 110
+      "status": "error",
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2027-01-02T19:01:21Z",
+      "duration_ms": 217
     },
     {
       "id": "euractiv",
@@ -33,49 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T18:31:26Z",
-      "duration_ms": 60
+      "at": "2027-01-02T19:01:21Z",
+      "duration_ms": 316
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T18:31:26Z",
-      "duration_ms": 1247
+      "at": "2027-01-02T19:01:21Z",
+      "duration_ms": 791
     },
     {
       "id": "el_pais_english",
       "status": "ok",
-      "count": "59",
-      "at": "2027-01-02T18:31:26Z",
-      "duration_ms": 165
+      "count": "61",
+      "at": "2027-01-02T19:01:21Z",
+      "duration_ms": 226
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-02T18:31:26Z",
-      "duration_ms": 107
+      "at": "2027-01-02T19:01:21Z",
+      "duration_ms": 173
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T18:31:26Z",
-      "duration_ms": 213
+      "at": "2027-01-02T19:01:21Z",
+      "duration_ms": 245
     },
     {
       "id": "bruegel",
       "status": "error",
-      "detail": "<unknown>:94:2: mismatched tag",
-      "at": "2027-01-02T18:31:26Z",
-      "duration_ms": 244
+      "detail": "HTTP Error 403: Forbidden",
+      "at": "2027-01-02T19:01:21Z",
+      "duration_ms": 149
     }
   ],
   "europe_now": [
     {
-      "title": "Severe Weather Disruption in France",
-      "summary": "Storm Eric has impacted France, leaving hundreds of thousands of households without power and prompting weather alerts across multiple departments.",
+      "title": "Storm Eric Disrups France",
+      "summary": "Storm Eric has placed 13 French departments on orange alert while leaving hundreds of thousands of households without power. Heavy rain and snow continue to impact the region as authorities manage the severe weather.",
       "article_ids": [
         "92c2dfccf5fd36e07b2cc43c",
         "e2866ec2a70ba519e3c524da"
@@ -95,35 +95,28 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Polish Energy Transition Stalls",
+      "summary": "Coal-fired power generation saw an increase in Poland throughout 2026. This rise highlights a broader stalling of the country's ongoing energy transition efforts.",
+      "article_ids": [
+        "cd85cba2649eb6bd6ff7475a"
+      ],
+      "sources": [
+        {
+          "publisher": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2027/01/02/coal-fired-power-generation-rose-in-poland-in-2026-as-energy-transition-stalls",
+          "headline": "Coal-fired power generation rose in Poland in 2026 as energy transition stalls",
+          "published_at": "2027-01-02T18:59:37Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "US and Israeli Military Strikes on Iran",
-      "summary": "The United States and Israel launched intensive joint military strikes across Iran following a major escalation in the region. Numerous casualties and extensive damage to targets have been reported as leadership figures respond to the offensive.",
-      "article_ids": [
-        "2f870b8ebc7523237bb7ad3b",
-        "e9ad673913da0d975718f385"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday",
-          "headline": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
-          "published_at": "2027-01-02T12:32:21Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/iran-war-reignited-with-major-israeli-us-strikes-across-the-country",
-          "headline": "Iran war reignited with major Israeli-US strikes across the country",
-          "published_at": "2027-01-02T15:23:45Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Severe Weather Impacts Across France",
-      "summary": "Storm Eric brought heavy rain and snow, forcing authorities to issue orange alerts across multiple departments in France. Hundreds of thousands of homes experienced power outages as heavy weather conditions persisted.",
+      "title": "Severe Weather in France",
+      "summary": "Storm Eric has triggered orange alerts across 13 departments in France. Heavy rain and snow have left hundreds of thousands of households without electricity.",
       "article_ids": [
         "92c2dfccf5fd36e07b2cc43c",
         "01ee7d91b758ebb7524fa078"
@@ -143,6 +136,29 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Middle East Conflict Escalation",
+      "summary": "The United States and Israel launched major joint strikes across Iran, with numerous casualties reported by health officials. Iranian forces and leadership responded with missile fire, prompting regional condemnation and emergency shelter responses.",
+      "article_ids": [
+        "744a5bba9a57a05a3261ad7e",
+        "870700e6ea65274ac420e03a"
+      ],
+      "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2027-01-02/united-states-drops-the-mother-of-all-bombs-on-iran.html",
+          "headline": "United States drops the ‘mother of all bombs’ on Iran",
+          "published_at": "2027-01-02T11:12:42Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+          "headline": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+          "published_at": "2027-01-02T12:34:56Z"
+        }
+      ],
+      "source_count": 2
     }
   ],
   "developing": [
@@ -150,20 +166,41 @@
       "label": "Iran · US · strikes · Israel",
       "origin": "convergence",
       "source_count": 2,
-      "item_count": 35,
-      "latest_at": "2027-01-02T16:31:46Z",
+      "item_count": 21,
+      "latest_at": "2027-01-02T16:11:16Z",
       "sources": [
         {
           "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine-1",
-          "headline": "Trump says war only ends when US has 'destroyed Iran's war machine'",
-          "published_at": "2027-01-02T16:31:46Z"
+          "url": "https://www.france24.com/en/press-secretary-mike-waltz-says-us-suffered-no-casualties-in-iran-attacks",
+          "headline": "Press Secretary Mike Waltz says US suffered no casualties in Iran attacks",
+          "published_at": "2027-01-02T16:11:16Z"
         },
         {
           "publisher": "EL PAÍS English",
           "url": "https://english.elpais.com/international/2027-01-02/dozens-killed-or-wounded-across-middle-east-as-us-israel-and-iran-exchange-fresh-strikes.html",
           "headline": "Dozens killed or wounded across Middle East as US, Israel and Iran exchange fresh strikes",
           "published_at": "2027-01-02T12:04:23Z"
+        }
+      ]
+    },
+    {
+      "label": "Iran · war · US · strikes",
+      "origin": "convergence",
+      "source_count": 2,
+      "item_count": 18,
+      "latest_at": "2027-01-02T18:52:18Z",
+      "sources": [
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2027-01-02/mojtaba-khamenei-the-son-of-irans-supreme-leader-thrust-into-power-by-war.html",
+          "headline": "Mojtaba Khamenei, the son of Iran’s supreme leader thrust into power by war",
+          "published_at": "2027-01-02T18:52:18Z"
+        },
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+          "headline": "🔴 Live: Trump says Iranian Supreme Leader Ayatollah Mojtaba Khamenei has been killed",
+          "published_at": "2027-01-02T17:35:19Z"
         }
       ]
     },
@@ -189,27 +226,6 @@
       ]
     },
     {
-      "label": "Iran · bombs · mother · States",
-      "origin": "convergence",
-      "source_count": 2,
-      "item_count": 3,
-      "latest_at": "2027-01-02T11:12:42Z",
-      "sources": [
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2027-01-02/united-states-drops-the-mother-of-all-bombs-on-iran.html",
-          "headline": "United States drops the ‘mother of all bombs’ on Iran",
-          "published_at": "2027-01-02T11:12:42Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
-          "headline": "GBU-43: What is the 'mother of all bombs' used in Iran?",
-          "published_at": "2027-01-02T11:05:05Z"
-        }
-      ]
-    },
-    {
       "label": "asylum · changed · citizenship · Europe",
       "origin": "radar",
       "source_count": 1,
@@ -226,6 +242,48 @@
     }
   ],
   "radar": [
+    {
+      "id": "cd85cba2649eb6bd6ff7475a",
+      "source_id": "notes_from_poland",
+      "source_name": "Notes from Poland",
+      "title": "Coal-fired power generation rose in Poland in 2026 as energy transition stalls",
+      "url": "https://notesfrompoland.com/2027/01/02/coal-fired-power-generation-rose-in-poland-in-2026-as-energy-transition-stalls",
+      "published_at": "2027-01-02T18:59:37Z",
+      "collected_at": "2027-01-02T19:01:21Z",
+      "topics": [
+        "central_europe",
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "575fd12e2817a7a5dcdf449a",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Mojtaba Khamenei, the son of Iran’s supreme leader thrust into power by war",
+      "url": "https://english.elpais.com/international/2027-01-02/mojtaba-khamenei-the-son-of-irans-supreme-leader-thrust-into-power-by-war.html",
+      "published_at": "2027-01-02T18:52:18Z",
+      "collected_at": "2027-01-02T19:01:21Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "90ba303488f97ad8806a2cc6",
+      "source_id": "el_pais_english",
+      "source_name": "EL PAÍS English",
+      "title": "Trump announces death of Iran’s Supreme Leader Mojtaba Khamenei in US-Israeli strikes",
+      "url": "https://english.elpais.com/international/2027-01-02/trump-announces-death-of-irans-supreme-leader-mojtaba-khamenei-in-us-israeli-strikes.html",
+      "published_at": "2027-01-02T18:48:39Z",
+      "collected_at": "2027-01-02T19:01:21Z",
+      "topics": [
+        "politics",
+        "society",
+        "economy"
+      ]
+    },
     {
       "id": "0347fa1989340091b6d96048",
       "source_id": "france24",
@@ -1193,20 +1251,6 @@
       ]
     },
     {
-      "id": "6b78c0a43d927da610e13a48",
-      "source_id": "france24",
-      "source_name": "France 24 English",
-      "title": "Israeli strikes in Gaza kill 20, including two children, in grisly start to 2027",
-      "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-      "published_at": "2027-01-01T13:34:34Z",
-      "collected_at": "2027-01-01T19:01:13Z",
-      "topics": [
-        "politics",
-        "security",
-        "society"
-      ]
-    },
-    {
       "id": "c354260a4274e75b8a8d23e7",
       "source_id": "france24",
       "source_name": "France 24 English",
@@ -1694,20 +1738,6 @@
         "politics",
         "society",
         "economy"
-      ]
-    },
-    {
-      "id": "027fa825f4416bfade94e0b2",
-      "source_id": "dw_europe",
-      "source_name": "Deutsche Welle",
-      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-      "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-eu-2092-rdf",
-      "published_at": "2026-12-26T17:10:00Z",
-      "collected_at": "2027-01-01T19:01:13Z",
-      "topics": [
-        "politics",
-        "society",
-        "security"
       ]
     },
     {
