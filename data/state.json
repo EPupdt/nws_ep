@@ -269,9 +269,24 @@
     "1c6141ee0be2481ac1eceba9": "2027-01-02T04:31:11Z",
     "db91cea08e7f75113f6ec9ed": "2027-01-02T04:31:11Z",
     "d421c007bf7fa544f0d29db2": "2027-01-02T04:31:11Z",
-    "df326210ac9958bf5ff4781d": "2027-01-02T04:31:11Z"
+    "df326210ac9958bf5ff4781d": "2027-01-02T04:31:11Z",
+    "fbd56cb7bbf82aa0ca19b191": "2027-01-02T05:31:12Z"
   },
   "radar": [
+    {
+      "id": "fbd56cb7bbf82aa0ca19b191",
+      "source_id": "france24",
+      "source_name": "France 24 English",
+      "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+      "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+      "published_at": "2027-01-02T04:41:36Z",
+      "collected_at": "2027-01-02T05:31:12Z",
+      "topics": [
+        "politics",
+        "security",
+        "society"
+      ]
+    },
     {
       "id": "10e34e35604812dac9ad6671",
       "source_id": "el_pais_english",
@@ -2137,10 +2152,6 @@
   ],
   "recent_topics": [
     {
-      "at": "2026-12-31T18:01:28Z",
-      "title": "French Presidential Address and Weather Warnings"
-    },
-    {
       "at": "2026-12-31T18:31:09Z",
       "title": "Russia-Ukraine Ceasefire and Prisoner Exchanges"
     },
@@ -2455,17 +2466,20 @@
     {
       "at": "2027-01-02T04:31:11Z",
       "title": "French Political Transition"
+    },
+    {
+      "at": "2027-01-02T05:31:12Z",
+      "title": "Swiss Resort Tragedy Anniversary"
     }
   ],
   "alerts": [],
   "last_selection": {
     "europe_now": [
       {
-        "title": "Ceasefire Violations and Casualties in Ukraine",
-        "summary": "Russia and Ukraine accused each other of violating the fragile New Year ceasefire following reported casualties.",
+        "title": "Russia-Ukraine Ceasefire Violations",
+        "summary": "Moscow and Kyiv traded accusations of breaching terms as a fragile holiday truce expired. Both sides reported military infractions along the active conflict zones.",
         "article_ids": [
-          "b0ca031712ff5d9b50c407fb",
-          "8acad935754c4032bf0e69de"
+          "b0ca031712ff5d9b50c407fb"
         ],
         "sources": [
           {
@@ -2473,19 +2487,13 @@
             "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
             "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
             "published_at": "2027-01-01T21:59:01Z"
-          },
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
-            "headline": "Six civilians killed in Ukraine truce",
-            "published_at": "2027-01-01T11:44:04Z"
           }
         ],
         "source_count": 1
       },
       {
-        "title": "Severe Weather Disruptions in France",
-        "summary": "Storm Éric brought heavy wind, rain, and snow to France, leaving hundreds of thousands of households without power and causing widespread travel disruptions.",
+        "title": "Storm Eric Disrups France",
+        "summary": "Severe weather conditions brought heavy snow, wind, and rain across French territory, leading to widespread transport disruptions. Hundreds of thousands of residents experienced power outages.",
         "article_ids": [
           "a5bb966a7a963fd6f4411d20"
         ],
@@ -2502,8 +2510,8 @@
     ],
     "top_stories": [
       {
-        "title": "Anniversary of Swiss Resort Fire",
-        "summary": "Survivors and bereaved families marked the one-year anniversary of the deadly bar fire in Crans-Montana. Participants gathered to remember the victims and reflect on the tragedy.",
+        "title": "Swiss Resort Tragedy Anniversary",
+        "summary": "Survivors and families gathered to mark one year since a deadly fire struck a Swiss ski resort bar. Participants reflected on the emotional toll and ongoing recovery efforts following the disaster.",
         "article_ids": [
           "2f7289c0d405a4d1fd2e13b5",
           "610b81698dafe722539046f0",
@@ -2517,33 +2525,17 @@
             "published_at": "2027-01-01T15:21:46Z"
           },
           {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-            "headline": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-            "published_at": "2027-01-01T15:08:50Z"
-          }
-        ],
-        "source_count": 2
-      },
-      {
-        "title": "French Political Transition",
-        "summary": "French President Emmanuel Macron delivered his final New Year's address ahead of his departure this spring. The country faces various administrative challenges and political transitions during this period.",
-        "article_ids": [
-          "dc8236f8b7fe3e7cc3c40fba"
-        ],
-        "sources": [
-          {
-            "publisher": "France 24 English",
-            "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
-            "headline": "Macron delivers his final New Year's address ahead of departure this spring",
-            "published_at": "2027-01-01T16:41:20Z"
+            "publisher": "BBC News Europe",
+            "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+            "headline": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+            "published_at": "2027-01-01T12:16:53Z"
           }
         ],
         "source_count": 1
       }
     ]
   },
-  "last_collection_at": "2027-01-02T05:01:23Z",
+  "last_collection_at": "2027-01-02T05:31:12Z",
   "llm_quota_cooldowns": {
     "gemini:gemini-3.8-flash": "2027-01-02T08:00:00Z",
     "gemini:gemini-4-hydrogen": "2027-01-02T08:00:00Z"
