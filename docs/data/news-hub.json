@@ -1,27 +1,27 @@
 {
-  "generated_at": "2027-01-02T07:31:05Z",
-  "last_successful_collection_at": "2027-01-02T07:31:05Z",
+  "generated_at": "2027-01-02T08:01:19Z",
+  "last_successful_collection_at": "2027-01-02T08:01:19Z",
   "source_health": [
     {
       "id": "dw_europe",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T07:31:05Z",
-      "duration_ms": 283
+      "at": "2027-01-02T08:01:19Z",
+      "duration_ms": 565
     },
     {
       "id": "bbc_europe",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T07:31:05Z",
-      "duration_ms": 88
+      "at": "2027-01-02T08:01:19Z",
+      "duration_ms": 257
     },
     {
       "id": "france24",
       "status": "ok",
       "count": "24",
-      "at": "2027-01-02T07:31:05Z",
-      "duration_ms": 44
+      "at": "2027-01-02T08:01:19Z",
+      "duration_ms": 187
     },
     {
       "id": "euractiv",
@@ -33,65 +33,49 @@
       "id": "politico_europe",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T07:31:05Z",
-      "duration_ms": 55
+      "at": "2027-01-02T08:01:19Z",
+      "duration_ms": 228
     },
     {
       "id": "euobserver",
       "status": "ok",
       "count": "20",
-      "at": "2027-01-02T07:31:05Z",
-      "duration_ms": 777
+      "at": "2027-01-02T08:01:19Z",
+      "duration_ms": 718
     },
     {
       "id": "el_pais_english",
       "status": "ok",
       "count": "59",
-      "at": "2027-01-02T07:31:05Z",
-      "duration_ms": 135
+      "at": "2027-01-02T08:01:19Z",
+      "duration_ms": 137
     },
     {
       "id": "notes_from_poland",
       "status": "ok",
       "count": "12",
-      "at": "2027-01-02T07:31:05Z",
-      "duration_ms": 120
+      "at": "2027-01-02T08:01:19Z",
+      "duration_ms": 145
     },
     {
       "id": "ecfr",
       "status": "ok",
       "count": "25",
-      "at": "2027-01-02T07:31:05Z",
-      "duration_ms": 154
+      "at": "2027-01-02T08:01:19Z",
+      "duration_ms": 254
     },
     {
       "id": "bruegel",
       "status": "error",
       "detail": "HTTP Error 403: Forbidden",
-      "at": "2027-01-02T07:31:05Z",
-      "duration_ms": 85
+      "at": "2027-01-02T08:01:19Z",
+      "duration_ms": 116
     }
   ],
   "europe_now": [
     {
-      "title": "Russia-Ukraine Ceasefire Violations",
-      "summary": "Russia and Ukraine exchanged accusations of violating the recent New Year ceasefire as the agreement drew to a close. Both sides pointed fingers at each other amid ongoing hostilities across the region.",
-      "article_ids": [
-        "b0ca031712ff5d9b50c407fb"
-      ],
-      "sources": [
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
-          "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-          "published_at": "2027-01-01T21:59:01Z"
-        }
-      ],
-      "source_count": 1
-    },
-    {
-      "title": "Storm Éric Disrupts France",
-      "summary": "Severe weather brought by Storm Éric caused widespread travel disruptions and left hundreds of thousands of households without power across France. High winds, heavy rain, and snow severely affected local infrastructure.",
+      "title": "Severe Storm Disrupts Power and Travel in France",
+      "summary": "Storm Éric has caused widespread travel disruptions across France while leaving hundreds of thousands of households without electricity. Emergency response and repair operations are currently underway to address the infrastructure damage.",
       "article_ids": [
         "a5bb966a7a963fd6f4411d20"
       ],
@@ -104,16 +88,31 @@
         }
       ],
       "source_count": 1
+    },
+    {
+      "title": "Russia and Ukraine Report Ceasefire Violations",
+      "summary": "Moscow and Kyiv have traded accusations regarding violations of the recent holiday ceasefire arrangement. Both sides claim the temporary agreement has been breached as military engagements persist.",
+      "article_ids": [
+        "b0ca031712ff5d9b50c407fb"
+      ],
+      "sources": [
+        {
+          "publisher": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+          "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+          "published_at": "2027-01-01T21:59:01Z"
+        }
+      ],
+      "source_count": 1
     }
   ],
   "top_stories": [
     {
-      "title": "Swiss Resort Fire Anniversary",
-      "summary": "Communities, survivors, and bereaved families marked the one-year anniversary of the deadly bar fire in Crans-Montana. Memorial events and reflections highlighted the emotional toll of the tragedy one year later.",
+      "title": "Anniversary of Swiss Resort Tragedy",
+      "summary": "Survivors and families of victims have gathered to mark the one-year anniversary of the deadly ski resort fire in Switzerland. Commemorative events highlighted the emotional toll and ongoing recovery efforts following the disaster.",
       "article_ids": [
         "2f7289c0d405a4d1fd2e13b5",
-        "610b81698dafe722539046f0",
-        "88c228617c2968ea5aef87fb"
+        "610b81698dafe722539046f0"
       ],
       "sources": [
         {
@@ -121,19 +120,13 @@
           "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
           "headline": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
           "published_at": "2027-01-01T15:21:46Z"
-        },
-        {
-          "publisher": "France 24 English",
-          "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-          "headline": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-          "published_at": "2027-01-01T15:08:50Z"
         }
       ],
-      "source_count": 2
+      "source_count": 1
     },
     {
       "title": "French Leadership Transition",
-      "summary": "French President Emmanuel Macron delivered his final New Year's address ahead of his departure from office in the spring. The speech marked the beginning of a notable political transition period for the country.",
+      "summary": "French President Emmanuel Macron delivered his final New Year address as preparations continue for the upcoming political transition in the spring. The speech underscored his administration's remaining priorities before his departure from office.",
       "article_ids": [
         "dc8236f8b7fe3e7cc3c40fba"
       ],
@@ -1338,6 +1331,20 @@
       ]
     },
     {
+      "id": "8c42e65c3996de4a0e1a2006",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T20:03:17Z",
+      "collected_at": "2027-01-02T08:01:19Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
+      ]
+    },
+    {
       "id": "0b65bb9ba5d2cdff305a94cf",
       "source_id": "el_pais_english",
       "source_name": "EL PAÍS English",
@@ -1377,6 +1384,20 @@
         "institutions",
         "policy",
         "rights"
+      ]
+    },
+    {
+      "id": "f89040070aa4ad2f13eb1325",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "What Russia thinks of US strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T15:26:43Z",
+      "collected_at": "2027-01-02T08:01:19Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
@@ -1517,6 +1538,20 @@
         "politics",
         "society",
         "security"
+      ]
+    },
+    {
+      "id": "fc13e95dc766fbdbd05931c4",
+      "source_id": "bbc_europe",
+      "source_name": "BBC News Europe",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T00:15:05Z",
+      "collected_at": "2027-01-02T08:01:19Z",
+      "topics": [
+        "breaking",
+        "politics",
+        "society"
       ]
     },
     {
